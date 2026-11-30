@@ -207,6 +207,13 @@ const cleanPrice = (price) => {
   return next;
 };
 
+// A successful confirmation owns one timestamp, even when its amount is unchanged.
+// Read legacy changedAt fields, but retire them only on a subsequent price write.
+export function confirmedPrice(price, checkedAt) {
+  const { changedAt: _legacyChangedAt, ...confirmed } = price ?? {};
+  return { ...confirmed, checkedAt };
+}
+
 const sourceFromParts = (parts, nextYaml) => `---\n${nextYaml.replace(/\s+$/, "")}\n---\n${parts.body}`;
 
 async function persistedDocument(file) {
@@ -278,12 +285,11 @@ export async function updateProductPrice(file, price, options = {}) {
   return persistMutation(file, async ({ data, frontmatter, source }) => {
     if(options.expectedHash&&createHash('sha256').update(source).digest('hex')!==options.expectedHash)throw new Error('Konflikt: Produkt wurde inzwischen geändert. Bitte neu laden.');
     const incomingPrice = cleanPrice(price);
-    const normalizedPrice = cleanPrice({
+    const normalizedPrice = confirmedPrice(cleanPrice({
       ...(data.price ?? {}),
       ...incomingPrice,
       source: incomingPrice.source ?? data.price?.source
-    });
-    if(normalizedPrice.current!==data.price?.current||normalizedPrice.currency!==(data.price?.currency||'EUR'))normalizedPrice.changedAt=now;
+    }), incomingPrice.checkedAt ?? now);
     const canonicalUrl = options.removeAffiliate
       ? undefined
       : canonicalUrlFrom(data, options.affiliateUrl ?? price?.affiliateUrl);

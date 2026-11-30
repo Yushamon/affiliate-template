@@ -11,7 +11,7 @@ import {readProductDocument} from '../src/lib/price-intelligence/frontmatter-pri
 import {commerceCockpitMarkup} from '../src/lib/price-intelligence/commerce-view.mjs';
 
 const old = '2026-01-01T09:00:00.000Z';
-const price = current => ({current, currency:'EUR', checkedAt:old, status:'unknown'});
+const price = current => ({current, currency:'EUR', checkedAt:old, changedAt:'2025-12-01T09:00:00.000Z', status:'unknown'});
 const merchantOffer = (id, patch = {}) => ({
   id, merchant:'Fixture Händler', network:'none', officialProductUrl:`https://shop.example.de/${id}`,
   affiliate:{provider:'official', url:`https://shop.example.de/${id}?ref=original`},
@@ -57,6 +57,7 @@ test('global run confirms unchanged main and additional prices, including archiv
   assert.deepEqual(calls,['archived','unchanged','changed','failed','unavailable','locked-extra']);
   for(const slug of ['archived','unavailable']){
     const saved=await f.find(slug);assert.equal(saved.data.price.current,99.99);inRun(saved.data.price.checkedAt,start,end);inRun(saved.data.priceUpdated,start,end);
+    assert.equal(saved.data.priceUpdated,saved.data.price.checkedAt);assert.equal(Object.hasOwn(saved.data.price,'changedAt'),false);
     for(const key of ['affiliate','score','rating','ratings','review','availability','availabilityUpdated'])assert.deepEqual(saved.data[key],originals.find(p=>p.slug===slug)[key],key);
     if(slug==='archived')assert.equal(saved.data.maintenanceStatus,'archived');
     assert.match(saved.source,/Original body\./);
@@ -65,6 +66,7 @@ test('global run confirms unchanged main and additional prices, including archiv
   for(const id of ['unchanged','changed']){
     const o=saved.offers.find(o=>o.id===id),before=originals[0].offers.find(o=>o.id===id);
     inRun(o.price.checkedAt,start,end);assert.equal(o.price.current,id==='changed'?42.35:49.99);
+    assert.equal(Object.hasOwn(o.price,'changedAt'),false);
     assert.deepEqual(o.affiliate,before.affiliate);assert.equal(o.availability,before.availability);assert.equal(o.availabilityUpdated,old);
   }
   for(const id of ['failed','manual']){
@@ -89,6 +91,7 @@ test('Shopify offers renew unchanged prices and preserve exact variant and stock
   const fetchResource=async url=>({resolvedUrl:url,contentType:'application/json',buffer:Buffer.from(JSON.stringify(url.endsWith('/cart.js')?{currency:'EUR'}:{variants:[{id:123,sku:'EXACT-SKU',price:4999,available:false}]}))});
   const start=Date.now(),result=await refreshCommerceOffer(offer,{fetchResource});
   assert.equal(result.price.current,49.99);inRun(result.price.checkedAt,start,Date.now());assert.equal(result.availability,'out-of-stock');
+  assert.equal(Object.hasOwn(result.price,'changedAt'),false);
   assert.deepEqual(result.affiliate,offer.affiliate);
   await assert.rejects(()=>refreshCommerceOffer({...offer,expectedSku:'OTHER'},{fetchResource}),/SKU/);
 });

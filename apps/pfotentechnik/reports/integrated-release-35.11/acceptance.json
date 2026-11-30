@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-30",
+  "branch": "main",
+  "head": "6dcee4a1511d8ea6b271bc25b92514aa717caf5d",
+  "upstreamMain": "6dcee4a1511d8ea6b271bc25b92514aa717caf5d",
+  "initialWorktree": [
+    " M apps/pfotentechnik/research/editorial-findings.json",
+    "?? apps/pfotentechnik/reports/product-evidence-update-35.6.2/",
+    "?? apps/pfotentechnik/research/product-evidence-35.6.2/"
+  ],
+  "finalWorktree": [
+    " M apps/pfotentechnik/research/editorial-findings.json",
+    " M apps/pfotentechnik/src/data/seo/gsc-dashboard-ranges.json",
+    " M apps/pfotentechnik/src/data/seo/gsc-dashboard.json",
+    " M apps/pfotentechnik/src/data/seo/search-dashboard-ranges.json",
+    " M apps/pfotentechnik/src/data/seo/search-dashboard.json",
+    " M apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+    " M apps/pfotentechnik/src/lib/price-intelligence/frontmatter-price.mjs",
+    " M apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+    " M apps/pfotentechnik/test/commerce-price-confirmation.test.mjs",
+    " M apps/pfotentechnik/test/product-operations-recovery-37.3a.test.mjs",
+    "?? apps/pfotentechnik/reports/integrated-release-35.11/",
+    "?? apps/pfotentechnik/reports/product-evidence-update-35.6.2/",
+    "?? apps/pfotentechnik/research/product-evidence-35.6.2/"
+  ],
+  "flags": {
+    "REPOSITORY CONSISTENCY": "FAIL",
+    "FULL TEST SUITE": "FAIL",
+    "COMMERCE COMPATIBILITY": "PASS",
+    "SEARCH PLATFORM": "PASS",
+    "HISTORICAL EVIDENCE PROTECTION": "PASS",
+    "EDITORIAL PROTECTION": "PASS",
+    "EXPERIMENT PROTECTION": "FAIL",
+    "EXPERIMENT COMPARABILITY": "NOT DETERMINABLE",
+    "SECURITY": "FAIL",
+    "PRODUCTION BUILD": "PASS",
+    "INTEGRATED RELEASE READY": "FAIL"
+  },
+  "tests": {
+    "head-app": {
+      "tests": 1268,
+      "pass": 1251,
+      "fail": 17
+    },
+    "app": {
+      "tests": 1268,
+      "pass": 1251,
+      "fail": 17
+    },
+    "app-final": {
+      "tests": 1268,
+      "pass": 1251,
+      "fail": 17
+    },
+    "core": {
+      "tests": 26,
+      "pass": 26,
+      "fail": 0
+    },
+    "commerce-fix": {
+      "tests": 69,
+      "pass": 69,
+      "fail": 0
+    },
+    "search-monitoring-jobs": {
+      "tests": 64,
+      "pass": 64,
+      "fail": 0
+    }
+  },
+  "commands": [
+    {
+      "name": "app",
+      "command": [
+        "npm",
+        "test",
+        "--workspace",
+        "apps/pfotentechnik"
+      ],
+      "exitCode": 1
+    },
+    {
+      "name": "core",
+      "command": [
+        "npm",
+        "test",
+        "--workspace",
+        "packages/affiliate-core"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build:pfotentechnik"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "app-final",
+      "command": [
+        "npm",
+        "test",
+        "--workspace",
+        "apps/pfotentechnik"
+      ],
+      "exitCode": 1
+    },
+    {
+      "name": "build-final",
+      "command": [
+        "npm",
+        "run",
+        "build:pfotentechnik"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "currentLocalAdminApi": true,
+  "fullProjectGreen": false,
+  "cleanHeadGreen": false,
+  "newRuntimeFix": "One price confirmation timestamp; no new persisted changedAt; successful unchanged/changed sources renew checkedAt, failed fetch retains previous data. Existing historical product documents are untouched.",
+  "noOwnCommitPushDeployment": true,
+  "browserWindowsOpened": 0
+}

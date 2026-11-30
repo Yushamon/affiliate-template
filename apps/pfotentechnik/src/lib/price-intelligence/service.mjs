@@ -13,6 +13,7 @@ import {
   updateProductOperations,
   updateProductPrice
 } from "./frontmatter-price.mjs";
+import { confirmedPrice } from "./frontmatter-price.mjs";
 import {
   AVAILABILITY_VALUES,
   PRICE_STATE_VALUES,
@@ -200,7 +201,7 @@ export async function checkProductPrice(slugInput, {find = findDocument, checkLe
           const next = await refresh(offer);
           await persist(document.file, offer.id, current => {
             if (['officialProductUrl','variantId','expectedSku','program','mappingStatus','commerceDataProvider'].some(key => current?.[key] !== offer[key])) throw new Error('Händlerzuordnung wurde während der Prüfung geändert; erneut prüfen.');
-            return {...current,price:{...current.price,...next.price},priceState:next.priceState,availability:next.availability,availabilityUpdated:next.availabilityUpdated,lastAttemptAt:next.lastAttemptAt,error:undefined};
+            return {...current,price:confirmedPrice({...current.price,...next.price},next.price.checkedAt),priceState:next.priceState,availability:next.availability,availabilityUpdated:next.availabilityUpdated,lastAttemptAt:next.lastAttemptAt,error:undefined};
           });
           return {checkedAt:next.price.checkedAt};
         } catch(error) {
@@ -270,8 +271,8 @@ export async function setManualProductPrice(input = {}, {find = findDocument, pe
     const currency = validateCurrency(input.currency);
     const persisted = await persistOffer(document.file, offerId, offer => ({
       ...offer,
-      price: {...offer.price, current, currency, changedAt:current!==offer.price?.current||currency!==offer.price?.currency?now:offer.price?.changedAt, checkedAt:current!=null?now:undefined,
-        source:{id:'cockpit-manual',label:affiliatePrograms[offer.program]?.label || offer.merchant,type:'manual'}},
+      price: confirmedPrice({...offer.price, current, currency,
+        source:{id:'cockpit-manual',label:affiliatePrograms[offer.program]?.label || offer.merchant,type:'manual'}},current!=null?now:undefined),
       priceState:current == null ? 'unknown' : 'available', availability, availabilityUpdated: availability!==offer.availability||input.confirmAvailability===true ? (availability!=='unknown'?now:undefined) : offer.availabilityUpdated, error:undefined
     }),{expectedHash:input.expectedHash});
     return resultFromDocument(persisted,{method:'manual-offer',offerId});

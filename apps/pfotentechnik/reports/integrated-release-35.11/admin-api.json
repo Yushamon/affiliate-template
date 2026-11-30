@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "saved-baseline-269-69-200-and-history",
+    "product-and-commerce-read-api-fixture",
+    "editorial-product-read-api",
+    "manual-price-action-fixture-only",
+    "price-action-preserves-editorial-and-scores",
+    "untrusted-origin-rejected",
+    "inspection-dns-rebinding-rejected",
+    "non-json-write-rejected",
+    "invalid-action-rejected-without-upstream",
+    "baseline-and-fixture-price-persist-after-restart"
+  ],
+  "environment": "Isolated current-code admin on localhost:4180; real saved run copies; disposable product fixture; no credentials copied and no upstream actions.",
+  "browserWindowsOpened": 0
+}

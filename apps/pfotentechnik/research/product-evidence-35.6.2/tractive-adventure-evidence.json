@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-30",
+  "scope": "Unveröffentlichte redaktionelle Evidenz, keine Content-Collection und keine zweite Befundverwaltung. Befund PTE-0013 in research/editorial-findings.json.",
+  "market": "DE; englische Supportangaben als modellbezogene Herstellerangaben, keine unabhängige Praxisbestätigung.",
+  "recommendation": "B",
+  "models": [
+    {
+      "model": "DOG 6 XL",
+      "manufacturerSku": "TRDOG6XLBK (schwarz)",
+      "massG": 70,
+      "dimensionsMm": [
+        83,
+        47,
+        20
+      ],
+      "minimumDogKg": 20,
+      "minimumQualifier": "Produktseite über 20 kg; vorhandene Redaktion ab 20 kg",
+      "batteryMaximumDaysWithZones": 42,
+      "batteryMaximumDaysWithoutZones": 20,
+      "collarWidthMaximumCm": 4,
+      "waterRating": "IP68",
+      "sourceIds": [
+        "manufacturer-product",
+        "manufacturer-comparison"
+      ]
+    },
+    {
+      "model": "DOG 6 XL Adventure Edition",
+      "manufacturerSku": "TRDOG6XLRUO",
+      "colour": "orange",
+      "massG": 100,
+      "dimensionsMm": [
+        93,
+        47,
+        20
+      ],
+      "minimumDogKg": 25,
+      "minimumQualifier": "Produktseite über 25 kg; FAQ mindestens 25 kg",
+      "batteryMaximumDaysWithZones": 42,
+      "batteryMaximumDaysWithoutZones": 20,
+      "collarWidthMaximumCm": 5,
+      "waterRating": "IP68",
+      "sourceIds": [
+        "manufacturer-product",
+        "manufacturer-faq",
+        "manufacturer-comparison"
+      ]
+    }
+  ],
+  "hardware": {
+    "protection": "Hersteller bewirbt robusteres Gehäuse; kein unabhängiger Vergleich der Haltbarkeit gefunden. Vergleich markiert auch regulären XL als glasfaserverstärkt; daher keine Alleinstellung allein daraus ableiten.",
+    "charging": "USB-C mit zusätzlicher Abdeckung, trocken/sauber anschließen; ungefähr drei Stunden laut spezifischer FAQ.",
+    "mount": "Eigene neue Gummiklammern; alte DOG-XL-Adventure-Klammern inkompatibel. Kein Nachweis der Austauschbarkeit mit regulären DOG-6-XL-Klammern.",
+    "accessoryCatalog": [
+      "Gummiklammern DOG 6 XL Adventure",
+      "USB-C-Ladekabel",
+      "Tractive Base Station"
+    ],
+    "sourceIds": [
+      "manufacturer-faq",
+      "manufacturer-accessories"
+    ]
+  },
+  "functionalComparison": {
+    "claim": "Gleicher dokumentierter Funktionsumfang der aktuellen XL-Modelle; kein belegter Ortungs-/Alarm-/Gesundheitsvorteil der Adventure Edition.",
+    "sourceIds": [
+      "manufacturer-product",
+      "manufacturer-comparison"
+    ]
+  },
+  "priceEvidence": {
+    "currency": "EUR",
+    "market": "DE",
+    "checkedOn": "2026-11-30",
+    "hardware": {
+      "regularXL": 79,
+      "adventure": 99,
+      "difference": 20,
+      "sourceId": "manufacturer-comparison"
+    },
+    "adventureSelectedPage": {
+      "amount": 99,
+      "sourceId": "manufacturer-adventure"
+    },
+    "subscriptionRequired": true,
+    "subscription": {
+      "basicMonthly": 13,
+      "basicOneYearPrepaid": 84,
+      "basicTwoYearsPrepaid": 120,
+      "premiumOneYearPrepaid": 96,
+      "premiumTwoYearsPrepaid": 144,
+      "premiumFiveYearsPrepaid": 300,
+      "sourceId": "manufacturer-plans",
+      "note": "Zusätzlich angezeigte Streich-/Vergleichspreise nicht als aktueller Tarif übernommen; rechnerischer Monatsbetrag ist keine monatliche Zahlungsweise."
+    },
+    "firstYearBasicOneYearExample": {
+      "adventure": 183,
+      "regularXL": 163,
+      "note": "Nur Beispiel 99/79 + 84, ohne optionale Care-Leistungen; kein Preisversprechen, keine Änderung an Commerce."
+    },
+    "availability": "Im deutschen Herstellerangebot gelistet; HTML enthält gleichzeitig Kauf- und Ausverkauft-Zustände. Aktueller Lagerbestand/Lieferfähigkeit ohne Checkout nicht gesichert."
+  },
+  "previousGeneration": {
+    "model": "DOG XL Adventure ohne 6",
+    "historicalLaunchDate": "2023-11-02",
+    "historicalManufacturerMaximumDays": 30,
+    "currentFaqDifference": "Neues Modell 15 g leichter, USB-C statt proprietärem Magnetkabel, neue Befestigung und Bell-/Kratzfunktionen. Nicht als Vorteil gegenüber regulärem DOG 6 XL ausgeben.",
+    "sourceIds": [
+      "manufacturer-previous",
+      "manufacturer-faq"
+    ]
+  },
+  "conflicts": [
+    {
+      "topic": "Halsbandbreite regulärer XL",
+      "detail": "Allgemeine Montagehilfe fasst DOG 6/DOG 6 XL mit 3 cm zusammen; modellbezogene Produktvergleichstabelle nennt 4 cm. Adventure 5 cm aus modellspezifischer Tabelle; für konkrete Zubehörkäufe passende Artikel-/Modellnummer prüfen.",
+      "sourceIds": [
+        "manufacturer-product",
+        "manufacturer-mount"
+      ]
+    },
+    {
+      "topic": "Akkukapazität regulärer XL",
+      "detail": "Gerätevergleich 2100 mAh, modellspezifische Akkuhilfe 2150 mAh. Vorhandene Website folgt Support. Keine Änderung und keine Laufzeitsteigerung aus Kapazität ableiten.",
+      "sourceIds": [
+        "manufacturer-comparison",
+        "manufacturer-battery"
+      ],
+      "additionalSource": "https://help.tractive.com/hc/en-us/articles/205664001-How-long-does-my-tracker-s-battery-last"
+    },
+    {
+      "topic": "Hersteller-FAQ-JSON-LD",
+      "detail": "Variante-HTML enthält noch FAQ-Schema über DOG XL / vier Wochen; sichtbare aktuelle Tabelle und spezifische Adventure-FAQ beziehen sich auf Generation 6. Alt-Schema nicht übertragen.",
+      "sourceIds": [
+        "manufacturer-adventure",
+        "manufacturer-faq"
+      ]
+    },
+    {
+      "topic": "Erstveröffentlichung",
+      "detail": "Wochenhinweis nennt Oktober 2026. Kein eindeutiger Hersteller-Veröffentlichungstag für diese neue Variante gesichert.",
+      "sourceIds": [
+        "research-lead"
+      ]
+    }
+  ],
+  "independentEvidence": {
+    "exactGenerationHandsOnConfirmed": false,
+    "searches": [
+      "\"DOG 6 XL Adventure\" review test",
+      "\"Tractive DOG 6 XL Adventure\" \"Testbericht\"",
+      "\"DOG 6 XL Adventure\" \"review\" \"USB-C\""
+    ],
+    "candidates": [
+      {
+        "url": "https://smartpetgears.com/tractive-gps-collar-review/",
+        "assessment": "Hands-on-Anspruch, aber Tabelle/Magnetkabel und 30 Tage beziehen sich auf ältere XL-Modelle; kein belastbarer exakter Generation-6-Test. Keine Messwerte übertragen."
+      },
+      {
+        "url": "https://k9reviews.com/products/tractive-dog6xl-adventure.html",
+        "assessment": "Explizit research based, kein Hands-on; US-Spezifikationen sind kein DE-Verfügbarkeitsbeleg."
+      },
+      {
+        "url": "https://www.neowin.net/reviews/tractive-gps-collar-review-keeping-tabs-on-your-pets-health-and-location/",
+        "assessment": "Ältere DOG-XL-Adventure-Daten, nicht neue Generation."
+      }
+    ],
+    "note": "Keinen belastbaren exakten Praxistest gefunden bedeutet nicht, dass weltweit keiner existiert."
+  }
+}

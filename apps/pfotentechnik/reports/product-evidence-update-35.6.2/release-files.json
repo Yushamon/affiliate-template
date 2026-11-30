@@ -1,0 +1,60 @@
+{
+  "version": "35.6.2",
+  "scope": "Unpublished product evidence preparation; no public content or runtime edits",
+  "files": [
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/README.md",
+      "sha256": "f08d39585bd28893a00cf65c4bc9612ce47ef0ed033896c69206d9f262e7d6f6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/affected-content.json",
+      "sha256": "e408ee37a5acf70fb6d0dba62b8357fc25fb4771aa8e3ce649c9155cf7ef3ddd"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/battery-html-verification.json",
+      "sha256": "19663159dbb3fd15f907c5d553ffbf719fcd7ee30998481e270e6984fe545ac8"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/browser-observations.json",
+      "sha256": "75fb98288bd037aeccc69771c1e34885656c7ee88b235efcc071de7f49281de2"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/integrity.json",
+      "sha256": "a65a38b86c56f677c0ad8a564911ae1b9b0236c5f4af5fc53e6d56a2f3267583"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/product-validation.json",
+      "sha256": "6c49352f4b23ac49abecb3350bad1e3cc6d41b6efdc9d437a1c9a22f0c5bb905"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/source-access.json",
+      "sha256": "09dc0efb5d5e649ad160aef56c05d65dcd3b61d42b10b0adb358b4001ee9b83a"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/validation.json",
+      "sha256": "765272b438dfe70b6e8d4c47c8eca6c6595fad18c399e6f9ecc4a687b888f8e1"
+    },
+    {
+      "path": "apps/pfotentechnik/research/editorial-findings.json",
+      "sha256": "0b92d2c67a8309415b977564469ecc236847a94f4711117224cd2780753cc257"
+    },
+    {
+      "path": "apps/pfotentechnik/research/product-evidence-35.6.2/editorial-drafts.md",
+      "sha256": "5886246a45fb5dbb0c28d85c0d0002d918eb3e31f1737ff50ecd017938dc23fe"
+    },
+    {
+      "path": "apps/pfotentechnik/research/product-evidence-35.6.2/tractive-adventure-evidence.json",
+      "sha256": "e7fbd34304d98763405eb23bcb9c9df5df5f25b4e1be8a2f6403c29f7b5c7d9f"
+    }
+  ],
+  "self": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/release-files.json",
+  "selfHash": "omitted to avoid recursive self-hashing",
+  "excluded": [
+    ".search/**",
+    ".gsc/**",
+    "src/content/**",
+    "Commerce/Search/Bing implementation",
+    "35.8/35.8.2 reports and other parallel changes"
+  ],
+  "gitOperations": "No add/reset/commit/push/deployment performed by this task."
+}

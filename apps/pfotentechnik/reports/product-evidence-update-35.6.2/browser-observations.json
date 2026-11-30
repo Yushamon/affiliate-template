@@ -1,0 +1,26 @@
+{
+  "checkedOn": "2026-11-30",
+  "method": "Native Google Chrome via cua_repl; browser host unavailable, native app accessibility worked.",
+  "pages": [
+    {
+      "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
+      "rendered": true,
+      "technicalDisclosureOpened": true,
+      "observation": "Integrierter, wiederaufladbarer Akku und USB-C; Akkukonsequenz berücksichtigt Live-Ortung/Empfang statt Notstrom."
+    },
+    {
+      "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+      "rendered": true,
+      "technicalDisclosureOpened": true,
+      "observation": "Integrierter, wiederaufladbarer Akku; 450 mAh; reale Laufzeit nutzungsabhängig."
+    },
+    {
+      "url": "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+      "rendered": true,
+      "technicalDisclosureOpened": true,
+      "observation": "Integrierter, wiederaufladbarer Akku; 2150 mAh laut Support; gleiche nutzungsabhängige Akkukonsequenz."
+    }
+  ],
+  "scope": "Öffentlich ausgelieferte Produktseiten, tatsächlich gerendert; auf allen drei Seiten Alle technischen Daten geöffnet. Keine weiteren Tracker interaktiv geprüft; diese per HTTP/Quellcode geprüft.",
+  "userConstraint": "Nach Anweisung keine weiteren Browserfenster: Browserarbeit sofort beendet. Keine weiteren Fenster geöffnet."
+}

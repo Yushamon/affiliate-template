@@ -1,0 +1,127 @@
+{
+  "previous17Resolved": 0,
+  "stillFailing": 17,
+  "sameOnCommittedHead": true,
+  "sameAfterDateFix": true,
+  "cases": [
+    {
+      "test": "35.6.1: historical apply refuses to overwrite newer evidence before any write",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "experiment.json: 8/20 frozen source deviations and five incoming-edge differences, including availability/recommendation changes; no blanket Commerce exemption."
+    },
+    {
+      "test": "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "experiment.json: 8/20 frozen source deviations and five incoming-edge differences, including availability/recommendation changes; no blanket Commerce exemption."
+    },
+    {
+      "test": "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "all 110 product sources remain byte-identical, including original decisionFacts",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    },
+    {
+      "test": "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "status": "FAIL",
+      "newEvidence": "experiment.json: 8/20 frozen source deviations and five incoming-edge differences, including availability/recommendation changes; no blanket Commerce exemption."
+    },
+    {
+      "test": "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "status": "FAIL",
+      "newEvidence": "Same failure on committed HEAD and final working tree; original contracts/reports retained."
+    }
+  ]
+}

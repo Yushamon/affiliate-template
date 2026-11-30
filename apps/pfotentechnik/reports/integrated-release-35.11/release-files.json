@@ -1,0 +1,118 @@
+{
+  "version": "35.11",
+  "baseHead": "6dcee4a1511d8ea6b271bc25b92514aa717caf5d",
+  "testedApp": "1268 cases; 1251 pass /17 fail",
+  "releaseReady": false,
+  "codeAndTests": [
+    {
+      "path": "apps/pfotentechnik/src/lib/price-intelligence/frontmatter-price.mjs",
+      "sha256": "5f179b9af1a0336ffe9096b3263318e6448c92b4f20a49ae8175a4bdc027908a"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+      "sha256": "f37f84b70d3ae1c4d94a49adf3d2abdc1509d421f77ed8e444ab788d16ecc957"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+      "sha256": "6299590779962aa11ad837cdc9372a87cbf634365100cb5a68560ee9b09fe3db"
+    },
+    {
+      "path": "apps/pfotentechnik/test/commerce-price-confirmation.test.mjs",
+      "sha256": "0194ea77ee03b7d63feab69027fab6287fdc443a906c91912b8413ccfb801472"
+    },
+    {
+      "path": "apps/pfotentechnik/test/product-operations-recovery-37.3a.test.mjs",
+      "sha256": "8e43f54963371c393a4b9910c1393bb3fb5fe4bba01c1fca7ee99d2b9ad91990"
+    }
+  ],
+  "reportFiles": [
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/README.md",
+      "sha256": "5d40cbd19c30abd33a7e74f995908aac753edde8cc03af66db96abc867486d50"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/acceptance.json",
+      "sha256": "fc098b5d26e7e90583e999fe5e3af92b37a051f7d2bcbddcd99d7303e2a03661"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/admin-api.json",
+      "sha256": "a8d12789490fa617f751cdc6c63429553f0697f99803afb55d7f26b20b00d245"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/browser-and-manifests.json",
+      "sha256": "dfa9ed98a6f479a8cb0a47fcca8d10d1ea9210e197d0f7914957cc6a6737c377"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/build-inventory.json",
+      "sha256": "6bd462573430d7b4c935a697c87749719710ae9af168d7d980cd26f75f688a22"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/experiment.json",
+      "sha256": "4548c99f321436b0d657b90edaddfeef5cd911a751de876ccdf35f9e3b23e803"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/historical-conflicts.json",
+      "sha256": "3492aea84aaa14fb46b9d1845fa261bdf1c5e7962e5c818de743ad2f7a0def27"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/integration-streams.json",
+      "sha256": "c3441f0e392ec702bfc78a7b9080783c873db8a62d27f10a8b9f08681d2f5f17"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/integrity.json",
+      "sha256": "3e4dd9b852acb9e92992e1917765af8f97fd86b8de713f3115fead1196255147"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/local-status.json",
+      "sha256": "dfab199b8fe4eda14ca4ea0f8afa211b09b54f47272115c6608c146e109f8d09"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/open-items.json",
+      "sha256": "ce86b53f76697e3326309aa085da6309aa005558250e59976d1f9752e7b554aa"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/public-http.json",
+      "sha256": "ac4bfc3589b1964f4fc09ac2490652b0f7f0e106c35348f487c5bb0791829128"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/integrated-release-35.11/security.json",
+      "sha256": "478fe9877a3544b2c636e96c929ed15e6be9d94032531f0e096b281fe6a6817c"
+    }
+  ],
+  "preservedParallelInputsUsedForFinalTestsAndBuild": [
+    {
+      "path": "apps/pfotentechnik/research/editorial-findings.json",
+      "sha256": "0b92d2c67a8309415b977564469ecc236847a94f4711117224cd2780753cc257",
+      "includedAsOwnChange": false
+    },
+    {
+      "path": "apps/pfotentechnik/src/data/seo/gsc-dashboard.json",
+      "sha256": "bc0814f6b21952a7b9ec19c6f7912c55871749aaaccac62e9e63f175361e4a6a",
+      "includedAsOwnChange": false
+    },
+    {
+      "path": "apps/pfotentechnik/src/data/seo/gsc-dashboard-ranges.json",
+      "sha256": "d5c9790cf07734882365cbb6c178e116f9d7f85f65c63c5a9310ea95d5f8dd12",
+      "includedAsOwnChange": false
+    },
+    {
+      "path": "apps/pfotentechnik/src/data/seo/search-dashboard.json",
+      "sha256": "eec7e2cdb7823327282ef4fbd98bc381424a485d06dc1bd58ed72918153f389f",
+      "includedAsOwnChange": false
+    },
+    {
+      "path": "apps/pfotentechnik/src/data/seo/search-dashboard-ranges.json",
+      "sha256": "cbad9bd5c865743fd65083b6ea46db2dbb96d8e164d50771fa5980fa9af4aacb",
+      "includedAsOwnChange": false
+    }
+  ],
+  "preexisting3562Manifests": "apps/pfotentechnik/reports/product-evidence-update-35.6.2/release-files.json",
+  "committedDocumentReference": {
+    "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/live-acceptance.md",
+    "currentSha256": "b2b889ff89836fdf485d17c757c9d974af7bc475b3d6ec72b10b7766932c2639",
+    "note": "Old 35.8.2 document hash stale; document not rewritten."
+  },
+  "privateFilesIncluded": false,
+  "selfHash": "omitted to avoid recursive self-reference",
+  "publication": "none"
+}

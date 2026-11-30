@@ -1,0 +1,30 @@
+[
+  {
+    "area": "GSC / URL Inspection",
+    "state": "Implementation and real baseline present; local configuration connected; saved baseline API and persistence passed. Overall release still blocked."
+  },
+  {
+    "area": "35.8.2",
+    "state": "Committed implementation matches 27 tested browser hashes; 17 prior conflicts still unresolved. Commit did not turn FAIL into PASS."
+  },
+  {
+    "area": "Bing",
+    "state": "Provider module/tests present; laptop configuration absent; historical imports preserved. No live success claimed."
+  },
+  {
+    "area": "Commerce",
+    "state": "Controlled success/unchanged/failure behavior verified. Separate date semantics corrected locally in 35.11; five code/test files uncommitted."
+  },
+  {
+    "area": "Product Evidence / 35.6.2",
+    "state": "Existing ledger/process preserved. 35.6.2 draft and 13-record ledger remain uncommitted; no publication."
+  },
+  {
+    "area": "Historical protections / 35.5",
+    "state": "Archived evidence immutable; current source and graph freeze violated; interpretation not determinable."
+  },
+  {
+    "area": "Cockpit / Content Graph",
+    "state": "Local read/actions/error/restart checks passed; content-graph source unchanged. Public cockpit analytics exposure blocks security approval."
+  }
+]

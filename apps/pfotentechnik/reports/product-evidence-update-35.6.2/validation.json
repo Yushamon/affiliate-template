@@ -1,0 +1,81 @@
+{
+  "version": "35.6.2",
+  "date": "2026-11-30",
+  "scope": "Evidence preparation only, no publication or new product URL",
+  "checks": [
+    {
+      "name": "findings",
+      "command": [
+        "node",
+        "scripts/product-evidence/check-findings.mjs"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "evidence-tests",
+      "command": [
+        "node",
+        "--test",
+        "test/editorial-evidence-update-35.6.test.mjs",
+        "test/product-consequences-35.6.test.mjs",
+        "test/product-evidence-release-35.6.1.test.mjs"
+      ],
+      "exitCode": 1
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "rendering-tests",
+      "command": [
+        "node",
+        "--test",
+        "test/product-consequences-rendered-35.6.test.mjs",
+        "test/decision-facts-rendered-35.7.test.mjs"
+      ],
+      "exitCode": 1
+    }
+  ],
+  "tests": [
+    {
+      "suite": "evidence-tests",
+      "tests": 59,
+      "pass": 57,
+      "fail": 2,
+      "failures": [
+        "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+        "35.6.1: historical apply refuses to overwrite newer evidence before any write"
+      ],
+      "localLog": ".search/product-evidence-35.6.2/evidence-tests.log"
+    },
+    {
+      "suite": "rendering-tests",
+      "tests": 6,
+      "pass": 5,
+      "fail": 1,
+      "failures": [
+        "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben"
+      ],
+      "localLog": ".search/product-evidence-35.6.2/rendering-tests.log"
+    }
+  ],
+  "flags": {
+    "PRODUCT EVIDENCE": "PASS",
+    "SOURCE VERIFICATION": "PASS",
+    "TRACTIVE BATTERY VERIFICATION": "PASS",
+    "EDITORIAL FINDINGS INTEGRITY": "PASS",
+    "EXPERIMENT PROTECTION": "PASS",
+    "CANONICAL INVENTORY UNCHANGED": "PASS",
+    "RELEASE READY": "FAIL"
+  },
+  "existingConflicts": "Two 35.6.1 exact revision guards and one 35.7 historical generated report; same named failures documented in 35.8.2 before this task. Product sources and code are byte-identical to task start. No assertions/snapshots/Commerce data changed.",
+  "publicationAuthorized": false,
+  "newBrowserWindowsAfterUserStop": 0,
+  "commitPushDeployment": false
+}

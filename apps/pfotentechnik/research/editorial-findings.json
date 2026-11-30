@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-11-30",
   "policy": "Status nur mit Evidenz und History ändern; lokale Korrektur ist kein Live-Nachweis. Null bedeutet unbekannt, nicht negativ.",
   "findings": [
     {
@@ -12,7 +12,7 @@
       ],
       "firstKnown": null,
       "firstRecorded": "2026-11-23",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "sources": [
         {
           "id": "live-tractive-dog-6",
@@ -29,6 +29,14 @@
           "checkedOn": "2026-11-23",
           "evidence": "Modellbezogene Akkukapazitäten und Laufzeitbedingungen.",
           "accessRecord": "reports/product-evidence-update-35.6/source-access.json#tractive-battery"
+        },
+        {
+          "id": "live-tractive-dog-6-20261130",
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
+          "type": "live-output",
+          "checkedOn": "2026-11-30",
+          "evidence": "Aktueller HTTP-200-Body mit SHA-256; native Chrome-AX-Prüfung und Interaktion vor Browser-Stopp.",
+          "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#live-tractive-dog-6"
         }
       ],
       "claim": "Der früher gemeldete Fehler ist in der aktuell abgerufenen Live-Ausgabe nicht vorhanden.",
@@ -40,7 +48,7 @@
       "implementedChange": "Keine erneute Akkutextkorrektur; Live-HTML und Buildausgabe überprüft.",
       "changedFiles": [],
       "gitCommit": null,
-      "liveVerifiedOn": "2026-11-23",
+      "liveVerifiedOn": "2026-11-30",
       "liveEvidence": [
         {
           "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
@@ -48,6 +56,13 @@
           "httpStatus": 200,
           "sha256": "2645bceed9d9aad58df6262b08b7e938c7824d35114f9d8f2b41fec8bdedf8b6",
           "observation": "Aktueller HTML-Body enthält integrierten Akku und keine der gesuchten Netz-/Notstromfehlbehauptungen."
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
+          "checkedOn": "2026-11-30",
+          "httpStatus": 200,
+          "sha256": "7336fc96fd089b27f07b0bdd3223f600fbcfe7a068968db6b6755efbef115dc1",
+          "observation": "Erneuter echter HTTP-Body und Chrome-Rendering einschließlich aufgeklappter technischer Daten: integrierter Akku; keine Netz-/Notstromfehlbehauptung. Zusätzlich alle 14 GPS-Produktbodies und gemeinsame Konsequenzlogik geprüft."
         }
       ],
       "openQuestions": [
@@ -58,6 +73,11 @@
           "date": "2026-11-23",
           "status": "Live verifiziert",
           "evidence": "reports/product-evidence-update-35.6/source-access.json#live-tractive-dog-6; reports/product-evidence-update-35.6/source-access.json#tractive-battery; Keine erneute Akkutextkorrektur; Live-HTML und Buildausgabe überprüft."
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Live verifiziert",
+          "evidence": "reports/product-evidence-update-35.6.2/battery-html-verification.json; reports/product-evidence-update-35.6.2/browser-observations.json; erneute aktuelle Verifikation, keine neue Korrektur erforderlich."
         }
       ]
     },
@@ -70,7 +90,7 @@
       ],
       "firstKnown": null,
       "firstRecorded": "2026-11-23",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "sources": [
         {
           "id": "live-tractive-cat-6-mini",
@@ -87,6 +107,14 @@
           "checkedOn": "2026-11-23",
           "evidence": "Modellbezogene Akkukapazitäten und Laufzeitbedingungen.",
           "accessRecord": "reports/product-evidence-update-35.6/source-access.json#tractive-battery"
+        },
+        {
+          "id": "live-tractive-cat-6-mini-20261130",
+          "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+          "type": "live-output",
+          "checkedOn": "2026-11-30",
+          "evidence": "Aktueller HTTP-200-Body mit SHA-256; native Chrome-AX-Prüfung und Interaktion vor Browser-Stopp.",
+          "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#live-tractive-cat-6-mini"
         }
       ],
       "claim": "Der früher gemeldete Fehler ist in der aktuell abgerufenen Live-Ausgabe nicht vorhanden.",
@@ -98,7 +126,7 @@
       "implementedChange": "Keine erneute Akkutextkorrektur; Live-HTML und Buildausgabe überprüft.",
       "changedFiles": [],
       "gitCommit": null,
-      "liveVerifiedOn": "2026-11-23",
+      "liveVerifiedOn": "2026-11-30",
       "liveEvidence": [
         {
           "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
@@ -106,6 +134,13 @@
           "httpStatus": 200,
           "sha256": "a8e19fd4958c853dc25b0f59e11a539ef98d9de226d64c3b821478714f785ee7",
           "observation": "Aktueller HTML-Body enthält integrierten Akku und keine der gesuchten Netz-/Notstromfehlbehauptungen."
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+          "checkedOn": "2026-11-30",
+          "httpStatus": 200,
+          "sha256": "937d82b895ae32668903d6a4be4cfa23e6e4637d6d5e453108ee38397a34f613",
+          "observation": "Erneuter echter HTTP-Body und Chrome-Rendering einschließlich aufgeklappter technischer Daten: integrierter Akku; keine Netz-/Notstromfehlbehauptung. Zusätzlich alle 14 GPS-Produktbodies und gemeinsame Konsequenzlogik geprüft."
         }
       ],
       "openQuestions": [
@@ -116,6 +151,11 @@
           "date": "2026-11-23",
           "status": "Live verifiziert",
           "evidence": "reports/product-evidence-update-35.6/source-access.json#live-tractive-cat-6-mini; reports/product-evidence-update-35.6/source-access.json#tractive-battery; Keine erneute Akkutextkorrektur; Live-HTML und Buildausgabe überprüft."
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Live verifiziert",
+          "evidence": "reports/product-evidence-update-35.6.2/battery-html-verification.json; reports/product-evidence-update-35.6.2/browser-observations.json; erneute aktuelle Verifikation, keine neue Korrektur erforderlich."
         }
       ]
     },
@@ -611,6 +651,79 @@
           "date": "2026-11-23",
           "status": "Bestätigt",
           "evidence": "reports/product-evidence-update-35.6/source-access.json#surefeed; reports/product-evidence-update-35.6/source-access.json#surefeed-connect; reports/product-evidence-update-35.6/source-access.json#surefeed-accessories; reports/product-evidence-update-35.6/source-access.json#surefeed-support; Keine Änderung; kein neuer belegter Firmware- oder Kompatibilitätswechsel."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0013",
+      "title": "DOG 6 XL Adventure als eigenständige Hardwarevariante abgrenzen",
+      "productOrManufacturer": "Tractive DOG 6 XL Adventure Edition",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+        "https://pfotentechnik.de/produkt/tractive-dog-6/",
+        "https://pfotentechnik.de/vergleiche/gps-tracker-mit-langer-akkulaufzeit/"
+      ],
+      "firstKnown": "2026-11-30",
+      "firstRecorded": "2026-11-30",
+      "lastVerified": "2026-11-30",
+      "sources": [
+        {
+          "id": "manufacturer-product",
+          "url": "https://tractive.com/de/pd/gps-tracker-dog?shopCountry=DE",
+          "type": "manufacturer",
+          "checkedOn": "2026-11-30",
+          "evidence": "Aktuelle Generation-6-Modellvergleichstabelle; Gewichte, Passform, gleiche Laufzeitgrenzen.",
+          "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#manufacturer-product"
+        },
+        {
+          "id": "manufacturer-faq",
+          "url": "https://help.tractive.com/hc/en-us/articles/38515394267026-DOG-6-XL-Adventure-Edition-Frequently-Asked-Questions",
+          "type": "manufacturer",
+          "checkedOn": "2026-11-30",
+          "evidence": "Modellspezifische FAQ; neue Befestigung, inkompatible Vorgängerklammern und USB-C.",
+          "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#manufacturer-faq"
+        },
+        {
+          "id": "manufacturer-comparison",
+          "url": "https://tractive.com/de/co/tracker?shopCountry=DE",
+          "type": "manufacturer",
+          "checkedOn": "2026-11-30",
+          "evidence": "DE-Modellpreise und identischer dokumentierter Funktionsumfang.",
+          "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#manufacturer-comparison"
+        },
+        {
+          "id": "manufacturer-plans",
+          "url": "https://tractive.com/de/c/plans?shopCountry=DE",
+          "type": "manufacturer",
+          "checkedOn": "2026-11-30",
+          "evidence": "Abo separat; Zahlungsbeträge und Laufzeiten getrennt.",
+          "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#manufacturer-plans"
+        }
+      ],
+      "claim": "Kaufrelevante Hardwareunterschiede bestätigt; kein belegter Akku-/Ortungsvorsprung gegenüber regulärem XL.",
+      "existingWebsiteClaim": "Bestehende XL-Seite behandelt reguläres Modell; Adventure-Abgrenzung fehlt. Kein nachgewiesener falscher Akku-/Notstromtext.",
+      "priority": "P1",
+      "status": "Bestätigt",
+      "kind": "evidence-addition",
+      "proposedChange": "Empfehlung B: Variantenabschnitt auf bestehender XL-Seite und gezielte bestehende Hinweise, ohne neue URL.",
+      "implementedChange": "Quellen geprüft und separater redaktioneller Entwurf außerhalb der öffentlichen Content-Collections vorbereitet; keine Website-Inhalte geändert.",
+      "changedFiles": [
+        "research/product-evidence-35.6.2/tractive-adventure-evidence.json",
+        "research/product-evidence-35.6.2/editorial-drafts.md"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [
+        "Keine belastbare unabhängige Praxisprüfung der exakten neuen Adventure-Generation gefunden.",
+        "Genaue Erstveröffentlichung und aktueller deutscher Lagerbestand offen.",
+        "Widersprüchliche allgemeine Befestigungsbreite und XL-Akkukapazität beim Hersteller; keine pauschale Zubehörkompatibilität."
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "status": "Bestätigt",
+          "evidence": "research/product-evidence-35.6.2/tractive-adventure-evidence.json; reports/product-evidence-update-35.6.2/source-access.json; Vorbereitung ist keine Veröffentlichung."
         }
       ]
     }

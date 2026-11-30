@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-30",
+  "protectedFileCount": 959,
+  "changedProtectedFiles": [],
+  "experimentFilesChecked": 20,
+  "experimentAllUnchanged": true,
+  "groupAssignmentAndContentGraphUnchanged": true,
+  "canonicalBefore": 269,
+  "canonicalAfter": 269,
+  "addedCanonicals": [],
+  "removedCanonicals": [],
+  "historicalFindingsRetained": 12,
+  "unrelatedFindingsExactlyUnchanged": [
+    "PTE-0003",
+    "PTE-0004",
+    "PTE-0005",
+    "PTE-0006",
+    "PTE-0007",
+    "PTE-0008",
+    "PTE-0009",
+    "PTE-0010",
+    "PTE-0011",
+    "PTE-0012"
+  ],
+  "newFindings": [
+    "PTE-0013"
+  ],
+  "liveEvidenceRefreshed": [
+    "PTE-0001",
+    "PTE-0002"
+  ],
+  "monitoringQueriesTriggered": 0,
+  "note": "Protection measured against actual working tree at start of 35.6.2, not historical source hashes predating parallel Commerce updates."
+}

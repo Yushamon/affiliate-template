@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "knownSecretValuesChecked": 3,
+  "versionedTextFilesChecked": 3351,
+  "knownSecretHitsVersioned": [],
+  "publicBuildTextFilesChecked": 438,
+  "knownSecretHitsBuild": [],
+  "trackedCredentialFiles": [],
+  "rawInspectionPayloadsInBuild": [],
+  "privateDirectoriesInBuild": [],
+  "localStaticCockpitEmbedsAnalytics": true,
+  "localEmbeddedPayloadBytes": 149723,
+  "publicCockpitAccess": 200,
+  "publicCockpitEmbedsAnalytics": true,
+  "securityStatus": "FAIL: Search Analytics embedded in publicly accessible static admin HTML. No live credential endpoint was requested.",
+  "credentialProbe": "Automatic approval review rejected request before execution; omitted in safer script. No fetched tokens."
+}

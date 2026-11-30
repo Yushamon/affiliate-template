@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "requests": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalUrl": "https://pfotentechnik.de/",
+      "sha256": "f52784b2679b1981b5180cf66a9c146406e7555ed190735649b3f0c6fcfc6f03",
+      "robotsMeta": [
+        "index,follow,max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "canonical": [
+        "https://pfotentechnik.de/"
+      ],
+      "embeddedSearchPayload": false,
+      "inspectionUi": false
+    },
+    {
+      "path": "/admin/seo/cockpit/",
+      "status": 200,
+      "finalUrl": "https://pfotentechnik.de/admin/seo/cockpit/",
+      "sha256": "538af125a77d83d7de2b2cdebb672c2ec4302e7658e8a0631ce70dac50d3f6cf",
+      "robotsMeta": [
+        "noindex,nofollow"
+      ],
+      "xRobotsTag": null,
+      "canonical": [],
+      "embeddedSearchPayload": true,
+      "inspectionUi": true
+    },
+    {
+      "path": "/api/admin/search/status",
+      "status": 404
+    },
+    {
+      "path": "/sitemap-index.xml",
+      "status": 200,
+      "finalUrl": "https://pfotentechnik.de/sitemap-index.xml",
+      "sha256": "0e26d85adaf2852555dd934ed7e12a6444a56afa84f06bc4c8f35a6638d4193d",
+      "robotsMeta": [],
+      "xRobotsTag": null,
+      "canonical": [],
+      "embeddedSearchPayload": false,
+      "inspectionUi": false,
+      "note": "Index retrieval succeeded; earlier helper incorrectly replaced its status with a failed child request. Child fetched again using same headers as index.",
+      "child": {
+        "url": "https://pfotentechnik.de/sitemap-0.xml",
+        "status": 200,
+        "sha256": "dceebf64962605dc052e023affdbc762ecbf641bb56c6c87854616aa5d79518e"
+      },
+      "canonicals": 269
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "finalUrl": "https://pfotentechnik.de/robots.txt",
+      "sha256": "c6e5051236838f84cafc38f15589bc6e4c4f4b73e14a087c2516c7075b12e07c",
+      "robotsMeta": [],
+      "xRobotsTag": null,
+      "canonical": [],
+      "embeddedSearchPayload": false,
+      "inspectionUi": false
+    },
+    {
+      "path": "/produkt/tractive-dog-6-xl/",
+      "status": 200,
+      "finalUrl": "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+      "sha256": "e998515a00b8ebc77d1bb947988ec755c53da9cf6c0982cf561d757b38c62f80",
+      "robotsMeta": [
+        "index,follow,max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "canonical": [
+        "https://pfotentechnik.de/produkt/tractive-dog-6-xl/"
+      ],
+      "embeddedSearchPayload": false,
+      "inspectionUi": false
+    },
+    {
+      "path": "/produkt/tractive-dog-6-xl-adventure/",
+      "status": 404
+    }
+  ],
+  "remoteMain": "6dcee4a1511d8ea6b271bc25b92514aa717caf5d",
+  "remoteQueryExit": 0,
+  "publicationCommit": "Not exposed by verified public responses; do not infer deployment from origin/main.",
+  "credentialEndpointProbe": "Not performed; rejected before execution. Local artifact scan used instead."
+}

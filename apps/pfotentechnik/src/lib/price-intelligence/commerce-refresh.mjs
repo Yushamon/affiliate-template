@@ -4,6 +4,7 @@ import { httpsDestination } from '../../../../../packages/affiliate-core/src/aff
 import { safeFetchText } from './safe-fetch.mjs';
 import { extractOfferFromHtml } from './extract-offer.mjs';
 import { availabilityFromOffer } from '../product-operations/policy.mjs';
+import { confirmedPrice } from './frontmatter-price.mjs';
 
 // Main and additional HTML offers share the same price and stock evidence rules.
 export async function fetchStructuredPrice(targetUrl, {fetchText = safeFetchText} = {}) {
@@ -24,9 +25,8 @@ export async function refreshCommerceOffer(offer, options = {}) {
   if (offer.commerceDataProvider !== 'structured-html') throw new Error('Automatische Preisquelle nicht konfiguriert; redaktionelle Pflege möglich.');
   const result = await fetchStructuredPrice(destination, options);
   return { ...offer,
-    price: { ...offer.price, current: result.current, currency: result.currency, status: 'unknown', checkedAt: result.checkedAt,
-      changedAt: result.current !== offer.price?.current || result.currency !== offer.price?.currency ? result.checkedAt : offer.price?.changedAt,
-      source: {id: result.sourceLabel, label: result.sourceLabel, type: 'merchant'} },
+    price: confirmedPrice({ ...offer.price, current: result.current, currency: result.currency, status: 'unknown',
+      source: {id: result.sourceLabel, label: result.sourceLabel, type: 'merchant'} }, result.checkedAt),
     priceState: 'available', lastAttemptAt: result.checkedAt, error: undefined,
     ...(result.detectedAvailability !== 'unknown' ? {availability: result.detectedAvailability, availabilityUpdated: result.checkedAt} : {}) };
 }
@@ -56,8 +56,8 @@ export async function refreshOfficialOffer(offer, {fetchResource = fetchPublicRe
   const [product, cart] = await Promise.all([fetchJson(`${url.origin}${url.pathname}.js`), fetchJson(`${url.origin}/cart.js`)]);
   const result = extractShopifyVariant(product, offer, cart.currency);
   const checkedAt = new Date().toISOString();
-  return {...offer, price: {current:result.current, currency:result.currency, changedAt:result.current!==offer.price?.current||result.currency!==offer.price?.currency?checkedAt:offer.price?.changedAt, status:'unknown', checkedAt,
-    source:{id:'petlibro-official',label:'PETLIBRO',type:'merchant',url:destination}},
+  return {...offer, price: confirmedPrice({current:result.current, currency:result.currency, status:'unknown',
+    source:{id:'petlibro-official',label:'PETLIBRO',type:'merchant',url:destination}}, checkedAt),
     availability:result.availability, availabilityUpdated:checkedAt, priceState:'available', lastAttemptAt:checkedAt, error:undefined};
 }
 

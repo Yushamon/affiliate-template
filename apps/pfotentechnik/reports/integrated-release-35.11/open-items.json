@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "IR-01",
+      "priority": "P0",
+      "finding": "17 historical protection failures remain on committed HEAD and final working tree.",
+      "action": "Resolve the accepted Commerce/product revisions against the frozen protection contracts with an explicit reviewed scope decision. Preserve the old baselines/reports and strong guards; do not blanket-refresh snapshots.",
+      "evidence": "historical-conflicts.json"
+    },
+    {
+      "id": "IR-02",
+      "priority": "P0",
+      "finding": "Public static SEO cockpit contains Search Analytics payload without authentication; local release artifact has the same exposure.",
+      "action": "Choose and implement a supported server-side access boundary or exclude private admin artifacts from public publication. Public path currently requires a separate hosting/deployment action; no such action performed. Noindex is insufficient.",
+      "evidence": "security.json; public-http.json"
+    },
+    {
+      "id": "IR-03",
+      "priority": "P1",
+      "finding": "Original 35.5 freeze is violated by eight source revisions and five incoming-edge differences (206 vs 205); causal interpretation not determinable.",
+      "action": "Review/document the observed protocol deviations and decide permissible continued descriptive interpretation. Do not reassign groups, invent T0, retroactively redefine the experiment, or silently restore business data to old values.",
+      "evidence": "experiment.json"
+    },
+    {
+      "id": "IR-04",
+      "priority": "P1",
+      "finding": "35.6.2 remains prepared but uncommitted; six other findings still lack a current live-verification record in the ledger.",
+      "action": "After separate release authorization, reconcile actual publication of PTE-0003/0004/0005/0006/0009/0010 and PTE-0013 with evidence. Do not redo already completed product research.",
+      "evidence": "research/editorial-findings.json; reports/product-evidence-update-35.6.2/README.md"
+    },
+    {
+      "id": "IR-05",
+      "priority": "P1",
+      "finding": "PTE-0011 is still Neu: exact Solo model identity before cleaning guidance transfer.",
+      "action": "Retain the existing pending model-identity clarification; no new research project was started in 35.11.",
+      "evidence": "research/editorial-findings.json#PTE-0011"
+    },
+    {
+      "id": "IR-06",
+      "priority": "Beobachtung",
+      "finding": "Bing API not configured on this laptop; historical CSV data is preserved.",
+      "action": "No integration rewrite. Live Bing capability remains unverified until valid local configuration exists.",
+      "evidence": "local-status.json"
+    },
+    {
+      "id": "IR-07",
+      "priority": "Beobachtung",
+      "finding": "Google inspection baseline and 38 historical negative cases remain preserved; scheduled next regular measurement is 01 Dec.",
+      "action": "Use existing explicit monitoring workflow. No technical-acceptance full run or scheduler was added.",
+      "evidence": "integrity.json"
+    }
+  ],
+  "resolvedIn3511": [
+    "The distinct changedAt/checkedAt write contract was unified and verified with controlled data."
+  ],
+  "notReopened": [
+    "PTE-0001 and PTE-0002 live battery verification",
+    "PTE-0007 rejected release inference",
+    "PTE-0008 historical cloud incident, no current outage inferred",
+    "PTE-0012 Standard/Connect identity verification",
+    "Implemented GSC integration and first complete 269-URL baseline"
+  ],
+  "note": "P1 ledger publication items concern evidence/release status; not a claim that all local corrections are absent live. No editorial re-audit performed."
+}
