@@ -58,10 +58,11 @@ images:
     - src: ../../assets/images/products/petlibro-granary-camera/gallery-3.webp
       alt: PETLIBRO Granary Camera Feeder im Katzenhaushalt
 price:
-  current: 120.99
+  current: 159.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-10-22T13:05:04.100Z"
+  changedAt: "2026-11-30T08:59:56.535Z"
+  checkedAt: "2026-11-30T08:59:56.535Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -76,7 +77,7 @@ rating: 4.6
 score: 92
 
 priceState: "available"
-priceUpdated: "2026-10-22T13:05:04.100Z"
+priceUpdated: "2026-11-30T08:59:56.535Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -387,7 +388,7 @@ offers:
       current: 169.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-23T13:54:38.087Z"
+      checkedAt: "2026-11-30T08:59:56.666Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -411,8 +412,8 @@ offers:
     variantId: "44070751502578"
     expectedSku: "PL-AF203-34W"
     variantLabel: "Weiß / Einzelne Schale"
-    lastAttemptAt: "2026-11-23T13:54:38.087Z"
-    availabilityUpdated: "2026-11-23T13:54:38.087Z"
+    lastAttemptAt: "2026-11-30T08:59:56.666Z"
+    availabilityUpdated: "2026-11-30T08:59:56.666Z"
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ
     url: https://ca.petlibro.com/blogs/all/petlibro-app-outage-faq

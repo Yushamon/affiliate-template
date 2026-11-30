@@ -55,7 +55,7 @@ price:
   currency: "EUR"
   status: "unknown"
   changedAt: "2026-11-23T13:52:38.439Z"
-  checkedAt: "2026-11-23T13:52:38.439Z"
+  checkedAt: "2026-11-30T08:58:37.907Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -156,7 +156,7 @@ externalEvidence:
     editorialAssessment: "Der unabhängige Hands-on-Test bewertet die Mini 360 technisch klar positiv, während die markenweite Trustpilot-Basis wesentlich kritischer ausfällt. Die stärkste Übereinstimmung besteht beim Abo-Thema: Viele der interessanten Aufzeichnungs- und KI-Funktionen sind an laufende Kosten gebunden."
   note: "The Independent testete ausdrücklich die Furbo Mini 360. Trustpilot umfasst die gesamte Furbo-Produkt- und Serviceerfahrung und wird deshalb als brand-wide geführt; die Gesamtwertung darf nicht als produktspezifisches Mini-360-Rating verwendet werden."
 priceState: "available"
-priceUpdated: "2026-11-23T13:52:38.439Z"
+priceUpdated: "2026-11-30T08:58:37.907Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

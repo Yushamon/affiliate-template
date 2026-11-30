@@ -1,27 +1,27 @@
 {
   "version": "4.0.1",
-  "generatedAt": "2026-09-28T11:59:14.658Z",
+  "generatedAt": "2026-11-24T08:25:55.885Z",
   "strict": true,
   "inputs": {
     "legacyVersion": "3.0.3",
     "targetAuditVersion": "2.0.2",
-    "builtRoutes": 375
+    "builtRoutes": 391
   },
   "summary": {
-    "documents": 248,
+    "documents": 260,
     "legacyErrors": 0,
-    "legacyWarnings": 8,
+    "legacyWarnings": 12,
     "runtimeErrors": 0,
     "effectiveErrors": 0,
-    "effectiveWarnings": 8,
+    "effectiveWarnings": 12,
     "falsePositives": 0
   },
   "classifications": {
-    "advisory": 19
+    "advisory": 23
   },
   "effectiveSeverities": {
     "info": 11,
-    "warning": 8
+    "warning": 12
   },
   "findings": [
     {
@@ -37,9 +37,10 @@
     },
     {
       "severity": "warning",
-      "code": "NO_INCOMING_INTERNAL_LINK",
-      "message": "/hund-hat-durchfall/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
-      "targetRoute": "/hund-hat-durchfall/",
+      "code": "LINKING_METADATA_MISSING",
+      "message": "/ratgeber-technikgeschenke-haustiere/ besitzt keine Linking-Metadaten.",
+      "sourceRoute": "/ratgeber-technikgeschenke-haustiere/",
+      "file": "apps/pfotentechnik/src/content/pages/technikgeschenke-haustiere.md",
       "originalSeverity": "warning",
       "effectiveSeverity": "warning",
       "classification": "advisory",
@@ -48,8 +49,8 @@
     {
       "severity": "warning",
       "code": "NO_INCOMING_INTERNAL_LINK",
-      "message": "/hund-trinkt-ploetzlich-viel/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
-      "targetRoute": "/hund-trinkt-ploetzlich-viel/",
+      "message": "/hund-hat-durchfall/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
+      "targetRoute": "/hund-hat-durchfall/",
       "originalSeverity": "warning",
       "effectiveSeverity": "warning",
       "classification": "advisory",
@@ -78,6 +79,26 @@
     {
       "severity": "warning",
       "code": "NO_INCOMING_INTERNAL_LINK",
+      "message": "/produkt/petlibro-granary-2-vision-duo/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
+      "targetRoute": "/produkt/petlibro-granary-2-vision-duo/",
+      "originalSeverity": "warning",
+      "effectiveSeverity": "warning",
+      "classification": "advisory",
+      "rationale": "Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML."
+    },
+    {
+      "severity": "warning",
+      "code": "NO_INCOMING_INTERNAL_LINK",
+      "message": "/ratgeber-technikgeschenke-haustiere/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
+      "targetRoute": "/ratgeber-technikgeschenke-haustiere/",
+      "originalSeverity": "warning",
+      "effectiveSeverity": "warning",
+      "classification": "advisory",
+      "rationale": "Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML."
+    },
+    {
+      "severity": "warning",
+      "code": "NO_INCOMING_INTERNAL_LINK",
       "message": "/seniorenhunde-richtig-versorgen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
       "targetRoute": "/seniorenhunde-richtig-versorgen/",
       "originalSeverity": "warning",
@@ -90,6 +111,26 @@
       "code": "NO_INCOMING_INTERNAL_LINK",
       "message": "/trinkbrunnen-fuer-kitten-sicher/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
       "targetRoute": "/trinkbrunnen-fuer-kitten-sicher/",
+      "originalSeverity": "warning",
+      "effectiveSeverity": "warning",
+      "classification": "advisory",
+      "rationale": "Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML."
+    },
+    {
+      "severity": "warning",
+      "code": "NO_INCOMING_INTERNAL_LINK",
+      "message": "/vergleiche/beste-futterautomaten-fuer-kleine-hunde/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
+      "targetRoute": "/vergleiche/beste-futterautomaten-fuer-kleine-hunde/",
+      "originalSeverity": "warning",
+      "effectiveSeverity": "warning",
+      "classification": "advisory",
+      "rationale": "Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML."
+    },
+    {
+      "severity": "warning",
+      "code": "NO_INCOMING_INTERNAL_LINK",
+      "message": "/vergleiche/beste-futterautomaten-unter-100-euro/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.",
+      "targetRoute": "/vergleiche/beste-futterautomaten-unter-100-euro/",
       "originalSeverity": "warning",
       "effectiveSeverity": "warning",
       "classification": "advisory",

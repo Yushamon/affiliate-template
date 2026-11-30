@@ -1,0 +1,400 @@
+{
+  "version": "35.8 + 35.8.2",
+  "date": "2026-11-30",
+  "scope": "Tested working-tree bytes; no commit/push/deployment. Combined working tree not approved.",
+  "originalManifestCount": 28,
+  "implementationFileCount": 27,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "d6d30cd9faf6682ed3b9143f5027df1953318aed60d0b260fac677a8f7a41f0b",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/package.json",
+      "sha256": "e10799cbab9bed68349a1bc167d1708cc72c184f6a32d3dd71efb100b30a2505",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/README.md",
+      "sha256": "9c74549b4f62cee48e23f269e4e183a68df88b31b6a1b89067de59eedce61aae",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/acceptance.json",
+      "sha256": "2aacd41f4b714021ee5a4bad46115b757a4dab77c6207de53f20ba08eac31de8",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/browser.json",
+      "sha256": "83122d291134fbdef060e10f6224e396d0e003de29898ea2d84daf15304904ef",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/commerce-conflict-proof.json",
+      "sha256": "4694d2c428b85a346e73cb9eaa56ba3d94fb7433dbe0498964ed8671a9a5d9d1",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/integrity.json",
+      "sha256": "8720d1eca0d9b1b926a7f15d3abbf61996d6896e113272d7f8ec575e04063101",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/release-files.json",
+      "sha256": null,
+      "testedImplementation": false,
+      "gitIndex": "untracked"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/restored-test-artifacts.json",
+      "sha256": "179951280cc6916832eee6efecb353a7df0fd04280c035b2a3463308d4eb212e",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8.2/test-failures.json",
+      "sha256": "105a4fb4695cd9e97b73adbf54eaf8af98c5c75f83a2a1799fff1b17dab704cb",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/README.md",
+      "sha256": "4fec9b81ec21598386602a754bc2e5ab4df703af18c6f3f3735bd0f0c1b763b7",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/architecture.md",
+      "sha256": "6b13398ff184043a93e63a4f80df52eb87bf3e3001a060ecdd32ba5242eb3063",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/authentication-setup.md",
+      "sha256": "69d77e5da1562bd2e048028a20ccbd98b420643c01f23a19e3b355f916b76a1a",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/inspection-data-model.md",
+      "sha256": "002e278832fc41106cf402695d7305bb898d2c7c014eb71065ded8463788ea79",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/live-acceptance.json",
+      "sha256": "22e4436b3f7e290311488f7608e9dc7685e2dfcb85eb9dd15d8157d203db5528",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/live-acceptance.md",
+      "sha256": "84c1b0f1d1e58993d437f8cf8b90283ea96fa4e71fd61247ba6ba60025c7fbee",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/monitoring-workflow.md",
+      "sha256": "614ff1bafdeaf257502a396c80d035add6df1af041e1996c5a3f37f88f5f46a9",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/release-files.json",
+      "sha256": "cf569d8961089a929d807613959f905e8bade216a5053ade89de934db439af0a",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/remaining-issues.md",
+      "sha256": "d78e5e5c4156cdfdbc195c5f53de87e6be0260def95983c8c058279062caa6c1",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/gsc-indexation-monitoring-35.8/validation.md",
+      "sha256": "1fd55aa313ab4b3fa15c658b2b6328ff88e5853b55f9a41ed35aeec3fbb16756",
+      "testedImplementation": false,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/gsc/inspect.mjs",
+      "sha256": "6d65c3acc47c4115e194629f90550765c09572c1464a88fe1b2e56493f7f9996",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/indexation/evidence.mjs",
+      "sha256": "fbc436c4872b395891d016bae8d47e702c0de216a08d1cc8365cff5007712777",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/admin/IndexationMonitoring.astro",
+      "sha256": "42dbd53843eb9b50750259be3db020aa3cda72a1c68cb49d9777c98171d2dcc9",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/admin/IndexationOverview.astro",
+      "sha256": "86a154629ed2638c2dc17c1996c585d8c58d056c8fa6ebe0469ceb8e832b12a8",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/admin/indexation-monitoring.ts",
+      "sha256": "b4f0de9281c302c6239d0bb8604bd78e591820bddef85a4822acbf2d06c760b5",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/layouts/SeoAdminLayout.astro",
+      "sha256": "07c42fad0eb4a656eb613c44b9dbe8ed5a712f32345d013860e3165ab5a61319",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/action-service.mjs",
+      "sha256": "cbfbd2b22283eb3c6f20fe3dbf2b3062e64c94f03b43b54bccc05bb19e60c5dc",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/admin-server.mjs",
+      "sha256": "b13a0a744a9cff6b36857eb7d04c2e1adf201c902996e597c1bced4c3a045f12",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/config.mjs",
+      "sha256": "015f795889078a077f34155ca759bdfdfc6679ed3a8f0f27b7b1bf58f596d62c",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/errors.mjs",
+      "sha256": "1d14361e6405871623229e988e34651203f412a7a86dcf449fe8ad711f2a63da",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/indexation/dashboard.mjs",
+      "sha256": "14b29eb2f1e0ac93851f38d3a5402cce8cb8eb178b019672df1bffce3942db22",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/indexation/inventory.mjs",
+      "sha256": "b62edf526ac7d9ab555f5a40798b2e3dd8d27a20b8d5d1fea44c459cbe0ba055",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/indexation/model.mjs",
+      "sha256": "c2292ad628903bf6bf7abca13de5c3685e589abf807ba216a079087b02502d13",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/indexation/runner.mjs",
+      "sha256": "783e45fe1ea8a0753165ce53cd9198614206c91205bc2b997cac4e2d26bcfa84",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/indexation/store.mjs",
+      "sha256": "03b51d67f437302f459f2fb4a9cb7598e070bfc2a1b1621ad28b64e879f64cfb",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/providers/google/client.mjs",
+      "sha256": "3c5f423984773f117ee4b5bf784ef37d75c9b824c6f502e70cbb9b70303adc94",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/search/providers/google/sync.mjs",
+      "sha256": "4b25f443881d7ad6443c477945e0a74a637ff5569dcffbdd20149ec07a2b7b24",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/gift-guide-37.0.test.mjs",
+      "sha256": "3cef4e809ccca7eb918cbb291038552526069191d2da7630db3fa8f9a8bcfc57",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/gsc-auth-refresh-35.8.2.test.mjs",
+      "sha256": "1f6d30fb48c007b24d88b6cba24a37e992b3d028e1ce389c3ae41aab172b76dc",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/gsc-indexation-35.8.2.browser.mjs",
+      "sha256": "9156ce9afbe7d8934a527d7f25a79bc0bab0e285bbced3dce1d573d3f8ffc4d0",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/gsc-indexation-monitoring-35.8.test.mjs",
+      "sha256": "a9f39f79f75b6318ed7ce5f9eccb371fc7b2c088c7395fa1f21b09ff1c6c44f1",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/product-evidence-release-35.6.1.test.mjs",
+      "sha256": "c3caf03897c6d56afc7745f2579bb30607f6200e8be134971681bd51dc5d5777",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/product-freshness-36.0.test.mjs",
+      "sha256": "52aa2d78471e0d7d92307c62622fa9609a55a8128cdaeb4ac8c929b21fd8fa2a",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/product-integration-35.8.1.test.mjs",
+      "sha256": "c71fa47e67631323edc62e5b0625c0a93ea449820f16b2de90d25284cf578739",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    },
+    {
+      "path": "apps/pfotentechnik/test/release-gate-37.4.test.mjs",
+      "sha256": "0311d4878bf0082cd8dcb974294fb5bc5332559c7e57bc1e00abdcadc7562788",
+      "testedImplementation": true,
+      "gitIndex": "matches"
+    }
+  ],
+  "manifestHashRule": "sha256 null only for this self-referential manifest",
+  "indexMismatches": [],
+  "excludedParallelPaths": [
+    "apps/pfotentechnik/reports/internal-linking/internal-link-audit.json",
+    "apps/pfotentechnik/reports/internal-linking/internal-link-audit.md",
+    "apps/pfotentechnik/reports/internal-linking/internal-link-health-audit.json",
+    "apps/pfotentechnik/reports/internal-linking/internal-link-health-audit.md",
+    "apps/pfotentechnik/reports/internal-linking/internal-link-migration.md",
+    "apps/pfotentechnik/reports/internal-linking/internal-link-target-audit.json",
+    "apps/pfotentechnik/reports/internal-linking/internal-link-target-audit.md",
+    "apps/pfotentechnik/src/content/products/aqara-smart-pet-feeder-c1.md",
+    "apps/pfotentechnik/src/content/products/brook-glass-pet-fountain.md",
+    "apps/pfotentechnik/src/content/products/cat-mate-335-pet-fountain.md",
+    "apps/pfotentechnik/src/content/products/cat-mate-c200.md",
+    "apps/pfotentechnik/src/content/products/cat-mate-c300.md",
+    "apps/pfotentechnik/src/content/products/cat-mate-c500.md",
+    "apps/pfotentechnik/src/content/products/cat-mate-elite-355w.md",
+    "apps/pfotentechnik/src/content/products/catit-pixi-smart-6-meal-feeder.md",
+    "apps/pfotentechnik/src/content/products/catit-pixi-smart-trinkbrunnen.md",
+    "apps/pfotentechnik/src/content/products/catit-pixi-standard-trinkbrunnen.md",
+    "apps/pfotentechnik/src/content/products/devoko-90l-automatisches-katzenklo.md",
+    "apps/pfotentechnik/src/content/products/enabot-rola-mini.md",
+    "apps/pfotentechnik/src/content/products/feelneedy-fn-w18-8l-katzenbrunnen.md",
+    "apps/pfotentechnik/src/content/products/flappie.md",
+    "apps/pfotentechnik/src/content/products/furbo-360-hundekamera.md",
+    "apps/pfotentechnik/src/content/products/furbo-360-katzenkamera.md",
+    "apps/pfotentechnik/src/content/products/furbo-mini-360.md",
+    "apps/pfotentechnik/src/content/products/honeyguardian-a68.md",
+    "apps/pfotentechnik/src/content/products/litter-robot-4.md",
+    "apps/pfotentechnik/src/content/products/mova-suretrack-pro.md",
+    "apps/pfotentechnik/src/content/products/neakasa-m1-plus.md",
+    "apps/pfotentechnik/src/content/products/oneisall-2-2l-cordless-fountain.md",
+    "apps/pfotentechnik/src/content/products/oneisall-2-in-1-feeder-water.md",
+    "apps/pfotentechnik/src/content/products/oneisall-5l-automatic-cat-feeder.md",
+    "apps/pfotentechnik/src/content/products/oneisall-7l-dog-water-fountain.md",
+    "apps/pfotentechnik/src/content/products/onlycat-mikrochip-katzenklappe.md",
+    "apps/pfotentechnik/src/content/products/paj-pet-finder-4g-mini.md",
+    "apps/pfotentechnik/src/content/products/petkit-eversweet-3-pro-uvc.md",
+    "apps/pfotentechnik/src/content/products/petkit-eversweet-solo-2-fountain.md",
+    "apps/pfotentechnik/src/content/products/petkit-eversweet-ultra.md",
+    "apps/pfotentechnik/src/content/products/petkit-fresh-element-solo.md",
+    "apps/pfotentechnik/src/content/products/petkit-purobot-max-3.md",
+    "apps/pfotentechnik/src/content/products/petkit-purobot-max-pro-2.md",
+    "apps/pfotentechnik/src/content/products/petkit-yumshare-dual-hopper.md",
+    "apps/pfotentechnik/src/content/products/petkit-yumshare-solo-2.md",
+    "apps/pfotentechnik/src/content/products/petlibro-air-automatic-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-air-wifi-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-cordless.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-cordless.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-rfid-smart.md",
+    "apps/pfotentechnik/src/content/products/petlibro-glacier-ultrafiltration.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-2-vision-duo.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-2-vision.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-2.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-camera-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-dual-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-wifi-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-luma-smart-litter-box.md",
+    "apps/pfotentechnik/src/content/products/petlibro-one-rfid-smart-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-polar-wet-food-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-scout-smart-camera.md",
+    "apps/pfotentechnik/src/content/products/petlibro-space-smart-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-stainless-steel-fountain.md",
+    "apps/pfotentechnik/src/content/products/petsafe-healthy-pet-simply-feed.md",
+    "apps/pfotentechnik/src/content/products/petsafe-smart-feed-2.md",
+    "apps/pfotentechnik/src/content/products/petsafe-streamside-trinkbrunnen.md",
+    "apps/pfotentechnik/src/content/products/petwalk-medium-tiertuer.md",
+    "apps/pfotentechnik/src/content/products/satellai-collar-go.md",
+    "apps/pfotentechnik/src/content/products/surefeed-microchip-pet-feeder.md",
+    "apps/pfotentechnik/src/content/products/sureflap-dualscan-mikrochip-katzenklappe.md",
+    "apps/pfotentechnik/src/content/products/sureflap-mikrochip-katzenklappe.md",
+    "apps/pfotentechnik/src/content/products/tractive-cat-6-mini.md",
+    "apps/pfotentechnik/src/content/products/tractive-dog-6-xl.md",
+    "apps/pfotentechnik/src/content/products/tractive-dog-6.md",
+    "apps/pfotentechnik/src/content/products/weenect-xs.md",
+    "apps/pfotentechnik/src/content/products/weenect-xt.md",
+    "apps/pfotentechnik/src/content/products/xiaomi-smart-pet-food-feeder-2.md",
+    "apps/pfotentechnik/src/content/products/xiaomi-smart-pet-fountain-2.md",
+    "apps/pfotentechnik/src/content/products/zeromouse-2-0.md",
+    "apps/pfotentechnik/src/data/seo/gsc-dashboard-ranges.json",
+    "apps/pfotentechnik/src/data/seo/gsc-dashboard.json",
+    "apps/pfotentechnik/src/data/seo/search-dashboard-ranges.json",
+    "apps/pfotentechnik/src/data/seo/search-dashboard.json",
+    "apps/pfotentechnik/src/generated/content-graph.json"
+  ],
+  "screenshotsLocalIgnored": [
+    {
+      "width": 375,
+      "theme": "light",
+      "height": 48237,
+      "file": "cockpit-375-light.png",
+      "sha256": "a09542e47f9058de402ea491963dbef859a2f07fed1c7898643949087d6511e7"
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "height": 48237,
+      "file": "cockpit-375-dark.png",
+      "sha256": "639885c12f69a5f05176629631fcdd7673407718774d0846cbc98e06dc00fdff"
+    },
+    {
+      "width": 1600,
+      "theme": "light",
+      "height": 37332,
+      "file": "cockpit-1600-light.png",
+      "sha256": "e818708ad9d2fe6cb013063eb41190dd9f17445db0d1579048e53f6a8a15f00e"
+    },
+    {
+      "width": 1600,
+      "theme": "dark",
+      "height": 37332,
+      "file": "cockpit-1600-dark.png",
+      "sha256": "95a03f3b66f607c9d80f64f2a903b8035b610b45a283959b96c52d2489ca3ad4"
+    }
+  ],
+  "candidateHashMatch": true,
+  "gitIndexUnchanged": false,
+  "indexChangesSinceStartCount": 118,
+  "indexChangeEvidence": "integrity.json"
+}

@@ -50,11 +50,11 @@ test('35.8.1: gleichwertige GPS-Konsequenzen bündeln ihre Werte, weitere Aussag
 
 test('35.8.1: Invoxia-Paketpreis zählt das erste Max-GPS-Jahr nicht doppelt',async()=>{
  const d=await product('invoxia-biotracker-2026');
- assert.equal(d.price.current,219);assert.equal(d.asin,'B0H4QZMTSY');
+ assert.ok(Number.isFinite(d.price.current)&&d.price.current>0);assert.equal(d.asin,'B0H4QZMTSY');
  assert.match(d.price.variantLabel,/Paketangebot.*Max-GPS-Jahrespaket.*12 Monate/);
  const model=buildSubscriptionCostModel({subscription:d.subscription,devicePrice:d.price.current,now:'2026-11-16'});
- assert.equal(model.totals.months12.value,219);
- assert.ok(Math.abs(model.totals.months24.value-(219+129.9))<0.000001);
+ assert.equal(model.totals.months12.value,d.price.current);
+ assert.ok(Math.abs(model.totals.months24.value-(d.price.current+129.9))<0.000001);
  const nodes=await page(d.slug),box=nodes.find(n=>n.tagName==='section'&&attr(n,'class')==='px2-price');
  assert.match(text(box),/Paketpreis inklusive Jahrespaket/);assert.match(text(box),/Nach der Inklusivzeit/);
 });

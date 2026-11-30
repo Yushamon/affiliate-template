@@ -1,14 +1,14 @@
 # Internal-Link Health Audit 4.0.1
 
-Erstellt: 2026-09-28T11:59:14.658Z
+Erstellt: 2026-11-24T08:25:55.885Z
 
 ## Zusammenfassung
 
-- Dokumente: 248
+- Dokumente: 260
 - Legacy-Fehler: 0
 - Build-verifizierte Laufzeitfehler: 0
 - Effektive Strict-Fehler: 0
-- Effektive Warnungen: 8
+- Effektive Warnungen: 12
 - Erkannte False Positives: 0
 
 ## Bewertungslogik
@@ -37,12 +37,16 @@ Keine Befunde.
 ## Weitere Prüfhinweise
 
 - **WARNING · LINKING_METADATA_MISSING · advisory:** /ifa-2026-haustiertechnik/ besitzt keine Linking-Metadaten. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
+- **WARNING · LINKING_METADATA_MISSING · advisory:** /ratgeber-technikgeschenke-haustiere/ besitzt keine Linking-Metadaten. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /hund-hat-durchfall/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
-- **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /hund-trinkt-ploetzlich-viel/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /katze-an-trinkbrunnen-gewoehnen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /katzentrinkbrunnen-dauerbetrieb-urlaub/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
+- **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /produkt/petlibro-granary-2-vision-duo/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
+- **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /ratgeber-technikgeschenke-haustiere/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /seniorenhunde-richtig-versorgen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /trinkbrunnen-fuer-kitten-sicher/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
+- **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /vergleiche/beste-futterautomaten-fuer-kleine-hunde/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
+- **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /vergleiche/beste-futterautomaten-unter-100-euro/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **WARNING · NO_INCOMING_INTERNAL_LINK · advisory:** /wie-kann-technik-gegen-langeweile-helfen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link. — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **INFO · ANCHOR_CONFLICT_RESOLVED_BY_OWNER · advisory:** „automatischer futterspender“ besitzt den eindeutigen Eigentümer /smarte-futterautomaten/ (taxonomy-owner). — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.
 - **INFO · ANCHOR_CONFLICT_RESOLVED_BY_OWNER · advisory:** „futterautomat fur grosse hunde“ besitzt den eindeutigen Eigentümer /vergleiche/futterautomat-fuer-grosse-hunde/ (exact-title-owner). — Redaktioneller oder Governance-Befund ohne nachgewiesenen Fehler im gebauten HTML.

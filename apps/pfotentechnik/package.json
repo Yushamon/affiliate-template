@@ -246,7 +246,10 @@
     "check:gift-guide": "node scripts/gift-guide/verify-37.3.mjs",
     "test:release-gate": "node --test test/release-gate-37.4.test.mjs",
     "check:release-gate": "node scripts/release-gate/check-37.4.mjs",
-    "qa:gift-guide": "node scripts/gift-guide/visual-37.3.mjs"
+    "qa:gift-guide": "node scripts/gift-guide/visual-37.3.mjs",
+    "gsc:inspect": "node scripts/gsc/inspect.mjs",
+    "gsc:monitor:weekly": "node scripts/gsc/inspect.mjs --weekly-due",
+    "test:gsc-indexation": "node --test test/gsc-indexation-monitoring-35.8.test.mjs"
   },
   "dependencies": {
     "@affiliate-core/core": "*",

@@ -63,7 +63,7 @@ price:
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 10 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-11-23T13:51:52.735Z"
+  checkedAt: "2026-11-30T08:58:06.057Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +78,7 @@ rating: 3.5
 score: 71
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:51:52.735Z"
+priceUpdated: "2026-11-30T08:58:06.057Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

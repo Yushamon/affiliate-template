@@ -1,0 +1,223 @@
+{
+  "originalFailures": 27,
+  "resolved": 10,
+  "remaining": 17,
+  "cases": [
+    {
+      "test": "35.6.1: an additional unreviewed byte still fails the historical guard",
+      "classification": "Inkonsistenter Testaufbau",
+      "cause": "Negativer Unit-Test lud zunächst sämtliche aktuellen Produktrevisionen. Spätere Commerce-Revisionen lösten den globalen Guard aus, bevor die beabsichtigte Manipulation geprüft wurde.",
+      "resolution": "Eigene gültige Before/After-Fixture samt positivem Kontrollfall; zusätzliche Bytes, Score-Manipulation und manipulierte Allowlist werden weiterhin abgewiesen.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "35.6.1: an updated hash cannot authorize a score change",
+      "classification": "Inkonsistenter Testaufbau",
+      "cause": "Negativer Unit-Test lud zunächst sämtliche aktuellen Produktrevisionen. Spätere Commerce-Revisionen lösten den globalen Guard aus, bevor die beabsichtigte Manipulation geprüft wurde.",
+      "resolution": "Eigene gültige Before/After-Fixture samt positivem Kontrollfall; zusätzliche Bytes, Score-Manipulation und manipulierte Allowlist werden weiterhin abgewiesen.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "35.6.1: historical apply refuses to overwrite newer evidence before any write",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 35.6.1: historical apply refuses to overwrite newer evidence before any write (60.088625ms)\n  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /spätere Evidenzänderung/. Input:\n  \n  'AssertionError [ERR_ASSERTION]: src/content/products/petlibro-granary-camera-feeder.md: unreviewed revision\\n' +\n    '+ actual - expected\\n' +\n    '\\n' +\n    \"+ 'b372d56617a3e9b5733073fadf9321aaf6f82fe6b8eedb47b47f71b909f052bd'\\n\" +\n    \"- '88e3f35a9cb543ee25113e6c329d115752a2806a6c3a2e737754e5231f12b510'\\n\"\n  "
+    },
+    {
+      "test": "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 35.6.1: only five exact evidenced revisions bridge historical snapshots (2.088291ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/petlibro-granary-camera-feeder.md: unreviewed revision\n  + actual - expected\n  \n  + 'b372d56617a3e9b5733073fadf9321aaf6f82fe6b8eedb47b47f71b909f052bd'\n  - '88e3f35a9cb543ee25113e6c329d115752a2806a6c3a2e737754e5231f12b510'\n  \n      at validateEvidenceRevision (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-evidence/approved-changes.mjs:25:10)\n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-evidence/approved-changes.mjs:40:5"
+    },
+    {
+      "test": "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "resolution": "Offen abgegrenzt: keine pauschale Report-/Snapshot-Neugenerierung, keine Commerce-Ausnahme. Historische Reports unverändert.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 35.8-Abschlussreport ist aus dem finalen Build reproduzierbar (324.991541ms)\n  Error: Command failed: /opt/homebrew/Cellar/node/26.3.0/bin/node /Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-integration/report.mjs --check\n  node:internal/modules/run_main:107\n      triggerUncaughtException(\n      ^\n  \n  AssertionError [ERR_ASSERTION]: src/content/products/brook-glass-pet-fountain.md: Änderung entspricht nicht dem geprüften Umfang\n  + actual - expected\n  "
+    },
+    {
+      "test": "35.8.1: Invoxia-Paketpreis zählt das erste Max-GPS-Jahr nicht doppelt",
+      "classification": "Veraltete Testerwartung",
+      "cause": "Fest verdrahteter Gerätepreis 219 EUR widerspricht aktualisiertem Commerce-Preis 153,30 EUR; Tarifregel unverändert.",
+      "resolution": "Erstes Jahr exakt aktueller Gerätepreis, zweites Jahr Gerätepreis plus 129,90 EUR; Modell-/Tarifnachweise bleiben geprüft.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten (2.034583ms)\n  AssertionError [ERR_ASSERTION]: aqara-smart-pet-feeder-c1\n  + actual - expected\n  \n  + 'd33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07'\n  - 'db9b846e356a20eb65a258e01e7b91eac4d37be7aeb5b64007762c865b2a2e71'\n  \n      at TestContext.<anonymous> (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/test/decision-consequences-35.9.test.mjs:25:10)\n      at Test.runInAsyncScope (node:async_hooks:226:14)"
+    },
+    {
+      "test": "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert (5.562667ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/brook-glass-pet-fountain.md: Änderung entspricht nicht dem geprüften Umfang\n  + actual - expected\n  \n  + '1a808179349aaea26bb043356176075eb99d6eb6c86abc7dca3762762cc06381'\n  - '910a0a1df0a2cadabcb2e0061210e744643bad4fe2b4cc5d159a5b95de426645'\n  \n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-freshness/approved-changes.mjs:17:10\n      at Array.map (<anonymous>)"
+    },
+    {
+      "test": "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "resolution": "Offen abgegrenzt: keine pauschale Report-/Snapshot-Neugenerierung, keine Commerce-Ausnahme. Historische Reports unverändert.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar (388.966ms)\n  Error: Command failed: /opt/homebrew/Cellar/node/26.3.0/bin/node scripts/decision-consequences/report.mjs --check\n  node:internal/modules/run_main:107\n      triggerUncaughtException(\n      ^\n  \n  AssertionError [ERR_ASSERTION]: src/content/products/brook-glass-pet-fountain.md: Änderung entspricht nicht dem geprüften Umfang\n  + actual - expected\n  "
+    },
+    {
+      "test": "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn (5.698417ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/brook-glass-pet-fountain.md: Änderung entspricht nicht dem geprüften Umfang\n  + actual - expected\n  \n  + '1a808179349aaea26bb043356176075eb99d6eb6c86abc7dca3762762cc06381'\n  - '910a0a1df0a2cadabcb2e0061210e744643bad4fe2b4cc5d159a5b95de426645'\n  \n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-freshness/approved-changes.mjs:17:10\n      at Array.map (<anonymous>)"
+    },
+    {
+      "test": "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt (22.01725ms)\n  AssertionError [ERR_ASSERTION]: aqara-smart-pet-feeder-c1: unverändertes Bestandsfeld price\n  + actual - expected\n  \n    {\n  +   changedAt: '2026-11-23T13:51:42.394Z',\n  +   checkedAt: '2026-11-30T08:57:59.376Z',\n  -   checkedAt: '2026-11-16T09:05:40.645Z',\n      comparisonText: 'Die typische Spanne basiert auf 9 aktuell hinterlegten Vergleichspreisen derselben Kategorie.',"
+    },
+    {
+      "test": "36.0: genau eine einzeln begründete Score-Änderung, Paketpreis ohne Doppelzählung",
+      "classification": "Veraltete Testerwartung",
+      "cause": "Fest verdrahteter Gerätepreis 219 EUR widerspricht aktualisiertem Commerce-Preis 153,30 EUR; Tarifregel unverändert.",
+      "resolution": "Erstes Jahr exakt aktueller Gerätepreis, zweites Jahr Gerätepreis plus 129,90 EUR; Modell-/Tarifnachweise bleiben geprüft.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "resolution": "Offen abgegrenzt: keine pauschale Report-/Snapshot-Neugenerierung, keine Commerce-Ausnahme. Historische Reports unverändert.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung (18.152083ms)\n  AssertionError [ERR_ASSERTION]: brook-glass-pet-fountain: Ausgangsdatei inzwischen geändert\n      at applyDecisions (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-freshness/apply.mjs:34:10)\n      at TestContext.<anonymous> (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/test/product-freshness-36.0.test.mjs:36:25)\n      at Test.runInAsyncScope (node:async_hooks:226:14)\n      at Test.run (node:internal/test_runner/test:1382:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)\n      at Test.postRun (node:internal/test_runner/test:1522:19)\n      at Test.run (node:internal/test_runner/test:1447:12)"
+    },
+    {
+      "test": "36.1: Original-Exporte per SHA verifiziert; aktueller API-Status wird nicht erfunden",
+      "classification": "Tatsächlicher funktionaler Fehler",
+      "cause": "Historischer 36.1-Evaluator las den inzwischen live synchronisierten Dashboard-Cache statt seiner originalen CSV-Importe. Dadurch wechselte die Datenbasis und fehlten erwartete historische Werte.",
+      "resolution": "Historische Auswertung aus bestehenden SHA-geprüften CSV-Originalen; Rekonstruktion entspricht exakt dem damaligen 3m-Stand (60 Seiten, 11 Queries). Keine API-Befunde erfunden.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "resolution": "Offen abgegrenzt: keine pauschale Report-/Snapshot-Neugenerierung, keine Commerce-Ausnahme. Historische Reports unverändert.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben (3060.837791ms)\n  Error: Command failed: /opt/homebrew/Cellar/node/26.3.0/bin/node scripts/indexation/report.mjs --check\n  node:internal/modules/run_main:107\n      triggerUncaughtException(\n      ^\n  \n  AssertionError [ERR_ASSERTION]: reports/indexation-improvements-36.1.json: veraltet\n  + actual - expected\n  ... Skipped lines"
+    },
+    {
+      "test": "36.1: Vorher/Nachher zeigt nur belegte Kontextverbesserungen und historische Indexquellen",
+      "classification": "Tatsächlicher funktionaler Fehler",
+      "cause": "Historischer 36.1-Evaluator las den inzwischen live synchronisierten Dashboard-Cache statt seiner originalen CSV-Importe. Dadurch wechselte die Datenbasis und fehlten erwartete historische Werte.",
+      "resolution": "Historische Auswertung aus bestehenden SHA-geprüften CSV-Originalen; Rekonstruktion entspricht exakt dem damaligen 3m-Stand (60 Seiten, 11 Queries). Keine API-Befunde erfunden.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten (153.558209ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/aqara-smart-pet-feeder-c1.md\n  + actual - expected\n  \n  + 'd33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07'\n  - 'db9b846e356a20eb65a258e01e7b91eac4d37be7aeb5b64007762c865b2a2e71'\n  \n      at TestContext.<anonymous> (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/test/indexation-improvements-36.1.test.mjs:37:120)\n      at Test.runInAsyncScope (node:async_hooks:226:14)"
+    },
+    {
+      "test": "36.1: alle Canonicals behalten Robots/Sitemap, Status und serverseitigen Hauptinhalt",
+      "classification": "Tatsächlicher funktionaler Fehler",
+      "cause": "Historischer 36.1-Evaluator las den inzwischen live synchronisierten Dashboard-Cache statt seiner originalen CSV-Importe. Dadurch wechselte die Datenbasis und fehlten erwartete historische Werte.",
+      "resolution": "Historische Auswertung aus bestehenden SHA-geprüften CSV-Originalen; Rekonstruktion entspricht exakt dem damaligen 3m-Stand (60 Seiten, 11 Queries). Keine API-Befunde erfunden.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "37.3A: HTML price projection retains scores, script fields and markup",
+      "classification": "Inkonsistenter Testaufbau",
+      "cause": "Historische November-16/17-Uhr wurde mit später aktualisierten Commerce-Angeboten gemischt; Freshness-/Projektionsfall war dadurch nicht mehr definiert.",
+      "resolution": "Preis-Uhr und Legacy-/Offer-Zustand ausschließlich in der Unit-Fixture festgelegt; Grenzzeit, falsche Beträge, Markup, Scores und Links bleiben geschützt.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ 37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory (0.598166ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/aqara-smart-pet-feeder-c1.md\n  + actual - expected\n  \n  + 'd33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07'\n  - 'db9b846e356a20eb65a258e01e7b91eac4d37be7aeb5b64007762c865b2a2e71'\n  \n      at TestContext.<anonymous> (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/test/release-gate-37.4.test.mjs:52:60)\n      at Test.runInAsyncScope (node:async_hooks:226:14)"
+    },
+    {
+      "test": "37.4: petlibro-dockstream-cordless has deterministic historical/current price states without source edits",
+      "classification": "Inkonsistenter Testaufbau",
+      "cause": "Historische November-16/17-Uhr wurde mit später aktualisierten Commerce-Angeboten gemischt; Freshness-/Projektionsfall war dadurch nicht mehr definiert.",
+      "resolution": "Preis-Uhr und Legacy-/Offer-Zustand ausschließlich in der Unit-Fixture festgelegt; Grenzzeit, falsche Beträge, Markup, Scores und Links bleiben geschützt.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "all 110 product sources remain byte-identical, including original decisionFacts",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ all 110 product sources remain byte-identical, including original decisionFacts (2.736792ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/aqara-smart-pet-feeder-c1.md\n  + actual - expected\n  \n  + 'd33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07'\n  - 'db9b846e356a20eb65a258e01e7b91eac4d37be7aeb5b64007762c865b2a2e71'\n  \n      at TestContext.<anonymous> (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/test/gift-guide-37.0.test.mjs:23:217)\n      at Test.runInAsyncScope (node:async_hooks:226:14)"
+    },
+    {
+      "test": "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten (10.3545ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/brook-glass-pet-fountain.md: Änderung entspricht nicht dem geprüften Umfang\n  + actual - expected\n  \n  + '1a808179349aaea26bb043356176075eb99d6eb6c86abc7dca3762762cc06381'\n  - '910a0a1df0a2cadabcb2e0061210e744643bad4fe2b4cc5d159a5b95de426645'\n  \n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-freshness/approved-changes.mjs:17:10\n      at Array.map (<anonymous>)"
+    },
+    {
+      "test": "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected (773.416833ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/petlibro-granary-camera-feeder.md: unreviewed revision\n  + actual - expected\n  \n  + 'b372d56617a3e9b5733073fadf9321aaf6f82fe6b8eedb47b47f71b909f052bd'\n  - '88e3f35a9cb543ee25113e6c329d115752a2806a6c3a2e737754e5231f12b510'\n  \n      at validateEvidenceRevision (file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-evidence/approved-changes.mjs:25:10)\n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-evidence/approved-changes.mjs:40:5"
+    },
+    {
+      "test": "cockpit product price updates flow into the same gift catalog without duplicated prices",
+      "classification": "Inkonsistenter Testaufbau",
+      "cause": "Synthetischer historischer Testzeitpunkt lag vor dem real aktualisierten Preisprüfdatum; Testpreis wurde deshalb als zukünftiger Befund verworfen.",
+      "resolution": "Fixture besitzt konsistenten eigenen Preisprüfzeitpunkt; Preisweitergabe wird unverändert geprüft.",
+      "status": "PASS",
+      "finalFailureExcerpt": null
+    },
+    {
+      "test": "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+      "classification": "Abhängigkeit von parallelen Entwicklungsarbeiten",
+      "cause": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "resolution": "Offen abgegrenzt: Produktdaten, historischer Guard und Baselines unverändert; keine zusätzliche Allowlist. Herkunft: c259d18 (74 Produktdateien) und eigenständiger Commerce-Lauf vom 30.11.2026.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft (6.523583ms)\n  AssertionError [ERR_ASSERTION]: src/content/products/brook-glass-pet-fountain.md: Änderung entspricht nicht dem geprüften Umfang\n  + actual - expected\n  \n  + '1a808179349aaea26bb043356176075eb99d6eb6c86abc7dca3762762cc06381'\n  - '910a0a1df0a2cadabcb2e0061210e744643bad4fe2b4cc5d159a5b95de426645'\n  \n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-freshness/approved-changes.mjs:17:10\n      at Array.map (<anonymous>)"
+    },
+    {
+      "test": "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben",
+      "classification": "Veraltetes generiertes Artefakt / parallele Commerce-Daten",
+      "cause": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "resolution": "Offen abgegrenzt: keine pauschale Report-/Snapshot-Neugenerierung, keine Commerce-Ausnahme. Historische Reports unverändert.",
+      "status": "FAIL",
+      "finalFailureExcerpt": "✖ vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben (515.779917ms)\n  Error: Command failed: /opt/homebrew/Cellar/node/26.3.0/bin/node /Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-experience/audit-decision-facts.mjs --check\n  file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-experience/audit-decision-facts.mjs:83\n      if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== content) throw new Error(`Report nicht reproduzierbar oder veraltet: ${file}`);\n                                                                                   ^\n  \n  Error: Report nicht reproduzierbar oder veraltet: /Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/reports/decision-facts-quality-35.7.json\n      at file:///Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/scripts/product-experience/audit-decision-facts.mjs:83:82\n      at ModuleJob.run (node:internal/modules/esm/module_job:439:25)"
+    }
+  ]
+}

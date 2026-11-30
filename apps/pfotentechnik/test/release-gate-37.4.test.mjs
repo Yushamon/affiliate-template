@@ -8,11 +8,13 @@ import {readProductDocument} from '../src/lib/price-intelligence/frontmatter-pri
 import {pricePresentationAt,protectedSnapshotAt,snapshotNodes,snapshotText} from '../scripts/product-integration/protected-snapshots.mjs';
 import {scanBuild,sourceInventory,sha,app,origin} from '../scripts/indexation/scan.mjs';
 const oldClock='2026-11-16T12:00:00.000Z',newClock='2026-11-17T12:00:00.000Z';
-const priceFixture=async slug=>(await readProductDocument(path.join(app,'src/content/products',slug+'.md'))).data;
+// Unit tests own their price clock: a later authorized Commerce refresh must not
+// accidentally turn these synthetic historical price states into future checks.
+const priceFixture=async (slug,{legacy=false}={})=>{const data=(await readProductDocument(path.join(app,'src/content/products',slug+'.md'))).data;if(legacy)data.offers=[];if(!data.offers?.length){data.price.checkedAt='2026-11-02T12:00:00.000Z';data.priceUpdated=data.price.checkedAt;}for(const offer of data.offers||[])if(offer.price){offer.price.checkedAt=oldClock;offer.lastAttemptAt=oldClock;offer.availabilityUpdated=oldClock;}return data;};
 const fixtureDom=state=>parse(`<main><p>Geschützter Originaltext</p><article data-merchant="${state.merchant}"><dl class="px2-price__purchase"><dt>${state.label}</dt><dd>${state.price}</dd><small>${state.badge}</small></dl><a href="https://example.com/unchanged">Kaufen</a></article></main>`);
 for(const slug of ['pawsync-smart-pet-feeder','petlibro-dockstream-cordless']){
  test(`37.4: ${slug} has deterministic historical/current price states without source edits`,async()=>{
-  const data=await priceFixture(slug),before=JSON.stringify(data),historical=pricePresentationAt(data,oldClock)[0],current=pricePresentationAt(data,newClock)[0];
+  const data=await priceFixture(slug,{legacy:true}),before=JSON.stringify(data),historical=pricePresentationAt(data,oldClock)[0],current=pricePresentationAt(data,newClock)[0];
   assert.equal(historical.badge,'Hinterlegter Preis');assert.equal(current.badge,'Veralteter Preisstand');assert.equal(current.price,historical.price);assert.equal(JSON.stringify(data),before);
   const boundary=Date.parse(data.price.checkedAt)+15*86400000;
   assert.equal(pricePresentationAt(data,boundary-1)[0].badge,'Hinterlegter Preis');assert.equal(pricePresentationAt(data,boundary)[0].badge,'Veralteter Preisstand');
@@ -52,6 +54,8 @@ test('37.4: historical baselines and all existing product files are byte-identic
 
 test('37.3A: authorized current alternative prices preserve all model, score and link guards',async()=>{
  const source=await priceFixture('petlibro-granary-camera-feeder');
+ // This projection unit case owns its amount as well as its clock.
+ source.price.current=120.99;for(const offer of source.offers||[])if(offer.price)offer.price.current=120.99;
  const {buildPriceIndex}=await import('../src/domain/price/engine.ts');
  const current=buildPriceIndex([{id:source.slug,data:source}],undefined,new Date(newClock)).bySlug.get(source.slug).formattedCurrent;
  const markup=price=>parse(`<section id="alternativen"><article><h3>Protected model</h3><span>87</span><div class="alternatives__meta"><b>${price}</b></div><a href="/produkt/${source.slug}/">Alternative ansehen</a></article></section>`);

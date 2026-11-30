@@ -95,10 +95,11 @@ subscription:
     - { name: "2 Jahre", billingPeriod: term, commitmentMonths: 24, billingMode: upfront, price: 120, currency: EUR, effectiveMonthlyPrice: 5, autoRenew: true }
     - { name: "5 Jahre", billingPeriod: term, commitmentMonths: 60, billingMode: upfront, price: 250, currency: EUR, effectiveMonthlyPrice: 4.17, autoRenew: true }
 price:
-  current: 49.99
+  current: 29.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-16T09:07:49.367Z"
+  changedAt: "2026-11-30T09:00:50.666Z"
+  checkedAt: "2026-11-30T09:00:50.666Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -113,7 +114,7 @@ rating: 4.5
 score: 90
 
 priceState: "available"
-priceUpdated: "2026-11-16T09:07:49.367Z"
+priceUpdated: "2026-11-30T09:00:50.666Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

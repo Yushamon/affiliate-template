@@ -19,12 +19,20 @@ export function loadGscEvidence(){
    indexation.set(url,{status:existing&&existing.status!==status?'unknown':status,observedAt:'2026-11-02',source:file,lastCrawl:crawl&&crawl!=='1970-01-01'&&/^20\d\d-\d\d-\d\d$/.test(crawl)?crawl:null,googleSelectedCanonical:null,sitemapAssociation:null,conflict:!!existing&&existing.status!==status});
   }
  }
- const dashboard=JSON.parse(fs.readFileSync(path.join(app,'src/data/seo/gsc-dashboard-ranges.json'))),manifest=JSON.parse(fs.readFileSync(path.join(app,dashboard.sourceManifest)));
- assert.equal(dashboard.sourceType,'csv-export');
+ // This is the historical 36.1 evidence loader, not the live dashboard loader.
+ // A later successful API sync must not replace the archived November sources.
+ const manifestFile='reports/search/imports/2026-11-16/manifest.json';
+ const manifest=JSON.parse(fs.readFileSync(path.join(app,manifestFile)));
  for(const source of manifest.sources.filter(s=>s.provider==='google'))assert.equal(sha(fs.readFileSync(path.join(app,source.file))),source.sha256,source.file+': Export-Hash');
- const ranges=Object.values(dashboard.ranges),detailed=ranges.filter(r=>r.pages?.length).sort((a,b)=>b.endDate.localeCompare(a.endDate))[0];
- assert.ok(detailed,'Kein belegter Seiten-Performancezeitraum');
- return {access,indexation,coverageSources,performance:{sourceType:dashboard.sourceType,manifest:dashboard.sourceManifest,exportDate:manifest.exportDate,dataUpdatedAt:dashboard.dataUpdatedAt,period:{startDate:detailed.startDate,endDate:detailed.endDate},totals:manifest.totals.google,pages:detailed.pages,queries:detailed.queries,pageQueries:detailed.pageQueries??[],pageQueriesAvailable:!!detailed.coverage?.pageQueries,
+ const csv=name=>parseCsv(fs.readFileSync(path.join(app,'reports/search/imports/2026-11-16/google',name+'.csv'),'utf8'));
+ const values=row=>({clicks:Number(row.Klicks),impressions:Number(row.Impressionen),ctr:Number(row.CTR.replace('%','')),position:Number(row.Position)});
+ const dates=csv('Diagramm').map(r=>r.Datum).sort();
+ const pageGroups=new Map();
+ for(const r of csv('Seiten')){const page=new URL(r['Die häufigsten Seiten']).pathname;const group=pageGroups.get(page)??[];group.push(values(r));pageGroups.set(page,group)}
+ const pages=[...pageGroups].map(([page,rows])=>{const impressions=rows.reduce((n,r)=>n+r.impressions,0),clicks=rows.reduce((n,r)=>n+r.clicks,0);return {page,clicks,impressions,ctr:impressions?Number((clicks/impressions*100).toFixed(2)):0,position:impressions?Number((rows.reduce((n,r)=>n+r.position*r.impressions,0)/impressions).toFixed(2)):0}});
+ const queries=csv('Suchanfragen').map(r=>({query:r['Häufigste Suchanfragen'],...values(r)}));
+ assert.ok(dates.length&&pages.length,'Kein belegter Seiten-Performancezeitraum');
+ return {access,indexation,coverageSources,performance:{sourceType:'csv-export',manifest:manifestFile,exportDate:manifest.exportDate,dataUpdatedAt:dates.at(-1)+'T00:00:00.000Z',period:{startDate:dates[0],endDate:dates.at(-1)},totals:manifest.totals.google,pages,queries,pageQueries:[],pageQueriesAvailable:false,
   note:'Performance gilt für das volle Exportfenster, nicht als aktueller Indexierungsnachweis. Keine Query-Seiten-Paare; globale Queries werden keiner URL zugeordnet.'}};
 }
 export const performanceFor=(evidence,route)=>evidence.performance.pages.find(p=>p.page===route)||null;

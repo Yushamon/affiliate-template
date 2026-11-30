@@ -59,10 +59,11 @@ images:
     - src: ../../assets/images/products/surefeed-microchip-pet-feeder/gallery-3.webp
       alt: SureFeed Microchip Pet Feeder im Mehrkatzenhaushalt
 price:
-  current: 127.29
+  current: 104.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-02T08:10:57.505Z"
+  changedAt: "2026-11-30T09:00:35.305Z"
+  checkedAt: "2026-11-30T09:00:35.305Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -77,7 +78,7 @@ rating: 4.5
 score: 90
 
 priceState: "available"
-priceUpdated: "2026-11-02T08:10:57.505Z"
+priceUpdated: "2026-11-30T09:00:35.305Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

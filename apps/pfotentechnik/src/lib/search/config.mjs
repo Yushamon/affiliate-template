@@ -20,6 +20,7 @@ function loadLocalEnv() {
 
 loadLocalEnv();
 export const SEARCH_DIR = path.join(APP_ROOT, ".search");
+export const INDEXATION_DIR = path.join(SEARCH_DIR, "indexation");
 export const LEGACY_GSC_DIR = path.join(APP_ROOT, ".gsc");
 export const DATA_DIR = path.join(APP_ROOT, "src", "data", "seo");
 export const REPORTS_DIR = path.join(APP_ROOT, "reports", "search");

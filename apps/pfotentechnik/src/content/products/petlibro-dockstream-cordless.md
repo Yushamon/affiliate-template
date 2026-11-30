@@ -63,7 +63,7 @@ price:
   currency: "EUR"
   status: "unknown"
   changedAt: "2026-11-23T13:54:26.222Z"
-  checkedAt: "2026-11-23T13:54:26.222Z"
+  checkedAt: "2026-11-30T08:59:48.562Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +78,7 @@ rating: 4
 score: 79
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:54:26.222Z"
+priceUpdated: "2026-11-30T08:59:48.562Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -319,7 +319,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-11-23T13:54:26.231Z"
+    lastAttemptAt: "2026-11-30T08:59:48.604Z"
     error: "Offizielle Produkt-URL unresolved."
 evidenceSources:
   - source: Herstellerdokumentation · PETLIBRO Dockstream Cordless

@@ -69,7 +69,7 @@ price:
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 18 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
   changedAt: "2026-11-23T13:54:53.704Z"
-  checkedAt: "2026-11-23T13:54:53.704Z"
+  checkedAt: "2026-11-30T09:00:06.134Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -84,7 +84,7 @@ rating: 3.7
 score: 74
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:54:53.704Z"
+priceUpdated: "2026-11-30T09:00:06.134Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -265,7 +265,7 @@ offers:
       current: 199.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-23T13:54:53.901Z"
+      checkedAt: "2026-11-30T09:00:06.332Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -289,8 +289,8 @@ offers:
     variantId: "53222683672942"
     expectedSku: "PL-AF301-38B"
     variantLabel: "1 Paket / Schwarz"
-    lastAttemptAt: "2026-11-23T13:54:53.901Z"
-    availabilityUpdated: "2026-11-23T13:54:53.901Z"
+    lastAttemptAt: "2026-11-30T09:00:06.332Z"
+    availabilityUpdated: "2026-11-30T09:00:06.332Z"
 experience:
   summary: >-
     Ein Gerät koppelt laut Hersteller nur einen RFID-Anhänger. Ein einzelner One RFID ist deshalb keine

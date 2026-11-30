@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "browser": "Installed Google Chrome Headless / CDP",
+  "checks": [
+    "real-baseline-and-rate",
+    "filters-search-and-url-detail",
+    "sorting",
+    "history-crawls-canonicals-and-experiment",
+    "state-client-missing",
+    "state-token-missing",
+    "state-empty",
+    "state-offline",
+    "mocked-action-test",
+    "mocked-action-full",
+    "mocked-action-selection",
+    "mocked-action-single",
+    "mocked-resume",
+    "reload-persistence",
+    "real-admin-restart-persistence",
+    "no-unexpected-js-errors-or-requests",
+    "no-google-queries"
+  ],
+  "screenshots": [
+    {
+      "width": 375,
+      "theme": "light",
+      "height": 48237,
+      "file": "cockpit-375-light.png",
+      "sha256": "a09542e47f9058de402ea491963dbef859a2f07fed1c7898643949087d6511e7"
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "height": 48237,
+      "file": "cockpit-375-dark.png",
+      "sha256": "639885c12f69a5f05176629631fcdd7673407718774d0846cbc98e06dc00fdff"
+    },
+    {
+      "width": 1600,
+      "theme": "light",
+      "height": 37332,
+      "file": "cockpit-1600-light.png",
+      "sha256": "e818708ad9d2fe6cb013063eb41190dd9f17445db0d1579048e53f6a8a15f00e"
+    },
+    {
+      "width": 1600,
+      "theme": "dark",
+      "height": 37332,
+      "file": "cockpit-1600-dark.png",
+      "sha256": "95a03f3b66f607c9d80f64f2a903b8035b610b45a283959b96c52d2489ca3ad4"
+    }
+  ],
+  "mockedActions": [
+    {
+      "action": "google.test"
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "mode": "full"
+      }
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "mode": "selection",
+        "group": "product"
+      }
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "mode": "single",
+        "urls": [
+          "https://pfotentechnik.de/"
+        ],
+        "historical": false
+      }
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "resumeRunId": "00000000-0000-4000-8000-000000000035"
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "expected": true,
+      "status": 503,
+      "url": "http://127.0.0.1:4178/api/admin/search/indexation"
+    }
+  ],
+  "googleRequests": 0
+}

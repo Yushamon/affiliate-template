@@ -73,7 +73,7 @@ price:
   status: "unknown"
   comparisonText: "Deutscher Gerätepreis inkl. MwSt.; Versandkosten werden erst im Checkout ausgewiesen."
   changedAt: "2026-11-23T13:52:28.525Z"
-  checkedAt: "2026-11-23T13:52:28.525Z"
+  checkedAt: "2026-11-30T08:58:31.042Z"
   source:
     id: "flappiedoors.com"
     label: "flappiedoors.com"
@@ -91,7 +91,7 @@ conversion:
   showSecondaryCta: true
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:52:28.525Z"
+priceUpdated: "2026-11-30T08:58:31.042Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

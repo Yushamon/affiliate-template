@@ -1,9 +1,11 @@
 ---
+import IndexationMonitoring from './IndexationMonitoring.astro';
 import {loadIndexation} from '../../lib/seo/loadIndexation.mjs';
 const data=loadIndexation();
 const types:Record<string,string>={product:'Produkte',manufacturer:'Hersteller',comparison:'Vergleiche',guide:'Ratgeber und Hubs',utility:'Weitere Seiten',homepage:'Startseite',advisor:'Berater'};
 const groups=data?[...new Set<string>(data.rows.map((r:any)=>r.type))].map(type=>({type,rows:data.rows.filter((r:any)=>r.type===type)})):[];
 ---
+<IndexationMonitoring />
 {data && <section class="seo-panel seo-stack" data-indexation-overview id="indexierung">
  <div class="seo-section-header"><div><span class="seo-eyebrow">Indexierung und Seitenstruktur</span><h2>Belegter Status und sinnvolle Lesepfade</h2></div><span class="seo-muted">Analyse: {data.asOf}</span></div>
  <p>Letzte belegte Indexierungszustände: <strong>{data.gsc.coverageDate}</strong>. Performance: {data.gsc.performancePeriod.startDate} bis {data.gsc.performancePeriod.endDate} aus CSV-Export vom {data.gsc.performanceExportDate}. <strong>Kein aktueller API-Zugriff.</strong> Impressionen belegen keinen heutigen Indexierungsstatus.</p>

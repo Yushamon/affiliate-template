@@ -57,11 +57,12 @@ images:
     - src: ../../assets/images/products/xiaomi-smart-pet-fountain-2/gallery-3.webp
       alt: Xiaomi Smart Pet Fountain 2 im Katzenhaushalt
 price:
-  current: 45.99
+  current: 44.99
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 9 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-11-23T13:56:08.593Z"
+  changedAt: "2026-11-30T09:01:00.417Z"
+  checkedAt: "2026-11-30T09:01:00.417Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -76,7 +77,7 @@ rating: 4.7
 score: 93
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:56:08.593Z"
+priceUpdated: "2026-11-30T09:01:00.417Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

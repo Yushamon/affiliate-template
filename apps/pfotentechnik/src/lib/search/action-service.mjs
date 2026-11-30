@@ -148,6 +148,10 @@ async function runSafeQualityAutoFix(payload, progress) {
 }
 
 const DEFAULT_HANDLERS = {
+  "google.inspect": async ({ payload, signal, progress }) => {
+    const { runInspection } = await import("./indexation/runner.mjs");
+    return runInspection(payload, { signal, onProgress: progress });
+  },
   "google.test": ({ progress }) => { progress({ step: "connection", message: "OAuth, Token, API und Property werden geprüft." }); return getSearchProvider("google").test(); },
   "google.sync": ({ progress }) => syncSingleSearchProvider("google", { onProgress: progress }),
   "google.report": ({ progress }) => { progress({ step: "report", message: "Bericht wird aus lokalen Sync-Daten erzeugt." }); return getSearchProvider("google").report(); },

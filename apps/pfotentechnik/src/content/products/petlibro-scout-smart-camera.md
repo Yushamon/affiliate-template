@@ -62,7 +62,7 @@ price:
   currency: "EUR"
   status: "unknown"
   changedAt: "2026-11-23T13:55:00.354Z"
-  checkedAt: "2026-11-23T13:55:00.354Z"
+  checkedAt: "2026-11-30T09:00:10.624Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -70,7 +70,7 @@ price:
 rating: 3.7
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:55:00.354Z"
+priceUpdated: "2026-11-30T09:00:10.624Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -325,7 +325,7 @@ offers:
       current: 109.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-23T13:55:00.482Z"
+      checkedAt: "2026-11-30T09:00:10.738Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -349,8 +349,8 @@ offers:
     variantId: "52157103145326"
     expectedSku: "PL-PC001-31W"
     variantLabel: "1 Paket / Weiß"
-    lastAttemptAt: "2026-11-23T13:55:00.482Z"
-    availabilityUpdated: "2026-11-23T13:55:00.482Z"
+    lastAttemptAt: "2026-11-30T09:00:10.738Z"
+    availabilityUpdated: "2026-11-30T09:00:10.738Z"
 ---
 
 ## Einordnung ohne eigenen Produkttest

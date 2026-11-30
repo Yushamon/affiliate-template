@@ -28,7 +28,7 @@ price:
   current: 359.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-23T13:53:06.634Z"
+  checkedAt: "2026-11-30T08:58:54.271Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -118,7 +118,7 @@ sensorLimits:
   sourceType: manufacturer
   verifiedAt: "2026-08-06"
 priceState: "available"
-priceUpdated: "2026-11-23T13:53:06.634Z"
+priceUpdated: "2026-11-30T08:58:54.271Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

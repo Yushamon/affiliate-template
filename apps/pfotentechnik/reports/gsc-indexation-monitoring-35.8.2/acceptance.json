@@ -1,0 +1,38 @@
+{
+  "version": "35.8.2",
+  "date": "2026-11-30",
+  "flags": {
+    "FULL TEST SUITE": "FAIL",
+    "RELEASE-SCOPED TESTS": "PASS",
+    "PRODUCTION BUILD": "PASS",
+    "GOOGLE CONNECTION": "PASS",
+    "URL INSPECTION": "PASS",
+    "DATA INTEGRITY": "PASS",
+    "BROWSER VERIFIED": "PASS",
+    "EXPERIMENT PROTECTION": "FAIL",
+    "RELEASE MANIFEST": "PASS",
+    "IMPLEMENTATION READY": "FAIL",
+    "LIVE VERIFIED": "FAIL"
+  },
+  "appTests": {
+    "total": 1268,
+    "passed": 1251,
+    "failed": 17
+  },
+  "isolatedTests": {
+    "total": 1265,
+    "passed": 1265,
+    "failed": 0
+  },
+  "googleEvidenceDate": "2026-11-24",
+  "additionalGoogleRequests": 0,
+  "baselineRun": "684f5581-1696-4903-989a-30499b051914",
+  "baseline": {
+    "total": 269,
+    "indexed": 69,
+    "notIndexed": 200,
+    "unknown": 0,
+    "rate": 25.65
+  },
+  "note": "Isolated green release is not a green combined working tree. Google PASS refers to preserved real live evidence of 24 Nov, not a new connection request."
+}

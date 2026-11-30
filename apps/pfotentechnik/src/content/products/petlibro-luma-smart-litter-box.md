@@ -53,7 +53,7 @@ price:
   current: 529.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-23T13:54:49.130Z"
+  checkedAt: "2026-11-30T09:00:03.731Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -155,7 +155,7 @@ offers:
       current: 799.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-23T13:54:50.377Z"
+      checkedAt: "2026-11-30T09:00:03.856Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -179,8 +179,8 @@ offers:
     variantId: "53374260642158"
     expectedSku: "PL-LB001-31W"
     variantLabel: "1 paket"
-    lastAttemptAt: "2026-11-23T13:54:50.377Z"
-    availabilityUpdated: "2026-11-23T13:54:50.377Z"
+    lastAttemptAt: "2026-11-30T09:00:03.856Z"
+    availabilityUpdated: "2026-11-30T09:00:03.856Z"
 sensorLimits:
   automaticModeMinimumWeightKg: 1
   belowMinimumBehavior: manualOnly
@@ -188,7 +188,7 @@ sensorLimits:
   sourceType: manufacturer
   verifiedAt: "2026-08-15"
 priceState: "available"
-priceUpdated: "2026-11-23T13:54:49.130Z"
+priceUpdated: "2026-11-30T09:00:03.731Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

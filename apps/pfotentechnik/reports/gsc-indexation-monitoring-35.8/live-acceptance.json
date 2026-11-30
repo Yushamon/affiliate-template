@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-24T09:43:28.651Z",
+  "measurement": {
+    "runId": "684f5581-1696-4903-989a-30499b051914",
+    "startedAt": "2026-11-24T09:39:19.832Z",
+    "finishedAt": "2026-11-24T09:43:07.762Z",
+    "property": "sc-domain:pfotentechnik.de",
+    "source": "public-sitemap-reconciled",
+    "inventoryHash": "25d93daaae0f5b7bd89885a57271e4d71bd344c740c0da6137e256de63bfac1c",
+    "publicSitemapCapturedAt": "2026-11-24T09:37:20.083Z"
+  },
+  "metrics": {
+    "total": 269,
+    "successful": 269,
+    "indexed": 69,
+    "notIndexed": 200,
+    "unknown": 0,
+    "failed": 0,
+    "indexedRate": 0.25650557620817843
+  },
+  "exclusions": {
+    "Gecrawlt – zurzeit nicht indexiert": 116,
+    "Gefunden – zurzeit nicht indexiert": 25,
+    "URL ist Google nicht bekannt": 59
+  },
+  "byType": {
+    "advisor": {
+      "total": 1,
+      "successful": 1,
+      "indexed": 1,
+      "notIndexed": 0,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 1
+    },
+    "comparison": {
+      "total": 28,
+      "successful": 28,
+      "indexed": 18,
+      "notIndexed": 10,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 0.6428571428571429
+    },
+    "guide": {
+      "total": 85,
+      "successful": 85,
+      "indexed": 21,
+      "notIndexed": 64,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 0.24705882352941178
+    },
+    "homepage": {
+      "total": 1,
+      "successful": 1,
+      "indexed": 1,
+      "notIndexed": 0,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 1
+    },
+    "manufacturer": {
+      "total": 37,
+      "successful": 37,
+      "indexed": 5,
+      "notIndexed": 32,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 0.13513513513513514
+    },
+    "product": {
+      "total": 108,
+      "successful": 108,
+      "indexed": 15,
+      "notIndexed": 93,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 0.1388888888888889
+    },
+    "utility": {
+      "total": 9,
+      "successful": 9,
+      "indexed": 8,
+      "notIndexed": 1,
+      "unknown": 0,
+      "failed": 0,
+      "indexedRate": 0.8888888888888888
+    }
+  },
+  "googleCanonicals": {
+    "present": 184,
+    "absent": 85,
+    "mismatches": []
+  },
+  "crawls": {
+    "buckets": {
+      "0-7-tage": 6,
+      "31-90-tage": 88,
+      "8-30-tage": 77,
+      ">90-tage": 14,
+      "nicht-geliefert": 84
+    },
+    "byIndexStatus": {
+      "indexed": {
+        "0-7-tage": 6,
+        "31-90-tage": 9,
+        "8-30-tage": 54
+      },
+      "not-indexed": {
+        "31-90-tage": 79,
+        "8-30-tage": 23,
+        ">90-tage": 14,
+        "nicht-geliefert": 84
+      },
+      "unknown": {}
+    },
+    "oldest": "2026-07-13T06:20:45Z",
+    "newest": "2026-11-23T07:59:57Z",
+    "medianAgeDays": 35.167786597222225
+  },
+  "historical90": {
+    "total": 90,
+    "counts": {
+      "deindexed": 38,
+      "still-indexed": 52
+    },
+    "featureSummaries": {
+      "still-indexed": {
+        "count": 52,
+        "byType": {
+          "comparison": 14,
+          "guide": 16,
+          "homepage": 1,
+          "manufacturer": 4,
+          "product": 10,
+          "utility": 7
+        },
+        "byCluster": {
+          "futterautomaten": 20,
+          "gps-tracker": 8,
+          "hersteller": 4,
+          "katzen-und-hundespezifische-hardware": 1,
+          "smarte-haustiertechnik": 8,
+          "trinkbrunnen": 11
+        },
+        "medianHistoricalDepth": 2,
+        "medianHistoricalContextSources": 3,
+        "medianHistoricalMainWords": 1146.5,
+        "referenceDates": [
+          "2026-11-02"
+        ]
+      },
+      "deindexed": {
+        "count": 38,
+        "byType": {
+          "comparison": 5,
+          "guide": 16,
+          "manufacturer": 4,
+          "product": 13
+        },
+        "byCluster": {
+          "futterautomaten": 15,
+          "gps-tracker": 9,
+          "hersteller": 2,
+          "katzenhaltung": 1,
+          "katzenverhalten": 1,
+          "smarte-haustiertechnik": 1,
+          "trinkbrunnen": 9
+        },
+        "medianHistoricalDepth": 2,
+        "medianHistoricalContextSources": 2,
+        "medianHistoricalMainWords": 998,
+        "referenceDates": [
+          "2026-11-02"
+        ]
+      },
+      "reindexed": {
+        "count": 0,
+        "byType": {},
+        "byCluster": {},
+        "medianHistoricalDepth": null,
+        "medianHistoricalContextSources": null,
+        "medianHistoricalMainWords": null,
+        "referenceDates": []
+      },
+      "non-comparable": {
+        "count": 0,
+        "byType": {},
+        "byCluster": {},
+        "medianHistoricalDepth": null,
+        "medianHistoricalContextSources": null,
+        "medianHistoricalMainWords": null,
+        "referenceDates": []
+      }
+    }
+  },
+  "experiment": {
+    "publishedAt": null,
+    "note": "Kein belegtes T0, keine kausale Erfolgsbewertung; Beobachtung seit erster tatsächlicher API-Messung.",
+    "groups": {
+      "treatment": {
+        "total": 10,
+        "indexed": 2,
+        "notIndexed": 8,
+        "unknown": 0,
+        "indexedRate": 0.2
+      },
+      "control": {
+        "total": 10,
+        "indexed": 2,
+        "notIndexed": 8,
+        "unknown": 0,
+        "indexedRate": 0.2
+      }
+    }
+  },
+  "acceptance": {
+    "implementationReady": "FAIL",
+    "liveVerified": "FAIL",
+    "implementationReason": "Die vollständige Projektsuite hat 27 bestehende Fehler; keine zusätzlichen fehlgeschlagenen Tests gegenüber Kontrolle. Build und neue Tests bestehen.",
+    "liveReason": "Google-Messung, Publikationsabgleich, Persistenz und Cockpit-API erfolgreich; interaktive/visuelle Browser-Abnahme nicht nachgewiesen."
+  },
+  "technical": {
+    "tests": {
+      "implementation": {
+        "tests": 1263,
+        "pass": 1236,
+        "fail": 27
+      },
+      "control": {
+        "tests": 1239,
+        "pass": 1212,
+        "fail": 27
+      },
+      "newFailures": [],
+      "sharedFailures": [
+        "35.6.1: an additional unreviewed byte still fails the historical guard",
+        "35.6.1: an updated hash cannot authorize a score change",
+        "35.6.1: historical apply refuses to overwrite newer evidence before any write",
+        "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+        "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+        "35.8.1: Invoxia-Paketpreis zählt das erste Max-GPS-Jahr nicht doppelt",
+        "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+        "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+        "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+        "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+        "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+        "36.0: genau eine einzeln begründete Score-Änderung, Paketpreis ohne Doppelzählung",
+        "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+        "36.1: Original-Exporte per SHA verifiziert; aktueller API-Status wird nicht erfunden",
+        "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+        "36.1: Vorher/Nachher zeigt nur belegte Kontextverbesserungen und historische Indexquellen",
+        "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+        "36.1: alle Canonicals behalten Robots/Sitemap, Status und serverseitigen Hauptinhalt",
+        "37.3A: HTML price projection retains scores, script fields and markup",
+        "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory",
+        "37.4: petlibro-dockstream-cordless has deterministic historical/current price states without source edits",
+        "all 110 product sources remain byte-identical, including original decisionFacts",
+        "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+        "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+        "cockpit product price updates flow into the same gift catalog without duplicated prices",
+        "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+        "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben"
+      ]
+    },
+    "productionBuild": {
+      "result": "PASS",
+      "pages": 391
+    },
+    "manifest": {
+      "files": 28,
+      "missing": [],
+      "privatePathsIncluded": [],
+      "stagingDiffersFromWorkingTree": [
+        "apps/pfotentechnik/scripts/gsc/inspect.mjs",
+        "apps/pfotentechnik/src/components/admin/IndexationMonitoring.astro",
+        "apps/pfotentechnik/src/components/admin/indexation-monitoring.ts",
+        "apps/pfotentechnik/src/lib/search/admin-server.mjs",
+        "apps/pfotentechnik/src/lib/search/indexation/store.mjs",
+        "apps/pfotentechnik/src/lib/search/indexation/runner.mjs",
+        "apps/pfotentechnik/src/lib/search/indexation/dashboard.mjs",
+        "apps/pfotentechnik/src/lib/search/providers/google/client.mjs",
+        "apps/pfotentechnik/test/gsc-indexation-monitoring-35.8.test.mjs"
+      ]
+    },
+    "productionPrivacy": {
+      "productionTextAssetsChecked": 423,
+      "credentialOrInspectionRawLeaks": 0,
+      "monitorSelectorsChecked": 21,
+      "absent": []
+    },
+    "functionalSourceChangesInAcceptance": 0
+  },
+  "publicationReconciliation": {
+    "public": 269,
+    "local": 269,
+    "localOnly": 0,
+    "publicOnly": 0,
+    "stableAfterMeasurement": true
+  },
+  "cockpitApi": {
+    "checkedAt": "2026-11-24T09:44:04.029Z",
+    "httpStatus": 200,
+    "summary": {
+      "total": 269,
+      "successful": 269,
+      "indexed": 69,
+      "notIndexed": 200,
+      "unknown": 0,
+      "uninspected": 0,
+      "failed": 0,
+      "newlyIndexed": 0,
+      "reindexed": 0,
+      "deindexed": 0,
+      "indexedRate": 0.25650557620817843,
+      "partial": false,
+      "lastCompleteAt": "2026-11-24T09:43:07.762Z",
+      "lastCompleteMatchesInventory": true
+    },
+    "rows": 269,
+    "exactPublicUrls": true,
+    "lastCompleteRunMatches": true,
+    "metricsMatch": true,
+    "noGoogleRequestsOnRead": true,
+    "includesRawResponses": false,
+    "experiment": [
+      {
+        "group": "treatment",
+        "total": 10,
+        "successful": 10,
+        "indexed": 2,
+        "notIndexed": 8
+      },
+      {
+        "group": "control",
+        "total": 10,
+        "successful": 10,
+        "indexed": 2,
+        "notIndexed": 8
+      }
+    ]
+  },
+  "browserVerification": {
+    "verified": false,
+    "source": "not-available",
+    "reason": "Automatische Browsersteuerung: Browser-Host nicht verfügbar; native Pipe startet nicht. Keine bestätigte manuelle Browser-Abnahme."
+  },
+  "privateEvidenceDirectory": ".search/indexation/acceptance-35.8/"
+}

@@ -11,6 +11,13 @@ import {createStyleScopeProof} from '../scripts/product-evidence/style-scope-pro
 const app = new URL('../', import.meta.url);
 const originals = JSON.parse(gunzipSync(fs.readFileSync(new URL('research/product-evidence-35.6/originals.json.gz', app))));
 const hash = value => createHash('sha256').update(value).digest('hex');
+// Negative unit cases must own a valid starting revision. The current product
+// files also contain later Commerce revisions and are not the 35.6 fixture.
+const revisionFixture = () => {
+  const original = '---\nslug: fixture\nscore: 87\nexperience:\n  reliability: before\n---\nUnchanged body.\n';
+  const current = original.replace('reliability: before', 'reliability: after');
+  return { original, current, record: { file: 'src/content/products/fixture.md', beforeSha256: hash(original), afterSha256: hash(current), allowedFields: ['experience'], bodyChanged: false } };
+};
 
 test('35.6.1: only five exact evidenced revisions bridge historical snapshots', () => {
   const records = approvedEvidenceChanges();
@@ -21,17 +28,18 @@ test('35.6.1: only five exact evidenced revisions bridge historical snapshots', 
   }
 });
 test('35.6.1: an additional unreviewed byte still fails the historical guard', () => {
-  const record = [...approvedEvidenceChanges().values()][0];
-  const current = fs.readFileSync(new URL(record.file, app), 'utf8');
-  assert.throws(() => validateEvidenceRevision(record, current + '\n', originals[record.file]), /unreviewed revision/);
+  const { record, current, original } = revisionFixture();
+  validateEvidenceRevision(record, current, original);
+  assert.throws(() => validateEvidenceRevision(record, current + '\n', original), /unreviewed revision/);
 });
 test('35.6.1: an updated hash cannot authorize a score change', () => {
-  const record = structuredClone([...approvedEvidenceChanges().values()][0]);
-  const current = fs.readFileSync(new URL(record.file, app), 'utf8').replace(/^score: \d+/m, 'score: 1');
+  const fixture = revisionFixture(), record = fixture.record;
+  validateEvidenceRevision(record, fixture.current, fixture.original);
+  const current = fixture.current.replace(/^score: \d+/m, 'score: 1');
   record.afterSha256 = hash(current);
-  assert.throws(() => validateEvidenceRevision(record, current, originals[record.file]), /protected score/);
+  assert.throws(() => validateEvidenceRevision(record, current, fixture.original), /protected score/);
   record.allowedFields.push('score');
-  assert.throws(() => validateEvidenceRevision(record, current, originals[record.file]), /Protected or unsupported field/);
+  assert.throws(() => validateEvidenceRevision(record, current, fixture.original), /Protected or unsupported field/);
 });
 test('35.6.1: no exact revision exception is possible for an experiment page', () => {
   const file = 'src/content/products/cat-mate-c500.md';

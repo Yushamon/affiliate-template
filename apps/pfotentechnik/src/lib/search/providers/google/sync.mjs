@@ -1,7 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { createGoogleClient } from "./client.mjs";
-import { DATA_DIR, DEFAULT_PROPERTY, atomicWriteJson, loadGoogleConfig } from "../../config.mjs";
+import { DATA_DIR, DEFAULT_PROPERTY, INDEXATION_DIR, atomicWriteJson, loadGoogleConfig } from "../../config.mjs";
+import { privateJson } from "../../indexation/store.mjs";
+import { randomUUID } from "node:crypto";
 import { SearchError } from "../../errors.mjs";
 import { mergeMetricRows, metricChange, normalizeQuery, normalizeUrl, summarizeMetrics } from "../../normalizer.mjs";
 import { searchLog } from "../../logging.mjs";
@@ -74,11 +76,14 @@ export async function loadGoogleRange(client, property, key, label, days, progre
     client.query(property, { ...base, startDate: isoDate(previousStart), endDate: isoDate(previousEnd) }),
   ]);
   progress?.({ step: `details-${key}`, message: `${label}: Seiten, Queries und Trend werden geladen.` });
-  const [pagesRaw, queriesRaw, pageQueriesRaw, trendRaw] = await Promise.all([
+  const [pagesRaw, queriesRaw, pageQueriesRaw, trendRaw, previousPagesRaw, germanyRaw, previousGermanyRaw] = await Promise.all([
     client.queryAll(property, { ...base, startDate: isoDate(start), endDate: isoDate(end), dimensions: ["page"] }),
     client.queryAll(property, { ...base, startDate: isoDate(start), endDate: isoDate(end), dimensions: ["query"] }),
     client.queryAll(property, { ...base, startDate: isoDate(start), endDate: isoDate(end), dimensions: ["page", "query"] }),
     client.queryAll(property, { ...base, startDate: isoDate(start), endDate: isoDate(end), dimensions: ["date"] }, { maxRows: 400 }),
+    client.queryAll(property, { ...base, startDate: isoDate(previousStart), endDate: isoDate(previousEnd), dimensions: ["page"] }),
+    client.queryAll(property, { ...base, startDate: isoDate(start), endDate: isoDate(end), dimensions: ["page"], dimensionFilterGroups: [{ filters: [{ dimension: "country", operator: "equals", expression: "deu" }] }] }),
+    client.queryAll(property, { ...base, startDate: isoDate(previousStart), endDate: isoDate(previousEnd), dimensions: ["page"], dimensionFilterGroups: [{ filters: [{ dimension: "country", operator: "equals", expression: "deu" }] }] }),
   ]);
   const current = summarizeMetrics(apiRows(currentRaw.rows, "metric"));
   const previous = summarizeMetrics(apiRows(previousRaw.rows, "metric"));
@@ -90,6 +95,9 @@ export async function loadGoogleRange(client, property, key, label, days, progre
     key, label, startDate: isoDate(start), endDate: isoDate(end), comparisonStartDate: isoDate(previousStart), comparisonEndDate: isoDate(previousEnd),
     dataState: "all", partial: Boolean(currentRaw.metadata?.first_incomplete_date), lowData: current.impressions < 100,
     metrics: { current, previous, change: metricChange(current, previous) }, pages, queries, pageQueries, trend, recommendations: recommendations(pageQueries),
+    previousPages: mergeMetricRows(apiRows(previousPagesRaw.rows, "page").map((row) => ({ ...row, page: normalizeUrl(row.page) })), "page"),
+    germanyPages: mergeMetricRows(apiRows(germanyRaw.rows, "page").map((row) => ({ ...row, page: normalizeUrl(row.page) })), "page"),
+    previousGermanyPages: mergeMetricRows(apiRows(previousGermanyRaw.rows, "page").map((row) => ({ ...row, page: normalizeUrl(row.page) })), "page"),
   };
 }
 
@@ -98,6 +106,11 @@ function writeDashboardPayload(payload) {
   const singleFile = path.join(DATA_DIR, "gsc-dashboard.json");
   const defaultRange = payload.ranges[payload.defaultRange];
   if (!defaultRange || !Object.keys(payload.ranges).length) throw new SearchError("SEARCH_NO_DATA");
+  // Preserve the previous imported/synced source and the new time windows locally.
+  // These archives never become Astro imports or production assets.
+  const archive = path.join(INDEXATION_DIR, "analytics", `${Date.now()}-${randomUUID()}`);
+  for (const file of [rangesFile, singleFile]) if (fs.existsSync(file)) privateJson(path.join(archive, path.basename(file)), JSON.parse(fs.readFileSync(file, "utf8")), { exclusive: true });
+  privateJson(path.join(archive, "synced-ranges.json"), payload, { exclusive: true });
   atomicWriteJson(rangesFile, payload);
   atomicWriteJson(singleFile, { schemaVersion: payload.schemaVersion, generatedAt: payload.generatedAt, property: payload.property, provider: payload.provider, range: payload.defaultRange, ...defaultRange });
   JSON.parse(fs.readFileSync(rangesFile, "utf8"));

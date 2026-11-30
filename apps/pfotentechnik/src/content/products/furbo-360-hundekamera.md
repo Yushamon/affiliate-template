@@ -56,7 +56,7 @@ price:
   status: "unknown"
   comparisonText: "https://amzn.to/46asA9o"
   changedAt: "2026-11-23T13:52:32.041Z"
-  checkedAt: "2026-11-23T13:52:32.041Z"
+  checkedAt: "2026-11-30T08:58:33.376Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -160,7 +160,7 @@ affiliate:
   rel: "sponsored nofollow noopener"
   target: "_blank"
 priceState: "available"
-priceUpdated: "2026-11-23T13:52:32.041Z"
+priceUpdated: "2026-11-30T08:58:33.376Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

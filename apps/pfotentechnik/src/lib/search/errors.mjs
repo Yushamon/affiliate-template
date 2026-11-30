@@ -1,4 +1,9 @@
 export const ERROR_DEFINITIONS = {
+  SEARCH_INSPECTION_QUOTA: ["Das URL-Inspection-Kontingent ist erschöpft.", "Kontingent in Google Cloud prüfen; den gespeicherten Lauf später fortsetzen."],
+  SEARCH_INSPECTION_INVALID_URL: ["Die URL gehört nicht zur erlaubten Property.", "Eine HTTPS-URL ohne Parameter unter pfotentechnik.de verwenden."],
+  SEARCH_INSPECTION_RUN_INVALID: ["Der Messlauf kann nicht fortgesetzt werden.", "Einen unterbrochenen Lauf auswählen oder eine neue Messung starten."],
+  SEARCH_INSPECTION_INVENTORY: ["Kein aktuelles Canonical-/Sitemap-Inventar verfügbar.", "Zuerst npm run build:pfotentechnik ausführen; es wird kein SEO-Audit benötigt."],
+  SEARCH_INSPECTION_REQUEST_FAILED: ["Google hat diese URL-Inspection-Anfrage abgelehnt.", "URL und Property-Zuordnung prüfen; andere URLs können weiter geprüft werden."],
   SEARCH_CONFIG_MISSING: ["Search-Konfiguration fehlt.", "Führe zuerst npm run gsc:setup aus."],
   SEARCH_CLIENT_CREDENTIALS_MISSING: ["Google OAuth-Client-ID oder Client-Secret fehlen.", "Setze GOOGLE_SEARCH_CLIENT_ID und GOOGLE_SEARCH_CLIENT_SECRET oder hinterlege eine lokale Client-Datei."],
   SEARCH_TOKEN_MISSING: ["Google Search Console ist noch nicht verbunden.", "Starte npm run gsc:setup oder verwende lokal „Google verbinden“."],

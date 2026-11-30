@@ -63,7 +63,7 @@ price:
   currency: "EUR"
   status: "unknown"
   changedAt: "2026-11-23T13:55:03.805Z"
-  checkedAt: "2026-11-23T13:55:03.805Z"
+  checkedAt: "2026-11-30T09:00:13.060Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +78,7 @@ rating: 4.2
 score: 84
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:55:03.805Z"
+priceUpdated: "2026-11-30T09:00:13.060Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -390,7 +390,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-11-23T13:55:03.818Z"
+    lastAttemptAt: "2026-11-30T09:00:13.068Z"
     error: "Offizielle Produkt-URL unresolved."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ

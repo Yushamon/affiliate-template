@@ -73,7 +73,7 @@ price:
   currency: "EUR"
   status: "unknown"
   changedAt: "2026-11-23T13:52:16.484Z"
-  checkedAt: "2026-11-23T13:52:16.484Z"
+  checkedAt: "2026-11-30T08:58:23.159Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -87,7 +87,7 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:52:16.484Z"
+priceUpdated: "2026-11-30T08:58:23.159Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

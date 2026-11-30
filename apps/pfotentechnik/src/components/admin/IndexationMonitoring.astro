@@ -1,0 +1,57 @@
+---
+const serviceUrl = import.meta.env.PUBLIC_SEARCH_ADMIN_URL || "http://127.0.0.1:4178";
+---
+<section class="seo-panel seo-stack indexation-monitoring" data-indexation-monitoring data-service-url={serviceUrl} id="indexierungsmonitoring">
+  <div class="seo-section-header"><div><span class="seo-eyebrow">Google Search Console · URL Inspection</span><h2>Indexierungsmonitoring</h2></div><a href="/admin/seo/">Google-Verbindung einrichten</a></div>
+  <p>Googles gespeicherter Indexierungsbefund – kein Live-Test der aktuell ausgelieferten Website. Ein Statuswechsel liegt zwischen zwei Messungen; das Abfragedatum ist kein belegter Änderungszeitpunkt.</p>
+  <p data-monitor-connection role="status">Lokaler Admin-Service wird geprüft. Es wird keine Google-Abfrage gestartet.</p>
+  <div class="seo-metrics" data-monitor-metrics></div>
+  <p class="seo-muted" data-monitor-coverage></p>
+  <div class="seo-toolbar monitor-actions">
+    <button type="button" data-monitor-action="test" disabled>Google-Verbindung prüfen</button>
+    <button type="button" data-monitor-action="full" disabled>Alle Canonicals prüfen</button>
+    <button type="button" data-monitor-action="selection" disabled>Ausgewählte Seiten prüfen</button>
+    <button type="button" data-monitor-action="failed" disabled>Fehlgeschlagene Prüfungen wiederholen</button>
+    <button type="button" data-monitor-action="cancel" disabled>Lauf unterbrechen</button>
+  </div>
+  <div class="seo-toolbar">
+    <label>Gruppe auswählen <select data-monitor-group><option value="">Markierte Tabellenzeilen</option><option value="product">Produktseiten</option><option value="comparison">Vergleichsseiten</option><option value="manufacturer">Herstellerseiten</option><option value="guide">Ratgeber</option><option value="not-indexed">Nicht indexierte Seiten</option><option value="experiment">35.5: alle Experimentseiten</option><option value="treatment">35.5: Testgruppe</option><option value="control">35.5: Kontrollgruppe</option></select></label>
+    <label>Unterbrochener Messlauf <select data-monitor-resume><option value="">Kein gespeicherter Lauf ausgewählt</option></select></label>
+    <button type="button" data-monitor-action="resume" disabled>Messlauf fortsetzen</button>
+  </div>
+  <p data-monitor-progress role="status" aria-live="polite"></p>
+  <progress data-monitor-progressbar max="100" value="0" hidden aria-label="Fortschritt der URL-Prüfung"></progress>
+  <div class="seo-toolbar">
+    <label>Seite suchen <input type="search" data-monitor-search placeholder="URL oder Titel" /></label>
+    <label>Status <select data-monitor-filter><option value="all">Alle Seiten</option><option value="indexed">Indexiert</option><option value="not-indexed">Nicht indexiert</option><option value="newly-indexed">Neu indexiert</option><option value="reindexed">Erneut indexiert</option><option value="deindexed">Deindexiert</option><option value="uninspected">Noch nicht geprüft</option><option value="failed">Prüfung fehlgeschlagen</option><option value="mismatch">Canonical-Abweichung</option><option value="new-in-inventory">Neu im Canonical-Inventar</option></select></label>
+    <label>Seitentyp <select data-monitor-type><option value="">Alle Seitentypen</option></select></label>
+    <label>Sortierung <select data-monitor-sort><option value="url-asc">URL aufsteigend</option><option value="url-desc">URL absteigend</option><option value="type">Seitentyp</option><option value="crawl-newest">Google-Crawl: neueste zuerst</option></select></label>
+  </div>
+  <p data-monitor-count class="seo-muted"></p>
+  <div class="seo-table-wrap"><table><caption>Aktuelle indexierbare Canonicals · letzter Befund je URL</caption><thead><tr><th>Auswahl / Seite</th><th>Seitentyp</th><th>Indexstatus / Ausschlussgrund</th><th>Statusänderung</th><th>Letzter Google-Crawl</th><th>Letzte erfolgreiche Prüfung</th><th>Abweichender Google-Canonical</th></tr></thead><tbody data-monitor-rows></tbody></table></div>
+  <details><summary>Einzelprüfung, auch historischer URLs</summary><p>Historische URLs bleiben außerhalb der Kennzahlen aktueller Canonicals.</p><div class="seo-toolbar"><label>URL <input type="url" data-monitor-url placeholder="https://pfotentechnik.de/…" /></label><label><input type="checkbox" data-monitor-historical /> Historische URL separat prüfen</label><button type="button" data-monitor-action="single" disabled>Diese URL prüfen</button></div><div data-monitor-manual-history></div></details>
+  <div data-monitor-detail></div>
+  <details open><summary>Verlauf der Canonical-Indexierung</summary><p>Vollläufe mit jeweiligem Inventar und Messumfang. Unbekannt umfasst fehlende Befunde und API-Fehler. Unterschiedliche Inventare sind keine feste Kohorte.</p><div data-monitor-trend></div></details>
+  <details><summary>Historische Property-Coverage aus GSC-Exporten</summary><p>Aggregierte Property-Zahlen enthalten gegebenenfalls alte und alternative URLs. Sie sind von den individuell geprüften aktuellen Canonicals getrennt.</p><div data-monitor-aggregate></div></details>
+  <details><summary>Vergleich mit historischen URL-Belegen aus 35.7</summary><p>Exakte URL-Status aus Coverage-Exporten werden mit dem letzten erfolgreichen Inspection-Befund verglichen. Das sind beobachtete Endpunkte, keine belegten Änderungszeitpunkte.</p><div data-monitor-historical-comparison></div></details>
+  <details open><summary>Experiment 35.5 · zehn Test- und zehn Kontrollseiten</summary><div data-monitor-experiment></div></details>
+  <details><summary>Inventaränderungen und belegte Ereignisse</summary><div data-monitor-events></div></details>
+  <p class="seo-muted">Wöchentliche Messungen benötigen einen laufenden Laptop und gültige lokale Zugangsdaten. Öffnen oder Neuladen startet keine Inspection. Historische CSV-Daten bleiben im bestehenden Abschnitt darunter erhalten.</p>
+</section>
+<script>
+  import "./indexation-monitoring";
+</script>
+<style>
+  .indexation-monitoring { margin-block: 1.5rem; }
+  .indexation-monitoring .seo-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
+  .indexation-monitoring label { display: grid; gap: .35rem; max-width: 100%; }
+  .indexation-monitoring input,.indexation-monitoring select { max-width: 100%; }
+  .indexation-monitoring table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+  .indexation-monitoring :global(td),.indexation-monitoring th { padding: .7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--seo-border); overflow-wrap: anywhere; }
+  .indexation-monitoring :global(td:first-child) { min-width: 12rem; }
+  .indexation-monitoring :global(.monitor-muted) { color: var(--seo-muted); font-size: .875rem; }
+  .indexation-monitoring :global(.monitor-error) { color: var(--seo-danger); }
+  .indexation-monitoring :global(svg) { width: 100%; max-height: 20rem; color: var(--seo-text); }
+  .indexation-monitoring :global(.monitor-detail) { padding: 1rem; border: 1px solid var(--seo-border); border-radius: .75rem; }
+  .indexation-monitoring progress { width: 100%; }
+</style>

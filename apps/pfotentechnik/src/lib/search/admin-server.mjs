@@ -14,11 +14,16 @@ import { readCopilotState } from "./copilot-actions.mjs";
 import { getCopilotWorkspaceStatus } from "../seo-copilot/workflow.mjs";
 import { getSeoWorkPackageStatus } from "../seo-copilot/package-workflow.mjs";
 import { handleOperationsRoute } from "../admin/operations-router.mjs";
+import { buildIndexationDashboard } from "./indexation/dashboard.mjs";
+import { createIndexationStore } from "./indexation/store.mjs";
 
 const host = process.env.SEARCH_ADMIN_HOST || "127.0.0.1";
 const port = Number(process.env.SEARCH_ADMIN_PORT || 4178);
 const origins = createOriginPolicy();
 const setupSessions = new Map();
+function assertLocalInspection(request) {
+  if (!["127.0.0.1", "localhost"].includes(host) || !["127.0.0.1", "localhost"].includes(new URL(`http://${request.headers.host}`).hostname)) throw new SearchError("SEARCH_ACTION_NOT_ALLOWED");
+}
 
 function headers(origin, extra = {}) {
   return {
@@ -68,6 +73,15 @@ const server = createServer(async (request, response) => {
     origins.assert(origin);
     pruneSessions();
 
+    if (request.method === "GET" && requestUrl.pathname === "/api/admin/search/indexation") {
+      // Never expose private Inspection history when the generic service is
+      // deliberately rebound to a LAN interface; also reject DNS rebinding.
+      assertLocalInspection(request);
+      const dashboard = buildIndexationDashboard();
+      createIndexationStore().cache(dashboard);
+      json(response, 200, dashboard, origin); return;
+    }
+
     if (await handleOperationsRoute({ request, response, requestUrl, origin, json, assertJsonRequest, readJsonBody })) return;
 
     if (request.method === "GET" && requestUrl.pathname === "/api/admin/search/status") {
@@ -76,6 +90,7 @@ const server = createServer(async (request, response) => {
     if (request.method === "POST" && requestUrl.pathname === "/api/admin/search/actions") {
       assertJsonRequest(request);
       const body = await readJsonBody(request, 32_768);
+      if (body.action === "google.inspect") assertLocalInspection(request);
       const action = startSearchAction(body.action, body.payload);
       json(response, 202, action, origin); return;
     }

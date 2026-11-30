@@ -63,7 +63,7 @@ test('36.0: genau eine einzeln begründete Score-Änderung, Paketpreis ohne Dopp
  assert.deepEqual(calculateProductScore({ratings:d.ratings}),{score:78,rating:3.9,criteriaCount:5,source:'criteria'});
  assert.equal(calculateProductScore(d).score,78);assert.equal(d.rating,3.9);
  const costs=buildSubscriptionCostModel({subscription:d.subscription,devicePrice:d.price.current,now:'2026-11-16'});
- assert.equal(costs.totals.months12.value,219);assert.ok(Math.abs(costs.totals.months24.value-348.9)<1e-6);
+ assert.equal(costs.totals.months12.value,d.price.current);assert.ok(Math.abs(costs.totals.months24.value-(d.price.current+129.9))<1e-6);
 });
 
 test('36.0: neue externe Tests und Hinweise im echten Astro-Speicher erhalten',async()=>{

@@ -55,11 +55,11 @@ subscription:
   plans:
     - { name: "Abo-Version", billingPeriod: monthly, commitmentMonths: 1, billingMode: recurring, price: 9.99, currency: EUR, effectiveMonthlyPrice: 9.99, autoRenew: true, featured: true }
 price:
-  current: 309.99
-  currency: "CHF"
+  current: 335.99
+  currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:53:27.262Z"
-  checkedAt: "2026-11-23T13:53:27.262Z"
+  changedAt: "2026-11-30T08:59:08.390Z"
+  checkedAt: "2026-11-30T08:59:08.390Z"
   source:
     id: "onlycat.com"
     label: "onlycat.com"
@@ -74,7 +74,7 @@ editorial: { assessmentType: "data-review", evidence: ["manufacturer-documentati
 rating: 3.6
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:53:27.262Z"
+priceUpdated: "2026-11-30T08:59:08.390Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

@@ -1,10 +1,10 @@
 # Audit interne Linkziele und Selbstlinks
 
-Erstellt: 2026-09-28T11:59:14.622Z
+Erstellt: 2026-11-24T08:25:55.848Z
 
-- Gebaute Seiten: 375
-- Routen im Inventar: 375
-- Redirect-Aliasse: 34
+- Gebaute Seiten: 391
+- Routen im Inventar: 391
+- Redirect-Aliasse: 48
 - Fehler: 0
 - Warnungen: 0
 

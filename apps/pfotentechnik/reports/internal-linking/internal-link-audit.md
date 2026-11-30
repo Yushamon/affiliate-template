@@ -1,25 +1,29 @@
 # Audit interne Verlinkung 3.0
 
-Erstellt: 2026-09-28T11:59:14.365Z
+Erstellt: 2026-11-24T08:25:55.461Z
 
 ## Ergebnis
 
-- Dokumente: 248
-- Linkdefinitionen: 519
-- Simulierte automatische Links: 577
+- Dokumente: 260
+- Linkdefinitionen: 530
+- Simulierte automatische Links: 604
 - Fehler: 0
-- Warnungen: 8
+- Warnungen: 12
 - Strict-kritisch: 0
 
 ## Befunde
 
 - **WARNING LINKING_METADATA_MISSING:** /ifa-2026-haustiertechnik/ besitzt keine Linking-Metadaten.
+- **WARNING LINKING_METADATA_MISSING:** /ratgeber-technikgeschenke-haustiere/ besitzt keine Linking-Metadaten.
 - **WARNING NO_INCOMING_INTERNAL_LINK:** /hund-hat-durchfall/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
-- **WARNING NO_INCOMING_INTERNAL_LINK:** /hund-trinkt-ploetzlich-viel/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
 - **WARNING NO_INCOMING_INTERNAL_LINK:** /katze-an-trinkbrunnen-gewoehnen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
 - **WARNING NO_INCOMING_INTERNAL_LINK:** /katzentrinkbrunnen-dauerbetrieb-urlaub/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
+- **WARNING NO_INCOMING_INTERNAL_LINK:** /produkt/petlibro-granary-2-vision-duo/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
+- **WARNING NO_INCOMING_INTERNAL_LINK:** /ratgeber-technikgeschenke-haustiere/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
 - **WARNING NO_INCOMING_INTERNAL_LINK:** /seniorenhunde-richtig-versorgen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
 - **WARNING NO_INCOMING_INTERNAL_LINK:** /trinkbrunnen-fuer-kitten-sicher/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
+- **WARNING NO_INCOMING_INTERNAL_LINK:** /vergleiche/beste-futterautomaten-fuer-kleine-hunde/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
+- **WARNING NO_INCOMING_INTERNAL_LINK:** /vergleiche/beste-futterautomaten-unter-100-euro/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
 - **WARNING NO_INCOMING_INTERNAL_LINK:** /wie-kann-technik-gegen-langeweile-helfen/ besitzt im simulierten und expliziten Linkgraph keinen eingehenden Link.
 - **INFO ANCHOR_CONFLICT_RESOLVED_BY_OWNER:** „automatischer futterspender“ besitzt den eindeutigen Eigentümer /smarte-futterautomaten/ (taxonomy-owner).
 - **INFO ANCHOR_CONFLICT_RESOLVED_BY_OWNER:** „futterautomat fur grosse hunde“ besitzt den eindeutigen Eigentümer /vergleiche/futterautomat-fuer-grosse-hunde/ (exact-title-owner).
@@ -66,12 +70,13 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /futterautomat-hund/ → /warum-schlingt-mein-hund/: „frisst zu schnell“
 - /futterautomat-hund/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /futterautomat-hund/ → /hersteller/petlibro/: „Petlibro“
+- /futterautomat-hund/ → /hersteller/aqara/: „Aqara“
 - /futterautomat-im-urlaub/ → /trinkbrunnen/: „Trinkbrunnen“
 - /futterautomat-im-urlaub/ → /wie-viele-wasserstellen-katze/: „Mehrere Wasserstellen“
 - /futterautomat-im-urlaub/ → /hersteller/petlibro/: „PETLIBRO“
 - /futterautomat-im-urlaub/ → /hersteller/xiaomi/: „Xiaomi“
+- /futterautomat-katze/ → /produkt/petlibro-granary-2/: „PETLIBRO Granary 2“
 - /futterautomat-katze/ → /hersteller/cat-mate/: „Cat Mate“
-- /futterautomat-katze/ → /hersteller/petlibro/: „PETLIBRO“
 - /futterautomat-katze/ → /hersteller/petkit/: „PETKIT“
 - /futterautomat-katze/ → /hersteller/xiaomi/: „Xiaomi“
 - /futterautomat-katze/ → /wie-laut-sind-automatische-futterautomaten/: „Geräuschentwicklung“
@@ -88,7 +93,7 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /glossar/ → /smarte-futterautomaten/: „Futterautomaten“
 - /glossar/ → /warum-katzen-fliessendes-wasser-trinken/: „Fließendes Wasser“
 - /gps-oder-bluetooth/ → /hersteller/weenect/: „Weenect“
-- /gps-tracker-richtig-befestigen/ → /produkt/tractive-cat-6-mini/: „Tractive CAT 6 Mini“
+- /gps-tracker-richtig-befestigen/ → /hersteller/tractive/: „Tractive“
 - /gps-tracker-richtig-befestigen/ → /hersteller/weenect/: „Weenect“
 - /gps-tracker-richtig-befestigen/ → /hersteller/garmin/: „Garmin“
 - /gps-tracker/ → /hersteller/enabot/: „Enabot“
@@ -102,10 +107,9 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /haustierkameras/ → /hersteller/pettec/: „PetTec“
 - /hund-frisst-nicht/ → /smarte-futterautomaten/: „Futterautomaten“
 - /hund-frisst-zu-schnell/ → /smarte-futterautomaten/: „Futterautomat“
-- /hund-frisst-zu-schnell/ → /warum-schlingt-mein-hund/: „Zu schnelles Fressen“
 - /hund-frisst-zu-schnell/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /hund-ist-muede/ → /woran-erkennt-man-dass-die-katze-zu-wenig-trinkt/: „trinkt zu wenig“
-- /hund-trinkt-ploetzlich-viel/ → /nierenkranke-katze-trinken/: „Chronische Nierenerkrankung“
+- /hund-trinkt-ploetzlich-viel/ → /trinkmenge-katze-messen/: „Trinkprotokoll“
 - /hund-trinkt-viel/ → /woran-erkennt-man-dass-die-katze-zu-wenig-trinkt/: „trinkt zu wenig“
 - /hund-trinkt-zu-wenig/ → /trinkbrunnen/: „Trinkbrunnen“
 - /hund-trinkt-zu-wenig/ → /warum-katzen-fliessendes-wasser-trinken/: „bewegtes Wasser“
@@ -156,20 +160,23 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /katzenwasser-taeglich-wechseln/ → /trinkbrunnen-fuer-katzen-sinnvoll/: „Trinkbrunnen für Katzen“
 - /nierenkranke-katze-trinken/ → /warum-katzen-fliessendes-wasser-trinken/: „bewegtes Wasser“
 - /pumpe-katzentrinkbrunnen-reinigen/ → /hersteller/petlibro/: „PETLIBRO“
+- /pumpe-katzentrinkbrunnen-reinigen/ → /hersteller/philips/: „Philips“
 - /pumpe-katzentrinkbrunnen-reinigen/ → /biofilm-im-katzentrinkbrunnen/: „Biofilm“
 - /pumpe-katzentrinkbrunnen-reinigen/ → /hersteller/petkit/: „PETKIT“
 - /reichweite-von-gps-trackern/ → /hersteller/tractive/: „Tractive“
 - /reichweite-von-gps-trackern/ → /hersteller/garmin/: „Garmin“
+- /reichweite-von-gps-trackern/ → /hersteller/satellai/: „SATELLAI“
+- /reichweite-von-gps-trackern/ → /hersteller/mova/: „MOVA“
 - /seniorenhunde-richtig-versorgen/ → /smarte-futterautomaten/: „Futterautomaten“
 - /seniorenhunde-richtig-versorgen/ → /woran-erkennt-man-dass-die-katze-zu-wenig-trinkt/: „trinkt zu wenig“
 - /smarte-futterautomaten/ → /wie-gross-sollte-ein-futterautomat-sein/: „Futterautomat für zwei Katzen“
 - /smarte-futterautomaten/ → /futterautomat-bei-stromausfall/: „Futterautomat ohne WLAN“
+- /smarte-futterautomaten/ → /produkt/petlibro-granary-2/: „PETLIBRO Granary 2“
 - /smarte-futterautomaten/ → /trinkbrunnen-fuer-mehrere-katzen/: „mehrere Katzen“
 - /smarte-futterautomaten/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /smarte-futterautomaten/ → /hersteller/catit/: „Catit“
 - /smarte-futterautomaten/ → /hersteller/petsafe/: „PetSafe“
 - /smarte-futterautomaten/ → /hersteller/neakasa/: „Neakasa“
-- /smarte-futterautomaten/ → /hersteller/pawsync/: „PawSync“
 - /smarte-gadgets-fuer-hunde-und-katzen/ → /trinkbrunnen/: „Trinkbrunnen“
 - /smarte-gadgets-fuer-hunde-und-katzen/ → /smarte-futterautomaten/: „Automatische Futterspender“
 - /smarte-haustiertechnik/ → /trinkbrunnen-fuer-katzen-sinnvoll/: „Trinkbrunnen für Katzen“
@@ -198,10 +205,10 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /trinkbrunnen/ → /trinkbrunnen-hund/: „Trinkbrunnen für Hunde“
 - /trinkbrunnen/ → /hersteller/cat-mate/: „Cat Mate“
 - /trinkbrunnen/ → /warum-katzen-fliessendes-wasser-trinken/: „bewegtes Wasser“
+- /trinkbrunnen/ → /hersteller/philips/: „Philips“
+- /trinkbrunnen/ → /hersteller/brook/: „Brook“
 - /trinkbrunnen/ → /hersteller/petlibro/: „PETLIBRO“
 - /trinkbrunnen/ → /hersteller/catit/: „Catit“
-- /trinkbrunnen/ → /hersteller/oneisall/: „oneisall“
-- /trinkbrunnen/ → /hersteller/petsafe/: „PetSafe“
 - /trinkmenge-hund-messen/ → /trinkbrunnen/: „Trinkbrunnen“
 - /trinkmenge-hund-messen/ → /woran-erkennt-man-dass-die-katze-zu-wenig-trinkt/: „trinkt zu wenig“
 - /trinkmenge-katze-messen/ → /filter-im-katzentrinkbrunnen-wechseln/: „Filterwechsel“
@@ -218,6 +225,8 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /trockenfutter-oder-nassfutter-katze/ → /nierenkranke-katze-trinken/: „Nierenerkrankung“
 - /uebergewicht-bei-katzen-vermeiden/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /uebergewicht-bei-katzen-vermeiden/ → /trinkbrunnen-fuer-mehrere-katzen/: „Mehrere Katzen“
+- /warum-brauchen-gps-tracker-ein-abo/ → /hersteller/invoxia/: „Invoxia“
+- /warum-brauchen-gps-tracker-ein-abo/ → /hersteller/pawfit/: „Pawfit“
 - /warum-hunde-feste-fuetterungszeiten-brauchen/ → /wie-viele-mahlzeiten-hund/: „Mahlzeiten pro Tag“
 - /warum-hunde-feste-fuetterungszeiten-brauchen/ → /hersteller/petlibro/: „PETLIBRO“
 - /warum-katzen-fliessendes-wasser-trinken/ → /trinkbrunnen/: „Trinkbrunnen“
@@ -227,6 +236,7 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /welcher-futterautomat-ist-der-richtige/ → /smarte-futterautomaten/: „Futterautomaten“
 - /welcher-futterautomat-ist-der-richtige/ → /wie-gross-sollte-ein-futterautomat-sein/: „Futterautomat für große Hunde“
 - /welcher-futterautomat-ist-der-richtige/ → /futterautomat-bei-stromausfall/: „Futterautomat ohne WLAN“
+- /welcher-futterautomat-ist-der-richtige/ → /produkt/neakasa-riko/: „Neakasa Riko“
 - /welcher-futterautomat-ist-der-richtige/ → /hersteller/petlibro/: „Petlibro“
 - /welcher-futterautomat-ist-der-richtige/ → /hersteller/surefeed/: „SureFeed“
 - /welpen-richtig-fuettern/ → /smarte-futterautomaten/: „Futterautomaten“
@@ -237,8 +247,9 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /wie-funktionieren-gps-tracker/ → /hersteller/weenect/: „Weenect“
 - /wie-funktionieren-gps-tracker/ → /hersteller/garmin/: „Garmin“
 - /wie-funktioniert-ein-futterautomat/ → /wie-gross-sollte-ein-futterautomat-sein/: „Futterautomat für zwei Katzen“
-- /wie-funktioniert-ein-futterautomat/ → /hersteller/cat-mate/: „Cat Mate“
+- /wie-funktioniert-ein-futterautomat/ → /produkt/cat-mate-c200/: „Cat Mate C200“
 - /wie-funktioniert-ein-futterautomat/ → /hersteller/petlibro/: „Petlibro“
+- /wie-funktioniert-ein-futterautomat/ → /hersteller/aqara/: „Aqara“
 - /wie-gross-sollte-ein-futterautomat-sein/ → /smarte-futterautomaten/: „Futterautomaten“
 - /wie-gross-sollte-ein-futterautomat-sein/ → /wie-viele-mahlzeiten-hund/: „Mahlzeiten pro Tag“
 - /wie-kann-technik-gegen-langeweile-helfen/ → /smarte-futterautomaten/: „Futterautomaten“
@@ -277,6 +288,8 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /produkt/aqara-smart-pet-feeder-c1/ → /trinkbrunnen-fuer-mehrere-katzen/: „mehrere Katzen“
 - /produkt/aqara-smart-pet-feeder-c1/ → /hersteller/petlibro/: „PETLIBRO“
 - /produkt/aqara-smart-pet-feeder-c1/ → /hersteller/aqara/: „Aqara“
+- /produkt/brook-glass-pet-fountain/ → /trinkbrunnen/: „Trinkbrunnen“
+- /produkt/brook-glass-pet-fountain/ → /hersteller/brook/: „Brook“
 - /produkt/cat-mate-335-pet-fountain/ → /trinkbrunnen/: „Trinkbrunnen“
 - /produkt/cat-mate-335-pet-fountain/ → /warum-katzen-fliessendes-wasser-trinken/: „fließendes Wasser“
 - /produkt/cat-mate-335-pet-fountain/ → /hersteller/cat-mate/: „Cat Mate“
@@ -293,6 +306,8 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /produkt/catit-pixi-smart-6-meal-feeder/ → /trinkbrunnen-fuer-mehrere-katzen/: „Mehrkatzenhaushalt“
 - /produkt/catit-pixi-smart-6-meal-feeder/ → /hersteller/petlibro/: „PETLIBRO“
 - /produkt/catit-pixi-smart-6-meal-feeder/ → /hersteller/catit/: „Catit“
+- /produkt/catit-pixi-standard-trinkbrunnen/ → /katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/: „Keramikbrunnen“
+- /produkt/catit-pixi-standard-trinkbrunnen/ → /hersteller/catit/: „Catit“
 - /produkt/catit-pixi-vision-smart-feeder/ → /hersteller/catit/: „Catit“
 - /produkt/devoko-90l-automatisches-katzenklo/ → /trinkbrunnen-fuer-mehrere-katzen/: „mehrere Katzen“
 - /produkt/devoko-90l-automatisches-katzenklo/ → /hersteller/neakasa/: „Neakasa“
@@ -325,6 +340,12 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /produkt/imipaw-3l-automatic-cat-feeder/ → /hersteller/imipaw/: „IMIPAW“
 - /produkt/litter-robot-4/ → /hersteller/whisker/: „Whisker“
 - /produkt/litter-robot-4/ → /hersteller/petkit/: „PETKIT“
+- /produkt/litter-robot-5-pro/ → /hersteller/whisker/: „Whisker“
+- /produkt/mova-suretrack-pro/ → /gps-tracker/: „GPS-Tracker für Hunde und Katzen“
+- /produkt/mova-suretrack-pro/ → /produkt/satellai-collar-go/: „SATELLAI Collar Go“
+- /produkt/mova-suretrack-pro/ → /hersteller/tractive/: „tractive“
+- /produkt/mova-suretrack-pro/ → /hersteller/invoxia/: „invoxia“
+- /produkt/mova-suretrack-pro/ → /hersteller/mova/: „mova“
 - /produkt/neakasa-m1-lite/ → /trinkbrunnen-fuer-mehrere-katzen/: „mehrere Katzen“
 - /produkt/neakasa-m1-lite/ → /hersteller/neakasa/: „Neakasa“
 - /produkt/neakasa-m1-lite/ → /wie-laut-sind-automatische-futterautomaten/: „Betriebsgeräusch“
@@ -399,7 +420,11 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /produkt/petlibro-dockstream-rfid-smart/ → /trinkbrunnen/: „Trinkbrunnen“
 - /produkt/petlibro-dockstream-rfid-smart/ → /hersteller/petlibro/: „PETLIBRO“
 - /produkt/petlibro-glacier-ultrafiltration/ → /hersteller/petlibro/: „PETLIBRO“
-- /produkt/petlibro-granary-2-vision/ → /hersteller/petlibro/: „PETLIBRO“
+- /produkt/petlibro-granary-2-vision-duo/ → /hersteller/petlibro/: „petlibro“
+- /produkt/petlibro-granary-2-vision-duo/ → /hersteller/petkit/: „petkit“
+- /produkt/petlibro-granary-2-vision/ → /produkt/petlibro-granary-2/: „PETLIBRO Granary 2“
+- /produkt/petlibro-granary-2/ → /hersteller/petlibro/: „petlibro“
+- /produkt/petlibro-granary-2/ → /hersteller/petkit/: „petkit“
 - /produkt/petlibro-granary-camera-feeder/ → /hersteller/petlibro/: „PETLIBRO“
 - /produkt/petlibro-granary-dual-feeder/ → /hersteller/petlibro/: „PETLIBRO“
 - /produkt/petlibro-granary-wifi-feeder/ → /hersteller/petlibro/: „PETLIBRO“
@@ -430,8 +455,15 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /produkt/pettec-cam-360/ → /hersteller/pettec/: „PetTec“
 - /produkt/petwalk-medium-tiertuer/ → /katzenklappen/: „Katzenklappen“
 - /produkt/petwalk-medium-tiertuer/ → /hersteller/petwalk/: „petWALK“
+- /produkt/philips-pet-series-paw3210-02/ → /smarte-futterautomaten/: „Futterautomaten“
+- /produkt/philips-pet-series-paw3210-02/ → /hersteller/philips/: „Philips“
 - /produkt/reolink-e1-zoom/ → /haustierkameras/: „Haustierkamera“
 - /produkt/reolink-e1-zoom/ → /hersteller/furbo/: „Furbo“
+- /produkt/satellai-collar-go/ → /produkt/mova-suretrack-pro/: „MOVA SureTrack Pro“
+- /produkt/satellai-collar-go/ → /hersteller/satellai/: „satellai“
+- /produkt/satellai-collar-go/ → /hersteller/tractive/: „tractive“
+- /produkt/satellai-collar-go/ → /hersteller/invoxia/: „invoxia“
+- /produkt/satellai-collar-go/ → /hersteller/mova/: „mova“
 - /produkt/surefeed-microchip-pet-feeder-connect/ → /smarte-futterautomaten/: „Futterautomat“
 - /produkt/surefeed-microchip-pet-feeder-connect/ → /hersteller/surefeed/: „SureFeed“
 - /produkt/surefeed-microchip-pet-feeder/ → /smarte-futterautomaten/: „Futterautomaten“
@@ -485,7 +517,6 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/beste-futterautomaten-fuer-katzen/ → /trinkbrunnen-fuer-mehrere-katzen/: „Mehrkatzenhaushalt“
 - /vergleiche/beste-futterautomaten-fuer-kleine-hunde/ → /produkt/xiaomi-smart-pet-food-feeder-2/: „Xiaomi Smart Pet Food Feeder 2“
 - /vergleiche/beste-futterautomaten-fuer-kleine-hunde/ → /produkt/petkit-fresh-element-solo/: „PETKIT Fresh Element Solo“
-- /vergleiche/beste-futterautomaten-fuer-kleine-hunde/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /vergleiche/beste-futterautomaten-fuer-kleine-hunde/ → /hersteller/petlibro/: „PETLIBRO“
 - /vergleiche/beste-futterautomaten-fuer-mehrtierhaushalte/ → /produkt/surefeed-microchip-pet-feeder-connect/: „SureFeed Microchip Pet Feeder Connect“
 - /vergleiche/beste-futterautomaten-fuer-mehrtierhaushalte/ → /trinkbrunnen-fuer-mehrere-katzen/: „mehrere Katzen“
@@ -497,11 +528,11 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/beste-futterautomaten-fuer-nassfutter/ → /futterautomat-hund/: „Futterautomaten für Hunde“
 - /vergleiche/beste-futterautomaten-fuer-nassfutter/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /vergleiche/beste-futterautomaten-fuer-nassfutter/ → /trinkbrunnen-fuer-mehrere-katzen/: „Mehrkatzenhaushalt“
+- /vergleiche/beste-futterautomaten-fuer-seniorenkatzen/ → /smarte-futterautomaten/: „Futterautomat“
 - /vergleiche/beste-futterautomaten-fuer-seniorenkatzen/ → /produkt/surefeed-microchip-pet-feeder-connect/: „SureFeed Microchip Pet Feeder Connect“
 - /vergleiche/beste-futterautomaten-fuer-seniorenkatzen/ → /produkt/cat-mate-c500/: „Cat Mate C500“
 - /vergleiche/beste-futterautomaten-fuer-seniorenkatzen/ → /trinkbrunnen-seniorenkatzen/: „ältere Katze“
 - /vergleiche/beste-futterautomaten-fuer-seniorenkatzen/ → /hersteller/petlibro/: „PETLIBRO“
-- /vergleiche/beste-futterautomaten-fuer-seniorenkatzen/ → /hersteller/surefeed/: „SureFeed“
 - /vergleiche/beste-futterautomaten-fuer-welpen/ → /futterautomat-bei-stromausfall/: „Futterautomat ohne WLAN“
 - /vergleiche/beste-futterautomaten-fuer-welpen/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /vergleiche/beste-futterautomaten-fuer-welpen/ → /hersteller/petlibro/: „PETLIBRO“
@@ -513,6 +544,7 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/beste-futterautomaten-mit-akku/ → /produkt/xiaomi-smart-pet-food-feeder-2/: „Xiaomi Smart Pet Food Feeder 2“
 - /vergleiche/beste-futterautomaten-mit-akku/ → /hersteller/petlibro/: „PETLIBRO“
 - /vergleiche/beste-futterautomaten-mit-akku/ → /hersteller/petsafe/: „PetSafe“
+- /vergleiche/beste-futterautomaten-mit-akku/ → /hersteller/xiaomi/: „Xiaomi“
 - /vergleiche/beste-futterautomaten-mit-edelstahl-napf/ → /produkt/xiaomi-smart-pet-food-feeder-2/: „Xiaomi Smart Pet Food Feeder 2“
 - /vergleiche/beste-futterautomaten-mit-edelstahl-napf/ → /hersteller/petlibro/: „PETLIBRO“
 - /vergleiche/beste-futterautomaten-mit-edelstahl-napf/ → /hersteller/honeyguardian/: „HoneyGuardian“
@@ -532,8 +564,8 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/beste-gps-tracker-fuer-hunde/ → /produkt/garmin-alpha-t-20/: „Garmin Alpha T 20“
 - /vergleiche/beste-gps-tracker-fuer-hunde/ → /produkt/tractive-dog-6-xl/: „Tractive DOG 6 XL“
 - /vergleiche/beste-gps-tracker-fuer-hunde/ → /produkt/tractive-dog-6/: „Tractive DOG 6“
-- /vergleiche/beste-gps-tracker-fuer-hunde/ → /hersteller/weenect/: „Weenect“
-- /vergleiche/beste-gps-tracker-fuer-hunde/ → /hersteller/enabot/: „Enabot“
+- /vergleiche/beste-gps-tracker-fuer-hunde/ → /produkt/mova-suretrack-pro/: „MOVA SureTrack Pro“
+- /vergleiche/beste-gps-tracker-fuer-hunde/ → /produkt/satellai-collar-go/: „SATELLAI Collar Go“
 - /vergleiche/beste-gps-tracker-fuer-katzen/ → /produkt/paj-pet-finder-4g-mini/: „PAJ PET Finder 4G Mini“
 - /vergleiche/beste-gps-tracker-fuer-katzen/ → /produkt/tractive-cat-6-mini/: „Tractive CAT 6 Mini“
 - /vergleiche/beste-gps-tracker-fuer-katzen/ → /hersteller/weenect/: „Weenect“
@@ -555,11 +587,11 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/beste-trinkbrunnen-fuer-hunde/ → /hersteller/cat-mate/: „Cat Mate“
 - /vergleiche/beste-trinkbrunnen-fuer-hunde/ → /hersteller/oneisall/: „oneisall“
 - /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /trinkbrunnen/: „Trinkbrunnen“
+- /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /produkt/xiaomi-smart-pet-fountain-2/: „Xiaomi Smart Pet Fountain 2“
 - /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /produkt/petkit-eversweet-max-2-uvc/: „PETKIT Eversweet Max 2 UVC“
 - /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /produkt/petlibro-dockstream-2-smart/: „PETLIBRO Dockstream 2 Smart“
 - /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /produkt/petkit-eversweet-solo-2-fountain/: „PETKIT Eversweet Solo 2“
 - /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /produkt/petkit-eversweet-ultra/: „PETKIT Eversweet Ultra“
-- /vergleiche/beste-trinkbrunnen-fuer-katzen/ → /hersteller/cat-mate/: „Cat Mate“
 - /vergleiche/futterautomat-fuer-grosse-hunde/ → /wie-gross-sollte-ein-futterautomat-sein/: „Futterautomat für große Hunde“
 - /vergleiche/futterautomat-fuer-grosse-hunde/ → /hersteller/petlibro/: „Petlibro“
 - /vergleiche/futterautomat-fuer-grosse-hunde/ → /hersteller/xiaomi/: „Xiaomi“
@@ -567,6 +599,7 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/futterautomat-gegen-schlingen/ → /produkt/petsafe-healthy-pet-simply-feed/: „PetSafe Healthy Pet Simply Feed“
 - /vergleiche/futterautomat-gegen-schlingen/ → /wie-viele-mahlzeiten-katze/: „kleine Mahlzeiten“
 - /vergleiche/futterautomat-gegen-schlingen/ → /hersteller/petlibro/: „PETLIBRO“
+- /vergleiche/futterautomat-gegen-schlingen/ → /hersteller/petsafe/: „PetSafe“
 - /vergleiche/futterautomat-gegen-schlingen/ → /hersteller/xiaomi/: „Xiaomi“
 - /vergleiche/futterautomat-mit-app/ → /hersteller/petlibro/: „PETLIBRO“
 - /vergleiche/futterautomat-mit-app/ → /hersteller/petkit/: „PETKIT“
@@ -585,6 +618,7 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /vergleiche/kleine-gps-tracker-fuer-katzen/ → /hersteller/tractive/: „Tractive“
 - /vergleiche/kleine-gps-tracker-fuer-katzen/ → /hersteller/weenect/: „Weenect“
 - /hersteller/cat-mate/ → /smarte-futterautomaten/: „Futterautomaten“
+- /hersteller/cat-mate/ → /trinkbrunnen/: „Trinkbrunnen“
 - /hersteller/cat-mate/ → /katzenklappen/: „Mikrochip-Katzenklappe“
 - /hersteller/catit/ → /trinkbrunnen/: „Trinkbrunnen“
 - /hersteller/enabot/ → /haustierkameras/: „Haustierkamera“
@@ -592,8 +626,6 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /hersteller/flappie/ → /katzenklappen/: „Katzenklappe“
 - /hersteller/flappie/ → /hersteller/zeromouse/: „ZeroMOUSE“
 - /hersteller/furbo/ → /haustierkameras/: „Haustierkamera“
-- /hersteller/honeyguardian/ → /smarte-futterautomaten/: „Futterautomaten“
-- /hersteller/imipaw/ → /smarte-futterautomaten/: „Futterautomaten“
 - /hersteller/oneisall/ → /smarte-futterautomaten/: „Futterautomaten“
 - /hersteller/oneisall/ → /trinkbrunnen/: „Trinkbrunnen“
 - /hersteller/onlycat/ → /katzenklappen/: „Katzenklappe“
@@ -605,10 +637,9 @@ Erstellt: 2026-09-28T11:59:14.365Z
 - /hersteller/petlibro/ → /futterautomat-hund/: „Futterautomaten für Hunde“
 - /hersteller/petlibro/ → /trinkbrunnen-fuer-katzen-sinnvoll/: „Trinkbrunnen für Katzen“
 - /hersteller/petlibro/ → /trinkbrunnen-hund/: „Trinkbrunnen für Hunde“
-- /hersteller/petlibro/ → /katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/: „Edelstahlbrunnen“
+- /hersteller/petlibro/ → /produkt/petlibro-granary-2/: „PETLIBRO Granary 2“
 - /hersteller/petsafe/ → /trinkbrunnen/: „Trinkbrunnen“
 - /hersteller/petsafe/ → /katzenklappen/: „Katzenklappen“
+- /hersteller/philips/ → /trinkbrunnen/: „Trinkbrunnen“
 - /hersteller/reolink/ → /haustierkameras/: „Haustierkamera“
-- /hersteller/surefeed/ → /smarte-futterautomaten/: „Futterautomaten“
-- /hersteller/wopet/ → /smarte-futterautomaten/: „Futterautomaten“
-- /hersteller/xiaomi/ → /smarte-futterautomaten/: „Futterautomaten“
+- /hersteller/surefeed/ → /katzenklappen/: „Katzenklappe“

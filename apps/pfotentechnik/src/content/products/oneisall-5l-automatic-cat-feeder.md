@@ -66,7 +66,7 @@ price:
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 14 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
   changedAt: "2026-11-23T13:53:23.039Z"
-  checkedAt: "2026-11-23T13:53:23.039Z"
+  checkedAt: "2026-11-30T08:59:05.389Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,7 +81,7 @@ rating: 3.6
 score: 73
 
 priceState: "available"
-priceUpdated: "2026-11-23T13:53:23.039Z"
+priceUpdated: "2026-11-30T08:59:05.389Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

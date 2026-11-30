@@ -88,7 +88,7 @@ offers:
       current: 115.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-23T13:54:22.268Z"
+      checkedAt: "2026-11-30T08:59:45.550Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -112,8 +112,8 @@ offers:
     variantId: "52389571494254"
     expectedSku: "PL-WF116-31W"
     variantLabel: "Weiß / Schnurlos"
-    lastAttemptAt: "2026-11-23T13:54:22.268Z"
-    availabilityUpdated: "2026-11-23T13:54:22.268Z"
+    lastAttemptAt: "2026-11-30T08:59:45.550Z"
+    availabilityUpdated: "2026-11-30T08:59:45.550Z"
 priceState: "available"
 priceUpdated: "2026-10-16T07:59:42.118Z"
 priceAvailable: true
