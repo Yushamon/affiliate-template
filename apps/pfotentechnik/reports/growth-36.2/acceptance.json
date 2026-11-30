@@ -1,0 +1,112 @@
+{
+  "task": "36.2",
+  "releaseScope": [
+    "A",
+    "B",
+    "C"
+  ],
+  "releaseStatus": "READY WITH KNOWN ISSUES",
+  "liveVerification": "PENDING",
+  "publishedAt": null,
+  "measurementT0": null,
+  "pilotCanonical": "https://pfotentechnik.de/vergleiche/beste-futterautomaten-fuer-katzen/",
+  "packets": {
+    "A": {
+      "status": "READY WITH KNOWN ISSUES",
+      "productionBuild": "PASS",
+      "publicRender": "PASS",
+      "protection": "PASS"
+    },
+    "B": {
+      "status": "READY WITH KNOWN ISSUES",
+      "productionBuild": "PASS",
+      "publicRender": "PASS",
+      "protection": "PASS"
+    },
+    "C": {
+      "status": "READY WITH KNOWN ISSUES",
+      "productionBuild": "PASS",
+      "publicRender": "PASS",
+      "protection": "PASS"
+    }
+  },
+  "notImplemented": [
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "tests": {
+    "marketAndIntegration": {
+      "passed": 76,
+      "failed": 0
+    },
+    "costDecisionMediaPrivacy": {
+      "passed": 39,
+      "failed": 3,
+      "allFailuresPreviouslyDocumented": true
+    },
+    "comparisonRegression": {
+      "passed": 55,
+      "failed": 0,
+      "overlapsOtherRuns": true
+    },
+    "browserChecks": 14,
+    "layouts": 4,
+    "fullHistoricalSuiteRerun": false
+  },
+  "publicBuild": {
+    "pass": true,
+    "pages": 270,
+    "canonicals": 269,
+    "files": 6052,
+    "privacyViolations": 0
+  },
+  "protection": {
+    "pass": true,
+    "trafficCanonicals": 49,
+    "experimentCanonicals": 20,
+    "contentFilesUnchanged": 271,
+    "historicalFilesUnchanged": 164,
+    "experimentInboundOccurrencesUnchanged": 398,
+    "byteIdenticalImageAliasReferences": 16
+  },
+  "publicData": {
+    "models": 10,
+    "verifiedNonAmazonOffers": 4,
+    "pricedNonAmazonModels": 4,
+    "amazonOffersInNewCards": 0,
+    "modelsWithoutNewMerchantOffer": 6,
+    "draftsIncluded": 0,
+    "newProductFacts": 0
+  },
+  "telemetry": {
+    "localCustomEvents": true,
+    "externalCustomEventSink": false,
+    "formValuesTransmitted": false,
+    "organicAttribution": "unknown",
+    "salesAttributed": false
+  },
+  "knownLimitations": [
+    "Three unchanged historical 35.9 test conflicts, names/evidence in tests.json.",
+    "Incomplete model/cost evidence remains unknown; no complete-TCO sorting.",
+    "Six models lack independently secured new merchant transitions.",
+    "Astro may rename byte-identical schema image assets; each observed alias is hash-verified.",
+    "Local performance snapshots are not field Core Web Vitals.",
+    "Existing 35.12 hosting/cache cleanup remains a prerequisite of final live security acceptance."
+  ],
+  "scopeDeviations": [
+    "A can be released alone; B/C are one coherent independently testable public pilot, independent of D–I.",
+    "Model metadata and product content were reused unchanged; no broad new manufacturer research.",
+    "Cloudflare page analytics has no configured custom-event sink; bounded local events are provided without invented conversion measurement."
+  ],
+  "nextStep": "Paket D: technische Portionskalibrierung und Vorratsplanung additiv auf bestehender Pilotumgebung; erfolgreiche Futtermenge-Katze-Seite unberührt lassen.",
+  "noCommit": true,
+  "noPush": true,
+  "noDeployment": true,
+  "noVisibleBrowserWindow": true,
+  "searchApiCalls": 0,
+  "indexingRequests": 0
+}

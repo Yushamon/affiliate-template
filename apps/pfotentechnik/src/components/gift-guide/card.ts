@@ -1,3 +1,4 @@
+import {updateEditorialScore} from '@affiliate-core/utils/editorialScorePresentation';
 import {distinctiveGiftStrength} from '../../domain/gift-guide/transport.ts';
 // A single SSR-authored template serves every model. Values only enter as text
 // or existing resolved URLs; no product strings are interpreted as HTML.
@@ -19,7 +20,7 @@ export function populateGiftCard(card:HTMLElement,p:any,{lead=false,reasons=[],c
  text('data-card-price-date',p.priceDetail);get('data-card-price-date').hidden=!p.priceDetail;
  const image=get('data-card-image') as HTMLImageElement;get('data-card-media').hidden=!p.image;
  if(p.image){image.src=p.image.src;image.srcset=p.image.srcset??'';image.alt=p.image.alt;image.width=p.image.width;image.height=p.image.height;image.sizes=lead?'(max-width: 760px) 90vw, 420px':'(max-width: 760px) 110px, 160px';image.loading=lead?'eager':'lazy'}else{image.removeAttribute('src');image.removeAttribute('srcset');image.alt=''}
- text('data-card-recommendation',p.recommendation);text('data-card-basis',`Bewertungen gelten innerhalb des jeweiligen Produkttyps. ${p.handsOn?'Eigener Praxistest.':'Bewertung anhand veröffentlichter Quellen; kein eigener Praxistest.'}`);text('data-card-review','Redaktionelle Bewertung');text('data-card-score',p.score);
+ text('data-card-recommendation',p.recommendation);text('data-card-basis',`Bewertungen gelten innerhalb des jeweiligen Produkttyps. ${p.handsOn?'Eigener Praxistest.':'Bewertung anhand veröffentlichter Quellen; kein eigener Praxistest.'}`);updateEditorialScore(card.querySelector<HTMLElement>('.gift-card__rating .pt-score')!,p.score);
  get('data-card-technical').replaceChildren(...p.technical.map((f:any)=>{const div=document.createElement('div'),dt=document.createElement('dt'),strong=document.createElement('strong'),dd=document.createElement('dd');dt.textContent=f.label+': ';strong.textContent=f.value;dt.append(strong);dd.textContent=f.consequence;div.append(dt,dd);return div}));
  const merchant=get('data-card-merchant')as HTMLAnchorElement;merchant.href=p.offerHref;merchant.rel=p.offerRel;
  get('data-compare-toggle').dataset.compareToggle=p.slug;

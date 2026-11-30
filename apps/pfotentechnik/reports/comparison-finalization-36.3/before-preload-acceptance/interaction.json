@@ -1,0 +1,53 @@
+{
+  "pass": true,
+  "stateChecks": [
+    "mobile-and-desktop-navigation-keyboard-focus-escape-and-menus",
+    "dynamic-gift-finder-reuses-ssr-widget-and-original-score-without-runtime-errors",
+    "consistent-five-feature-slots-and-real-product-title-image-links",
+    "visible-original-editorial-scores-independent-of-offers-and-correct-score-price-desc-sorts",
+    "title-and-image-actually-navigate-to-canonical-product-not-merchant",
+    "mobile-initial-results-and-closed-panel",
+    "singleton-and-unchanged-facets-hidden-on-all-surfaces",
+    "dynamic-intersection-hides-singleton-next-option",
+    "restored-singleton-active-filters-remain-visible",
+    "native-dialog-tab-trap",
+    "escape-scroll-unlock-and-focus-restoration",
+    "restored-zero-state-owns-its-constraints-without-silent-relaxation",
+    "recovery-action-may-intentionally-restore-one-match",
+    "editorial-why-and-cost-limits-remain-accessible",
+    "useful-singleton-preference-only-sorts-without-filtering",
+    "restored-invalid-price-range-announced",
+    "same-central-rule-price-options-and-unknown-price-exclusion",
+    "untruncated-sort-menu-and-unknown-prices-last",
+    "selection-includes-added-catalog-model-and-existing-component",
+    "differences-based-on-actually-selected-products",
+    "remove-comparison-items-and-disable-unavailable-action",
+    "os-dark-palette-without-runtime-theme-attribute",
+    "ten-filter-reaction-measurements",
+    "no-javascript-cards-editorial-and-offers-preserved"
+  ],
+  "frameResponseMilliseconds": [
+    13.900000002235174,
+    17.300000000745058,
+    16,
+    16.699999999254942,
+    15.599999997764826,
+    17.700000002980232,
+    16.699999999254942,
+    16.699999999254942,
+    16.699999999254942,
+    15.600000001490116
+  ],
+  "cdpInteractionRoundTripMilliseconds": [
+    21.551542000001064,
+    23.278667000002315,
+    18.570333999996365,
+    12.736750000003667
+  ],
+  "unavailableRealDataStates": [
+    "complete ownership costs",
+    "multiple eligible offers for one model",
+    "missing original product image"
+  ],
+  "note": "No model data invented to manufacture screenshots."
+}

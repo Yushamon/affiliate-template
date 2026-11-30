@@ -266,6 +266,7 @@ const mapComparisonEntry = (
 });
 
 import { isPublishedProduct } from "../productPublication.mjs";
+import { publicCommerceProduct } from "../commerceOffers.mjs";
 
 let pagesPromise: Promise<PageEntry[]> | undefined;
 let productsPromise: Promise<ProductEntry[]> | undefined;
@@ -278,10 +279,14 @@ export const getPages = (): Promise<PageEntry[]> =>
     ? (pagesPromise ??= getCollection("pages"))
     : getCollection("pages");
 
+const loadPublicProducts = async (): Promise<ProductEntry[]> =>
+  (await getCollection("products", ({ data }) => isPublishedProduct(data)))
+    .map(entry => ({...entry, data:publicCommerceProduct(entry.data)}));
+
 export const getProducts = (): Promise<ProductEntry[]> =>
   import.meta.env.PROD
-    ? (productsPromise ??= getCollection("products", ({ data }) => isPublishedProduct(data)))
-    : getCollection("products", ({ data }) => isPublishedProduct(data));
+    ? (productsPromise ??= loadPublicProducts())
+    : loadPublicProducts();
 
 export const getManufacturers = (): Promise<ManufacturerEntry[]> =>
   import.meta.env.PROD

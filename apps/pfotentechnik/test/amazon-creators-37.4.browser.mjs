@@ -54,6 +54,7 @@ try {
         if(u.pathname.startsWith('/api/admin/amazon/')){
           if(request.method==='POST'){testCalls++;apiMode='available';}
           body={configured:apiMode!=='missing',connected:apiMode==='available',access:apiMode==='missing'?'credentials-missing':apiMode==='denied'?'access-denied-unknown':'available',successfulProducts:apiMode==='available'?1:0,failedProducts:0,quota:null,lastError:apiMode==='denied'?'access-denied-unknown':null};
+          if(apiMode==='ineligible')body={configured:true,authenticated:true,connected:false,access:'account-not-eligible',productsRead:0,successfulProducts:0,failedProducts:0,quota:null,lastError:'account-not-eligible'};
           if(request.method==='POST')body.test={ok:true,apiProducts:1};
         }
         await send('Fetch.fulfillRequest',{requestId,responseCode:200,responseHeaders:[{name:'content-type',value:'application/json'},{name:'access-control-allow-origin',value:base},{name:'access-control-allow-methods',value:'GET,POST,OPTIONS'},{name:'access-control-allow-headers',value:'content-type'}],body:Buffer.from(JSON.stringify(body)).toString('base64')});return;
@@ -90,6 +91,10 @@ try {
   apiMode='denied';await navigate();
   await until(`document.querySelector('[data-amazon-api-status]').textContent.includes('Ursache nicht eindeutig')`);
   checks.push('generic-403-does-not-claim-missing-sales');
+  apiMode='ineligible';await navigate();
+  await until(`document.querySelector('[data-amazon-api-status]').textContent.includes('OAuth erfolgreich')&&document.querySelector('[data-amazon-api-status]').textContent.includes('Konto derzeit nicht berechtigt')`);
+  checks.push('oauth-success-does-not-imply-catalog-access');
+  {const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(path.join(output,'admin-ineligible-fixture.png'),Buffer.from(shot.data,'base64'));}
   apiMode='offline';await navigate();
   await until(`document.querySelector('[data-amazon-api-status]').textContent.includes('kein Beleg für fehlende Kontoberechtigung')`);
   checks.push('offline-is-not-an-account-eligibility-verdict');

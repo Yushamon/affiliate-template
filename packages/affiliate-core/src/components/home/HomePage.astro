@@ -3,8 +3,9 @@ import OptimizedImage from "../OptimizedImage.astro";
 import type { HomepageModel } from "../../home/model";
 import "./home.css";
 
-type Props = { model: HomepageModel };
-const { model } = Astro.props as Props;
+type Props = { model: HomepageModel; fullBleedHero?: boolean };
+const { model, fullBleedHero = false } = Astro.props as Props;
+const heroSignals = fullBleedHero ? ["Herstellerunabhängig", "Technisch recherchiert", "Eigene Bewertungskriterien"] : model.hero.signals;
 const decisions = model.decisionComparisons.slice(0, 4);
 const guides = model.guides.slice(0, 3);
 const technologyMoment = model.products[0];
@@ -19,16 +20,16 @@ const icon = (name: string) => ({
 }[name] ?? '');
 ---
 
-<div class="pt-home" aria-label="PfotenTechnik entdecken">
+<div class="pt-home" data-home-full-bleed={fullBleedHero || undefined} aria-label="PfotenTechnik entdecken">
   <section class="pt-home__hero" aria-labelledby="pt-home-title">
     <div class="pt-home__hero-media" aria-hidden="true"><OptimizedImage src={model.hero.image.src} alt={model.hero.image.alt ?? model.hero.title} layout="full-width" priority /></div>
     <div class="pt-home__hero-shade" aria-hidden="true"></div>
     <div class="pt-home__hero-content">
-      <p class="pt-home__eyebrow pt-home__eyebrow--inverse">Unabhängige Orientierung für smarte Haustiertechnik</p>
+      {!fullBleedHero && <p class="pt-home__eyebrow pt-home__eyebrow--inverse">Unabhängige Orientierung für smarte Haustiertechnik</p>}
       <h1 id="pt-home-title">{model.hero.title}</h1>
       <p class="pt-home__hero-copy">Finde die Technik, die zu deinem Tier und deinem Alltag passt – mit nachvollziehbaren Vergleichen, Produktchecks und klar benannten Grenzen.</p>
-      <div class="pt-home__actions"><a class="pt-button pt-home__button pt-home__button--primary" href="#alltag">Alltagsproblem wählen</a><a class="pt-button pt-home__button pt-home__button--secondary" href="/vergleiche/">Vergleiche öffnen</a></div>
-      <ul class="pt-home__hero-signals" aria-label="So arbeitet PfotenTechnik">{model.hero.signals.map((signal) => <li>{signal}</li>)}</ul>
+      <div class="pt-home__actions"><a class="pt-button pt-home__button pt-home__button--primary" href="#alltag">{fullBleedHero ? "Passende Technik finden" : "Alltagsproblem wählen"}</a><a class="pt-button pt-home__button pt-home__button--secondary" href="/vergleiche/">{fullBleedHero ? "Produkte vergleichen" : "Vergleiche öffnen"}</a></div>
+      <ul class="pt-home__hero-signals" aria-label="So arbeitet PfotenTechnik">{heroSignals.map((signal) => <li>{signal}</li>)}</ul>
     </div>
   </section>
 

@@ -1,0 +1,70 @@
+{
+  "sdk": {
+    "name": "@amzn/creatorsapi-nodejs-sdk",
+    "version": "1.3.0",
+    "archiveSha256": "784128f10d9ae696c050a0a43616c65572f368ee014eb22237a1b361065bb4c9"
+  },
+  "credentialVersionActuallyImported": "3.2",
+  "authentication": "OAuth client_credentials; LWA JSON; creatorsapi::default; EU token endpoint api.amazon.co.uk; Bearer without Version suffix for 3.x",
+  "sdkSupportedCredentialVersions": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "3.1",
+    "3.2",
+    "3.3"
+  ],
+  "existingClientSupportedVersions": [
+    "3.1",
+    "3.2",
+    "3.3"
+  ],
+  "sdkOperations": [
+    "GetFeed",
+    "ListReports",
+    "SearchItems",
+    "GetReport",
+    "ListFeeds",
+    "GetBrowseNodes",
+    "GetItems",
+    "GetVariations"
+  ],
+  "getItemsRequestFields": [
+    "partnerTag",
+    "itemIds",
+    "partnerTag",
+    "itemIds",
+    "condition",
+    "currencyOfPreference",
+    "languagesOfPreference",
+    "properties",
+    "resources"
+  ],
+  "allRequestedResourcesExistInSDK": true,
+  "requestedResources": [
+    "itemInfo.title",
+    "itemInfo.byLineInfo",
+    "itemInfo.manufactureInfo",
+    "itemInfo.externalIds",
+    "itemInfo.productInfo",
+    "parentASIN",
+    "offersV2.listings.price",
+    "offersV2.listings.availability",
+    "offersV2.listings.merchantInfo",
+    "offersV2.listings.condition",
+    "offersV2.listings.isBuyBoxWinner",
+    "offersV2.listings.dealDetails",
+    "offersV2.listings.type",
+    "images.primary.small"
+  ],
+  "responseContainer": "itemsResult.items; existing compatibility fallback itemResults.items retained",
+  "corrections": [
+    "Removed itemIdType and marketplace from JSON body: SDK declares neither; x-marketplace header retained.",
+    "OAuth token acquisition and catalogue permission now reported separately.",
+    "Identity metadata requests and leading-zero-safe EAN/UPC normalization added.",
+    "Unpriced item reads tracked independently from successful price confirmations; short cache prevents redundant requests."
+  ],
+  "retained": "Existing HTTP client, batch size ten, 1.1s serialization, token cache, retries, per-offer isolation; SDK not installed as dependency.",
+  "permissionConfirmedForOperations": [],
+  "liveResult": "OAuth succeeded; GetItems denied AssociateNotEligible; other operations not probed."
+}

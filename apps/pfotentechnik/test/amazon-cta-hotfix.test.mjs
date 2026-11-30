@@ -13,15 +13,15 @@ for(const availability of ['unknown','unverified','available','out-of-stock','di
   test(`Amazon CTA remains visible with ${availability} availability`,()=>{
     const offer=resolveCommerceOffers(product({availability}))[0];assert.ok(offer.canLink);assert.ok(offer.affiliateUrl);
     assert.equal(new URL(offer.affiliateUrl).searchParams.get('tag'),tag);
-    assert.equal(offer.ctaLabel,availability==='available'?'Bei Amazon ansehen':'Preis und Verfügbarkeit bei Amazon prüfen');
-    if(availability!=='available')assert.equal(offer.purchasable,false);
+    assert.equal(offer.ctaLabel,'Preis bei Amazon prüfen');
+    assert.equal(offer.purchasable,false);assert.equal(offer.current,null);
   });
 }
 for(const patch of [{price:{current:null,currency:'EUR'},priceState:'unknown'},{price:{current:99,currency:'EUR',checkedAt:'2020-01-01'}},{recommendationStatus:'archived',maintenanceStatus:'archived',productStatus:'discontinued'}]){
   test('missing/stale price and editorial non-recommendation cannot remove neutral Amazon option '+JSON.stringify(patch),()=>{
     const result=compareCommerceOffers(resolveCommerceOffers(product({...patch,availability:'unknown'})));
     assert.equal(result.offers.length,1);assert.equal(result.cheapestId,null);
-    assert.match(result.offers[0].ctaLabel,/Preis und Verfügbarkeit/);
+    assert.match(result.offers[0].ctaLabel,/Preis bei Amazon prüfen/);
   });
 }
 test('missing tag is added without changing exact ASIN, variant or other tracking parameters',()=>{

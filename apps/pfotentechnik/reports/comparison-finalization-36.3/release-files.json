@@ -1,0 +1,246 @@
+{
+  "scope": "Local source manifest; no deployment authorization. Generated reports and dist are evidence/build output, not public source routes.",
+  "files": [
+    {
+      "file": "apps/pfotentechnik/src/components/DecisionNextSteps.astro",
+      "group": "D-rating",
+      "sha256": "4b1df1133877b4dbf1f9cf1798147bd899db3bb72f73f972e211d36c0790b54d"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+      "group": "A-comparison",
+      "sha256": "b495681a7603f2c0d4c44b855e45a66b0a1d502febd784cd3d8e1dbc0c52a012"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/gift-guide/GiftProductCard.astro",
+      "group": "D-rating",
+      "sha256": "6b313a4c426ae34a0a849fd3970726808019d6b956a2a35e4057267fdb31275e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/gift-guide/card.ts",
+      "group": "D-rating",
+      "sha256": "98a44ea631781c4d7d5ad28725470b3d753571f35c910132c6dab4f899a7098a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/product-experience-2/ProductHero2.astro",
+      "group": "D-rating",
+      "sha256": "3dbb9377a9ea9ac19260b643225d3ed65cc050934300f78298900b46cb7d8ae6"
+    },
+    {
+      "file": "apps/pfotentechnik/src/layouts/ProjectLayout.astro",
+      "group": "shared-A-B-C-layout-dependency",
+      "sha256": "fcbca9ee035f89c7aff89b44dd7726fd6e7b56470c5a5f9d0d7496c01d0b2043"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/index.astro",
+      "group": "C-home-hero",
+      "sha256": "d5a8bbe58104925e736858951e21996164423437779365db9acb7546332bc4ea"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/vergleiche/[comparison].astro",
+      "group": "A-comparison",
+      "sha256": "7d962f3eaef20e2f525aaa600a8257785e93ba834e7341906daa9f8baaaa5a28"
+    },
+    {
+      "file": "apps/pfotentechnik/test/gift-cards-37.3b.test.mjs",
+      "group": "QA",
+      "sha256": "bd21a3a2f7133818e01cf922210e1ce8f65d15ebe91d12a4b1bec5031c7af179"
+    },
+    {
+      "file": "apps/pfotentechnik/test/homepage-experience-34.1.test.mjs",
+      "group": "QA",
+      "sha256": "7114dc82d7509a0e0966fb325d2b6a064c83f12b884b9130d465c7c223f0db79"
+    },
+    {
+      "file": "packages/affiliate-core/src/components/EditorialScore.astro",
+      "group": "D-rating",
+      "sha256": "80689585bdc80277a7ef00cd57a6b682485e3dc4a8e6c95ee566dc5fca4077b2"
+    },
+    {
+      "file": "packages/affiliate-core/src/components/Header.astro",
+      "group": "B-navigation",
+      "sha256": "b26431b16e7fe55cc95b8a6cc3eb4607eee43b3e727509c09a32507bcaf7dee9"
+    },
+    {
+      "file": "packages/affiliate-core/src/components/ProductScore.astro",
+      "group": "D-rating",
+      "sha256": "4f9fc9ff93577120f5b81fa605f9fa5667d1468458faad7044ba3cace2dc51b7"
+    },
+    {
+      "file": "packages/affiliate-core/src/components/comparison/ComparisonExplorer.astro",
+      "group": "A-comparison",
+      "sha256": "a905056bbf10060d55528cec8f9127d4d38c5cb4f21034097db642555c0ae852"
+    },
+    {
+      "file": "packages/affiliate-core/src/components/home/HomePage.astro",
+      "group": "C-home-hero",
+      "sha256": "5f326c577973f072d48a8f704efd8f1f64207f09692c51b20940dd26b5fe8b33"
+    },
+    {
+      "file": "packages/affiliate-core/src/layouts/AffiliateLayout.astro",
+      "group": "shared-A-B-C-layout-dependency",
+      "sha256": "2e09cb0c257a33965ea74717c5658e275795900a4be2ff1b45f5de2c546753ef"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/comparison-finalization-36.3/__pycache__/verify.cpython-313.pyc",
+      "group": "QA",
+      "sha256": "47ec05e4dd552221cfbeff7c0a6ebe7755bbbe6517319c5e411541e5d0d72948"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/comparison-finalization-36.3/lighthouse.mjs",
+      "group": "QA",
+      "sha256": "c3538c7300d2bfee872057b606f35173a30d93c46c8a2786f9b88186505319df"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/comparison-finalization-36.3/verify-protection.py",
+      "group": "QA",
+      "sha256": "cd9877cd1a4992efbea1c25d9a06d573f59c48046d436d23fe79b02d7d85c2a8"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/comparison-finalization-36.3/verify-rating.py",
+      "group": "QA",
+      "sha256": "a15de109cd0fbbc773d9331c0a3e3257b6b09beaaa05481cf243a31bc75956b4"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/comparison-finalization-36.3/verify.py",
+      "group": "QA",
+      "sha256": "a20c3481f124968669f8c9f7a2f97ba08ea6c400e3683cb85df47a68fd9342ce"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/growth-36.2/__pycache__/protect.cpython-313.pyc",
+      "group": "QA",
+      "sha256": "004207e2a1eb9097ab350df3aa49333e979046d93ccdb1f1aaebb19b2aa8c3bb"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/growth-36.2/protect.py",
+      "group": "QA",
+      "sha256": "02e3fbc1c0ed51656752867805e63f5057aa946f50f47013c3adb4fd70dc1473"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/premium-comparison-36.2.1/lighthouse.mjs",
+      "group": "QA",
+      "sha256": "be83416c61eba4bd2c8c166e91c88fd076a02a12df985a81838c30c4c1e2c5f4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+      "group": "A-comparison",
+      "sha256": "7e7e8ac4ba922bf81800dddf1541ccd1cbc9e3c265e0e94cb55db2505697462b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketFilters.astro",
+      "group": "A-comparison",
+      "sha256": "836d676cce172235d8be5f85fe120ca4d7a04a7484426ec2c633ee7e7dda7003"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketProductCard.astro",
+      "group": "A-comparison",
+      "sha256": "a56d8869d5d548f7f1ae2b39584632a47e22db1e58fb76fbe5d418994124a950"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/QuickFilters.astro",
+      "group": "A-comparison",
+      "sha256": "3994c7f7ef7e0fb9744edb187271e20ac69f597c45e0d948c5ed971f7a6f6d19"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/marketClient.ts",
+      "group": "A-comparison",
+      "sha256": "c45d0d6386cde5660b7487144932e1c533e540e13a31d2eb5643f4317021f054"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/premium-market.css",
+      "group": "A-comparison",
+      "sha256": "c81a2f657ba987866b9ce4ac6f6abc3ba9b0f0b7bb875183d940a7a6f9e2f074"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/buildMarketProduct.mjs",
+      "group": "A-comparison",
+      "sha256": "ccc1110e7c3eedb50729ee56dfa0ba4abe27d45ddc6062445204d43a451a13b1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/filterRelevance.mjs",
+      "group": "A-comparison",
+      "sha256": "7dd9cf151da927ceb1f8d9207eff4e0e360767ad2b84b551823074f15601678d"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/pilots.mjs",
+      "group": "A-comparison",
+      "sha256": "ea38c6b68d7fa77c9eb8b8715e5401acb89361f2de14637eed4c1ba09a812096"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/presentation.mjs",
+      "group": "A-comparison",
+      "sha256": "7fe2e4bab8bff8d9bfacba8b9ce2b888bd8dec91ad4a4cfb7b289fec4c26b868"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/smartMatch.mjs",
+      "group": "A-comparison",
+      "sha256": "dc669ef8c9d8a2a6d3032273bdeacdb4c412565a661c7966495d43ad6d3e4b62"
+    },
+    {
+      "file": "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css",
+      "group": "C-home-hero",
+      "sha256": "b3f0935d4babacdc55bb7a8e19b880af31ceeb1808365b400c9a083df4e11b4a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+      "group": "B-navigation",
+      "sha256": "378fe2c5341b616ec10624a87d3f3090b61e0392cfbe84a7df08f4515150563f"
+    },
+    {
+      "file": "apps/pfotentechnik/test/comparison-finalization-36.3.browser.mjs",
+      "group": "QA",
+      "sha256": "c5b00a1f6bfeaaf7c1894540035fa433e8128baad1cc3e78645dc1d83aaf16b7"
+    },
+    {
+      "file": "apps/pfotentechnik/test/comparison-finalization-36.3.test.mjs",
+      "group": "QA",
+      "sha256": "877a2fd3302d531eb245967fcb42925f8cbfbf78631487758e003bde3d2bee22"
+    },
+    {
+      "file": "apps/pfotentechnik/test/growth-36.2.browser.mjs",
+      "group": "QA",
+      "sha256": "d39a44f9b7c16c3a86a5c1fbb0a1342d4fca8a792aeca7bbd5bafe0a647569bd"
+    },
+    {
+      "file": "apps/pfotentechnik/test/growth-36.2.test.mjs",
+      "group": "QA",
+      "sha256": "8868f537f27a739d15415694cfa06011c1969cefdc01ecc39d41c0f258b7c469"
+    },
+    {
+      "file": "apps/pfotentechnik/test/home-hero-36.3.browser.mjs",
+      "group": "QA",
+      "sha256": "fd7f3ce86af1f9343a809f083372da062d92942d514b61217524e31636d709f4"
+    },
+    {
+      "file": "apps/pfotentechnik/test/market-filter-relevance-36.2.1.test.mjs",
+      "group": "QA",
+      "sha256": "72574a0a7666b17d020228b3b60b28794123d4c6da0878184e83d77c536857ec"
+    },
+    {
+      "file": "apps/pfotentechnik/test/premium-comparison-36.2.1.browser.mjs",
+      "group": "QA",
+      "sha256": "bea2e0e0b4e4fe958463d558e6966c018ca6cb693f3aea231aee7b4cfa83daa8"
+    },
+    {
+      "file": "apps/pfotentechnik/test/premium-comparison-36.2.1.test.mjs",
+      "group": "QA",
+      "sha256": "63243bfe4ed2ad46747a36e62cbde4b7c45104bdfa3caa156cacbc627b8fb9c1"
+    },
+    {
+      "file": "apps/pfotentechnik/test/rating-fixture-36.3.browser.mjs",
+      "group": "QA",
+      "sha256": "c1dc04c692741e22ba7044fb0dab78c0d461c61cba1454b94c415c6db77d0bc4"
+    },
+    {
+      "file": "packages/affiliate-core/src/utils/editorialScorePresentation.ts",
+      "group": "D-rating",
+      "sha256": "e9620cf38027ba9db1ccc44312d9c3bae880b53c0d40807f2a6306d05a456ad4"
+    }
+  ],
+  "excludedEarlierBingImportChanges": [
+    "apps/pfotentechnik/src/data/seo/bing-dashboard-ranges.json",
+    "apps/pfotentechnik/src/data/seo/bing-dashboard.json",
+    "apps/pfotentechnik/src/data/seo/search-dashboard-ranges.json",
+    "apps/pfotentechnik/src/data/seo/search-dashboard.json"
+  ]
+}

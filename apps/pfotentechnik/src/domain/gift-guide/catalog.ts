@@ -2,7 +2,7 @@ import {giftPricePresentation} from './presentation.ts';
 import {mapProductToAdvisor} from '../advisor/mapProduct.ts';
 import {assessProductReview} from '../productReview.ts';
 import {calculateProductScore} from '../productScore.ts';
-import {resolveCommerceOffers,selectCommercePrice} from '../commerceOffers.mjs';
+import {resolveCommerceOffers,selectCommercePrice,publicCommerceProduct} from '../commerceOffers.mjs';
 import {deriveProductOperations} from '../../lib/product-operations/policy.mjs';
 import {resolveProductMedia} from '../mediaResolver.mjs';
 import {buildDecisionFacts} from '../productExperience/consequences.ts';
@@ -33,7 +33,7 @@ export function buildGiftCatalog(entries:any[],{now=Date.now()}={}){
  const allowed=new Set(['futterautomaten','trinkbrunnen','gps-tracker','haustierkameras']);
  const records:any[]=[],omitted:any[]=[];
  for(const entry of entries){
-  const d=entry.data,slug=d.slug,category=d.category?.key;
+  const d=publicCommerceProduct(entry.data),slug=d.slug,category=d.category?.key;
   if(!allowed.has(category))continue;
   const operations=deriveProductOperations(d,{now});
   // Keep the running experiment's product text and every incoming link frozen.
@@ -51,7 +51,7 @@ export function buildGiftCatalog(entries:any[],{now=Date.now()}={}){
   if(score.score==null||score.score<60){omitted.push({slug,reason:'below-editorial-recommendation-boundary'});continue}
   const review=assessProductReview(d);
   if(!review.eligible){omitted.push({slug,reason:'review-basis-incomplete'});continue}
-  const advisor=mapProductToAdvisor({...entry,id:slug});
+  const advisor=mapProductToAdvisor({...entry,data:d,id:slug});
   const animals=advisor.common.animals;
   if(animals.status!=='known'||!animals.value.length){omitted.push({slug,reason:'animal-unknown'});continue}
   advisor.score=score.score??undefined;

@@ -1,0 +1,375 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "violations": [],
+    "passes": 23,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "violations": [],
+    "passes": 23,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "violations": [],
+    "passes": 25,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "violations": [],
+    "passes": 25,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "violations": [],
+    "passes": 25,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "violations": [],
+    "passes": 25,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "state": "mobile-navigation-light",
+    "violations": [],
+    "passes": 23
+  },
+  {
+    "state": "desktop-navigation-light",
+    "violations": [],
+    "passes": 25
+  },
+  {
+    "state": "mobile-navigation-dark",
+    "violations": [],
+    "passes": 23
+  },
+  {
+    "state": "desktop-navigation-dark",
+    "violations": [],
+    "passes": 25
+  },
+  {
+    "state": "dynamic-gift-ratings",
+    "width": 390,
+    "theme": "light",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "div[data-editorial-score=\"74\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.06 (foreground color: #6f8076, background color: #fdfcf6, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"74\"] > .pt-score__summary[data-astro-cid-h7yx4sbu=\"\"] > .pt-score__value[data-astro-cid-h7yx4sbu=\"\"] > small[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.06 (foreground color: #6f8076, background color: #fdfcf6, font size: 7.6pt (10.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"73\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #89988f, background color: #fbfdfc, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"73\"] > .pt-score__summary[data-astro-cid-h7yx4sbu=\"\"] > .pt-score__value[data-astro-cid-h7yx4sbu=\"\"] > small[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #89988f, background color: #fbfdfc, font size: 7.6pt (10.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.01 (foreground color: #abb6af, background color: #f9fbf9, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__summary[data-astro-cid-h7yx4sbu=\"\"] > .pt-score__value[data-astro-cid-h7yx4sbu=\"\"] > small[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.01 (foreground color: #abb6af, background color: #f9fbf9, font size: 7.6pt (10.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "state": "dynamic-gift-ratings",
+    "width": 390,
+    "theme": "dark",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.38 (foreground color: #626b72, background color: #0d151d, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__summary[data-astro-cid-h7yx4sbu=\"\"] > .pt-score__value[data-astro-cid-h7yx4sbu=\"\"] > small[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.38 (foreground color: #626b72, background color: #0d151d, font size: 7.6pt (10.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "state": "dynamic-gift-ratings",
+    "width": 1440,
+    "theme": "light",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "div[data-editorial-score=\"73\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #6c7d73, background color: #fefefe, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"73\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"] > .pt-score__identity-suffix[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #6c7d73, background color: #fefefe, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"73\"] > .pt-score__summary[data-astro-cid-h7yx4sbu=\"\"] > .pt-score__value[data-astro-cid-h7yx4sbu=\"\"] > small[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #6c7d73, background color: #fefefe, font size: 7.6pt (10.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.1 (foreground color: #86948c, background color: #fcfdfc, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__identity[data-astro-cid-h7yx4sbu=\"true\"][href$=\"so-bewerten-wir/\"] > .pt-score__identity-suffix[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.1 (foreground color: #86948c, background color: #fcfdfc, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "div[data-editorial-score=\"70\"] > .pt-score__summary[data-astro-cid-h7yx4sbu=\"\"] > .pt-score__value[data-astro-cid-h7yx4sbu=\"\"] > small[data-astro-cid-h7yx4sbu=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.1 (foreground color: #86948c, background color: #fcfdfc, font size: 7.6pt (10.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "state": "dynamic-gift-ratings",
+    "width": 1440,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/",
+    "width": 375,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/",
+    "width": 375,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/",
+    "width": 390,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/",
+    "width": 390,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/",
+    "width": 1440,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/",
+    "width": 1440,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+    "width": 375,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+    "width": 375,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+    "width": 390,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+    "width": 390,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+    "width": 1440,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+    "width": 1440,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/futterautomat-katze/",
+    "width": 375,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/futterautomat-katze/",
+    "width": 375,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/futterautomat-katze/",
+    "width": 390,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/futterautomat-katze/",
+    "width": 390,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/futterautomat-katze/",
+    "width": 1440,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/futterautomat-katze/",
+    "width": 1440,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+    "width": 375,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+    "width": 375,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+    "width": 390,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+    "width": 390,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+    "width": 1440,
+    "theme": "light",
+    "violations": []
+  },
+  {
+    "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+    "width": 1440,
+    "theme": "dark",
+    "violations": []
+  },
+  {
+    "state": "open-filter-panel",
+    "violations": [],
+    "passes": 17
+  },
+  {
+    "state": "why-device-open",
+    "violations": [],
+    "passes": 22
+  },
+  {
+    "state": "open-detail-comparison",
+    "violations": [],
+    "passes": 22
+  },
+  {
+    "state": "320-dark-open-filter-panel",
+    "violations": [],
+    "passes": 18
+  }
+]

@@ -1,0 +1,275 @@
+{
+  "task": "36.2 first wave A-C",
+  "baselineHead": "746d293a36b66757b3b320b4c4cc9ab22cc27e65",
+  "generatedAt": "2026-11-30T12:18:19.394863+00:00",
+  "releaseStatus": "READY WITH KNOWN ISSUES",
+  "liveVerification": "PENDING",
+  "files": [
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/README.md",
+      "bytes": 11463,
+      "sha256": "b28038c9a49e8a11c06108107b8a3729eebcf88c95883760e5f5555f36f24e84",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/acceptance.json",
+      "bytes": 3303,
+      "sha256": "0a8d1ddcaefa0724326eb6dab58b43ca0c8d1d49fdc0b9ed833ac08b11946134",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/after/1440-dark.png",
+      "bytes": 209076,
+      "sha256": "da2098f798f09c6de2e35ee20b505aa47117a0d739933492984d73956e1b3575",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/after/1440-light.png",
+      "bytes": 207270,
+      "sha256": "4916f4d03005b6ce8cb4eed3ff9fa9f9fbbabc13617124cfdea116c25d9a5cbe",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/after/375-dark.png",
+      "bytes": 91156,
+      "sha256": "3eca9b4a091dc4a5a0b484b3e07a24879bb61b05735515d26b2df000c5d901a7",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/after/375-light.png",
+      "bytes": 90174,
+      "sha256": "1db3792eebd437090294d5099cbce31fc74cbf75f25725cd5bd56b63f8226e01",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/after/results.json",
+      "bytes": 3338,
+      "sha256": "3b10b7af8b8931adeb0d18513381a173bb5fea5a3c0653b529be9d359e50fc4c",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/before/1440-dark.png",
+      "bytes": 290420,
+      "sha256": "83e4db170c40c0ed217cbd93e0676937d12fc9b4afb18c25e90b208dbb50a49d",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/before/1440-light.png",
+      "bytes": 287877,
+      "sha256": "43ee02049e0ed4d54e90683640eb735cb88e318e814c7336b84a44b793fc4a44",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/before/375-dark.png",
+      "bytes": 92959,
+      "sha256": "b791ae34325bae22f9ff6346dd0a309611a488286ae38563f236c5adce071a0d",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/before/375-light.png",
+      "bytes": 88399,
+      "sha256": "780b8bfb4fd0f1a3eac113acf48ab68eb5adc2a0e50567c0ca069be4e1025f33",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/before/results.json",
+      "bytes": 1744,
+      "sha256": "0b476ab15f8857ecdc92a3b2dca9b2c9ddf51ee9aeeec423f91bd5776e4546b0",
+      "role": "local QA evidence"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/data-coverage.json",
+      "bytes": 10726,
+      "sha256": "f330326e2c11ce33d04758371e488541931f656272451eb166fe10ffb2266560",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/guard-self-test.json",
+      "bytes": 182,
+      "sha256": "05b07b3726a6c7ca888c098f4d0be4887ae0f15215c80ce7b748dfcd94dbab7b",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/measurement-baseline.json",
+      "bytes": 3151,
+      "sha256": "fa0165bd22da22e9ba3d0397a4427dce2e7aefcf676cbaa77d7569a1f7286c00",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/performance.json",
+      "bytes": 611,
+      "sha256": "9c8e574e8d5272df34c5255a2b7d9d6c26d81f80b615df147bb630657a38ac4c",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/protection-baseline.json",
+      "bytes": 13571,
+      "sha256": "10b8b1a39a655b0434162c6128d383200a64e562123814b8cc26e4ddcbd1d244",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/protection-result.json",
+      "bytes": 6291,
+      "sha256": "9f04465ae13c1cc31894b0331181aef0ae2982e4ef41da1d261c6b189ab050a0",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/pt-36.2-comparison-regression.log",
+      "bytes": 6772,
+      "sha256": "ca29535cfd6d09b77ade531699b5db1f9738b9abe759b48404413b3060f7105d",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/pt-36.2-regression-tests.log",
+      "bytes": 11982,
+      "sha256": "24eb7501d015de53c831e6815a45eb555ebb6dc6ddb936cd2dc2e50cfc6f723b",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/pt-36.2-targeted-tests.log",
+      "bytes": 6981,
+      "sha256": "e2c4e9d65bd399b9cfa95888218891702e5d5e8a8fbcfa39de17f64375088437",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/public-build.log",
+      "bytes": 483074,
+      "sha256": "e596d623a9fed170a4556773d4abea20ab6757140d4945f88cec0040f25a3f3f",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/render-baseline.json.gz",
+      "bytes": 1086378,
+      "sha256": "4173d6a11ebd4cf08897ef34574c1abae6138d49f0a7abfcf26987832e8f35ac",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/growth-36.2/tests.json",
+      "bytes": 1364,
+      "sha256": "ce6375367b6e5af042ac0c5858e0d52ba64807a5f0d58786741a3f80c7ff2f2e",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/search/imports/2026-11-30/bing/pfotentechnik.de_KeywordReport_11_30_2026.csv",
+      "bytes": 53608,
+      "sha256": "6327ae864a56ac9f9ec4803a64ba4b55be5100d2142f8aea9b1daa9a92ee505b",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/search/imports/2026-11-30/bing/pfotentechnik.de_PageTrafficReport_11_30_2026.csv",
+      "bytes": 9637,
+      "sha256": "6943f1b9d992eb79f6686619e23164a0d269948c74b94ff3d7ec9a520fc970dd",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/search/imports/2026-11-30/bing/pfotentechnik.de_SearchPerformanceOverview_All_11_30_2026.csv",
+      "bytes": 3722,
+      "sha256": "a72947bc850ac9ee0efb4b718b5c124b257d6e249a7cb624cfad7de7ddc82ba8",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/search/imports/2026-11-30/manifest.json",
+      "bytes": 2555,
+      "sha256": "ead2a398d74099308550af90dca1435d0270da695942e2062b2b204928fa59c2",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/growth-36.2/protect.py",
+      "bytes": 8869,
+      "sha256": "6170a1347a159fc2c820b45f31a754e0f38a25b32b3eee479f4105108482d555",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+      "bytes": 21300,
+      "sha256": "b495681a7603f2c0d4c44b855e45a66b0a1d502febd784cd3d8e1dbc0c52a012",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+      "bytes": 8096,
+      "sha256": "4a70af6f820063ba3e817ad2b29e4c7d816c24bf073512af55c09f9ec0188a19",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketProductCard.astro",
+      "bytes": 5614,
+      "sha256": "e37aa1d1fee9161eaf2df072ea19b3b265bcd9d73d50696cca1014b6f3eb5ecd",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/marketClient.ts",
+      "bytes": 6975,
+      "sha256": "4899e1e9640c311ea75a42e987964a19392bad196efeb84a339917835017c417",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/data/seo/bing-dashboard-ranges.json",
+      "bytes": 189307,
+      "sha256": "1eef33508d6532089c1903416ad87eb229c4af73b92d19871521c197eae427c2",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/src/data/seo/bing-dashboard.json",
+      "bytes": 152408,
+      "sha256": "6e6fc1a6db66b349c904bec61c43a55f6c274be5ef0e3a4b494c3868416bcba0",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/src/data/seo/search-dashboard-ranges.json",
+      "bytes": 890940,
+      "sha256": "db4ba364e8e4eb7f209cc4ad9ab35aeab93f934f22473e93a1bf729af7f4816c",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/src/data/seo/search-dashboard.json",
+      "bytes": 373710,
+      "sha256": "0b145420c2cb3e948ecab8bbcd7bdf744de0443e8628037d2efa2f5fc42d454e",
+      "role": "prior Bing import prerequisite"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/buildMarketProduct.mjs",
+      "bytes": 6931,
+      "sha256": "49c94e156517a915132c287de83dedbf18b9bebe54aad73772066eb36c88327a",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/pilots.mjs",
+      "bytes": 515,
+      "sha256": "1259eef07c3b5dbe18a8b6b8b155a8028b604b98c733b344e0dfcd7ac83e3306",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/smartMatch.mjs",
+      "bytes": 3599,
+      "sha256": "8ab9839421b971a981a61683274b68d8cc3a9129229a7f2b326e1030d3ddb439",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/vergleiche/[comparison].astro",
+      "bytes": 8677,
+      "sha256": "79dcba07665c046e4503efc44c910d1e7f4ae7fd55926d99b5a99d0c5df830f7",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/test/growth-36.2.browser.mjs",
+      "bytes": 13152,
+      "sha256": "d39a44f9b7c16c3a86a5c1fbb0a1342d4fca8a792aeca7bbd5bafe0a647569bd",
+      "role": "implementation and acceptance"
+    },
+    {
+      "file": "apps/pfotentechnik/test/growth-36.2.test.mjs",
+      "bytes": 6359,
+      "sha256": "8868f537f27a739d15415694cfa06011c1969cefdc01ecc39d41c0f258b7c469",
+      "role": "implementation and acceptance"
+    }
+  ],
+  "privateCredentialsIncluded": false,
+  "publicReleaseDirectory": "apps/pfotentechnik/dist",
+  "excludedPrivateDirectories": [
+    ".search",
+    ".gsc",
+    ".admin-dist"
+  ],
+  "manifestSelfHashOmitted": true
+}

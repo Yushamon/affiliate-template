@@ -1,0 +1,40 @@
+/* Only the PfotenTechnik homepage opts in; following sections keep their width. */
+main.container.container--home:has([data-home-full-bleed]){width:100%;max-width:none;margin:0;padding:0!important}
+.container--home .pt-home[data-home-full-bleed]{width:100%;max-width:none;margin:0}
+.pt-home[data-home-full-bleed]>:not(.pt-home__hero){width:min(calc(100% - 2 * clamp(1rem,4vw,4rem)),100rem);margin-inline:auto;box-sizing:border-box}
+.pt-home[data-home-full-bleed] .pt-home__hero{width:100%;min-height:clamp(560px,72svh,720px);margin:0;border:0;border-radius:0;box-shadow:none;background:#081b16}
+.pt-home[data-home-full-bleed] .pt-home__hero-content{width:min(calc(100% - 2 * clamp(1rem,4vw,4rem)),100rem);max-width:100rem;margin-inline:auto;padding:clamp(2.5rem,5vh,4.5rem) 0;box-sizing:border-box}
+.pt-home[data-home-full-bleed] .pt-home__hero h1{max-width:13ch;margin:0;font-size:clamp(3rem,5.4vw,5.5rem);line-height:1.02;overflow-wrap:normal;color:#fff}
+.pt-home[data-home-full-bleed] .pt-home__hero-copy{max-width:48ch;color:#fff}
+.pt-home[data-home-full-bleed] .pt-home__hero-signals{color:#fff}
+.pt-home[data-home-full-bleed] .pt-home__hero-media img{object-position:50% 55%}
+.pt-home[data-home-full-bleed] .pt-home__hero-shade{background:linear-gradient(90deg,rgba(4,18,15,.94),rgba(4,18,15,.76) 37%,rgba(4,18,15,.16) 68%,rgba(4,18,15,.05)),linear-gradient(0deg,rgba(4,18,15,.32),transparent 55%)}
+.pt-home[data-home-full-bleed] .pt-home__hero .pt-home__button--secondary{background:rgba(5,20,17,.5);color:#fff;border-color:rgba(255,255,255,.6)}
+@media(max-width:780px){
+ .pt-home[data-home-full-bleed] .pt-home__hero{min-height:min(660px,calc(100svh - 73px))}
+ .pt-home[data-home-full-bleed] .pt-home__hero-media{height:64%;bottom:auto}
+ .pt-home[data-home-full-bleed] .pt-home__hero-media img{object-position:78% 50%}
+ .pt-home[data-home-full-bleed] .pt-home__hero-shade{background:linear-gradient(180deg,rgba(4,18,15,.02),rgba(4,18,15,.08) 24%,rgba(4,18,15,.8) 46%,#081b16 65%,#081b16)}
+ .pt-home[data-home-full-bleed] .pt-home__hero-content{justify-content:flex-end;padding:1.4rem 0}
+ .pt-home[data-home-full-bleed] .pt-home__hero h1{max-width:19ch;font-size:clamp(1.9rem,8.5vw,2.25rem);line-height:1.04}
+ .pt-home[data-home-full-bleed] .pt-home__hero-copy{max-width:48ch;font-size:.93rem;line-height:1.45;margin-top:.85rem}
+ .pt-home[data-home-full-bleed] .pt-home__hero .pt-home__actions{display:grid;grid-template-columns:1.15fr 1fr;gap:.65rem;margin-top:1rem}
+ .pt-home[data-home-full-bleed] .pt-home__hero .pt-home__button{min-width:0;min-height:52px;padding:.6rem;font-size:.84rem;line-height:1.25}
+ .pt-home[data-home-full-bleed] .pt-home__hero-signals{margin-top:1rem;gap:.4rem .75rem;font-size:.71rem}
+}
+.pt-home[data-home-full-bleed] .pt-home__hero .pt-home__button--primary{--pt-color-action-bg:#8adcb0;--pt-color-action-bg-hover:#a3e7c2;--pt-color-action-text:#0b281b;background:#8adcb0;color:#0b281b;-webkit-text-fill-color:#0b281b}
+
+/* Phone refinement: intrinsic content height, reserved photo area and no clipping at larger text. */
+@media(max-width:600px){
+ .pt-home[data-home-full-bleed] .pt-home__hero{min-height:560px}
+ .pt-home[data-home-full-bleed] .pt-home__hero-media{height:61%;max-height:340px}
+ .pt-home[data-home-full-bleed] .pt-home__hero-media img{object-position:78% 50%}
+ .pt-home[data-home-full-bleed] .pt-home__hero-shade{background:linear-gradient(180deg,rgba(4,18,15,.02),rgba(4,18,15,.06) 110px,rgba(4,18,15,.72) 220px,#081b16 335px,#081b16)}
+ .pt-home[data-home-full-bleed] .pt-home__hero-content{padding-top:220px;padding-bottom:1.1rem}
+ .pt-home[data-home-full-bleed] .pt-home__hero h1{font-size:clamp(1.68rem,7.8vw,2rem);line-height:1.05;overflow-wrap:anywhere;hyphens:auto}
+ .pt-home[data-home-full-bleed] .pt-home__hero-copy{margin-top:.75rem;font-size:.9rem;line-height:1.48;color:#e0eae4;text-wrap:pretty}
+ .pt-home[data-home-full-bleed] .pt-home__hero .pt-home__actions{margin-top:.85rem;gap:.6rem}
+ .pt-home[data-home-full-bleed] .pt-home__hero .pt-home__button{min-height:48px!important;padding:.65rem .6rem!important;font-size:.82rem!important;line-height:1.25!important;overflow-wrap:anywhere;word-break:normal;hyphens:none}
+ .pt-home[data-home-full-bleed] .pt-home__hero-signals{margin-top:.75rem;gap:.25rem .65rem;font-size:.65rem;line-height:1.4;font-weight:500;color:#d0dfd8}
+ .pt-home[data-home-full-bleed] .pt-home__hero-signals li::before{width:3px;height:3px;flex:none;opacity:.8}
+}

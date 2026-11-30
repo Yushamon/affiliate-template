@@ -1,4 +1,5 @@
 ---
+import ProductScore from "@affiliate-core/components/ProductScore.astro";
 import OptimizedImage from "@affiliate-core/components/OptimizedImage.astro";
 import { filterSelfLinkItems } from "../domain/content/internalUrlPolicy";
 
@@ -73,9 +74,7 @@ const visibleItems = filterSelfLinkItems(
               <div class="pt-next-steps__topline">
                 <span class="pt-next-steps__label">{item.eyebrow}</span>
                 {typeof item.score === "number" && (
-                  <span class="pt-next-steps__score">
-                    <strong>{Math.round(item.score)}</strong><small>/ 100</small>
-                  </span>
+                  <div class="pt-next-steps__score"><ProductScore value={item.score} variant="mark" linkMethodology={false}/></div>
                 )}
                 {typeof item.score !== "number" && item.stat && (
                   <span class="pt-next-steps__stat">

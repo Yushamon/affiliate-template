@@ -1,0 +1,21 @@
+{
+  "conflicts": [
+    "gift-guide-37.0: historical 110-product hash baseline",
+    "gift-guide-37.1: historical approved evidence revision hash"
+  ],
+  "evidence": [
+    {
+      "file": "apps/pfotentechnik/src/content/products/aqara-smart-pet-feeder-c1.md",
+      "currentSha256": "d33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07",
+      "headSha256": "d33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07",
+      "unchangedFromHead": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-granary-camera-feeder.md",
+      "currentSha256": "b372d56617a3e9b5733073fadf9321aaf6f82fe6b8eedb47b47f71b909f052bd",
+      "headSha256": "b372d56617a3e9b5733073fadf9321aaf6f82fe6b8eedb47b47f71b909f052bd",
+      "unchangedFromHead": true
+    }
+  ],
+  "action": "No product or old baseline reset; retain these two failures explicitly."
+}

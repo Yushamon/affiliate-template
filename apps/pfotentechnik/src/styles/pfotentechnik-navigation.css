@@ -1,0 +1,27 @@
+/* 36.3: independently releasable navigation skin. Link tree remains in Header. */
+.site-header-v2[data-navigation-design=compact]{box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.site-header-v2[data-navigation-design=compact] .header-container-v2{min-height:72px;padding-block:0;column-gap:1.5rem}
+.site-header-v2[data-navigation-design=compact] .brand-lockup{flex:none}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-link{min-height:44px;border:0;border-radius:8px;font-size:.86rem;padding:.7rem .7rem;font-weight:650}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-link--emphasis{background:transparent;color:var(--pt-color-text-muted)}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-link:is(:hover,:focus-visible,.is-current){background:var(--pt-color-surface-soft);color:var(--pt-color-text)}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-link.is-current{box-shadow:inset 0 -2px 0 var(--pt-color-brand-600)}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-panel{padding:.65rem;border-radius:14px;gap:.2rem;box-shadow:0 16px 40px rgb(0 0 0/.14)}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-item{min-height:48px;font-size:.84rem;line-height:1.35}
+.site-header-v2[data-navigation-design=compact] :is(a,summary,button):focus-visible{outline:3px solid var(--pt-color-brand-600);outline-offset:3px}
+@media(min-width:64rem){
+ .site-header-v2[data-navigation-design=compact] .header-container-v2{display:flex;flex-flow:row nowrap;align-items:center;justify-content:space-between;min-height:75px;height:75px;max-width:1440px}
+ .site-header-v2[data-navigation-design=compact] .main-nav-v2{width:auto;flex:0 1 auto;margin:0;grid-column:auto;background:transparent!important}
+ .site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop{display:flex;flex-flow:row nowrap;gap:.2rem}
+}
+@media(max-width:63.99rem){
+ /* Keep only the comparison controls sticky on small screens. */
+ .site-header-v2[data-navigation-design=compact]{position:relative;top:auto}
+ .site-header-v2[data-navigation-design=compact] .nav-toggle-button{border:0;box-shadow:none;border-radius:10px}
+ .site-header-v2[data-navigation-design=compact] .main-nav-v2{max-height:calc(100dvh - 92px);overscroll-behavior:contain;border-radius:14px}
+}
+
+/* Quiet advice emphasis also satisfies AA in the expanded mobile menu. */
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__mobile-link--emphasis{background:var(--pt-color-surface-soft);color:var(--pt-color-text)}
+.site-header-v2[data-navigation-design=compact] .main-nav-v2__mobile-link--emphasis:is(:hover,:focus-visible,.is-current){background:var(--pt-color-surface-soft);color:var(--pt-color-text)}
+.site-header-v2[data-navigation-design=compact] :is(.main-nav-v2__mobile-link,.main-nav-v2__desktop-item):is(:hover,:focus-visible,.is-current){color:var(--pt-color-text);background:var(--pt-color-surface-soft)}

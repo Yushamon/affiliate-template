@@ -1,0 +1,83 @@
+{
+  "pass": true,
+  "stage": "before",
+  "checks": [],
+  "layouts": [
+    {
+      "width": 375,
+      "scroll": 375,
+      "theme": "light",
+      "cards": 0
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "theme": "dark",
+      "cards": 0
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "theme": "light",
+      "cards": 0
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "theme": "dark",
+      "cards": 0
+    }
+  ],
+  "performance": {
+    "domContentLoaded": 96.09999999962747,
+    "load": 96.09999999962747,
+    "resources": [
+      {
+        "name": "/_astro/ProjectLayout.v7_o78gD.css",
+        "bytes": 287194,
+        "decoded": 286894,
+        "duration": 16.200000001117587
+      },
+      {
+        "name": "/_astro/EditorialTransparency.DCXPqkhu.css",
+        "bytes": 15618,
+        "decoded": 15318,
+        "duration": 14.800000000745058
+      },
+      {
+        "name": "/_astro/_comparison_.GrU3U8MU.css",
+        "bytes": 56735,
+        "decoded": 56435,
+        "duration": 15
+      },
+      {
+        "name": "/_astro/hero.DsBkFtOC_1gDFah.webp",
+        "bytes": 20644,
+        "decoded": 20344,
+        "duration": 12.400000000372529
+      },
+      {
+        "name": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+        "bytes": 19208,
+        "decoded": 18908,
+        "duration": 12.300000000745058
+      },
+      {
+        "name": "/_astro/thumbnail.xHGBIb4o_bVRuL.webp",
+        "bytes": 5222,
+        "decoded": 4922,
+        "duration": 11.400000000372529
+      },
+      {
+        "name": "/favicon.svg",
+        "bytes": 700,
+        "decoded": 400,
+        "duration": 2
+      }
+    ]
+  },
+  "errors": [],
+  "failedResponses": [],
+  "blockedExternal": [],
+  "networkRequests": 8
+}

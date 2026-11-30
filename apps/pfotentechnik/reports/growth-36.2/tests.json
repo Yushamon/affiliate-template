@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-11-30T12:15:11.937288+00:00",
+  "fullHistoricalSuiteRun": false,
+  "runs": [
+    {
+      "tests": 76,
+      "pass": 76,
+      "fail": 0,
+      "scope": "market, commerce, comparison data, Amazon",
+      "failures": [],
+      "log": "pt-36.2-targeted-tests.log"
+    },
+    {
+      "tests": 42,
+      "pass": 39,
+      "fail": 3,
+      "scope": "ownership costs, consequences, finalists, media, privacy",
+      "failures": [
+        {
+          "name": "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+          "previouslyDocumented": true
+        },
+        {
+          "name": "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+          "previouslyDocumented": true
+        },
+        {
+          "name": "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+          "previouslyDocumented": true
+        }
+      ],
+      "log": "pt-36.2-regression-tests.log"
+    },
+    {
+      "scope": "all comparison regression test modules (overlaps earlier runs)",
+      "tests": 55,
+      "pass": 55,
+      "fail": 0,
+      "failures": [],
+      "log": "pt-36.2-comparison-regression.log"
+    }
+  ],
+  "historicalReference": "reports/integrated-release-35.11/historical-conflicts.json",
+  "browser": "after/results.json",
+  "protection": "protection-result.json"
+}

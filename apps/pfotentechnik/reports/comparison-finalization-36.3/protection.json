@@ -1,0 +1,1626 @@
+{
+  "pass": true,
+  "failures": [],
+  "pagesCompared": 270,
+  "contentFilesCompared": 271,
+  "historicalFilesCompared": 164,
+  "protectedGroups": {
+    "A": 49,
+    "B": 20,
+    "C": 1
+  },
+  "experimentInboundLinks": 398,
+  "byteIdenticalImageAliases": [
+    {
+      "old": "https://pfotentechnik.de/_astro/thumbnail.CBcnFiIc_ZrEGED.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.CBcnFiIc_Z29QeDz.webp",
+      "sha256": "f9cd4101036d724746c1c58bc7758403f6511c8ebd0d00033da0f19896f1400d",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/comparison.D3f-gyO8_Z1QWbhk.webp",
+      "new": "https://pfotentechnik.de/_astro/hero.D3f-gyO8_1rilvU.webp",
+      "sha256": "6f8f4441f5fbd1866608cd7db3f258dc123a97c1b6e43a82923903b6a6308ab7",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/thumbnail.CBcnFiIc_ZrEGED.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.CBcnFiIc_Z29QeDz.webp",
+      "sha256": "f9cd4101036d724746c1c58bc7758403f6511c8ebd0d00033da0f19896f1400d",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.D_s6W1Hx_1XemT6.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.D_s6W1Hx_ZJUFMk.webp",
+      "sha256": "f3b8109c546995b489e1bf357a0ddaafb897f12ff7a38db0a10aa1b977499a00",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/comparison.CnG-6mJb_220HRv.webp",
+      "new": "https://pfotentechnik.de/_astro/hero.CnG-6mJb_Z1n5YWl.webp",
+      "sha256": "718d04384b7de6c2bf051d929eb77016f93ba30392fcb47439b690b71bac0d94",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/comparison.Ds8fl37U_Z8kCke.webp",
+      "new": "https://pfotentechnik.de/_astro/hero.Ds8fl37U_2nbvfV.webp",
+      "sha256": "bf35f3f918c926b00b99d19bf2fab2f9caa7e07475acc5ca62eb6b8b64360e2c",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.B4CZo3cO_Z2iNRBe.webp",
+      "new": "https://pfotentechnik.de/_astro/thumbnail.B4CZo3cO_234rtU.webp",
+      "sha256": "b9486f8675a305df3b5dc37d86bc9145b5665f2517729cccb2246e62ab011c69",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.B_4jxojf_Z12hHb7.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.B_4jxojf_Z1adphS.webp",
+      "sha256": "7060f3b6c7a60f3aef9d4b9c8f19d5b67f157ccf0342c943575ee6c665f6cf6b",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.DsBkFtOC_1RPI3b.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.DsBkFtOC_otyFg.webp",
+      "sha256": "519d0baed856748a569fecdca9922fcb16aa307148bd280e3c57465527eee956",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/thumbnail.Ck4CJm48_Z1t9Q9L.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.Ck4CJm48_DU029.webp",
+      "sha256": "c78edb18787ea8d1e1536c9385b55dc882d0e1b3b9f1ddf9a47166a3e41fd5c0",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/gallery-2.BeT9XGoy_ZbnvBM.webp",
+      "new": "https://pfotentechnik.de/_astro/hero.BeT9XGoy_2qh8km.webp",
+      "sha256": "78d6141b5a04123b1d5a29eb979099de3ccc1059cccc2aaadcd52f00ec78a6c4",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.BqCVNUKR_1laEOH.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.BqCVNUKR_1Mslgs.webp",
+      "sha256": "2cb2d57760c6b17a390fb068d763955a616bc2ef93b739fcb19a74addc5a5167",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.Dp2ZidvM_1tY5AG.webp",
+      "new": "https://pfotentechnik.de/_astro/gallery-4.Dp2ZidvM_1k3nP6.webp",
+      "sha256": "bc402af655f11effa0a6e7f7f45295e0fd82a2f06ed14abcd284622391109eba",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/thumbnail.xHGBIb4o_kFBGl.webp",
+      "new": "https://pfotentechnik.de/_astro/gallery-1.xHGBIb4o_ZWfMSi.webp",
+      "sha256": "c36d91efc98111147f291a6815ec256c3a7a9381198f77a0096df92cded85365",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.UrlUYPKQ_II8jl.webp",
+      "new": "https://pfotentechnik.de/_astro/gallery-2.UrlUYPKQ_Z2vvoVS.webp",
+      "sha256": "66216edcd40492974226258be596fb05054d4a16861021c3ad2f1ab01d89a3ac",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/thumbnail.p9OBEfff_1jwdDa.webp",
+      "new": "https://pfotentechnik.de/_astro/hero.p9OBEfff_beKEv.webp",
+      "sha256": "cedcdc78233b5a6a7621874ca14067159650980aab456319c031e9f144df02ac",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.lmX5G4g7_22yS6a.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.lmX5G4g7_1TlKhJ.webp",
+      "sha256": "9e88abbfec59ca9b847eae468cdb915390579928dd712c132900cd26af0b581f",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    },
+    {
+      "old": "https://pfotentechnik.de/_astro/hero.DluEXvmh_Q6LTx.webp",
+      "new": "https://pfotentechnik.de/_astro/comparison.DluEXvmh_Z2s7LSY.webp",
+      "sha256": "9c56643cbbdb25fdff1827921cc6365576c6c5db479b11448117292eb8d900db",
+      "reason": "Astro names a byte-identical deduplicated image after another source asset; image contents unchanged."
+    }
+  ],
+  "scope": "36.3 plus explicitly authorized homepage hero; original 35.5 baseline/T0 unchanged.",
+  "rawGuardPass": false,
+  "ratingBoundaryReport": "rating-identity.json",
+  "ratingLogicUnchanged": true,
+  "ratingPagesWithBoundedPresentationChanges": 196,
+  "rawGuardReport": "protection-raw.json",
+  "rawFailures": [
+    {
+      "kind": "non-pilot-render",
+      "route": "/automatische-katzentoiletten/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/futterautomat-bei-uebergewicht/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/futterautomat-hund/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/futterautomat-im-urlaub/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/futterautomat-katze/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/futterautomat-und-ernaehrung/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/gps-tracker/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/haustierkameras/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/aqara/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/brook/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/cat-mate/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/catit/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/devoko/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/enabot/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/flappie/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/furbo/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/garmin/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/honeyguardian/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/imipaw/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/invoxia/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/mova/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/neakasa/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/oneisall/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/onlycat/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/paj-gps/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/pawbby/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/pawfit/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/pawsync/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/petkit/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/petlibro/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/petsafe/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/petsnowy/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/pettec/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/petwalk/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/philips/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/prothelis/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/reolink/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/satellai/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/surefeed/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/tractive/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/weenect/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/whisker/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/wopet/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/xiaomi/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/hersteller/zeromouse/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/katzenklappen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/katzentrinkbrunnen-dauerbetrieb-urlaub/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/katzentrinkbrunnen-laut-pumpe/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/aqara-smart-pet-feeder-c1/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/brook-glass-pet-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/cat-mate-335-pet-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/cat-mate-c200/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/cat-mate-c300/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/cat-mate-c500/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/cat-mate-elite-355w/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/cat-mate-shell-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/catit-pixi-smart-6-meal-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/catit-pixi-smart-trinkbrunnen/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/catit-pixi-standard-trinkbrunnen/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/catit-pixi-vision-smart-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/devoko-90l-automatisches-katzenklo/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/enabot-ebo-air-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/enabot-rola-mini/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/enabot-rola-pettracker/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/flappie/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/furbo-360-hundekamera/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/furbo-360-katzenkamera/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/furbo-mini-360/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/garmin-alpha-t-20/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/garmin-alpha-tt-25/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/honeyguardian-a305d/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/honeyguardian-a68/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/honeyguardian-smart-pet-feeder-s305d/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/imipaw-3l-automatic-cat-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/invoxia-biotracker-2026/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/litter-robot-4/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/litter-robot-5-pro/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/mova-suretrack-pro/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/neakasa-m1-lite/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/neakasa-m1-plus/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/neakasa-riko/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/oneisall-2-2l-cordless-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/oneisall-2-in-1-feeder-water/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/oneisall-3-2l-cordless-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/oneisall-3-5l-cordless-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/oneisall-5l-automatic-cat-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/oneisall-7l-dog-water-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/onlycat-mikrochip-katzenklappe/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/paj-pet-finder-4g-mini/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/pawbby-smart-pet-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/pawfit-3/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/pawsync-smart-pet-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-3-pro-uvc/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-5-mini/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-max-2-uvc/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-max-cordless/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-solo-2-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-solo-se/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-eversweet-ultra/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-fresh-element-infinity/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-fresh-element-solo/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-puramax-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-purobot-crystal-duo/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-purobot-max-3/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-purobot-max-pro-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-yumshare-dual-hopper/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petkit-yumshare-solo-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-air-automatic-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-air-wifi-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-capsule-dog-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-dockstream-2-smart/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-dockstream-2-smart-cordless/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-dockstream-cordless/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-dockstream-rfid-smart/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-glacier-ultrafiltration/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-granary-2-vision/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-granary-camera-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-granary-dual-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-granary-wifi-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-luma-smart-litter-box/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-one-rfid-smart-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-polar-wet-food-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-scout-smart-camera/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-space-smart-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petlibro-stainless-steel-fountain/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsafe-freshfeed-refrigerated-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsafe-healthy-pet-simply-feed/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsafe-mikrochip-katzenklappe/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsafe-petporte-smart-flap/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsafe-smart-feed-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsafe-streamside-trinkbrunnen/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petsnowy-snow-plus/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/pettec-cam-360/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/petwalk-medium-tiertuer/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/philips-pet-series-paw3210-02/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/prothelis-area-pets/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/reolink-e1-zoom/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/satellai-collar-go/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/surefeed-microchip-pet-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/surefeed-microchip-pet-feeder-connect/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/sureflap-dualscan-mikrochip-katzenklappe/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/sureflap-mikrochip-katzenklappe/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/sureflap-mikrochip-katzenklappe-connect/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/tractive-cat-6-mini/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/tractive-dog-6/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/tractive-dog-6-xl/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/weenect-xs/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/weenect-xt/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/wopet-cube-air-ca10/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/wopet-heritage-view-camera-feeder/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/wopet-patrol-f07-pro/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/wopet-pioneer-f01-plus/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/xiaomi-smart-pet-food-feeder-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/xiaomi-smart-pet-fountain-2/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/produkt/zeromouse-2-0/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/ratgeber/technikgeschenke-haustiere/",
+      "fields": [
+        "words",
+        "links"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/smarte-futterautomaten/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/trinkbrunnen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/trinkbrunnen-fuer-katzen-sinnvoll/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/trinkbrunnen-fuer-kitten-sicher/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/trinkbrunnen-hund/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/trinkbrunnen-seniorenkatzen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-automatische-katzentoiletten/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-berufstaetige/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-hunde/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-kleine-hunde/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-mehrtierhaushalte/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-seniorenkatzen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-welpen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-mit-akku/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-mit-edelstahl-napf/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-mit-kamera/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-ohne-wlan/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-futterautomaten-unter-100-euro/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-gps-tracker-fuer-hunde/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-gps-tracker-fuer-katzen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-haustierkameras/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-mikrochip-katzenklappen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-hunde/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/futterautomat-fuer-grosse-hunde/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/futterautomat-gegen-schlingen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/futterautomat-mit-app/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/gps-tracker-mit-langer-akkulaufzeit/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/gps-tracker-ohne-abo/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/katzenklappen-mit-app-und-beuteerkennung/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/vergleiche/kleine-gps-tracker-fuer-katzen/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/welcher-futterautomat-ist-der-richtige/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/wie-laut-sind-automatische-futterautomaten/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/wie-viele-mahlzeiten-hund/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/wie-viele-mahlzeiten-katze/",
+      "fields": [
+        "words"
+      ]
+    },
+    {
+      "kind": "non-pilot-render",
+      "route": "/wie-viele-wasserstellen-katze/",
+      "fields": [
+        "words"
+      ]
+    }
+  ],
+  "authorizedHomeCopyChanges": {
+    "Alltagsproblem wählen": "Passende Technik finden",
+    "Vergleiche öffnen": "Produkte vergleichen",
+    "Regelmäßig aktualisiert": "Eigene Bewertungskriterien"
+  },
+  "authorizedRenderChanges": [
+    {
+      "route": "/",
+      "field": "words",
+      "removed": "Unabhängige Orientierung für smarte Haustiertechnik",
+      "reason": "Explicit user instruction: remove the redundant small heading above the unchanged H1.",
+      "exactlyThisTextRemovedAndEverythingElseRetained": true
+    }
+  ]
+}

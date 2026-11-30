@@ -1,0 +1,87 @@
+{
+  "capturedAt": "2026-11-30T17:25:46.412058+00:00",
+  "scope": "36.3 local implementation and current mobile-hero finalization",
+  "A-comparison": {
+    "status": "READY WITH KNOWN ISSUES",
+    "issues": [
+      "Desktop Lighthouse performance 85 to 79, LCP 1.65s to 2.25s; larger product image is LCP.",
+      "Two historical product-hash tests remain failing, source files unchanged from HEAD."
+    ]
+  },
+  "B-global-navigation": {
+    "status": "READY",
+    "headerDesktopPx": 76,
+    "headerMobilePx": 73,
+    "all270PageHeaderLinksPreserved": true
+  },
+  "C-home-hero": {
+    "status": "READY",
+    "scope": "Hero and header; whole-home pre-existing issues remain outside this change.",
+    "mobileHeightReductionPx": [
+      84.203125,
+      100,
+      100,
+      100
+    ],
+    "testedMobileWidths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "lightAndDark": true,
+    "desktopGeometryPreserved": true,
+    "largeTextGrowsWithoutClipping": true,
+    "homeLCPNoMaterialLabRegression": true
+  },
+  "D-editorial-rating": {
+    "status": "READY",
+    "existingValuesCompared": 1127,
+    "newPilotBindings": 12,
+    "scoreLogicUnchanged": true,
+    "scale": "0–100, existing scale and verdict helper"
+  },
+  "publicBuild": {
+    "pass": true,
+    "pages": 270,
+    "privacyFiles": 6089,
+    "textArtifacts": 321,
+    "privacyViolations": 0
+  },
+  "relevantTests": {
+    "total": 264,
+    "pass": 262,
+    "historicalFailures": 2,
+    "newFailures": 0
+  },
+  "comparisonBrowser": {
+    "pass": true,
+    "baseViews": 16,
+    "stateChecks": 24,
+    "axeScans": 42,
+    "axeViolations": 0
+  },
+  "heroBrowser": {
+    "pass": true,
+    "baseViews": 16,
+    "axeScans": 16,
+    "axeViolations": 0,
+    "largeTextViews": 2
+  },
+  "liveVerified": "NOT PERFORMED — no publication authorized",
+  "gitMutation": "No commit, push or deployment performed",
+  "knownOutsideScope": [
+    "Whole homepage Lighthouse accessibility remains 95/100 due unchanged closing CTA contrast and decision-link name mismatches."
+  ],
+  "artifacts": [
+    "README.md",
+    "release-files.json",
+    "performance-summary.json",
+    "hero-mobile-acceptance.json",
+    "protection.json",
+    "rating-identity.json",
+    "navigation-and-products.json",
+    "historical-test-conflicts.json",
+    "visual-review.json"
+  ]
+}

@@ -6,8 +6,9 @@ import { getPriceDisplay } from "@affiliate-core/comparison/price";
 import type { ComparisonProduct, ComparisonViewModel } from "@affiliate-core/comparison/model";
 import { resolveMediaSource } from "../../domain/mediaResolver.mjs";
 
-type Props = { model: ComparisonViewModel };
-const { model } = Astro.props as Props;
+type Props = { model: ComparisonViewModel; secondaryHeading?: boolean };
+const { model, secondaryHeading = false } = Astro.props as Props;
+const Heading = secondaryHeading ? 'h2' : 'h1';
 const first = model.verdict.winner;
 const second = model.verdict.alternative;
 const products = [first, second].filter(Boolean) as ComparisonProduct[];
@@ -21,7 +22,7 @@ const imageSource = (image: ComparisonProduct["image"]) => resolveMediaSource(im
 
 <div class="rc33" data-comparison-production="33.3">
   <section class="rc33__hero" aria-labelledby="rc33-title">
-    <header><span>Direktvergleich</span><h1 id="rc33-title">{model.title}</h1><p>{model.description}</p></header>
+    <header><span>Direktvergleich</span><Heading id="rc33-title">{model.title}</Heading><p>{model.description}</p></header>
     <div class="rc33__stage" aria-label="Die zwei wichtigsten Modelle im Vergleich">
       {products.map((product, index) => {
         const price = getPriceDisplay(product.price);

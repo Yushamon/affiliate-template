@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "stateChecks": [
+    "mobile-and-desktop-navigation-keyboard-focus-escape-and-menus",
+    "consistent-five-feature-slots-and-real-product-title-image-links",
+    "title-and-image-actually-navigate-to-canonical-product-not-merchant",
+    "mobile-initial-results-and-closed-panel",
+    "singleton-and-unchanged-facets-hidden-on-all-surfaces",
+    "dynamic-intersection-hides-singleton-next-option",
+    "restored-singleton-active-filters-remain-visible",
+    "native-dialog-tab-trap",
+    "escape-scroll-unlock-and-focus-restoration",
+    "restored-zero-state-owns-its-constraints-without-silent-relaxation",
+    "recovery-action-may-intentionally-restore-one-match",
+    "editorial-why-and-cost-limits-remain-accessible",
+    "useful-singleton-preference-only-sorts-without-filtering",
+    "restored-invalid-price-range-announced",
+    "same-central-rule-price-options-and-unknown-price-exclusion",
+    "untruncated-sort-menu-and-unknown-prices-last",
+    "selection-includes-added-catalog-model-and-existing-component",
+    "differences-based-on-actually-selected-products",
+    "remove-comparison-items-and-disable-unavailable-action",
+    "os-dark-palette-without-runtime-theme-attribute",
+    "ten-filter-reaction-measurements",
+    "no-javascript-cards-editorial-and-offers-preserved"
+  ],
+  "frameResponseMilliseconds": [
+    15.399999998509884,
+    16.5,
+    16.199999999254942,
+    16.800000000745058,
+    17.100000001490116,
+    16,
+    17.399999998509884,
+    16.600000001490116,
+    16.099999997764826,
+    17.100000001490116
+  ],
+  "cdpInteractionRoundTripMilliseconds": [
+    22.900165999999444,
+    10.534083000002283,
+    19.218417000000045,
+    9.242958999999246
+  ],
+  "unavailableRealDataStates": [
+    "complete ownership costs",
+    "multiple eligible offers for one model",
+    "missing original product image"
+  ],
+  "note": "No model data invented to manufacture screenshots."
+}

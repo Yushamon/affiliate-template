@@ -1,0 +1,126 @@
+{
+  "pass": true,
+  "stage": "after",
+  "checks": [
+    "SSR-ten-products-visible-without-prior-selection",
+    "wet-food-excludes-unverified-and-dry-only",
+    "strict-combined-requirements-show-empty-with-relaxations",
+    "explicit-relaxation-keeps-other-requirement",
+    "reset-restores-all-results",
+    "offline-function-only-explicitly-documented",
+    "price-sort-unknown-last",
+    "preference-visible-removable-and-selects-fit-sort",
+    "optional-manual-comparison-reuses-existing-picker",
+    "bounded-local-telemetry-no-form-inputs-or-organic-claims",
+    "merchant-link-security-attributes",
+    "keyboard-navigation-and-visible-focus-target",
+    "protected-guide-experiment-product-and-other-comparison-isolated",
+    "no-javascript-server-rendered-products-and-links"
+  ],
+  "layouts": [
+    {
+      "width": 375,
+      "scroll": 375,
+      "theme": "light",
+      "cards": 10,
+      "firstResultTop": 838.015625,
+      "firstProductTitleTop": 856.015625
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "theme": "dark",
+      "cards": 10,
+      "firstResultTop": 838.015625,
+      "firstProductTitleTop": 856.015625
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "theme": "light",
+      "cards": 10
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "theme": "dark",
+      "cards": 10
+    }
+  ],
+  "performance": {
+    "domContentLoaded": 133.40000000037253,
+    "load": 144.5,
+    "resources": [
+      {
+        "name": "/_astro/ProjectLayout.v7_o78gD.css",
+        "bytes": 287194,
+        "decoded": 286894,
+        "duration": 24.40000000037253
+      },
+      {
+        "name": "/_astro/EditorialTransparency.DCXPqkhu.css",
+        "bytes": 15618,
+        "decoded": 15318,
+        "duration": 23.399999998509884
+      },
+      {
+        "name": "/_astro/_comparison_.GrU3U8MU.css",
+        "bytes": 56735,
+        "decoded": 56435,
+        "duration": 23.59999999962747
+      },
+      {
+        "name": "/_astro/MarketComparison.Rlsh-cyM.css",
+        "bytes": 9028,
+        "decoded": 8728,
+        "duration": 25.899999998509884
+      },
+      {
+        "name": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.tn9ZMloY.js",
+        "bytes": 7948,
+        "decoded": 7648,
+        "duration": 26.199999999254942
+      },
+      {
+        "name": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+        "bytes": 20644,
+        "decoded": 20344,
+        "duration": 25.90000000037253
+      },
+      {
+        "name": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+        "bytes": 19208,
+        "decoded": 18908,
+        "duration": 26.90000000037253
+      },
+      {
+        "name": "/_astro/hero.xHGBIb4o_Z1zoH1M.webp",
+        "bytes": 5222,
+        "decoded": 4922,
+        "duration": 35.19999999925494
+      },
+      {
+        "name": "/_astro/thumbnail.CeJgScme_Z496li.webp",
+        "bytes": 1724,
+        "decoded": 1424,
+        "duration": 4.199999999254942
+      },
+      {
+        "name": "/_astro/hero.B_4jxojf_Z1K8VOV.webp",
+        "bytes": 4232,
+        "decoded": 3932,
+        "duration": 5.300000000745058
+      },
+      {
+        "name": "/favicon.svg",
+        "bytes": 700,
+        "decoded": 400,
+        "duration": 3.600000001490116
+      }
+    ]
+  },
+  "errors": [],
+  "failedResponses": [],
+  "blockedExternal": [],
+  "networkRequests": 170
+}

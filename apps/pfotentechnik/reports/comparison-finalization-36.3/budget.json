@@ -1,0 +1,130 @@
+{
+  "products": 12,
+  "confirmedPrice": 5,
+  "unknownPrice": 7,
+  "visiblePriceOptions": [
+    {
+      "key": "minPrice",
+      "value": "54.99",
+      "count": 5,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-granary-wifi-feeder",
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-granary-2-vision",
+        "petlibro-air-automatic-feeder",
+        "petlibro-granary-dual-feeder"
+      ]
+    },
+    {
+      "key": "minPrice",
+      "value": "109.99",
+      "count": 4,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-granary-wifi-feeder",
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-granary-2-vision",
+        "petlibro-granary-dual-feeder"
+      ]
+    },
+    {
+      "key": "minPrice",
+      "value": "119.99",
+      "count": 3,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-granary-2-vision",
+        "petlibro-granary-dual-feeder"
+      ]
+    },
+    {
+      "key": "minPrice",
+      "value": "199.99",
+      "count": 2,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-granary-2-vision"
+      ]
+    },
+    {
+      "key": "budget",
+      "value": "109.99",
+      "count": 2,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-granary-wifi-feeder",
+        "petlibro-air-automatic-feeder"
+      ]
+    },
+    {
+      "key": "budget",
+      "value": "119.99",
+      "count": 3,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-granary-wifi-feeder",
+        "petlibro-air-automatic-feeder",
+        "petlibro-granary-dual-feeder"
+      ]
+    },
+    {
+      "key": "budget",
+      "value": "199.99",
+      "count": 4,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-granary-wifi-feeder",
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-air-automatic-feeder",
+        "petlibro-granary-dual-feeder"
+      ]
+    },
+    {
+      "key": "budget",
+      "value": "269.99",
+      "count": 5,
+      "active": false,
+      "visible": true,
+      "slugs": [
+        "petlibro-granary-wifi-feeder",
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-granary-2-vision",
+        "petlibro-air-automatic-feeder",
+        "petlibro-granary-dual-feeder"
+      ]
+    }
+  ],
+  "hiddenPriceOptions": [
+    {
+      "key": "minPrice",
+      "value": "269.99",
+      "count": 1,
+      "active": false,
+      "visible": false,
+      "slugs": [
+        "petlibro-granary-2-vision"
+      ]
+    },
+    {
+      "key": "budget",
+      "value": "54.99",
+      "count": 1,
+      "active": false,
+      "visible": false,
+      "slugs": [
+        "petlibro-air-automatic-feeder"
+      ]
+    }
+  ],
+  "policy": "Shared commerce resolver: EUR, verified variant/merchant, available price state, <=14 days, no future timestamp. Unknown price never satisfies either bound. No external refresh."
+}

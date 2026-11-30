@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "kind": "REAL Amazon network test, not fixture",
+  "credentialVersion": "3.2",
+  "oauth": {
+    "success": false,
+    "endpoint": "https://api.amazon.co.uk/auth/o2/token"
+  },
+  "catalog": {
+    "success": false,
+    "error": "AssociateNotEligible",
+    "localClassification": "account-not-eligible",
+    "marketplace": "www.amazon.de",
+    "operation": "GetItems",
+    "requestedAsin": "B0B9XZ96PH",
+    "productsReturned": 0
+  },
+  "partnerTagAssignmentConfirmed": false,
+  "priceCoverage": {
+    "observedProducts": 0,
+    "pricesReturned": 0,
+    "currencyConfirmed": false,
+    "availabilityConfirmed": false,
+    "affiliateResponseLinkConfirmed": false,
+    "imagesConfirmed": false,
+    "variantsConfirmed": false
+  },
+  "batch": {
+    "attempted": false,
+    "reason": "First real single request explicitly denied eligibility"
+  },
+  "attempts": {
+    "singleItem": 2,
+    "reason": "Initial existing workflow, then SDK-conform request and split OAuth/catalog status; no batch or retry loop"
+  },
+  "apiPayloadPersisted": false,
+  "credentialValuesInEvidence": false
+}

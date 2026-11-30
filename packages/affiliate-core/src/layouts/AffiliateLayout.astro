@@ -42,6 +42,7 @@ interface Props {
   noindex?: boolean;
   webAnalyticsToken?: string;
   foundation?: boolean;
+  compactNavigation?: boolean;
   headerLinks?: Array<{
     label: string;
     href: string;
@@ -236,6 +237,7 @@ const faqSchema = createFaqSchema(faq);
       content="width=device-width, initial-scale=1"
     />
 
+    <slot name="head" />
     <title>{pageTitle}</title>
 
     <meta
@@ -387,6 +389,7 @@ const faqSchema = createFaqSchema(faq);
     <Header
       projectName={projectConfig.projectName}
       links={headerLinks}
+      compactNavigation={Astro.props.compactNavigation ?? false}
     />
 
     <main class:list={["container", isHome && "container--home", mainClass]}>

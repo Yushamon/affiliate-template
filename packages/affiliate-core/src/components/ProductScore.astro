@@ -7,10 +7,12 @@ import EditorialScore from "./EditorialScore.astro";
  * this primitive only presents its already-normalized value consistently.
  */
 interface Props {
-  value: number;
+  value: number | null;
   scale?: 5 | 10 | 100;
-  variant?: "ring" | "ring-compact" | "inline" | "compact" | "standard" | "detailed";
+  variant?: "ring" | "ring-compact" | "inline" | "compact" | "standard" | "detailed" | "mark";
   methodologyHref?: string;
+  linkMethodology?: boolean;
+  renderEmptyShell?: boolean;
   showMethodology?: boolean;
   label?: string;
   description?: string;

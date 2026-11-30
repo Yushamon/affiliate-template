@@ -59,10 +59,10 @@ test('unresolved DE offer cannot expose a price or bypass mapping through a lega
   assert.ok(offers.every(o=>!o.purchasable && !o.canLink && o.current===null));
   assert.equal(deriveProductOperations(data).availability,'unknown');
 });
-test('confirmed Amazon remains available when PETLIBRO is unresolved or fetch fails',async t=>{
+test('neutral Amazon link remains usable when PETLIBRO is unresolved or fetch fails',async t=>{
   const doc=await document(t,product({availability:'available',availabilityUpdated:now,offers:[unresolved]}));
   const result=await checkProductPrice('integrity',{find:()=>readProductDocument(doc.file),checkLegacy:async()=>{},refresh:async()=>{throw Error('timeout');},persist:updateProductOffer});
-  assert.equal(result.record.availability,'available');assert.equal(result.record.purchasable,true);
+  assert.equal(result.record.availability,'available');assert.equal(result.record.purchasable,false);assert.ok(resolveCommerceOffers(result.record).some(o=>o.canLink)||result.record.affiliateAvailable);
   const saved=await readProductDocument(doc.file);assert.equal(saved.data.availability,'available');
   assert.equal(saved.data.offers[0].availability,'unknown');assert.match(saved.data.offers[0].error,/timeout/);
 });

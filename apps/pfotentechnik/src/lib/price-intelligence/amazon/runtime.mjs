@@ -9,7 +9,8 @@ import { amazonInventory } from './inventory.mjs';
 export const credentialFile = path.join(SEARCH_DIR, 'amazon-creators.json');
 const statusFile = path.join(SEARCH_DIR, 'amazon-creators-status.json');
 let client, signature, previous = {};
-try { previous = JSON.parse(fs.readFileSync(statusFile, 'utf8')); } catch {}
+const isolatedTest = !!process.env.NODE_TEST_CONTEXT;
+if (!isolatedTest) try { previous = JSON.parse(fs.readFileSync(statusFile, 'utf8')); } catch {}
 export function loadAmazonConfig(env = process.env, file = credentialFile) {
   let local = {};
   if (fs.existsSync(file)) {
@@ -25,9 +26,9 @@ export function loadAmazonConfig(env = process.env, file = credentialFile) {
 function persistStatus(status) {
   // Only enumerated status/counters/dates; never credentials, tokens, raw bodies,
   // prices, titles, images or API links in durable storage or audit logs.
-  const safe = { configured: status.configured, connected: status.connected, access: status.access,
+  const safe = { configured: status.configured, authenticated: status.authenticated, authenticatedAt: status.authenticatedAt, connected: status.connected, access: status.access,
     lastSuccessfulAt: status.lastSuccessfulAt || previous.lastSuccessfulAt || null,
-    lastError: status.lastError, successfulProducts: status.successfulProducts,
+    lastError: status.lastError, productsRead: status.productsRead, successfulProducts: status.successfulProducts,
     failedProducts: status.failedProducts, requestsThisProcess: status.requestsThisProcess,
     quota: null, retryAt: status.retryAt, publicationMode: status.publicationMode };
   fs.mkdirSync(SEARCH_DIR, { recursive: true });
@@ -35,9 +36,11 @@ function persistStatus(status) {
   fs.writeFileSync(temporary, JSON.stringify(safe) + '\n', { mode: 0o600 }); fs.renameSync(temporary, statusFile); previous = safe;
 }
 export function amazonClient() {
-  const config = loadAmazonConfig();
+  // Unit tests must use injected clients/fixtures, never the laptop's live account.
+  // The explicit live CLI and local admin run outside node --test.
+  const config = isolatedTest ? {credentialId:'',credentialSecret:'',version:'',partnerTag:''} : loadAmazonConfig();
   const next = createHash('sha256').update(JSON.stringify(config)).digest('hex');
-  if (!client || next !== signature) { client?.close(); signature = next; client = createAmazonClient({ config, onStatus: persistStatus }); }
+  if (!client || next !== signature) { client?.close(); signature = next; client = createAmazonClient({ config, onStatus: isolatedTest ? () => {} : persistStatus }); }
   return client;
 }
 export function amazonStatus() {
@@ -47,6 +50,7 @@ export function amazonStatus() {
       lastError: status.lastError || previous.lastError || null,
       access: !status.configured ? 'credentials-missing' : status.access,
       eligibility: status.access === 'available' ? 'confirmed-by-api' : status.access === 'account-not-eligible' ? 'not-eligible-confirmed-by-api' : 'unknown',
+      lastProbe: previous.authenticatedAt ? { authenticated: previous.authenticated === true, authenticatedAt: previous.authenticatedAt, access: previous.access } : null,
       credentialLocation: '.search/amazon-creators.json', marketplace: 'www.amazon.de' };
   } catch { return { configured: false, connected: false, access: 'invalid-local-config', eligibility: 'unknown', lastError: 'invalid-local-config', quota: null }; }
 }
@@ -56,7 +60,7 @@ export async function testAmazonConnection(documents) {
   if (!asin) return { ...amazonStatus(), test: { ok: false, error: 'no-unambiguous-asin', apiProducts: 0 } };
   try {
     const result = await amazonClient().getItems([asin], { force: true });
-    return { ...amazonStatus(), test: { ok: result[0]?.ok === true, asin, apiProducts: result.filter(r => r.ok).length, priceAvailable: result[0]?.value?.current != null, error: result[0]?.error ?? null } };
+    return { ...amazonStatus(), test: { ok: result[0]?.productRead === true || result[0]?.ok === true, asin, apiProducts: result.filter(r => r.productRead || r.ok).length, priceAvailable: result[0]?.value?.current != null, error: result[0]?.error ?? null } };
   } catch (error) { return { ...amazonStatus(), test: { ok: false, error: error.code ?? 'temporary-error', apiProducts: 0 } }; }
 }
 export async function prepareAmazonRefresh(documents) {
@@ -64,7 +68,7 @@ export async function prepareAmazonRefresh(documents) {
   if (!amazonStatus().configured || !inventory.eligibleAsins.length) return;
   const api = amazonClient();
   // Establish real access with one item before any larger request group.
-  if (!api.status().connected) { const probe = await api.getItems(inventory.eligibleAsins.slice(0, 1)); if (!probe[0]?.ok) throw new AmazonError(probe[0]?.error ?? 'product-not-returned'); }
+  if (!api.status().connected) { const probe = await api.getItems(inventory.eligibleAsins.slice(0, 1)); if (!probe[0]?.ok && !probe[0]?.productRead) throw new AmazonError(probe[0]?.error ?? 'product-not-returned'); }
   await api.getItems(inventory.eligibleAsins);
 }
 export async function inspectAmazonOffer(document, offerId = 'legacy', documents = [document]) {

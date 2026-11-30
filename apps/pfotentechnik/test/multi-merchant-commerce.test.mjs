@@ -15,8 +15,9 @@ const now=Date.parse('2026-09-21T12:00:00Z');
 const price=(current=119.99)=>({current,currency:'EUR',status:'unknown',checkedAt:'2026-09-21T10:00:00Z'});
 const official=(overrides={})=>({id:'petlibro-de',merchant:'petlibro',network:'awin',program:'petlibro-de',officialProductUrl:'https://de.petlibro.com/products/dockstream-2-smart-fountain?variant=123',mappingStatus:'verified',verifiedAt:'2026-09-21',commerceDataProvider:'shopify-product',variantId:'123',expectedSku:'PL-WF116-31W',price:price(),priceState:'available',availability:'available',evidenceSources:[{source:'PETLIBRO',url:'https://de.petlibro.com/products/dockstream-2-smart-fountain',accessedAt:'2026-09-21',assertion:'Identity verified',fields:['officialProductUrl'],sourceType:'officialStore'}],...overrides});
 const product=(offers=[])=>({slug:'petlibro-example',productStatus:'active',price:price(149.99),priceState:'available',availability:'available',affiliate:{url:'https://www.amazon.de/dp/B012345678?tag=yusha0f-21'},offers});
+const comparableProduct=(offers=[])=>({...product(offers),affiliate:{provider:'official',url:'https://shop.example.de/device'}});
 const resolve=(data,context)=>resolveCommerceOffers(data,context,{now});
-test('Amazon only retains existing affiliate target and price',()=>{const r=resolve(product());assert.equal(r.length,1);assert.equal(r[0].merchant,'amazon');assert.equal(r[0].affiliateUrl,product().affiliate.url);assert.equal(r[0].current,149.99);});
+test('Amazon retains affiliate target and private stored price but publishes no static price',()=>{const r=resolve(product());assert.equal(r.length,1);assert.equal(r[0].merchant,'amazon');assert.equal(r[0].affiliateUrl,product().affiliate.url);assert.equal(r[0].current,null);assert.equal(r[0].price.current,149.99);});
 
 test('existing Amazon short links retain their URL and PartnerNet identity',()=>{const p=product();p.affiliate.url='https://amzn.to/3Twv3YG';const offer=resolve(p)[0];assert.equal(offer.merchant,'amazon');assert.equal(offer.network,'partnernet');assert.equal(offer.affiliateUrl,p.affiliate.url);});
 
@@ -26,8 +27,8 @@ test('mismatched destination variant cannot advertise another variant price',asy
 });
 test('PETLIBRO only works without Amazon or legacy fields',()=>{const r=resolve({slug:'p',offers:[official()]});assert.equal(r.length,1);assert.ok(r[0].canLink);assert.match(r[0].affiliateUrl,/awin1/);});
 test('Amazon and PETLIBRO coexist without mutating product or neutral evidence',()=>{const p={...product([official()]),evidenceSources:[{url:official().officialProductUrl}]};const before=JSON.stringify(p);assert.equal(resolve(p).length,2);assert.equal(JSON.stringify(p),before);assert.ok(!p.evidenceSources[0].url.includes('awin1'));});
-test('PETLIBRO cheaper sorts only verified comparable totals, commission excluded',()=>{const offers=resolve(product([official()]));offers.forEach(o=>Object.assign(o,{comparisonKey:'same-unit',shipping:0}));const r=compareCommerceOffers(offers);assert.equal(r.cheapestId,'petlibro-de');assert.equal(r.saving,30);});
-test('Amazon cheaper sorts first regardless of commission',()=>{const offers=resolve(product([official({price:price(199.99)})]));offers.forEach(o=>Object.assign(o,{comparisonKey:'same-unit',shipping:0}));assert.equal(compareCommerceOffers(offers).cheapestId,'legacy');});
+test('PETLIBRO cheaper sorts only verified comparable totals, commission excluded',()=>{const offers=resolve(comparableProduct([official()]));offers.forEach(o=>Object.assign(o,{comparisonKey:'same-unit',shipping:0}));const r=compareCommerceOffers(offers);assert.equal(r.cheapestId,'petlibro-de');assert.equal(r.saving,30);});
+test('Other retailer cheaper sorts first regardless of commission',()=>{const offers=resolve(comparableProduct([official({price:price(199.99)})]));offers.forEach(o=>Object.assign(o,{comparisonKey:'same-unit',shipping:0}));assert.equal(compareCommerceOffers(offers).cheapestId,'legacy');});
 test('unknown price permits verified destination with no price/savings claim',()=>{const r=resolve(product([official({price:price(null)})]));assert.ok(r[1].canLink);assert.equal(r[1].current,null);assert.equal(compareCommerceOffers(r).cheapestId,null);});
 test('stale, future and failed prices are never advertised',()=>{for(const patch of [{price:{...price(),checkedAt:'2026-08-01'}},{price:{...price(),checkedAt:'2027-01-01'}},{error:'provider failed'}])assert.equal(resolve({offers:[official(patch)]})[0].current,null);});
 test('variant mismatch, unknown shipping or currency excludes comparisons',()=>{const a=resolve(product([official()]));a.forEach(o=>Object.assign(o,{comparisonKey:'same',shipping:0}));for(const field of ['comparisonKey','currency','shipping']){const b=structuredClone(a);b[1][field]=field==='shipping'?null:'different';assert.equal(compareCommerceOffers(b).cheapestId,null);}});
@@ -45,7 +46,7 @@ test('atomic offer persistence preserves legacy fields, nested editorial YAML an
 test('public commerce UI retains disclosure and contains no network-specific parameters',async()=>{const box=await fs.readFile(new URL('../src/components/product-experience-2/PriceBox2.astro',import.meta.url),'utf8');assert.match(box,/affiliate-hinweis/);assert.match(box,/data-placement/);assert.ok(!/awinmid|awinaffid|clickref|Convert-a-Link|MasterTag/.test(box));});
 
 test('persisted legacy comparison metadata participates without mutating resolved offers',()=>{
-  const p=product([official({comparisonKey:'unit-123',shipping:0})]);
+  const p=comparableProduct([official({comparisonKey:'unit-123',shipping:0})]);
   Object.assign(p.price,{comparisonKey:'unit-123',shipping:0});
   assert.equal(compareCommerceOffers(resolve(p)).cheapestId,'petlibro-de');
 });
@@ -58,7 +59,7 @@ test('verified exact variant supersedes generic same-shop price while retaining 
   const empty=compareCommerceOffers(resolve(p));assert.equal(empty.offers.length,0);assert.equal(empty.hasConfiguredOffers,true);
 });
 
-test('Cockpit persists two independent prices and uses both in public offers',async()=>{
+test('Cockpit preserves both stored prices while only the eligible merchant price is public',async()=>{
   const dir=await fs.mkdtemp(path.join(os.tmpdir(),'pt-two-prices-'));
   try {
     const file=path.join(dir,'p.md');
@@ -70,7 +71,7 @@ test('Cockpit persists two independent prices and uses both in public offers',as
     await setManualProductPrice({slug:'petlibro-example',offerId:'legacy',current:'139,95',currency:'EUR',availability:'available'},deps);
     doc=await readProductDocument(file);
     assert.equal(doc.data.price.current,139.95);assert.equal(doc.data.offers[0].price.current,109.95);
-    assert.deepEqual(resolveCommerceOffers(doc.data).map(o=>o.current),[139.95,109.95]);
+    assert.deepEqual(resolveCommerceOffers(doc.data).map(o=>o.current),[null,109.95]);
     await setManualProductPrice({slug:'petlibro-example',offerId:'petlibro-de',current:'',currency:'EUR',availability:'available'},deps);
     doc=await readProductDocument(file);
     assert.equal(doc.data.price.current,139.95);assert.equal(doc.data.offers[0].price.current,null);

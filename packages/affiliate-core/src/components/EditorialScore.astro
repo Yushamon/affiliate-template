@@ -1,4 +1,5 @@
 ---
+import { projectConfig } from "@app/project.config";
 import {
   getEditorialScoreLabel,
   getEditorialScoreTone,
@@ -6,10 +7,12 @@ import {
 } from "../utils/editorialScore";
 
 interface Props {
-  value: number;
+  value: number | null;
   scale?: 5 | 10 | 100;
-  variant?: "inline" | "compact" | "standard" | "detailed" | "ring" | "ring-compact";
+  variant?: "inline" | "compact" | "standard" | "detailed" | "ring" | "ring-compact" | "mark";
   methodologyHref?: string;
+  linkMethodology?: boolean;
+  renderEmptyShell?: boolean;
   showMethodology?: boolean;
   label?: string;
   description?: string;
@@ -21,29 +24,41 @@ const {
   scale = 100,
   variant = "compact",
   methodologyHref = "/so-bewerten-wir/",
+  linkMethodology = false,
+  renderEmptyShell = false,
   showMethodology = variant === "detailed",
   label = "PfotenTechnik-Score",
   description,
   class: className
 } = Astro.props;
 
-const score = toEditorialScore(value, scale);
+const hasScore = typeof value === "number" && Number.isFinite(value);
+const score = toEditorialScore(hasScore ? value : 0, scale);
+const branded = projectConfig.projectName === "PfotenTechnik";
+const publicDescription = branded ? description?.replace(/^Redaktionelle Eignungsbewertung\b/, "Redaktionelle Produktbewertung") : description;
+const isMark = variant === "mark";
 const isRing = variant === "ring" || variant === "ring-compact";
 
-const verdict = getEditorialScoreLabel(score);
+const Identity = linkMethodology ? "a" : "span";
+const verdict = hasScore ? getEditorialScoreLabel(score) : "";
 
 const tone = getEditorialScoreTone(score);
 ---
 
-<div
+{(hasScore || renderEmptyShell) && (<div
   class:list={[
     "pt-score",
     `pt-score--${variant}`,
     `pt-score--${tone}`,
     className
   ]}
-  aria-label={`PfotenTechnik-Score ${score} von 100: ${verdict}`}
+  role="group"
+  hidden={!hasScore}
+  data-editorial-score={hasScore ? score : undefined}
+  data-score-identity={branded ? "pfotentechnik" : undefined}
+  aria-label={hasScore ? `PfotenTechnik-Score ${score} von 100: ${verdict}` : undefined}
 >
+  {branded && <Identity class="pt-score__identity" href={linkMethodology ? methodologyHref : undefined} title={linkMethodology ? "PfotenTechnik-Bewertungsmethodik öffnen" : undefined}>{isMark ? <>PfotenTechnik<span class="pt-score__identity-suffix">-Bewertung</span></> : "PfotenTechnik-Bewertung"}</Identity>}
   <div class="pt-score__summary">
     {isRing ? (
       <div
@@ -56,21 +71,21 @@ const tone = getEditorialScoreTone(score);
         aria-hidden="true"
       >
         <span class="pt-score__ring-inner">
-          <strong class="pt-score__value">{score}</strong>
+          <strong class="pt-score__value"><span data-editorial-score-value>{hasScore ? score : ""}</span>{isMark && <small>/100</small>}</strong>
           <small>/100</small>
         </span>
       </div>
     ) : (
-      <strong class="pt-score__value">{score}</strong>
+      <strong class="pt-score__value"><span data-editorial-score-value>{hasScore ? score : ""}</span>{isMark && <small>/100</small>}</strong>
     )}
 
-    <div class="pt-score__copy">
+    <div class="pt-score__copy" hidden={isMark}>
       <span class="pt-score__verdict">{verdict}</span>
-      <small class="pt-score__label">{description ?? label}</small>
+      <small class="pt-score__label">{publicDescription ?? label}</small>
     </div>
   </div>
 
-  {!isRing && (
+  {!isRing && !isMark && (
     <div
       class="pt-score__track"
       role="meter"
@@ -88,7 +103,7 @@ const tone = getEditorialScoreTone(score);
       <a href={methodologyHref}>So entsteht der Score</a>
     </div>
   )}
-</div>
+</div>)}
 
 <style>
   .pt-score {
@@ -296,4 +311,23 @@ const tone = getEditorialScoreTone(score);
       height: 60px;
     }
   }
+
+  /* PfotenTechnik identity: one numeric system, no seal or customer-review stars. */
+  .pt-score[data-score-identity="pfotentechnik"]{display:grid;gap:.25rem;border:0;background:none;padding:0;--pt-score-tone-accent:var(--pt-color-text);}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__identity{font-size:.68rem;font-weight:650;line-height:1.3;color:var(--score-muted);text-decoration:none;min-height:24px;display:inline-flex;align-items:center;width:fit-content}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__identity:hover{text-decoration:underline;text-underline-offset:3px}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__identity:focus-visible{outline:3px solid var(--pt-color-brand-600);outline-offset:3px}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__ring{width:auto;height:auto;flex-basis:auto;display:block;border-radius:0;background:none;box-shadow:none}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__ring-inner{width:auto;height:auto;display:flex;align-items:baseline;gap:.2rem;border-radius:0;background:none;box-shadow:none}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__ring .pt-score__value{font-size:2rem;line-height:1.1;letter-spacing:-.04em}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__ring small{margin:0;font-size:.75rem}
+  .pt-score[data-score-identity="pfotentechnik"] .pt-score__track{display:none}
+  .pt-score--mark[data-score-identity="pfotentechnik"]{gap:0;align-content:start;min-width:0;--score-text:var(--mk-ink,var(--next-text,var(--pt-color-text)));--score-muted:var(--mk-muted,var(--next-muted,var(--pt-color-text-muted)))}
+  .pt-score--mark[data-score-identity="pfotentechnik"] .pt-score__identity{font-size:.64rem;font-weight:600;min-height:14px;line-height:1.35;white-space:nowrap}
+  .pt-score--mark[data-score-identity="pfotentechnik"] .pt-score__summary{gap:0;min-height:18px}
+  .pt-score--mark[data-score-identity="pfotentechnik"] .pt-score__value{font-size:1.2rem;line-height:.9;letter-spacing:-.025em;color:var(--mk-action-ink,var(--score-text));font-weight:800}
+  .pt-score--mark[data-score-identity="pfotentechnik"] .pt-score__value small{font-size:.6rem;margin-left:2px;color:var(--mk-muted,var(--score-muted));font-weight:500;letter-spacing:0}
+  .pt-score .pt-score__copy[hidden]{display:none}
+  @media(max-width:767px){.pt-score--mark .pt-score__identity-suffix{display:none}}
+.pt-score[data-score-identity][hidden]{display:none}
 </style>

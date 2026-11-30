@@ -1,4 +1,5 @@
 ---
+import ProductScore from "@affiliate-core/components/ProductScore.astro";
 import GiftIcon from './GiftIcon.astro';
 import {distinctiveGiftStrength} from '../../domain/gift-guide/transport.ts';
 const {product:p,preview=false,lead=false,peers=[]}=Astro.props;
@@ -12,7 +13,7 @@ const distinct=distinctiveGiftStrength(p,peers);
  <div class="gift-card__body">
   <div class="gift-card__topline"><span class="gift-card__position" data-card-position>{lead?(preview?'Ein erster Einstieg':'Erste Empfehlung'):'Auch einen Blick wert'}</span><span class="gift-card__category" data-card-category>{p.categoryLabel}</span></div>
   <h3><a href={p.route} data-card-title>{p.title}</a></h3>
-  <div class="gift-card__rating"><span data-card-review>Redaktionelle Bewertung</span><strong><span data-card-score>{p.score}</span> <small>/ 100</small></strong></div>
+  <div class="gift-card__rating"><ProductScore value={p.score} variant="mark" linkMethodology renderEmptyShell/></div>
   <p class="gift-card__fit" data-fit-reason>{preview?'Eine Idee zum Kennenlernen. Der Finder prüft deine Anforderungen.':''}</p>
   <p class="gift-card__verification" data-gift-verification hidden></p>
   <div class="gift-card__decision"><div><h4><GiftIcon name="check" size={17}/>Darum ansehen</h4><ul data-card-strengths>{(lead?p.strengths:[distinct].filter(Boolean)).map((text:string)=><li>{text}</li>)}</ul></div><div><h4>Vor dem Schenken</h4><ul data-card-weaknesses>{p.weaknesses.slice(0,1).map((text:string)=><li>{text}</li>)}</ul></div></div>

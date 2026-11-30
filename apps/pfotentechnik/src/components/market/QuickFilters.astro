@@ -1,0 +1,12 @@
+---
+import {filterAvailability} from '../../domain/market/filterRelevance.mjs';
+const {filters,products}=Astro.props;
+const candidates=filterAvailability(products,{}, {},filters).options;
+---
+<div class="market-quick" role="group" aria-label="Schnellfilter" data-quick-filters data-many={candidates.filter(f=>f.visible).length>3||undefined}>
+ {candidates.map(f=><button type="button" data-quick-key={f.key} data-quick-value={f.value} hidden={!f.visible} aria-pressed="false">{f.label}{' '}<span data-quick-count>{f.count}</span></button>)}
+</div>
+<style>
+.market-quick{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0}.market-quick button{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;min-height:44px;padding:.5rem .85rem;border:1px solid var(--mk-line);border-radius:6px;background:var(--mk-surface);color:var(--mk-ink);font:inherit;font-size:.85rem;font-weight:650;cursor:pointer}.market-quick button:hover{border-color:var(--mk-action)}.market-quick button[aria-pressed=true]{background:var(--mk-selected);border-color:var(--mk-action);color:var(--mk-action-ink)}.market-quick button[aria-pressed=true]::before{content:'✓';font-size:.85rem}.market-quick span[data-quick-count]{font-weight:450;color:var(--mk-muted);font-size:.78rem}.market-quick .market-quick__more{display:none}.market-quick button:focus-visible{outline:3px solid var(--mk-focus);outline-offset:3px}@media(max-width:767px){.market-quick{gap:.4rem;margin:.8rem 0}.market-quick button{padding:.45rem .65rem;font-size:.78rem;min-height:44px}.market-quick .market-quick__more{display:inline-flex}}
+@media(max-width:767px){.market-quick[data-many]{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:.25rem}.market-quick[data-many] button{flex:none}.market-quick:has(button:not([hidden])){display:flex}.market-quick:not(:has(button:not([hidden]))){display:none}}
+</style>

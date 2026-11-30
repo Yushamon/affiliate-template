@@ -14,12 +14,15 @@ type Props = {
   rows: ComparisonRow[];
   filters: ComparisonFilter[];
   initialVisibleProducts?: number;
+  initialSelection?: string[];
+  dynamicDifferences?: boolean;
+  id?: string;
 };
 
-const { products, rows, filters } = Astro.props as Props;
+const { products, rows, filters, initialSelection, dynamicDifferences = false, id = "direktvergleich" } = Astro.props as Props;
 
 const maximumSelection = Math.min(4, products.length);
-const defaultSelection = products
+const defaultSelection = initialSelection ?? products
   .slice(0, Math.min(3, maximumSelection))
   .map((product) => product.slug);
 const productFilterData = Object.fromEntries(
@@ -48,11 +51,12 @@ const rowGroups = Array.from(groupedRows.entries());
 ---
 
 <section
-  id="direktvergleich"
+  id={id}
   class="comparison-lab"
   data-comparison-lab
   data-default-selection={JSON.stringify(defaultSelection)}
   data-max-selection={maximumSelection}
+  data-dynamic-differences={dynamicDifferences ? "true" : undefined}
 >
   <header class="comparison-lab__intro">
     <div>
@@ -78,7 +82,7 @@ const rowGroups = Array.from(groupedRows.entries());
   <div class="comparison-lab__picker" aria-label="Produkte für den Vergleich auswählen">
     {products.map((product, index) => {
       const price = getPriceDisplay(product.price);
-      const selected = index < defaultSelection.length;
+      const selected = defaultSelection.includes(product.slug);
 
       return (
         <label
@@ -430,7 +434,9 @@ const rowGroups = Array.from(groupedRows.entries());
       root.querySelectorAll("[data-comparison-row]").forEach((row) => {
         if (!(row instanceof HTMLElement)) return;
         row.hidden =
-          onlyDifferences && row.dataset.difference !== "true";
+          onlyDifferences && (root.dataset.dynamicDifferences === "true"
+            ? new Set(Array.from(row.querySelectorAll("[data-product-panel]")).filter(panel => selected.includes(panel.dataset.productPanel ?? "")).map(panel => panel.textContent.trim().replace(/\s+/g," "))).size <= 1
+            : row.dataset.difference !== "true");
       });
 
       if (count) count.textContent = `${selected.length} von ${MAX_SELECTION} gewählt`;

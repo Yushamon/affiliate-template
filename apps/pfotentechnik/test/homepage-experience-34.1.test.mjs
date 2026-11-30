@@ -45,7 +45,8 @@ test("34.1.1 uses concise, data-backed editorial curation", () => {
 test("homepage metadata ownership and accessible primary structure remain on the route", () => {
   assert.match(route, /<ProjectLayout/);
   assert.match(route, /canonical="\/"/);
-  assert.match(route, /<HomePage model=\{model\} \/>/);
+  assert.match(route, /<HomePage model=\{model\} fullBleedHero \/>/);
+  assert.match(page, /fullBleedHero = false/);
   assert.match(page, /<h1 id="pt-home-title">/);
   assert.equal((page.match(/<h1\b/g) ?? []).length, 1);
 });

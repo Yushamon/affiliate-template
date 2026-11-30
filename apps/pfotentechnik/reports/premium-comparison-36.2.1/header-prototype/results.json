@@ -1,0 +1,735 @@
+{
+  "pass": true,
+  "stage": "header-prototype",
+  "checks": [],
+  "stateChecks": [],
+  "snapshots": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "cardTop": 334.046875,
+      "titleTop": 370.15625,
+      "cardHeight": 424.5,
+      "headerHeight": 73.25,
+      "buyTop": 615.71875,
+      "buyBottom": 661.71875,
+      "viewportHeight": 812,
+      "cls": 0,
+      "loadMs": 219,
+      "htmlBytes": 399415,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.v7_o78gD.css",
+          "bytes": 286894,
+          "transfer": 287194,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_1ufCe4.webp",
+          "bytes": 1794,
+          "transfer": 2094,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.DeoILRuk.css",
+          "bytes": 41937,
+          "transfer": 42237,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.DB2hrbEQ.js",
+          "bytes": 17846,
+          "transfer": 18146,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_Z1f6l50.webp",
+          "bytes": 5234,
+          "transfer": 5534,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_Z1j9F6M.webp",
+          "bytes": 4672,
+          "transfer": 4972,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_Gg9MT.webp",
+          "bytes": 9714,
+          "transfer": 10014,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZiCLhA.webp",
+          "bytes": 4602,
+          "transfer": 4902,
+          "type": "img"
+        },
+        {
+          "url": "/favicon.svg",
+          "bytes": 400,
+          "transfer": 700,
+          "type": "other"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 106,
+          "width": 122,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 106,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 120,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 115,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 106,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "light"
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "cardTop": 334.046875,
+      "titleTop": 370.15625,
+      "cardHeight": 424.5,
+      "headerHeight": 73.25,
+      "buyTop": 615.71875,
+      "buyBottom": 661.71875,
+      "viewportHeight": 812,
+      "cls": 0,
+      "loadMs": 100.29999999701977,
+      "htmlBytes": 399415,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.v7_o78gD.css",
+          "bytes": 286894,
+          "transfer": 287194,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.DeoILRuk.css",
+          "bytes": 41937,
+          "transfer": 42237,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_1ufCe4.webp",
+          "bytes": 1794,
+          "transfer": 2094,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.DB2hrbEQ.js",
+          "bytes": 17846,
+          "transfer": 18146,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_Z1f6l50.webp",
+          "bytes": 5234,
+          "transfer": 5534,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_Z1j9F6M.webp",
+          "bytes": 4672,
+          "transfer": 4972,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZiCLhA.webp",
+          "bytes": 4602,
+          "transfer": 4902,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_Gg9MT.webp",
+          "bytes": 9714,
+          "transfer": 10014,
+          "type": "img"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 106,
+          "width": 122,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 106,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 120,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 115,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 106,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "dark"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "cardTop": 272.25,
+      "titleTop": 313.46875,
+      "cardHeight": 265.65625,
+      "headerHeight": 76,
+      "buyTop": 395.234375,
+      "buyBottom": 439.234375,
+      "viewportHeight": 900,
+      "cls": 0.4581344789858217,
+      "loadMs": 94.80000000074506,
+      "htmlBytes": 399415,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.v7_o78gD.css",
+          "bytes": 286894,
+          "transfer": 287194,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.DeoILRuk.css",
+          "bytes": 41937,
+          "transfer": 42237,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_1ufCe4.webp",
+          "bytes": 1794,
+          "transfer": 2094,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.DB2hrbEQ.js",
+          "bytes": 17846,
+          "transfer": 18146,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_Z1f6l50.webp",
+          "bytes": 5234,
+          "transfer": 5534,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_Z1j9F6M.webp",
+          "bytes": 4672,
+          "transfer": 4972,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZiCLhA.webp",
+          "bytes": 4602,
+          "transfer": 4902,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_Gg9MT.webp",
+          "bytes": 9714,
+          "transfer": 10014,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.Cq20caD6_ZtDbdt.webp",
+          "bytes": 7962,
+          "transfer": 8262,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.WsvToYuH_Z1z25BV.webp",
+          "bytes": 5430,
+          "transfer": 5730,
+          "type": "img"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 180,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 173,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 128,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "light"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "cardTop": 272.25,
+      "titleTop": 313.46875,
+      "cardHeight": 265.65625,
+      "headerHeight": 76,
+      "buyTop": 395.234375,
+      "buyBottom": 439.234375,
+      "viewportHeight": 900,
+      "cls": 0.4581344789858217,
+      "loadMs": 83.5,
+      "htmlBytes": 399415,
+      "resources": [
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ProjectLayout.v7_o78gD.css",
+          "bytes": 286894,
+          "transfer": 287194,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.DeoILRuk.css",
+          "bytes": 41937,
+          "transfer": 42237,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_1ufCe4.webp",
+          "bytes": 1794,
+          "transfer": 2094,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.DB2hrbEQ.js",
+          "bytes": 17846,
+          "transfer": 18146,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_Z1f6l50.webp",
+          "bytes": 5234,
+          "transfer": 5534,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_Z1j9F6M.webp",
+          "bytes": 4672,
+          "transfer": 4972,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZiCLhA.webp",
+          "bytes": 4602,
+          "transfer": 4902,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_Gg9MT.webp",
+          "bytes": 9714,
+          "transfer": 10014,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.Cq20caD6_ZtDbdt.webp",
+          "bytes": 7962,
+          "transfer": 8262,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.WsvToYuH_Z1z25BV.webp",
+          "bytes": 5430,
+          "transfer": 5730,
+          "type": "img"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 180,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 173,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 159,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 128,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "dark"
+    }
+  ],
+  "accessibility": [
+    {
+      "width": 375,
+      "theme": "light",
+      "violations": [],
+      "passes": 22,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "violations": [],
+      "passes": 22,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "passes": 24,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "passes": 24,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "blockedExternal": []
+}

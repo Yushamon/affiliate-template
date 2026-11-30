@@ -11,9 +11,10 @@ interface HeaderLink {
 interface Props {
   projectName: string;
   links: HeaderLink[];
+  compactNavigation?: boolean;
 }
 
-const { projectName, links } = Astro.props as Props;
+const { projectName, links, compactNavigation = false } = Astro.props as Props;
 
 const normalizePath = (value: string) => {
   const pathname = String(value || "/").split(/[?#]/, 1)[0] || "/";
@@ -47,7 +48,7 @@ const adviceLink = orientationLinks.find((link) => link.label === "Kaufberatung"
 const productSectionIsCurrent = productLinks.some((link) => isCurrent(link.href));
 ---
 
-<header class="site-header-v2" data-site-header data-header-version="32.2.1">
+<header class="site-header-v2" data-site-header data-header-version="32.2.1" data-navigation-design={compactNavigation ? "compact" : undefined}>
   <div class="header-container-v2">
     <a href="/" class="brand-lockup" aria-label={`${projectName} – Startseite`}>
       <span class="brand-mark" aria-hidden="true">
@@ -176,6 +177,9 @@ const productSectionIsCurrent = productLinks.some((link) => isCurrent(link.href)
     </nav>
   </div>
 </header>
+{compactNavigation && <noscript><style is:inline>
+  @media(max-width:63.99rem){[data-navigation-design="compact"].site-header-v2 .nav-toggle-button{display:none}[data-navigation-design="compact"] .main-nav-v2{position:static;grid-column:1/-1;visibility:visible;opacity:1;pointer-events:auto;transform:none;max-height:none;width:100%;margin-bottom:1rem;box-sizing:border-box}}
+</style></noscript>}
 
 <script>
   type NavigationHeader = HTMLElement & {
@@ -191,6 +195,7 @@ const productSectionIsCurrent = productLinks.some((link) => isCurrent(link.href)
       if (!button || !navigation) return;
 
       const desktop = window.matchMedia("(min-width: 64rem)");
+      const compact = header.dataset.navigationDesign === "compact";
       const controller = new AbortController();
       const { signal } = controller;
       header.navigationAbortController = controller;
@@ -212,6 +217,7 @@ const productSectionIsCurrent = productLinks.some((link) => isCurrent(link.href)
         navigation.toggleAttribute("data-open", mobileOpen);
         navigation.setAttribute("aria-hidden", String(!mobileOpen && !desktop.matches));
         header.toggleAttribute("data-navigation-open", mobileOpen);
+        if (compact && mobileOpen) navigation.querySelector<HTMLAnchorElement>(".main-nav-v2__mobile a")?.focus();
 
         if (!mobileOpen && restoreFocus) button.focus();
       };
@@ -245,10 +251,18 @@ const productSectionIsCurrent = productLinks.some((link) => isCurrent(link.href)
 
       document.addEventListener("keydown", (event) => {
         if (event.key !== "Escape") return;
-
+        const activeMenu = compact ? header.querySelector<HTMLDetailsElement>("[data-desktop-menu][open]") : null;
         closeDesktopMenus();
+        activeMenu?.querySelector<HTMLElement>("summary")?.focus();
         if (button.getAttribute("aria-expanded") === "true") {
           setOpen(false, true);
+        }
+      }, { signal });
+
+      if (compact) header.addEventListener("focusout", (event) => {
+        if (event.relatedTarget && !header.contains(event.relatedTarget as Node)) {
+          setOpen(false);
+          closeDesktopMenus();
         }
       }, { signal });
 

@@ -1,0 +1,140 @@
+{
+  "baseViews": 16,
+  "menuViews": 4,
+  "findingsCorrected": [
+    "320 px word wrapping and card start",
+    "1024 px card density",
+    "768 px method link/sort overlap",
+    "Light mobile advice contrast",
+    "Dark mobile active-link contrast"
+  ],
+  "reviewed": [
+    {
+      "file": "final/1024-dark.png",
+      "sha256": "33ddab971a597669e55b30c5cf755e5bda789f6a110cf26ec4c7c96ff3ad3dd3",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/1024-light.png",
+      "sha256": "1b1984ce5577492a01ce6b899f434cb6ae76713a74312c9fba1e042bda4f7db1",
+      "review": "Final image visually inspected",
+      "byteIdenticalToIteration2": false
+    },
+    {
+      "file": "final/1440-dark.png",
+      "sha256": "15bbc531336b2fc1facf9d79ded161771011a79c3ca380305d20b98a24908e2c",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/1440-light.png",
+      "sha256": "2384040e95f6ccc28c4052349e4d7c9ce58e593899e3271477b52ac6aaafbd94",
+      "review": "Final image visually inspected",
+      "byteIdenticalToIteration2": false
+    },
+    {
+      "file": "final/1920-dark.png",
+      "sha256": "a92f96db2ed86afb72ff9045e84dca896a99f5fa3f7ce7803edd09b1f610bba7",
+      "review": "Final image visually inspected",
+      "byteIdenticalToIteration2": false
+    },
+    {
+      "file": "final/1920-light.png",
+      "sha256": "a9859e35056447601de9a1169bc11cd147b37fdc7b453b223de795ab2be0c36f",
+      "review": "Final image visually inspected",
+      "byteIdenticalToIteration2": false
+    },
+    {
+      "file": "final/320-dark.png",
+      "sha256": "dc1ed842b4c0996fec2ad635cb40c0032f99879bbb1fe09595810a3212841bf7",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/320-light.png",
+      "sha256": "839a016aa6331e8921717752958320b741db730d493880e9efb5e11c90e6eeef",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/375-dark.png",
+      "sha256": "9fb5f7e46132109e2c0ca9b6ddd3a0db66574ae14653a2d40fcde36a4efb046a",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/375-light.png",
+      "sha256": "fcd33b6da626a525561b5ee661e74fac1646a5dff39da4f766538dc4e47f3917",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/390-dark.png",
+      "sha256": "6b25ad702b3eb03563407a57f3006b7f3c6e03289dca8998d1e3e6293aae9824",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/390-light.png",
+      "sha256": "b77dff3fee0a49f43a0964b2b615d52a09e2216548ce32381090ef4810f5ba0f",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/430-dark.png",
+      "sha256": "af29c8a45592bafe66fe83b05270cf52584a667840958b69ec0c0a15224ec9e2",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/430-light.png",
+      "sha256": "626abc2693b71dac54c66350ff9457b76f0654b06692c4a60009a437d23db468",
+      "review": "Visually inspected; byte-identical previously inspected image",
+      "byteIdenticalToIteration2": true
+    },
+    {
+      "file": "final/768-dark.png",
+      "sha256": "1f88a7e63b78f2b09bb8b48bdb88ca296a4a9fcda478362b29acf7b27ccce67d",
+      "review": "Final image visually inspected",
+      "byteIdenticalToIteration2": false
+    },
+    {
+      "file": "final/768-light.png",
+      "sha256": "c99dc7ca0df2b063def78d870722eb9c6adc8f9a686a1a4852eeea11fb29430c",
+      "review": "Final image visually inspected",
+      "byteIdenticalToIteration2": false
+    },
+    {
+      "file": "final/mobile-navigation-light.png",
+      "sha256": "f305b1badae8a9c269c52a8ddf05f50d8650143b569dfa449138124a185833eb",
+      "review": "Visually inspected menu, settled open state"
+    },
+    {
+      "file": "final/mobile-navigation-dark.png",
+      "sha256": "23e13e4f3004118382fc35da39af9c1ac562173c8f5a2cd1e16c8a7ac23883b9",
+      "review": "Visually inspected menu, settled open state"
+    },
+    {
+      "file": "final/desktop-navigation-light.png",
+      "sha256": "399d026bf88c4be2896f5469b06a6a49599babd4bf6184aa418e4de1cdc3a8e4",
+      "review": "Visually inspected menu, settled open state"
+    },
+    {
+      "file": "final/desktop-navigation-dark.png",
+      "sha256": "3c09d6f4846df974e64126df24648af76582c11b61e0e1a33159e7d8286350bc",
+      "review": "Visually inspected menu, settled open state"
+    }
+  ],
+  "otherStatesReviewed": [
+    "mobile filter panel",
+    "zero results",
+    "why device expanded",
+    "desktop selected comparison",
+    "mobile detail comparison",
+    "home dark desktop",
+    "product detail mobile",
+    "guide desktop"
+  ],
+  "note": "Review covers real headless Chrome captures; no generated mockups. Old failed runs retained in iteration-1 and iteration-2."
+}

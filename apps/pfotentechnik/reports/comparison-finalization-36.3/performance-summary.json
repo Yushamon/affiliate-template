@@ -1,0 +1,621 @@
+{
+  "capturedAt": "2026-11-30T17:25:46.412058+00:00",
+  "protocol": "Sequential local gzip server, no cache, fresh headless Chrome; same Lighthouse simulated throttling. Accepted runs took place after build and browser checks ended. Earlier runs during build discarded.",
+  "comparisonBefore": "Existing pre-premium snapshot /private/tmp/pt3621-before-dist, 10 products",
+  "homeBefore": "Full-bleed hero immediately before mobile refinement /private/tmp/pt363-before-mobile-dist, 660px phone hero; same current header.",
+  "homeAfter": "Current public production build, 560–575.8px phone hero.",
+  "measurements": [
+    {
+      "scope": "comparison",
+      "stage": "before",
+      "mode": "mobile",
+      "lighthouseVersion": "13.6.0",
+      "performance": 98.0,
+      "accessibility": 96.0,
+      "LCPms": 1661.3262,
+      "CLS": 0.06512332864180155,
+      "TBTms": 0,
+      "FCPms": 1661.3262,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 14,
+          "transferSize": 166036
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 7,
+          "transferSize": 59112
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 4,
+          "transferSize": 57390
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 45874
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 1,
+          "transferSize": 3082
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "comparison",
+      "stage": "before",
+      "mode": "desktop",
+      "lighthouseVersion": "13.6.0",
+      "performance": 85.0,
+      "accessibility": 97.0,
+      "LCPms": 1653.4719,
+      "CLS": 0.08282006172839505,
+      "TBTms": 0,
+      "FCPms": 1653.4719,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 18,
+          "transferSize": 190886
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 11,
+          "transferSize": 83962
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 4,
+          "transferSize": 57390
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 45874
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 1,
+          "transferSize": 3082
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "comparison",
+      "stage": "final",
+      "mode": "mobile",
+      "lighthouseVersion": "13.6.0",
+      "performance": 98.0,
+      "accessibility": 100,
+      "LCPms": 1804.3184,
+      "CLS": 0,
+      "TBTms": 0,
+      "FCPms": 1804.3184,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 21,
+          "transferSize": 188625
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 6,
+          "transferSize": 66436
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 12,
+          "transferSize": 62133
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 53105
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 1,
+          "transferSize": 6373
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "comparison",
+      "stage": "final",
+      "mode": "desktop",
+      "lighthouseVersion": "13.6.0",
+      "performance": 79.0,
+      "accessibility": 100,
+      "LCPms": 2253.1,
+      "CLS": 0,
+      "TBTms": 0,
+      "FCPms": 1803.1,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 24,
+          "transferSize": 209534
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 15,
+          "transferSize": 83042
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 6,
+          "transferSize": 66436
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 53105
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 1,
+          "transferSize": 6373
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "home-mobile-refinement",
+      "stage": "home-lab-before",
+      "mode": "mobile",
+      "lighthouseVersion": "13.6.0",
+      "performance": 100,
+      "accessibility": 95.0,
+      "LCPms": 1578.5954,
+      "CLS": 0,
+      "TBTms": 0,
+      "FCPms": 1203.5954,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 9,
+          "transferSize": 129722
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 5,
+          "transferSize": 70753
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 2,
+          "transferSize": 48499
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 9892
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "home-mobile-refinement",
+      "stage": "home-lab-before",
+      "mode": "desktop",
+      "lighthouseVersion": "13.6.0",
+      "performance": 89.0,
+      "accessibility": 95.0,
+      "LCPms": 1878.0182,
+      "CLS": 0,
+      "TBTms": 0,
+      "FCPms": 1203.0182,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 9,
+          "transferSize": 186644
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 5,
+          "transferSize": 127675
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 2,
+          "transferSize": 48499
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 9892
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "home-mobile-refinement",
+      "stage": "home-lab-final",
+      "mode": "mobile",
+      "lighthouseVersion": "13.6.0",
+      "performance": 100,
+      "accessibility": 95.0,
+      "LCPms": 1576.9933,
+      "CLS": 0,
+      "TBTms": 0,
+      "FCPms": 1201.9933,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 9,
+          "transferSize": 129931
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 5,
+          "transferSize": 70753
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 2,
+          "transferSize": 48710
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 9890
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    },
+    {
+      "scope": "home-mobile-refinement",
+      "stage": "home-lab-final",
+      "mode": "desktop",
+      "lighthouseVersion": "13.6.0",
+      "performance": 89.0,
+      "accessibility": 95.0,
+      "LCPms": 1877.364,
+      "CLS": 0,
+      "TBTms": 0,
+      "FCPms": 1202.364,
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "resources": [
+        {
+          "resourceType": "total",
+          "label": "Total",
+          "requestCount": 9,
+          "transferSize": 186853
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 5,
+          "transferSize": 127675
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 2,
+          "transferSize": 48710
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferSize": 9890
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 1,
+          "transferSize": 578
+        },
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 0,
+          "transferSize": 0
+        },
+        {
+          "resourceType": "third-party",
+          "label": "Third-party",
+          "requestCount": 0,
+          "transferSize": 0
+        }
+      ]
+    }
+  ],
+  "comparisonKnownIssue": "Desktop LCP increased from 1653ms to 2253ms while first large product image replaces the heading as the LCP element; performance score 85 to 79. Mobile 1661ms to 1804ms, score remains 98. CLS improves to 0 in both. This is not claimed as no regression.",
+  "homeResult": "Mobile LCP 1579ms to 1577ms; desktop 1878ms to 1877ms. CLS and TBT 0 before and after. No material lab regression.",
+  "wholeHomeAccessibilityKnownIssues": "95 before and after: existing closing-section CTA contrast and four decision-link visible/accessibility name mismatches, outside hero/header. Hero/header scoped checks pass in all 16 views.",
+  "fieldINP": "Not measured; local frame-response samples are not field INP."
+}

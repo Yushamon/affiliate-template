@@ -1,0 +1,128 @@
+{
+  "capturedAt": "2026-11-30T12:04:03.983731+00:00",
+  "publishedAt": null,
+  "measurementT0": null,
+  "bing": {
+    "originalExports": {
+      "queries": {
+        "file": "reports/search/imports/2026-11-30/bing/pfotentechnik.de_KeywordReport_11_30_2026.csv",
+        "rows": 769,
+        "clicks": 149,
+        "impressions": 1413
+      },
+      "overview": {
+        "file": "reports/search/imports/2026-11-30/bing/pfotentechnik.de_SearchPerformanceOverview_All_11_30_2026.csv",
+        "rows": 91,
+        "clicks": 150,
+        "impressions": 4678
+      },
+      "pages": {
+        "file": "reports/search/imports/2026-11-30/bing/pfotentechnik.de_PageTrafficReport_11_30_2026.csv",
+        "rows": 113,
+        "clicks": 149,
+        "impressions": 2724,
+        "clicksByPageType": {
+          "guide-or-other": 110,
+          "manufacturer": 6,
+          "product": 30,
+          "comparison": 3
+        }
+      }
+    },
+    "periods": {
+      "7d": {
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "totals": {
+          "clicks": 17,
+          "impressions": 444,
+          "ctr": 3.83,
+          "position": null
+        }
+      },
+      "28d": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "totals": {
+          "clicks": 66,
+          "impressions": 1944,
+          "ctr": 3.4,
+          "position": null
+        }
+      },
+      "3m": {
+        "startDate": "2026-08-30",
+        "endDate": "2026-11-28",
+        "totals": {
+          "clicks": 150,
+          "impressions": 4678,
+          "ctr": 3.21,
+          "position": null
+        }
+      }
+    }
+  },
+  "google": {
+    "source": "src/data/seo/gsc-dashboard-ranges.json",
+    "generatedAt": "2026-11-30T09:26:04.389Z",
+    "periods": {
+      "7d": {
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "totals": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 21.7
+        }
+      },
+      "28d": {
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "totals": {
+          "clicks": 0,
+          "impressions": 13,
+          "ctr": 0,
+          "position": 19.8
+        }
+      },
+      "3m": {
+        "startDate": "2026-09-01",
+        "endDate": "2026-11-29",
+        "totals": {
+          "clicks": 0,
+          "impressions": 60,
+          "ctr": 0,
+          "position": 10.7
+        }
+      },
+      "6m": {
+        "startDate": "2026-06-03",
+        "endDate": "2026-11-29",
+        "totals": {
+          "clicks": 20,
+          "impressions": 790,
+          "ctr": 2.53,
+          "position": 22.7
+        }
+      },
+      "12m": {
+        "startDate": "2025-11-30",
+        "endDate": "2026-11-29",
+        "totals": {
+          "clicks": 20,
+          "impressions": 790,
+          "ctr": 2.53,
+          "position": 22.7
+        }
+      }
+    }
+  },
+  "interpretation": "Separate Provider und unterschiedliche Aggregationen; keine Suchvolumenprognose, keine kausale Experimentbewertung. Messfristen erst ab belegter Veröffentlichung.",
+  "observationDaysAfterPublication": [
+    7,
+    28,
+    56,
+    90
+  ]
+}

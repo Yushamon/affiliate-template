@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import { getProducts } from "../domain/content/registry";
 import { getImage } from "astro:assets";
 import ProjectLayout from "../layouts/ProjectLayout.astro";
+import "../styles/pfotentechnik-home-hero.css";
 import HomePage from "@affiliate-core/components/home/HomePage.astro";
 import petTechHeroImage from "../assets/images/project/pfotentechnik/pet-tech-hero.webp";
 import { projectConfig } from "../project.config";
@@ -41,5 +42,5 @@ const optimizedOgImage = await getImage({
   schemaType="website"
   includeBreadcrumbSchema={false}
 >
-  <HomePage model={model} />
+  <HomePage model={model} fullBleedHero />
 </ProjectLayout>

@@ -1,0 +1,87 @@
+{
+  "importedAt": "2026-11-30T11:54:29.104Z",
+  "exportDate": "2026-11-30",
+  "sources": [
+    {
+      "provider": "bing",
+      "file": "reports/search/imports/2026-11-30/bing/pfotentechnik.de_KeywordReport_11_30_2026.csv",
+      "sha256": "6327ae864a56ac9f9ec4803a64ba4b55be5100d2142f8aea9b1daa9a92ee505b",
+      "rows": 769
+    },
+    {
+      "provider": "bing",
+      "file": "reports/search/imports/2026-11-30/bing/pfotentechnik.de_PageTrafficReport_11_30_2026.csv",
+      "sha256": "6943f1b9d992eb79f6686619e23164a0d269948c74b94ff3d7ec9a520fc970dd",
+      "rows": 113
+    },
+    {
+      "provider": "bing",
+      "file": "reports/search/imports/2026-11-30/bing/pfotentechnik.de_SearchPerformanceOverview_All_11_30_2026.csv",
+      "sha256": "a72947bc850ac9ee0efb4b718b5c124b257d6e249a7cb624cfad7de7ddc82ba8",
+      "rows": 91
+    }
+  ],
+  "period": {
+    "startDate": "2026-08-30",
+    "endDate": "2026-11-28",
+    "days": 91
+  },
+  "availableRanges": [
+    "7d",
+    "28d",
+    "3m"
+  ],
+  "unavailableRanges": [
+    "6m",
+    "12m"
+  ],
+  "totals": {
+    "bing": {
+      "clicks": 150,
+      "impressions": 4678,
+      "ctr": 3.21,
+      "position": null
+    }
+  },
+  "detailTotals": {
+    "KeywordReport": {
+      "rows": 769,
+      "clicks": 149,
+      "impressions": 1413
+    },
+    "PageTrafficReport": {
+      "rows": 113,
+      "clicks": 149,
+      "impressions": 2724
+    }
+  },
+  "notes": [
+    "Tagesübersicht ist die einzige Quelle für Property-Gesamtwerte. Keine Addition von Seiten-, Suchbegriffs- und Tageswerten.",
+    "Undatierte Detailreports werden dem gemeinsam gelieferten vollständigen Exportzeitraum zugeordnet; die CSVs selbst enthalten keine Zeitraum-Metadaten.",
+    "3m umfasst die vollständigen 91 gelieferten Tage. Keine Übertragung aggregierter Details auf 7d oder 28d.",
+    "Google-Daten und frühere Importe bleiben unverändert. Combined weist abweichende Provider-Zeiträume als Teilabdeckung aus."
+  ],
+  "verification": {
+    "originalCsvBytesPreserved": true,
+    "protectedFileCount": 282,
+    "googleDataAndContentUnchanged": true,
+    "sourceHashesVerified": true,
+    "dailyTotalsReconciled": true,
+    "cockpitDataLoader": "PASS"
+  },
+  "rollbackDirectory": ".search/import-backups/bing-2026-11-30-2026-11-30T11-54-29.104Z",
+  "normalizedDetailRows": {
+    "queries": 769,
+    "pages": 113
+  },
+  "combinedProviderPeriods": {
+    "google": {
+      "startDate": "2026-09-01",
+      "endDate": "2026-11-29"
+    },
+    "bing": {
+      "startDate": "2026-08-30",
+      "endDate": "2026-11-28"
+    }
+  }
+}

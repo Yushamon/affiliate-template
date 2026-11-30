@@ -1,0 +1,927 @@
+{
+  "pass": true,
+  "stage": "final",
+  "checks": [],
+  "stateChecks": [
+    "mobile-and-desktop-navigation-keyboard-focus-escape-and-menus",
+    "consistent-five-feature-slots-and-real-product-title-image-links",
+    "visible-original-editorial-scores-independent-of-offers-and-correct-score-price-desc-sorts",
+    "title-and-image-actually-navigate-to-canonical-product-not-merchant",
+    "mobile-initial-results-and-closed-panel",
+    "singleton-and-unchanged-facets-hidden-on-all-surfaces",
+    "dynamic-intersection-hides-singleton-next-option",
+    "restored-singleton-active-filters-remain-visible",
+    "native-dialog-tab-trap",
+    "escape-scroll-unlock-and-focus-restoration",
+    "restored-zero-state-owns-its-constraints-without-silent-relaxation",
+    "recovery-action-may-intentionally-restore-one-match",
+    "editorial-why-and-cost-limits-remain-accessible",
+    "useful-singleton-preference-only-sorts-without-filtering",
+    "restored-invalid-price-range-announced",
+    "same-central-rule-price-options-and-unknown-price-exclusion",
+    "untruncated-sort-menu-and-unknown-prices-last",
+    "selection-includes-added-catalog-model-and-existing-component",
+    "differences-based-on-actually-selected-products",
+    "remove-comparison-items-and-disable-unavailable-action",
+    "os-dark-palette-without-runtime-theme-attribute",
+    "ten-filter-reaction-measurements",
+    "no-javascript-cards-editorial-and-offers-preserved"
+  ],
+  "snapshots": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "cardTop": 338.53125,
+      "titleTop": 374.640625,
+      "cardHeight": 424.5,
+      "headerHeight": 73,
+      "navOverlap": false,
+      "navWrap": false,
+      "buyTop": 620.203125,
+      "buyBottom": 666.203125,
+      "viewportHeight": 812,
+      "cls": 0,
+      "loadMs": 192.09999999776483,
+      "htmlBytes": 427110,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.zfDZNIuh.css",
+          "bytes": 289509,
+          "transfer": 289809,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/imageOptimization.C0Ugomqy.css",
+          "bytes": 8428,
+          "transfer": 8728,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.BLogZqLR.css",
+          "bytes": 45290,
+          "transfer": 45590,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_23ocA4.webp",
+          "bytes": 632,
+          "transfer": 932,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.N3ZQ2cCH.js",
+          "bytes": 18483,
+          "transfer": 18783,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_2kM9Rp.webp",
+          "bytes": 1746,
+          "transfer": 2046,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_1C71mU.webp",
+          "bytes": 1444,
+          "transfer": 1744,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_6LmOW.webp",
+          "bytes": 1484,
+          "transfer": 1784,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_1foJ9T.webp",
+          "bytes": 2988,
+          "transfer": 3288,
+          "type": "img"
+        },
+        {
+          "url": "/favicon.svg",
+          "bytes": 400,
+          "transfer": 700,
+          "type": "other"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 108,
+          "width": 122,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 108,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 122,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 118,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 108,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "light"
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "cardTop": 338.53125,
+      "titleTop": 374.640625,
+      "cardHeight": 424.5,
+      "headerHeight": 73,
+      "navOverlap": false,
+      "navWrap": false,
+      "buyTop": 620.203125,
+      "buyBottom": 666.203125,
+      "viewportHeight": 812,
+      "cls": 0,
+      "loadMs": 97.80000000074506,
+      "htmlBytes": 427110,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.zfDZNIuh.css",
+          "bytes": 289509,
+          "transfer": 289809,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/imageOptimization.C0Ugomqy.css",
+          "bytes": 8428,
+          "transfer": 8728,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.BLogZqLR.css",
+          "bytes": 45290,
+          "transfer": 45590,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_23ocA4.webp",
+          "bytes": 632,
+          "transfer": 932,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.N3ZQ2cCH.js",
+          "bytes": 18483,
+          "transfer": 18783,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_2kM9Rp.webp",
+          "bytes": 1746,
+          "transfer": 2046,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_1C71mU.webp",
+          "bytes": 1444,
+          "transfer": 1744,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_6LmOW.webp",
+          "bytes": 1484,
+          "transfer": 1784,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_1foJ9T.webp",
+          "bytes": 2988,
+          "transfer": 3288,
+          "type": "img"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 108,
+          "width": 122,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 108,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 122,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 118,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 108,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 122,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "dark"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "cardTop": 272.25,
+      "titleTop": 313.46875,
+      "cardHeight": 265.65625,
+      "headerHeight": 76,
+      "navOverlap": false,
+      "navWrap": false,
+      "buyTop": 395.234375,
+      "buyBottom": 439.234375,
+      "viewportHeight": 900,
+      "cls": 0,
+      "loadMs": 95.89999999850988,
+      "htmlBytes": 427110,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.zfDZNIuh.css",
+          "bytes": 289509,
+          "transfer": 289809,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/imageOptimization.C0Ugomqy.css",
+          "bytes": 8428,
+          "transfer": 8728,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.BLogZqLR.css",
+          "bytes": 45290,
+          "transfer": 45590,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_1IUoWd.webp",
+          "bytes": 1036,
+          "transfer": 1336,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.N3ZQ2cCH.js",
+          "bytes": 18483,
+          "transfer": 18783,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_ZU9Foc.webp",
+          "bytes": 3076,
+          "transfer": 3376,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_Z201BKc.webp",
+          "bytes": 2560,
+          "transfer": 2860,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_M3Avk.webp",
+          "bytes": 2684,
+          "transfer": 2984,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_UUVw3.webp",
+          "bytes": 5500,
+          "transfer": 5800,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.Cq20caD6_ZeXouk.webp",
+          "bytes": 4580,
+          "transfer": 4880,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.WsvToYuH_Z1f5pV8.webp",
+          "bytes": 3154,
+          "transfer": 3454,
+          "type": "img"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 210,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 204,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 151,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "light"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "cardTop": 272.25,
+      "titleTop": 313.46875,
+      "cardHeight": 265.65625,
+      "headerHeight": 76,
+      "navOverlap": false,
+      "navWrap": false,
+      "buyTop": 395.234375,
+      "buyBottom": 439.234375,
+      "viewportHeight": 900,
+      "cls": 0,
+      "loadMs": 107.19999999925494,
+      "htmlBytes": 427110,
+      "resources": [
+        {
+          "url": "/_astro/ProjectLayout.zfDZNIuh.css",
+          "bytes": 289509,
+          "transfer": 289809,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/EditorialTransparency.DCXPqkhu.css",
+          "bytes": 15318,
+          "transfer": 15618,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/_comparison_.S9Sa91HT.css",
+          "bytes": 20913,
+          "transfer": 21213,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/imageOptimization.C0Ugomqy.css",
+          "bytes": 8428,
+          "transfer": 8728,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/ComparisonExplorer.5gHvErH0.css",
+          "bytes": 35523,
+          "transfer": 35823,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/thumbnail.CeJgScme_1IUoWd.webp",
+          "bytes": 1036,
+          "transfer": 1336,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/MarketComparison.BLogZqLR.css",
+          "bytes": 45290,
+          "transfer": 45590,
+          "type": "link"
+        },
+        {
+          "url": "/_astro/MarketComparison.astro_astro_type_script_index_0_lang.N3ZQ2cCH.js",
+          "bytes": 18483,
+          "transfer": 18783,
+          "type": "script"
+        },
+        {
+          "url": "/_astro/comparison.DsBkFtOC_Z1wl8j8.webp",
+          "bytes": 20344,
+          "transfer": 20644,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_ZkBCG7.webp",
+          "bytes": 4922,
+          "transfer": 5222,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.CWSQEkv3_2kjMQU.webp",
+          "bytes": 18908,
+          "transfer": 19208,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.B_4jxojf_ZU9Foc.webp",
+          "bytes": 3076,
+          "transfer": 3376,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-1.xHGBIb4o_M3Avk.webp",
+          "bytes": 2684,
+          "transfer": 2984,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/gallery-3.B6f6F42r_Z201BKc.webp",
+          "bytes": 2560,
+          "transfer": 2860,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.DHKzdSDY_UUVw3.webp",
+          "bytes": 5500,
+          "transfer": 5800,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/thumbnail.Cq20caD6_ZeXouk.webp",
+          "bytes": 4580,
+          "transfer": 4880,
+          "type": "img"
+        },
+        {
+          "url": "/_astro/comparison.WsvToYuH_Z1f5pV8.webp",
+          "bytes": 3154,
+          "transfer": 3454,
+          "type": "img"
+        }
+      ],
+      "imageBoxes": [
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "eager"
+        },
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 210,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 204,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 187,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 151,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        },
+        {
+          "naturalWidth": 0,
+          "width": 210,
+          "loading": "lazy"
+        }
+      ],
+      "theme": "dark"
+    }
+  ],
+  "accessibility": [
+    {
+      "width": 375,
+      "theme": "light",
+      "violations": [],
+      "passes": 23,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "violations": [],
+      "passes": 23,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "passes": 25,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "state": "mobile-navigation-light",
+      "violations": [],
+      "passes": 23
+    },
+    {
+      "state": "desktop-navigation-light",
+      "violations": [],
+      "passes": 25
+    },
+    {
+      "state": "mobile-navigation-dark",
+      "violations": [],
+      "passes": 23
+    },
+    {
+      "state": "desktop-navigation-dark",
+      "violations": [],
+      "passes": 25
+    },
+    {
+      "state": "global-header-/",
+      "width": 375,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/",
+      "width": 375,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/",
+      "width": 1440,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/",
+      "width": 1440,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+      "width": 375,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+      "width": 375,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+      "width": 1440,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/produkt/petlibro-granary-wifi-feeder/",
+      "width": 1440,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/futterautomat-katze/",
+      "width": 375,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/futterautomat-katze/",
+      "width": 375,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/futterautomat-katze/",
+      "width": 1440,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/futterautomat-katze/",
+      "width": 1440,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+      "width": 375,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+      "width": 375,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+      "width": 1440,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "state": "global-header-/vergleiche/beste-gps-tracker-fuer-katzen/",
+      "width": 1440,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "state": "open-filter-panel",
+      "violations": [],
+      "passes": 17
+    },
+    {
+      "state": "why-device-open",
+      "violations": [],
+      "passes": 22
+    },
+    {
+      "state": "open-detail-comparison",
+      "violations": [],
+      "passes": 22
+    },
+    {
+      "state": "320-dark-open-filter-panel",
+      "violations": [],
+      "passes": 18
+    }
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "blockedExternal": []
+}
