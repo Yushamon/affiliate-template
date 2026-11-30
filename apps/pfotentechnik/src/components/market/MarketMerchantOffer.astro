@@ -1,0 +1,11 @@
+---
+const {product:p,primary,gps=false}=Astro.props;
+const date=(v:string)=>new Date(v).toLocaleDateString('de-DE');
+---
+<div class="market-card__purchase">
+    {primary?<a class="market-card__buy" href={primary.href} rel={primary.rel} target={primary.target} data-market-merchant>{gps?(primary.amazon?'Bei Amazon ansehen':'Zum Angebot'):primary.amazon?'Preis bei Amazon prüfen':'Zum Angebot'} <span aria-hidden="true">↗</span><span class="market-card__sr"> für {p.title} bei {primary.label} (externer Händler)</span></a>:<a class="market-card__buy market-card__buy--quiet" href={p.href} data-market-details>Produkt entdecken <span aria-hidden="true">→</span></a>}
+    <div class="market-card__meta">
+    <p class="market-card__price-note">{p.purchase!=null?(gps?`${new Date(p.priceCheckedAt).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'2-digit'})} · Versand prüfen`:`Stand ${date(p.priceCheckedAt)} · Versand prüfen`):p.historicalPrice!=null?`Früherer Preis · Stand ${date(p.historicalPriceCheckedAt)} · heutigen Preis prüfen`:''}</p>
+    {p.offers.some(o=>o.affiliate)&&<p class="market-card__ad">Werbung · Affiliate-Link</p>}
+    </div>
+</div>

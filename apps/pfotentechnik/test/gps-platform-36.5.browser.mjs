@@ -84,7 +84,7 @@ try {
   await years(1);assert.ok((await amount()).includes(new Intl.NumberFormat('de-DE',{minimumFractionDigits:2}).format(dog.purchase+84)));
   await change('[data-market-card][data-slug=tractive-dog-6] [data-gps-plan]',2);
   assert.ok((await amount()).includes(new Intl.NumberFormat('de-DE',{minimumFractionDigits:2}).format(dog.purchase+120)));
-  await years(3);assert.equal(await amount(),'Gesamtsumme offen');
+  await years(3);assert.equal(await evaluate(`document.querySelector('[data-market-card][data-slug=tractive-dog-6] [data-cost-total]').dataset.totalKnown`),'false');
   await change('[data-gps-renewal]','',true);assert.ok((await amount()).includes(new Intl.NumberFormat('de-DE',{minimumFractionDigits:2}).format(dog.purchase+240)));
   await years(5);assert.ok((await amount()).includes(new Intl.NumberFormat('de-DE',{minimumFractionDigits:2}).format(dog.purchase+360)));
   states.push('1/3/5-year-and-selected-two-year-prepayment-and-unknown-renewal');
@@ -103,12 +103,12 @@ try {
   const filtered=await evaluate(`({visible:[...document.querySelectorAll('[data-market-card]')].filter(e=>!e.hidden).length,active:document.querySelector('[data-active-filters]').textContent})`);assert.ok(filtered.visible>=2);assert.match(filtered.active,/Katzen/);states.push('combined-hard-filters');
   await evaluate(`document.querySelector('[data-market-form]').reset()`);await sleep(30);
   await evaluate(`(()=>{const s=document.querySelector('[data-market-sort]');s.value='total';s.dispatchEvent(new Event('input',{bubbles:true}));})()`);
-  const order=await evaluate(`[...document.querySelectorAll('[data-market-card]:not([hidden]) [data-cost-total]')].map(e=>e.textContent)`);
+  const order=await evaluate(`[...document.querySelectorAll('[data-market-card]:not([hidden]) [data-cost-total][data-total-known=true]')].map(e=>e.textContent)`);
   const numbers=order.filter(x=>x!=='Gesamtsumme offen').map(s=>Number(s.replace(/[^\d,]/g,'').replace(',','.')));assert.ok(numbers.length>=2&&numbers.every(Number.isFinite));assert.deepEqual(numbers,[...numbers].sort((a,b)=>a-b));states.push('period-aware-total-sort-unknowns-last');
   for(const target of ['/vergleiche/beste-gps-tracker-fuer-katzen/','/vergleiche/kleine-gps-tracker-fuer-katzen/','/vergleiche/gps-tracker-ohne-abo/','/vergleiche/gps-tracker-mit-langer-akkulaufzeit/']){
    await show(390,'dark',target);assert.equal(await evaluate(`document.documentElement.scrollWidth>innerWidth+1`),false);
    await shot(target.split('/').filter(Boolean).at(-1));
-   if(target.includes('ohne-abo')){assert.equal(await evaluate(`document.querySelector('[data-market]').dataset.marketMode`),'small');assert.equal(await evaluate(`[...document.querySelectorAll('[data-cost-total]')].every(e=>e.textContent==='Gesamtsumme offen')`),true);}
+   if(target.includes('ohne-abo')){assert.equal(await evaluate(`getComputedStyle(document.querySelector('[data-open-filters]')).display`),'none');assert.equal(await evaluate(`document.querySelector('[data-market]').dataset.marketMode`),'small');assert.equal(await evaluate(`[...document.querySelectorAll('[data-cost-total]')].every(e=>e.dataset.totalKnown==='false')`),true);}
   }
   await show(320,'light');await send('Emulation.setScriptExecutionDisabled',{value:true});await send('Page.reload');await until(`document.readyState==='complete'`);
   assert.ok(await evaluate(`document.querySelectorAll('[data-market-card]:not([hidden]) a[data-market-merchant]').length>0`));await shot('gps-no-javascript-320');await send('Emulation.setScriptExecutionDisabled',{value:false});states.push('server-rendered-cards-plans-and-dealer-links-without-js');

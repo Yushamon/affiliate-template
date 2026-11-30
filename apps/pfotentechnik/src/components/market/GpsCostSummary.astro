@@ -1,0 +1,11 @@
+---
+import {gpsQuote} from '../../domain/market/gpsCosts.mjs';
+import {gpsCostCopy} from '../../domain/market/gpsPresentation.mjs';
+const {product:p}=Astro.props,q=gpsQuote(p),copy=gpsCostCopy(q,p);
+---
+<div class="gps-cost" data-gps-cost>
+ <p class="gps-cost__tariff"><strong data-cost-tariff>{copy.tariff}</strong> <span data-cost-billing>{copy.billingShort}</span></p>
+ <div class="gps-cost__primary"><p class="gps-cost__label" data-cost-label>{copy.label}</p><span data-cost-years hidden>{copy.years}</span>
+ <p class="gps-cost__total" data-cost-total data-total-known={String(copy.known)} data-numeric={String(copy.numeric)}>{copy.total}</p></div>
+ <p class="gps-cost__hint" data-cost-reason>{copy.hint}</p>
+</div>

@@ -1,0 +1,28 @@
+/* Temporary local design state, injected only by the headless review script.
+   No import from production, no alternate route, same data and controllers. */
+@media(min-width:1200px){
+ .market[data-market-kind=gps][data-design=b] .market-card[data-product-kind=gps]{grid-template-columns:158px minmax(0,1fr) 330px;gap:0 20px}
+ .market[data-market-kind=gps][data-design=b] .market-card__offer{display:grid;grid-template-columns:.85fr 1.15fr;gap:0 13px;background:var(--mk-selected);border:0;border-radius:10px;padding:12px;margin:0 0 12px}
+ .market[data-market-kind=gps][data-design=b] .market-card__price-caption{grid-column:1;grid-row:1}
+ .market[data-market-kind=gps][data-design=b] .market-card__price{grid-column:1;grid-row:2;font-size:1.55rem}
+ .market[data-market-kind=gps][data-design=b] .market-card__merchant{grid-column:1;grid-row:3}
+ .market[data-market-kind=gps][data-design=b] .gps-cost{grid-column:2;grid-row:1/5;margin:0}
+ .market[data-market-kind=gps][data-design=b] .gps-cost__label{margin-top:8px}
+ .market[data-market-kind=gps][data-design=b] .gps-cost__total{font-size:1rem}
+ .market[data-market-kind=gps][data-design=b] .market-card__buy{grid-column:1/-1;margin-top:8px}
+ .market[data-market-kind=gps][data-design=b] .market-card__price-note{grid-column:1}
+ .market[data-market-kind=gps][data-design=b] .market-card__ad{grid-column:2;text-align:right}
+ .market[data-market-kind=gps][data-design=b] .market-card__features{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}
+ .market[data-market-kind=gps][data-design=b] .market-card__image{min-height:145px}
+}
+@media(max-width:767px){
+ .market[data-market-kind=gps][data-design=b] .market-card__offer{background:var(--mk-selected);border:0;border-radius:10px;padding:12px}
+ .market[data-market-kind=gps][data-design=b] .market-card__price{font-size:1.55rem}
+ .market[data-market-kind=gps][data-design=b] .market-card__features{padding:0 3px}
+ .market[data-market-kind=gps][data-design=b] .market-card__decision{padding-top:2px}
+ .market[data-market-kind=gps][data-design=b] .market-card__features>div:nth-child(3){grid-column:1/-1}
+ .market[data-market-kind=gps][data-design=b] .gps-cost__label{font-weight:650}
+}
+@media(min-width:1200px){.market[data-market-kind=gps][data-design=b] .market-card__meta{grid-column:1/-1;grid-row:auto;justify-content:space-between}.market[data-market-kind=gps][data-design=b] .market-card__offer>.market-card__merchant{display:none}}
+@media(min-width:1200px){.market[data-market-kind=gps][data-design=b] .market-card__offer{margin-bottom:4px}}
+@media(min-width:1200px){.market[data-market-kind=gps][data-design=b] .market-card__offer:has(.gps-cost__details[open]) .gps-cost{grid-column:1/-1;grid-row:auto;margin-top:8px}}

@@ -1,0 +1,100 @@
+{
+  "task": "36.5.2",
+  "implementationReady": "PASS",
+  "localBrowserVerified": "PASS",
+  "publication": "NOT_DEPLOYED",
+  "scope": "Local production artifact; real interactions in headless Chrome; external requests blocked.",
+  "tests": {
+    "relevantUnitTests": 111,
+    "failures": 0,
+    "responsiveThemedCases": 18,
+    "isolatedSyntheticCases": 18,
+    "otherWorldViews": 16,
+    "feederProductPages": 12
+  },
+  "build": {
+    "pages": 270,
+    "filesPrivacyChecked": 6127,
+    "textFilesPrivacyChecked": 322,
+    "privacyViolations": 0
+  },
+  "protection": {
+    "businessModulesUnchanged": 8,
+    "protectedExperimentLinksBefore": 398,
+    "protectedExperimentLinksAfter": 398,
+    "canonicalAndSchemaChanges": 0,
+    "contentDocumentChanges": 0
+  },
+  "lab": {
+    "mobile": {
+      "performance": 99.0,
+      "accessibility": 100,
+      "LCP_ms": 1653.4876,
+      "CLS": 0.001991373243708899,
+      "TBT_ms": 32
+    },
+    "desktop": {
+      "performance": 81.0,
+      "accessibility": 100,
+      "LCP_ms": 2103.2975,
+      "CLS": 0.006380109739368998,
+      "TBT_ms": 0
+    }
+  },
+  "layout": {
+    "desktop1440": {
+      "width": 1440,
+      "theme": "light",
+      "liveThemeParity": true,
+      "merchantLinkValid": true,
+      "overflow": false,
+      "cardTop": 277.75,
+      "cardHeight": 308.71875,
+      "cardWidth": 1144.5,
+      "imageWidth": 164,
+      "imageHeight": 145.765625,
+      "buyX": 1137,
+      "buyY": 470.4375,
+      "buyWidth": 263,
+      "featureColumns": "201.5px 201.5px 201.5px",
+      "visibleButtons": true,
+      "detailsWidth": 1112.5,
+      "rowsInside": true,
+      "periodNoOverlap": true,
+      "buttonNoOverlap": true,
+      "interactivePass": true
+    },
+    "mobile390": {
+      "width": 390,
+      "theme": "light",
+      "liveThemeParity": true,
+      "merchantLinkValid": true,
+      "overflow": false,
+      "cardTop": 342.203125,
+      "cardHeight": 675.203125,
+      "cardWidth": 342,
+      "imageWidth": 106,
+      "imageHeight": 94.21875,
+      "buyX": 36,
+      "buyY": 687.234375,
+      "buyWidth": 318,
+      "featureColumns": "151.5px 151.5px",
+      "visibleButtons": true,
+      "detailsWidth": 318,
+      "rowsInside": true,
+      "periodNoOverlap": true,
+      "buttonNoOverlap": true,
+      "interactivePass": true
+    }
+  },
+  "limitations": [
+    "Desktop card approximately 309px, slightly above 260–300px target; no fixed clipping height.",
+    "Unknown renewal prices remain unknown; initial payment is not treated as a full multi-year total.",
+    "Synthetic long-name/large-price/no-merchant states are isolated fixtures, not published products.",
+    "Targeted test suite; no renewed full SEO or editorial audit.",
+    "Local lab and browser verification; no production deployment or external commerce/API requests."
+  ],
+  "commits": false,
+  "pushes": false,
+  "deployments": false
+}

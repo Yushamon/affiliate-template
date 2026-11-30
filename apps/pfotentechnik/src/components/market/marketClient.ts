@@ -1,3 +1,4 @@
+import {gpsCostCopy,gpsDetailRows} from '../../domain/market/gpsPresentation.mjs';
 import {gpsOptions,gpsCriteria,gpsQuote,gpsMoney,gpsPlanFacts} from '../../domain/market/gpsCosts.mjs';
 import {filterAvailability,feederOptions,preferenceUseful} from '../../domain/market/filterRelevance.mjs';
 import {feederCriteria,selectProducts,relaxationOptions,fitLabels} from '../../domain/market/smartMatch.mjs';
@@ -24,8 +25,8 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  const pickers=[...lab.querySelectorAll<HTMLInputElement>('[data-product-picker]')];
  for(const e of lab.querySelectorAll<HTMLElement>('[data-filter-open],[data-filter-drawer],[data-filter-backdrop],[data-selection-reset],.comparison-lab__picker'))e.hidden=true;
  const mobile=matchMedia('(max-width:767px)');
- const extraLabels:Record<string,string>={meals:'Mahlzeiten / Tag',capacity:'Vorrat in Litern',budget:'Gerätepreis bis €',minPrice:'Gerätepreis ab €',weight:'Gerätegewicht bis g',totalBudget:'Gerät + Pflichtdienst bis €',initialBudget:'Anfängliche Zahlung bis €'};
- const label=(key:string)=>criteria.find(c=>c.key===key)?.label??extraLabels[key]??key;
+ const extraLabels:Record<string,string>={meals:'Mahlzeiten / Tag',capacity:'Vorrat in Litern',budget:'Gerätepreis bis €',minPrice:'Gerätepreis ab €',weight:'Gerätegewicht bis g',totalBudget:'Gesamtkosten bis €',initialBudget:'Startzahlung bis €'};
+ const label=(key:string)=>gps&&({smallDog:'Kleine Hunde',largeDog:'Große Hunde',cat:'Auch für Katzen'} as Record<string,string>)[key]||criteria.find(c=>c.key===key)?.label||extraLabels[key]||key;
  const element=(key:string)=>form.elements.namedItem(key) as RadioNodeList|HTMLInputElement|HTMLSelectElement;
  function setField(key:string,value:string){const e=element(key);if(e instanceof RadioNodeList)e.value=value;else if(e instanceof HTMLInputElement&&e.type==='checkbox')e.checked=value==='yes';else e.value=value;}
  function inputs(){
@@ -57,16 +58,19 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
    product.total=q.total;product.initial=q.initial;
    Object.assign(product.facts,gpsPlanFacts(product,index));
    const text=(selector:string,value:string)=>{const e=card.querySelector(selector);if(e)e.textContent=value;};
-   text('[data-cost-tariff]',q.plan?`${gpsMoney(q.plan.price)}${q.plan.billingPeriod==='monthly'?' / Monat':q.plan.billingPeriod==='annual'?' / Jahr':` / ${q.plan.commitmentMonths} Monate`}${q.plan.billingMode==='recurring'?' · laufende Zahlung':' · im Voraus'}`:product.subscription?.status==='no-subscription'?'Kein Pflichtabo':'Pflichtdienst · Tarifpreis offen');
-   text('[data-cost-years]',`${months/12} ${months===12?'Jahr':'Jahre'}`);
-   text('[data-cost-total]',q.total==null?'Gesamtsumme offen':gpsMoney(q.total));
-   text('[data-cost-reason]',q.assumed?'Annahme: heutiger Tarifpreis auch nach Verlängerung.':q.reason??'Belegte Zahlungen; ohne optionale Extras.');
-   for(const [key,value]of Object.entries({device:q.purchase,service:q.cash,initial:q.initial,allocated:q.allocated,remaining:q.remaining,monthly:q.monthly}))text(`[data-gps-amount=${key}]`,gpsMoney(value));
-   text('[data-gps-amount=fees]',q.knownOneTimeCosts==null?'Nicht gesondert dokumentiert':gpsMoney(q.knownOneTimeCosts));
-   text('[data-plan-conditions]',q.plan?`${q.plan.commitmentMonths} Monate Mindestlaufzeit · ${q.plan.billingMode==='recurring'?'wiederkehrende Abrechnung':'Vorauszahlung'} · automatische Verlängerung ${q.plan.autoRenew===true?'laut Tarif vorgesehen':q.plan.autoRenew===false?'nicht vorgesehen':'ungeklärt'}`:'');
+   const copy=gpsCostCopy(q,product);
+   text('[data-cost-tariff]',copy.tariff);text('[data-cost-billing]',copy.billingShort);
+   text('[data-cost-label]',copy.label);text('[data-cost-years]',copy.years);
+   text('[data-cost-total]',copy.total);card.querySelector<HTMLElement>('[data-cost-total]')!.dataset.totalKnown=String(copy.known);card.querySelector<HTMLElement>('[data-cost-total]')!.dataset.numeric=String(copy.numeric);
+   text('[data-cost-reason]',copy.hint);
+   const detailRows=gpsDetailRows(q,product);
+   for(const row of detailRows){const e=card.querySelector<HTMLElement>(`[data-cost-row=${row.key}]`);if(e){e.hidden=!!row.hidden;e.querySelector('dt')!.textContent=row.label;e.querySelector('dd')!.textContent=row.value;}}
+   text('[data-cost-scope]',copy.hint);
+   const explanation=card.querySelector<HTMLElement>('[data-allocation-explanation]');if(explanation)explanation.hidden=!!detailRows.find(r=>r.key==='allocated')?.hidden;
+   text('[data-plan-conditions]',q.plan?`${q.plan.commitmentMonths} Monate Mindestlaufzeit · ${copy.billing} · automatische Verlängerung ${q.plan.autoRenew===true?'laut Tarif vorgesehen':q.plan.autoRenew===false?'nicht vorgesehen':'noch zu prüfen'}`:'');
    text('[data-plan-notes]',q.plan?.notes??'');
-   const values:Record<string,string>={'gps-plan':q.plan?.name??(product.subscription?.status==='no-subscription'?'Kein Pflichtabo':'Unbekannt'),'gps-term':q.plan?`${q.plan.commitmentMonths} Monate · ${q.plan.billingMode==='recurring'?'wiederkehrende Zahlung':'Vorauszahlung'}`:'Nicht dokumentiert','gps-initial':gpsMoney(q.initial),'gps-total':q.total==null?'Gesamtsumme offen':gpsMoney(q.total)+(q.assumed?' (Annahme)':'')};
-   for(const [key,value]of Object.entries(values))for(const row of lab.querySelectorAll<HTMLElement>('[data-criterion-key]'))if(row.dataset.criterionKey===key){for(const cell of row.querySelectorAll<HTMLElement>('[data-product-panel]'))if(cell.dataset.productPanel===product.slug)cell.textContent=value;if(key==='gps-total')row.querySelector('strong')!.textContent=`Gerät + Pflichtdienst · ${months/12} Jahre`;}
+   const values:Record<string,string>={'gps-plan':q.plan?.name??(product.subscription?.status==='no-subscription'?'Kein Pflichtabo':'Unbekannt'),'gps-term':q.plan?`${q.plan.commitmentMonths} Monate · ${q.plan.billingMode==='recurring'?'wiederkehrende Zahlung':'Vorauszahlung'}`:'Nicht dokumentiert','gps-initial':gpsMoney(q.initial),'gps-total':q.total==null?'Kosten nach Vertragsende offen':gpsMoney(q.total)+(q.assumed?' (Annahme)':'')};
+   for(const [key,value]of Object.entries(values))for(const row of lab.querySelectorAll<HTMLElement>('[data-criterion-key]'))if(row.dataset.criterionKey===key){for(const cell of row.querySelectorAll<HTMLElement>('[data-product-panel]'))if(cell.dataset.productPanel===product.slug)cell.textContent=value;if(key==='gps-total')row.querySelector('strong')!.textContent=`Gerät + GPS-Abo · ${months/12} Jahre`;}
   }
   allOptions=gpsOptions(products);
   for(const key of ['totalBudget','initialBudget']){
@@ -165,7 +169,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  function unlock(){document.body.style.overflow=savedOverflow;if(opener?.getClientRects().length)opener.focus();else root.querySelector<HTMLElement>('[data-sort-menu] summary')?.focus();opener=null;}
  const openFilters=root.querySelector<HTMLButtonElement>('[data-open-filters]')!;
  openFilters.addEventListener('click',()=>{
-  if(!mobile.matches&&root.dataset.marketMode==='full'){desktopHost.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});form.querySelector<HTMLInputElement>('input')?.focus({preventScroll:true});return;}
+  if(!mobile.matches&&root.dataset.marketMode==='full'&&getComputedStyle(root.querySelector('[data-filter-sidebar]')!).display!=='none'){desktopHost.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});form.querySelector<HTMLInputElement>('input')?.focus({preventScroll:true});return;}
   lock(openFilters);mobileHost.append(form);filterDialog.showModal();form.querySelector<HTMLInputElement>('input')?.focus();emit('filter-panel');
  });
  root.querySelector('[data-close-filters]')!.addEventListener('click',()=>filterDialog.close());
@@ -174,7 +178,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  filterDialog.addEventListener('click',e=>{if(e.target===filterDialog){const r=filterDialog.getBoundingClientRect();const m=e as MouseEvent;if(m.clientX<r.left||m.clientX>r.right||m.clientY<r.top||m.clientY>r.bottom)filterDialog.close();}});
  const nav=root.closest('body')?.querySelector<HTMLElement>('[data-site-header]');
  function offset(){const height=nav&&['sticky','fixed'].includes(getComputedStyle(nav).position)?nav.getBoundingClientRect().height:0;root.style.setProperty('--mk-nav-height',height+'px');const aside=root.querySelector<HTMLElement>('[data-filter-sidebar]')!;aside.toggleAttribute('data-fits-viewport',aside.scrollHeight<innerHeight-height-24);}
- window.addEventListener('resize',offset,{passive:true});new ResizeObserver(offset).observe(root.querySelector('[data-filter-sidebar]')!);offset();mobile.addEventListener('change',()=>{if(!mobile.matches&&root.dataset.marketMode==='full'&&filterDialog.open)filterDialog.close();});
+ window.addEventListener('resize',offset,{passive:true});new ResizeObserver(offset).observe(root.querySelector('[data-filter-sidebar]')!);offset();mobile.addEventListener('change',()=>{if(!mobile.matches&&root.dataset.marketMode==='full'&&getComputedStyle(root.querySelector('[data-filter-sidebar]')!).display!=='none'&&filterDialog.open)filterDialog.close();});
  const compareButtons=[...root.querySelectorAll<HTMLButtonElement>('[data-market-compare]')];
  const selected=()=>pickers.filter(p=>p.checked).map(p=>p.value);
  const status=root.querySelector('[data-compare-status]')!;
@@ -195,7 +199,13 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  for(const link of root.querySelectorAll('[data-market-merchant]'))link.addEventListener('click',()=>emit('merchant'));
  for(const link of root.querySelectorAll('[data-market-details]'))link.addEventListener('click',()=>emit('detail'));
  for(const d of root.querySelectorAll<HTMLDetailsElement>('[data-market-why]'))d.addEventListener('toggle',()=>{if(d.open)emit('detail');});
+ const costOptions=root.querySelector<HTMLDetailsElement>('.gps-options');if(costOptions){document.addEventListener('click',e=>{if(!costOptions.contains(e.target as Node))costOptions.open=false;});costOptions.addEventListener('keydown',e=>{if(e.key==='Escape'){costOptions.open=false;costOptions.querySelector('summary')?.focus();}});}
  root.addEventListener('change',e=>{const target=e.target as HTMLInputElement;if(target.matches('[data-gps-years]')){months=Number(target.value)*12;render();sortState();}if(target.matches('[data-gps-renewal]')){assumeRenewal=target.checked;render();sortState();}if(target.matches('[data-gps-plan]')){render();sortState();}if(gps&&target.matches('[data-gps-years],[data-gps-renewal],[data-gps-plan]')){const picker=pickers.find(p=>p.checked);picker?.dispatchEvent(new Event('change',{bubbles:true}));}});
+ if(gps)for(const button of root.querySelectorAll<HTMLButtonElement>('[data-card-disclosure]')){
+  const panel=document.getElementById(button.dataset.cardDisclosure!) as HTMLDetailsElement|null;if(!panel)continue;
+  panel.dataset.enhanced='true';const summary=panel.querySelector<HTMLElement>(':scope>summary');if(summary)summary.hidden=true;button.hidden=false;
+  const sync=()=>button.setAttribute('aria-expanded',String(panel.open));button.addEventListener('click',()=>{panel.open=!panel.open;sync();});panel.addEventListener('toggle',sync);sync();
+ }
  for(const e of root.querySelectorAll<HTMLElement>('[data-interactive]'))e.hidden=false;
  root.querySelector<HTMLElement>('[data-filter-sidebar]')!.hidden=false;
  syncCompare();sortState();render();const strip=root.querySelector<HTMLElement>('[data-quick-filters]')!;strip.style.minHeight=strip.getBoundingClientRect().height+'px';root.dataset.marketReady='true';emit('view');emit('match');

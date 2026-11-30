@@ -1,0 +1,73 @@
+{
+  "scope": "Review manifest for the shared comparison presentation and 36.5.2 checks; includes unchanged shared dependencies, excludes credentials and unrelated workspace changes.",
+  "files": [
+    {
+      "path": "scripts/gps-platform-36.5.2/lighthouse.mjs",
+      "sha256": "c1d3a7acef98c49818107340998ea551e68bb38083aaf705c30bed5542bdeb5f"
+    },
+    {
+      "path": "src/components/market/GpsCostSummary.astro",
+      "sha256": "6598f405e63b2ce21516cdb9bd48a026e14c3f79c7e4c548fe41de3a3febae42"
+    },
+    {
+      "path": "src/components/market/GpsTariffs.astro",
+      "sha256": "95b070aa668dfd8451050aebe95b71e3bf2b7ef17fe31454a53ce1e72e6d4707"
+    },
+    {
+      "path": "src/components/market/MarketComparison.astro",
+      "sha256": "4f95461b14058a8caf7bab1fb1b69ea351e82d0c4ff97443567c7b65219fd639"
+    },
+    {
+      "path": "src/components/market/MarketFilters.astro",
+      "sha256": "93cc72d35c94a08b73adb2a96517a84714541fe234878247b9500ecb8f2603c4"
+    },
+    {
+      "path": "src/components/market/MarketMerchantOffer.astro",
+      "sha256": "b1ae001692a19b756c0ce3a7b76f4caa0696ec230d6e2a09053aba6fa4477e55"
+    },
+    {
+      "path": "src/components/market/MarketProductCard.astro",
+      "sha256": "b35da7b92e625b3a8513ce34d6faa1558c8c856b0e78c6df2cc7517eefaef6b3"
+    },
+    {
+      "path": "src/components/market/QuickFilters.astro",
+      "sha256": "3994c7f7ef7e0fb9744edb187271e20ac69f597c45e0d948c5ed971f7a6f6d19"
+    },
+    {
+      "path": "src/components/market/feeder-card.css",
+      "sha256": "0218b64b613903c8b9de4763b7e6dc7224d42f639131ea5ad80ce9512606caf3"
+    },
+    {
+      "path": "src/components/market/gps-premium.css",
+      "sha256": "51035426f87204ff73c919a4181cfe978b80b43f0e6a85bbbb50c0e00311d806"
+    },
+    {
+      "path": "src/components/market/marketClient.ts",
+      "sha256": "5d9be820f3e4c8a2aea17b18549725b746ba17790f115cd6d4f88a18893901f3"
+    },
+    {
+      "path": "src/components/market/premium-market.css",
+      "sha256": "10b28280ae669f5c6509a166f2a07a32b20b04bee3686b17f7fd9c0ed0d1e195"
+    },
+    {
+      "path": "src/domain/market/gpsPresentation.mjs",
+      "sha256": "838c5b46e7ffd43e45f75ca148527f7e31724d64ad2346033169cadb94faedf4"
+    },
+    {
+      "path": "test/gps-layout-fixtures-36.5.2.browser.mjs",
+      "sha256": "f96d8b1ca660d7856128f6a655625b4abb0c9e22bcdcc2f263346024f92102e4"
+    },
+    {
+      "path": "test/gps-other-worlds-36.5.2.browser.mjs",
+      "sha256": "064379b47fe2d37948a278008cacf699b03ba19a86de33ff8addc2baa006bfec"
+    },
+    {
+      "path": "test/gps-responsive-36.5.2.browser.mjs",
+      "sha256": "dc65075678fcba7f481c0bc64007ad9f0b6da8d0a33442fa6a9d6029089f9037"
+    },
+    {
+      "path": "test/gps-responsive-copy-36.5.2.test.mjs",
+      "sha256": "825b306b0e5602d8e2198d93f46833d9a37f388a0718358c6ad516c71cf46270"
+    }
+  ]
+}
