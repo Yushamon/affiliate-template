@@ -58,8 +58,7 @@ price:
   current: 335.99
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-30T08:59:08.390Z"
-  checkedAt: "2026-11-30T08:59:08.390Z"
+  checkedAt: "2026-11-30T19:47:00.616Z"
   source:
     id: "onlycat.com"
     label: "onlycat.com"
@@ -74,7 +73,7 @@ editorial: { assessmentType: "data-review", evidence: ["manufacturer-documentati
 rating: 3.6
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:08.390Z"
+priceUpdated: "2026-11-30T19:47:00.616Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

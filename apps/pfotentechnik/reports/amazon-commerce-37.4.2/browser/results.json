@@ -1,0 +1,32 @@
+{
+  "pass": true,
+  "cases": [
+    {
+      "width": 390,
+      "theme": "light",
+      "file": "reolink-390-light.png",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "file": "reolink-390-dark.png",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "file": "reolink-1440-light.png",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "file": "reolink-1440-dark.png",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "externalApiQueries": 0
+}

@@ -9,8 +9,17 @@ import { isAmazonTarget } from './amazon/inventory.mjs';
 
 // Main and additional HTML offers share the same price and stock evidence rules.
 export async function fetchStructuredPrice(targetUrl, {fetchText = safeFetchText} = {}) {
-  if (isAmazonTarget(targetUrl)) throw new Error('Amazon wird ausschließlich über die offizielle Creators API geprüft; kein HTML-Fallback.');
   const fetched = await fetchText(targetUrl);
+  if (fetched.status >= 400) throw new Error(`Händlerabruf fehlgeschlagen (HTTP ${fetched.status}).`);
+  if (isAmazonTarget(targetUrl) && (!/^(?:www\.)?amazon\.de$/.test(new URL(fetched.resolvedUrl).hostname) ||
+      /<form[^>]+(?:validateCaptcha|captcha)|id=["']captchacharacters["']|<title>\s*(?:Amazon\s+)?(?:Robot Check|Captcha)/i.test(fetched.html))) {
+    throw new Error('Amazon-Abruf gesperrt oder unerwartetes Ziel; keine Preisbestätigung.');
+  }
+  if (isAmazonTarget(targetUrl)) {
+    const asin = url => new URL(url).pathname.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(?:\/|$)/i)?.[1]?.toUpperCase();
+    const expected = asin(targetUrl);
+    if (expected && asin(fetched.resolvedUrl) !== expected) throw new Error('Amazon-Zielprodukt wurde umgeleitet; ASIN stimmt nicht überein.');
+  }
   const offer = extractOfferFromHtml(fetched.html, fetched.resolvedUrl);
   if (!offer) throw new Error('Auf der Händlerseite wurde kein belastbarer strukturierter Preis gefunden.');
   const merchant = new URL(fetched.resolvedUrl);
@@ -21,11 +30,10 @@ export async function fetchStructuredPrice(targetUrl, {fetchText = safeFetchText
 }
 
 export async function refreshCommerceOffer(offer, options = {}) {
-  if (offer.merchant === 'amazon' || offer.network === 'partnernet' || isAmazonTarget(offer.officialProductUrl) || isAmazonTarget(offer.affiliate?.url)) throw new Error('Amazon-Angebote benötigen den Creators-API-Pfad des bestehenden Commerce-Prozesses.');
   if (offer.commerceDataProvider === 'shopify-product') return refreshOfficialOffer(offer, options);
   const destination = httpsDestination(offer.officialProductUrl);
   if (offer.mappingStatus !== 'verified' || !destination) throw new Error('Offizielle Produkt-URL unresolved.');
-  if (offer.commerceDataProvider !== 'structured-html') throw new Error('Automatische Preisquelle nicht konfiguriert; redaktionelle Pflege möglich.');
+  if (offer.commerceDataProvider !== 'structured-html' && !isAmazonTarget(destination)) throw new Error('Automatische Preisquelle nicht konfiguriert; redaktionelle Pflege möglich.');
   const result = await fetchStructuredPrice(destination, options);
   return { ...offer,
     price: confirmedPrice({ ...offer.price, current: result.current, currency: result.currency, status: 'unknown',

@@ -1,0 +1,161 @@
+{
+  "pass": true,
+  "scope": "Targeted commerce/SEO protection checks, not a new SEO audit",
+  "sourceFilesCompared": 1555,
+  "changedSourceFiles": [
+    "apps/pfotentechnik/src/domain/commerceOffers.mjs",
+    "apps/pfotentechnik/src/domain/gift-guide/catalog.ts",
+    "apps/pfotentechnik/src/domain/productExperience/model.ts",
+    "apps/pfotentechnik/src/domain/content/registry.ts",
+    "apps/pfotentechnik/src/domain/price/engine.ts",
+    "apps/pfotentechnik/src/domain/price/types.ts",
+    "apps/pfotentechnik/src/domain/market/buildMarketProduct.mjs",
+    "apps/pfotentechnik/src/domain/comparison/buildComparisonViewModel.ts",
+    "apps/pfotentechnik/src/domain/price/adapters/contentPriceAdapter.ts",
+    "apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+    "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+    "apps/pfotentechnik/src/lib/price-intelligence/amazon/client.mjs",
+    "apps/pfotentechnik/src/lib/price-intelligence/amazon/runtime.mjs",
+    "apps/pfotentechnik/src/components/product-experience-2/PriceBox2.astro",
+    "apps/pfotentechnik/src/components/admin/AmazonApiStatus.astro",
+    "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+    "apps/pfotentechnik/src/content/products/onlycat-mikrochip-katzenklappe.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-rfid-smart.md",
+    "apps/pfotentechnik/src/content/products/zeromouse-2-0.md",
+    "apps/pfotentechnik/src/content/products/petlibro-space-smart-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-scout-smart-camera.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-camera-feeder.md",
+    "apps/pfotentechnik/src/content/products/mova-suretrack-pro.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-2-vision.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-2.md",
+    "apps/pfotentechnik/src/content/products/petlibro-air-wifi-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-dual-feeder.md",
+    "apps/pfotentechnik/src/content/products/satellai-collar-go.md",
+    "apps/pfotentechnik/src/content/products/sureflap-mikrochip-katzenklappe.md",
+    "apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain.md",
+    "apps/pfotentechnik/src/content/products/petlibro-one-rfid-smart-feeder.md",
+    "apps/pfotentechnik/src/content/products/flappie.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-cordless.md",
+    "apps/pfotentechnik/src/content/products/sureflap-dualscan-mikrochip-katzenklappe.md",
+    "apps/pfotentechnik/src/content/products/petlibro-stainless-steel-fountain.md",
+    "apps/pfotentechnik/src/content/products/petlibro-polar-wet-food-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-air-automatic-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-glacier-ultrafiltration.md",
+    "apps/pfotentechnik/src/content/products/furbo-360-katzenkamera.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-cordless.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-2-vision-duo.md",
+    "apps/pfotentechnik/src/content/products/petwalk-medium-tiertuer.md",
+    "apps/pfotentechnik/src/content/products/petlibro-luma-smart-litter-box.md",
+    "apps/pfotentechnik/src/content/products/petlibro-granary-wifi-feeder.md",
+    "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart.md",
+    "packages/affiliate-core/src/comparison/price.ts",
+    "packages/affiliate-core/src/comparison/model.ts"
+  ],
+  "unexpectedChanges": [],
+  "allContentSourcesUnchanged": false,
+  "concurrentCommerceChangesVerified": true,
+  "scoreCalculationSourcesUnchanged": true,
+  "pagesCompared": 270,
+  "metadataDifferences": [],
+  "ratingPlacementDifferences": [
+    "produkt/reolink-e1-zoom/index.html"
+  ],
+  "sitemapUnchanged": true,
+  "robotsUnchanged": true,
+  "experimentInbound": {
+    "/futterautomat-hund/": {
+      "before": 74,
+      "after": 74
+    },
+    "/katzentrinkbrunnen-dauerbetrieb-urlaub/": {
+      "before": 10,
+      "after": 10
+    },
+    "/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/": {
+      "before": 33,
+      "after": 33
+    },
+    "/katzentrinkbrunnen-ohne-filter/": {
+      "before": 23,
+      "after": 23
+    },
+    "/produkt/aqara-smart-pet-feeder-c1/": {
+      "before": 11,
+      "after": 11
+    },
+    "/produkt/cat-mate-c200/": {
+      "before": 6,
+      "after": 6
+    },
+    "/produkt/cat-mate-c500/": {
+      "before": 32,
+      "after": 32
+    },
+    "/produkt/catit-pixi-smart-6-meal-feeder/": {
+      "before": 9,
+      "after": 9
+    },
+    "/produkt/oneisall-3-5l-cordless-fountain/": {
+      "before": 32,
+      "after": 32
+    },
+    "/produkt/pawsync-smart-pet-feeder/": {
+      "before": 11,
+      "after": 11
+    },
+    "/produkt/petkit-eversweet-solo-2-fountain/": {
+      "before": 13,
+      "after": 13
+    },
+    "/produkt/petkit-eversweet-solo-se/": {
+      "before": 2,
+      "after": 2
+    },
+    "/produkt/petlibro-dockstream-cordless/": {
+      "before": 2,
+      "after": 2
+    },
+    "/produkt/petlibro-polar-wet-food-feeder/": {
+      "before": 26,
+      "after": 26
+    },
+    "/trinkbrunnen-fuer-kitten-sicher/": {
+      "before": 10,
+      "after": 10
+    },
+    "/trinkbrunnen-hund/": {
+      "before": 17,
+      "after": 17
+    },
+    "/trinkbrunnen-seniorenkatzen/": {
+      "before": 12,
+      "after": 12
+    },
+    "/welcher-futterautomat-ist-der-richtige/": {
+      "before": 47,
+      "after": 47
+    },
+    "/wie-funktioniert-ein-futterautomat/": {
+      "before": 19,
+      "after": 19
+    },
+    "/wie-laut-sind-automatische-futterautomaten/": {
+      "before": 9,
+      "after": 9
+    }
+  },
+  "experimentInboundChanges": [],
+  "publicAmazonPriceSchemas": [
+    "produkt/petsafe-smart-feed-2/index.html",
+    "produkt/furbo-360-katzenkamera/index.html",
+    "produkt/petkit-purobot-max-3/index.html"
+  ],
+  "credentialFile": {
+    "gitIgnored": true,
+    "mode": "0o600"
+  },
+  "publicBuildFilesScannedForExactCredentials": 6090,
+  "publicCredentialLeakFiles": [],
+  "trackedCredentialLeakFiles": [],
+  "note": "No raw API product response was obtained or persisted. Price-only public presentation/schema changes are authorized; source content and scoring remain untouched."
+}

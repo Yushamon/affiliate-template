@@ -45,8 +45,7 @@ price:
   current: 139
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:52:35.096Z"
-  checkedAt: "2026-11-30T08:58:35.631Z"
+  checkedAt: "2026-11-30T19:48:59.220Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -210,7 +209,7 @@ experience:
     individuelle Zuordnung ist damit keine verlässliche Mehrkatzenkontrolle. Die im US-Test genannte
     Abo-Pflicht wird wegen unterschiedlicher Angebote nicht als allgemeine EU-Pflicht übernommen.
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:35.631Z"
+priceUpdated: "2026-11-30T19:48:59.220Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"

@@ -4,6 +4,7 @@ import { projectConfig } from '../project.config.ts';
 import amazonShortLinks from '../config/amazon-short-links.json' with { type: 'json' };
 import { affiliatePrograms } from '../config/affiliate-programs.mjs';
 import { ageInDays, formatPrice, inferInitialAvailability } from '../lib/product-operations/policy.mjs';
+import { independentPriceReference } from './price/sourcePolicy.mjs';
 
 export function legacyCommerceOffer(data) {
   const rawUrl = data.affiliate?.url ?? data.price?.affiliateUrl;
@@ -42,9 +43,8 @@ export function resolveCommerceOffers(data, context = {}, {now = Date.now(), pro
     const age = ageInDays(offer.price?.checkedAt, now);
     const future = new Date(offer.price?.checkedAt).getTime() > now + 60000;
     const domestic = (offer.price?.currency ?? 'EUR') === 'EUR';
-    // Static Amazon prices/stock cannot inherit the ordinary 14-day merchant policy.
-    // Live API content needs a server-enforced expiry boundary before publication.
-    const fresh = !amazon && age != null && age <= 14 && !future && offer.priceState === 'available' && !offer.error;
+    // Existing merchant observations use their original confirmation and age.
+    const fresh = !(amazon && independentPriceReference(offer.price,now)) && age != null && age <= 14 && !future && offer.priceState === 'available' && !offer.error;
     const current = verified && domestic && fresh && Number.isFinite(offer.price?.current) && offer.price.current > 0 ? offer.price.current : null;
     const blocked = ['out-of-stock','discontinued','temporarily-unavailable'].includes(offer.availability);
     // The variant-verified offer replaces a generic legacy link to the same shop in public output.
@@ -54,7 +54,7 @@ export function resolveCommerceOffers(data, context = {}, {now = Date.now(), pro
       other.officialProductUrl && destination && new URL(other.officialProductUrl).hostname === new URL(destination).hostname);
     // A verified manufacturer destination is useful even when stock/price is unknown.
     const canLink = !!affiliateUrl && (amazon || (!superseded && !blocked && data.productStatus !== 'discontinued'));
-    const purchasable = !amazon && canLink && domestic && offer.availability === 'available' && data.productStatus !== 'discontinued' && offer.mappingStatus !== 'invalid';
+    const purchasable = canLink && domestic && offer.availability === 'available' && data.productStatus !== 'discontinued' && offer.mappingStatus !== 'invalid';
     return {...offer, label: offer.label ?? program?.label ?? offer.merchant, destination,
       affiliateUrl, affiliateReady: !!affiliateUrl, commissionEligible: offer.affiliate?.provider !== 'official', amazonLink: amazon ? amazonLink : null,
       ctaLabel: amazon ? 'Preis bei Amazon prüfen' : `Bei ${offer.label ?? program?.label ?? offer.merchant} ansehen`,
@@ -91,11 +91,11 @@ export function commerceDiagnostics(offers) {
 // One selection policy for advisor/catalog, page prices and Cockpit freshness.
 // A recent attempt never replaces a successful price confirmation.
 export function selectCommercePrice(data,{now=Date.now(),offers=resolveCommerceOffers(data,{}, {now})}={}){
- const usable=offers.filter(o=>!o.amazonLink&&o.verified&&o.domestic&&o.canLink&&o.priceState!=='removed'&&Number.isFinite(o.price?.current)&&o.price.current>0);
+ const usable=offers.filter(o=>o.verified&&o.domestic&&o.canLink&&o.priceState!=='removed'&&Number.isFinite(o.price?.current)&&o.price.current>0);
  const candidates=usable.map((offer,index)=>({offer,index,at:new Date(offer.price?.checkedAt).getTime()})).filter(o=>Number.isFinite(o.at)&&o.at<=Number(now)+60000);
  candidates.sort((a,b)=>{const freshA=a.offer.current!=null,freshB=b.offer.current!=null;return Number(freshB)-Number(freshA)||(freshA&&freshB?(Number(b.offer.availability==='available')-Number(a.offer.availability==='available')||a.index-b.index):(b.at-a.at||a.index-b.index))});
  const offer=candidates[0]?.offer??usable.find(o=>o.legacy)??null;
- return offer?{offer,id:offer.id,storedCurrent:offer.price.current,current:offer.current,checkedAt:offer.price.checkedAt??null,source:offer.price.source??null,href:offer.affiliateUrl,currency:offer.currency,ageDays:offer.ageDays}:null;
+ return offer?{offer,id:offer.id,storedCurrent:offer.price.current,current:offer.current,referenceOnly:!!offer.amazonLink&&!!independentPriceReference(offer.price,now),checkedAt:offer.price.checkedAt??null,source:offer.price.source??null,href:offer.affiliateUrl,currency:offer.currency,ageDays:offer.ageDays}:null;
 }
 
 // Public projection only: preserve the source documents and private operations data.
@@ -103,12 +103,9 @@ export function selectCommercePrice(data,{now=Date.now(),offers=resolveCommerceO
 export function publicCommerceProduct(data) {
   const amazon = offer => offer.merchant === 'amazon' || offer.network === 'partnernet' ||
     resolveAmazonProductAffiliate(offer.affiliate?.url || offer.officialProductUrl, projectConfig.affiliate.amazon.trackingId, amazonShortLinks).isAmazon;
-  const unknown = price => ({current:null, currency:price?.currency || 'EUR', status:'unknown'});
+  const referenceOffer = offer => amazon(offer) && independentPriceReference(offer.price);
+  const offers = data.offers?.map(offer => referenceOffer(offer) ? {...offer,priceState:'stale',availability:'unknown',availabilityUpdated:undefined} : offer);
   const legacy = legacyCommerceOffer(data);
-  const offers = data.offers?.map(offer => amazon(offer) ? {...offer, price:unknown(offer.price), priceState:'unknown', availability:'unknown', availabilityUpdated:undefined} : offer);
-  if (!legacy || !amazon(legacy)) return offers ? {...data, offers} : data;
-  const conversion = data.conversion ? {...data.conversion, currentPrice:undefined, price:undefined} : data.conversion;
-  return {...data, offers, conversion, price:unknown(data.price), priceState:'unknown', priceAvailable:false,
-    priceUpdated:undefined, availability:'unknown', availabilityUpdated:undefined,
-    affiliate:data.affiliate ? {...data.affiliate, price:undefined} : data.affiliate};
+  if (!legacy || !referenceOffer(legacy)) return offers ? {...data,offers} : data;
+  return {...data,offers,priceState:'stale',priceAvailable:false,availability:'unknown',availabilityUpdated:undefined};
 }

@@ -1,0 +1,50 @@
+# 37.4.1 – tatsächliche Aktivierung und lokale Commerce-Abnahme
+
+Stand: 30.11.2026. **OAuth erfolgreich; Produktzugriff durch Amazon gesperrt (`AssociateNotEligible`). Die vollständige Live-Abnahme ist BLOCKED.** Kein Commit, Push oder Deployment; kein kostenpflichtiger Dienst eingerichtet.
+
+## Reale Ergebnisse
+
+Die heruntergeladene CSV wurde auf ausdrücklichen Auftrag in die bestehende lokale Konfiguration `.search/amazon-creators.json` übernommen. Tatsächliche Credential-Version: **3.2**. Die Konfiguration ist Git-ignoriert und auf **0600** beschränkt. Credentials und Tokens werden weder im Bericht noch im Browser ausgegeben. Es wurde kein Zugang widerrufen oder zurückgesetzt.
+
+Zwei gezielte Einzeltests wurden mit dem bestehenden HTTP-Client gegen Amazon durchgeführt: zunächst der vorhandene Workflow, anschließend der SDK-konforme Request mit getrenntem OAuth-/Katalogstatus. Der zweite Test bestätigte den Tokenabruf am **30.11.2026, 18:31:04 MEZ**, verweigerte aber den anschließenden `GetItems`-Zugriff. Die verwendete ASIN stammt aus dem vorhandenen, formal konfliktfreien Bestand. [Bereinigter Live-Nachweis](live-connection.json).
+
+- OAuth/Client-Credentials: **PASS**.
+- Tatsächliche Katalogberechtigung: **BLOCKED**, explizit `AssociateNotEligible`.
+- Erfolgreich gelesene Produkte: **0**. Neu bestätigte Modellidentitäten: **0**. ASIN-Korrekturen: **0**.
+- Repräsentativer Batch und Gesamtbestand: **nicht gestartet**, weil bereits der Einzeltest ausdrücklich abgewiesen wurde.
+- Gelieferte Preise: **0**. EUR, Verfügbarkeit, Varianten, API-Affiliate-Link und API-Bilder: **nicht live verifizierbar**. Keine Abdeckungsquote aus einer leeren Produktantwort erfunden.
+- DE-Marktplatz und vorhandener Partner-Tag werden im Request verwendet; die Tag-Kontozuordnung ist durch die Sperrantwort **nicht unabhängig bestätigt**. Die tatsächliche Quota bleibt unbekannt.
+
+Amazon beschreibt diesen Fehler als nicht erfüllte Zugangsvoraussetzung und nennt derzeit zehn qualifizierte Verkäufe in den letzten 30 Tagen. Die Antwort nennt weder die tatsächlich gezählte Verkaufszahl noch eine genaue Freischaltfrist. [Offizielle Fehlerdokumentation](https://partnernet.amazon.de/creatorsapi/docs/en-us/troubleshooting/error-codes-and-messages).
+
+## SDK, Bestand und vorhandene Produktpflege
+
+Der offizielle SDK-Quelltext wurde gelesen, ohne ihn auszuführen oder als Abhängigkeit einzubauen. Der bestehende Client bleibt erhalten: EU-LWA-Endpoint, JSON-Client-Credentials, Scope und Bearer-Verfahren stimmen mit Version 3.2 überein. Nicht deklarierte Felder `itemIdType` und `marketplace` wurden aus dem Request-Body entfernt; der DE-Header bleibt erhalten. Alle 14 angefragten Ressourcen existieren im SDK. [SDK-Abgleich](sdk-review.json).
+
+Hersteller, Marke, Modellnummer, Artikelnummer, EAN/UPC und Variantenmerkmale können nun als zusätzliche Identitätsmerkmale im privaten Prozess verarbeitet werden. Führende Nullen bei Identifikatoren bleiben erhalten. Kein Titelvergleich führt automatisch zu einer Zuordnung. Ein erfolgreich gelesenes Produkt ohne nutzbaren Preis wird von einer Preisbestätigung unterschieden; solche Antworten erhalten ohne bisherigen gültigen Preis einen kurzen Prozesscache von fünf Minuten. Gültige Preise behalten den vorhandenen Cache mit maximal 24 Stunden, ein Cachetreffer erzeugt keinen neuen Bestätigungszeitpunkt. Das wurde mit kontrollierten Tests geprüft, nicht als tatsächliche Produktantwort ausgegeben.
+
+Das SDK enthält `GetItems`, `SearchItems`, `GetVariations`, `GetBrowseNodes` sowie Feed-/Report-Operationen. Eine konkrete Kontoberechtigung für keine dieser Funktionen ist bestätigt. Neue Modellvorschläge, Zubehör- oder Kompatibilitätszuordnungen werden deshalb nicht automatisch erzeugt oder veröffentlicht.
+
+Der aktuelle lokale Bestand bestätigt **91 Angebote, 77 unterschiedliche ASINs, 74 formal abfragbare ASINs und 17 strukturell ausgeschlossene Angebote**: zwölf ohne auflösbare ASIN, vier Angebote aus zwei Modellkonflikten, ein anderer Marktplatz. Granary Dual/WiFi sowie SureFeed Standard/Connect bleiben quarantänisiert. Alle 91 Modellidentitäten sind weiterhin nicht durch diesen Live-Lauf bestätigt. [Bestand und konkrete manuelle Fälle](inventory.json).
+
+Der einzige reguläre Ablauf bleibt **„Commerce-Daten aktualisieren“**. Amazon verwendet denselben Client mit Zehner-Batches, Deduplizierung, Token-/Produktcache, Rate Limit und begrenztem Retry; andere Händler behalten ihren Refreshpfad. Fehler werden pro Angebot isoliert. Ein erneuter Start kann im laufenden Prozess gültige Cachewerte verwenden; eine dauerhafte Wiederaufnahme nach Prozessverlust wurde nicht neu implementiert. Ein vollständiger realer Commerce-Lauf ist wegen der Amazon-Sperre **nicht als erfolgreich abgenommen**. Andere Händler wurden hier nicht pauschal live aktualisiert, um keine unabhängigen Produktquellen umzuschreiben.
+
+## Öffentliche Ausgabe und konkrete verbleibende Infrastruktur
+
+Die bisher gespeicherten Amazon-Preise werden nicht durch die neuen Credentials legitimiert. Die öffentliche Produktprojektion entfernt alte Amazon-Gerätepreise, Verfügbarkeitsbestätigungen und Preis-Fallbacks vor Karten, Preisfiltern, Kostenmodellen und strukturierten Angeboten. Amazon-Affiliate-Ziele bleiben als neutraler Kaufübergang erhalten; private Produktquellen und Diagnosepreise bleiben unverändert. Andere Händlerpreise verwenden weiterhin ihre vorhandene Bestätigungslogik. Der Geschenkefinder und die Vergleichsplattform verwenden dieselbe öffentliche Grenze. Keine konkurrierende Commerce-Datenbank wurde angelegt. Eine gezielte Beibehaltung der vorhandenen Vergleichsmodelle verhindert, dass die unterdrückten Preise den geschützten Linkgraph des Experiments verändern. Die ursprünglichen 398 Verlinkungen zu allen 20 Experimentseiten bleiben erhalten; dafür werden weder Preise übernommen noch Scores verändert.
+
+**Dynamische öffentliche API-Preise sind nicht implementiert oder freigegeben.** Die vorhandene statische Architektur kann den Ablauf bereits ausgelieferter API-Inhalte nicht serverseitig erzwingen. Die Amazon-Regeln erlauben begrenztes Caching, untersagen das Speichern der Bilddateien aus der API und verlangen Kennzeichnung und Aktualität. In Preisvergleichen bestehen zusätzlich Anforderungen an niedrigste Neu-/gegebenenfalls Gebrauchtpreise; eine einzelne Buybox-Antwort genügt dafür nicht automatisch. [Aktuelle Amazon-Programmregeln](https://partnernet.amazon.de/help/operating/policies), [Angebotsfelder](https://partnernet.amazon.de/creatorsapi/docs/en-us/api-reference/resources/offersV2).
+
+Die kleinste konkrete Erweiterung nach Freischaltung und Datenabnahme wäre **eine KV-Bindung und eine Pages Function im bestehenden Cloudflare-Projekt**: Der vorhandene lokale Commerce-Lauf veröffentlicht nur geprüfte, reduzierte Angebotsfelder mit einer Stunde TTL. Eine gesondert geschützte Schreibfunktion benötigt einen eigenen Publish-Token; Amazon-Credentials bleiben auf dem Laptop. Eine öffentliche Lesefunktion prüft zusätzlich `expiresAt` bei jedem Zugriff, liefert `no-store` und nach Ablauf ausschließlich den neutralen Kaufübergang. Die vorhandenen Komponenten würden diese Daten ergänzend laden; redaktioneller Inhalt und SEO bleiben statisch. Keine API-Preise oder API-Bilder gelangen in HTML, YAML oder JSON-LD. Ohne bestätigte Vergleichs-/Versanddaten bleiben Amazon-Preise auch dann im Händlerpreisvergleich aus.
+
+Erforderliche Nutzerschritte dafür: Free-Plan/Kontingent bestätigen, KV-Bindung und separaten Publish-Token im bestehenden Projekt einrichten lassen sowie eine spätere Veröffentlichung freigeben. Innerhalb der Free-Kontingente sind zusätzliche Kosten von **0 USD** möglich; der optionale Paid-Plan beginnt laut Cloudflare bei **5 USD/Monat**. Es wurde nichts gebucht oder provisioniert. [Pages Functions](https://developers.cloudflare.com/pages/functions/), [aktuelle Preise](https://developers.cloudflare.com/workers/platform/pricing/). Dies ist die konkrete Restlösung, keine Behauptung einer bereits fertigen produktiven Preisauslieferung.
+
+## Prüfungen und Freigabe
+
+115 gezielte Tests bestehen. Die breitere Sammlung umfasst 235 Tests: 218 bestehen, 17 Konflikte sind unten eingeordnet. Der öffentliche Production-Build umfasst 270 Seiten und besteht das Privacy-Gate über 6089 Dateien ohne Verletzung. Der separate private Admin-Build mit 391 Seiten ist erfolgreich.
+
+Die tatsächlichen technischen Ergebnisse, Source-/Privacy-Schutzprüfungen und bekannten Testkonflikte stehen in [acceptance.json](acceptance.json), [protection.json](protection.json) und [test-classification.json](test-classification.json). Der echte lokale HTTP-Statusaufruf verwendet den bestehenden Operations-Router und liest den tatsächlichen lokalen Status, ohne einen neuen Amazon-Aufruf: [HTTP-Nachweis](local-http.json). Admin-Browserzustände sind ausdrücklich isolierte Fixtures und kein Ersatz für den obigen Live-Nachweis. Es wurden ausschließlich Headless-Browser verwendet.
+
+Die breitere Testsammlung ist nicht vollständig grün: 13 Fehler sind gegen einen isolierten Vorher-Stand reproduziert; vier weitere historische Renderprüfungen verlangen die nun ausdrücklich unzulässigen alten öffentlichen Amazon-Preise. Historische Preisbelege und Hash-Sollwerte bleiben unverändert. Aktuelle Unit-Verträge für neutrale CTAs, Händlertrennung und den Geschenkefinder wurden passend zur neuen Anforderung angepasst. Testprozesse verwenden keine impliziten Laptop-Credentials mehr und schreiben keinen echten Verbindungsstatus.
+
+**Jetzt erforderlich:** Im deutschen PartnerNet den Creators-API-Berechtigungsstatus und die qualifizierten Verkäufe prüfen. Falls die Voraussetzungen bereits erfüllt sind, Amazon-Support mit `AssociateNotEligible` und dem oben genannten Zeitpunkt um Prüfung bitten, ohne Secret oder Token mitzuschicken. Keine neuen Credentials erzeugen und nichts widerrufen. Nach bestätigter Berechtigung genügt zuerst der vorhandene Befehl `npm --workspace apps/pfotentechnik run amazon:test`; erst nach erfolgreichem Produktzugriff folgen repräsentativer Batch, Identitätsabnahme und Bestandslauf.

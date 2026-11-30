@@ -47,7 +47,7 @@ export function buildMarketProduct(data,{editorialOrder=0,amazonConflicts=new Se
  // Existing quality checks may invalidate a field, never silently choose one conflicting claim.
  for(const field of ['offline','backup','camera'])if(checked.uncertainties.some(u=>/CONFLICT/.test(u.code)&&new RegExp(field==='offline'?'offline|internet':field==='backup'?'strom|notstrom|batterie':'kamera','i').test(u.label??'')))facts[field]=null;
  const offers=resolveCommerceOffers(data,{placement:'market-comparison',pageType:'comparison'},{now:+now}).filter(o=>o.canLink&&(!o.amazonLink||!o.legacy&&!amazonConflicts.has(data.slug)&&!!o.amazonLink.asin&&o.mappingStatus==='verified'&&!!o.verifiedAt&&!!o.evidenceSources?.length));
- const priceOffer=offers.find(o=>!o.amazonLink&&o.current!=null&&o.currency==='EUR');
+ const priceOffer=offers.find(o=>o.current!=null&&o.currency==='EUR');
  const purchase=priceOffer?.current??null;
  const service=data.subscription?.status==='optional-subscription'?0:subscriptionServiceCost(data.subscription,12,now);
  const minimum12=purchase!=null&&service!=null?purchase+service:null;
@@ -58,7 +58,7 @@ export function buildMarketProduct(data,{editorialOrder=0,amazonConflicts=new Se
  purchase,priceCheckedAt:priceOffer?.price?.checkedAt??null,minimum12,costsComplete:costs.every(c=>c.complete),mealSort:facts.meals,
  serviceLabel:!data.subscription?'Verpflichtende Dienstkosten nicht ausreichend dokumentiert.':data.subscription.status==='no-subscription'?'Kein verpflichtendes digitales Abo dokumentiert.':data.subscription.status==='optional-subscription'?'Optionaler Dienst; Grundfunktion ohne Pflichtabo.':'Verpflichtenden Dienst und aktuellen Tarif prüfen.',
  costNote:'Strom, Batterien und Verbrauchsmaterialien sind nicht vollständig beziffert. Keine vollständigen Gesamtkosten.',
- offers:offers.map(o=>({id:o.id,label:o.label,href:o.affiliateUrl,rel:o.rel,target:o.target,amazon:!!o.amazonLink,cta:o.amazonLink?'Preis bei Amazon prüfen':`Angebot bei ${o.label} prüfen`,price:!o.amazonLink?o.current:null,checkedAt:!o.amazonLink?o.price?.checkedAt:null,affiliate:o.commissionEligible})),
+ offers:offers.map(o=>({id:o.id,label:o.label,href:o.affiliateUrl,rel:o.rel,target:o.target,amazon:!!o.amazonLink,cta:o.amazonLink?'Preis bei Amazon prüfen':`Angebot bei ${o.label} prüfen`,price:o.current,checkedAt:o.price?.checkedAt,affiliate:o.commissionEligible})),
  sources:[...new Set([...(data.evidenceSources??[]).filter(s=>['manufacturer','support','manual','officialStore'].includes(s.sourceType)).map(s=>s.url),...Object.values(data.failureModes??{}).filter(s=>s.sourceUrl&&['manufacturer','support','manual'].includes(s.sourceType)).map(s=>s.sourceUrl),...checked.facts.map(f=>f.source)].filter(s=>/^https:\/\//.test(s)))].slice(0,4)};
 }
 export function amazonConflictSlugs(products){

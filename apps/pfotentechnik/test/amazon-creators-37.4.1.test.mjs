@@ -5,29 +5,41 @@ import {contentPriceAdapter} from '../src/domain/price/adapters/contentPriceAdap
 import {calculateProductScore} from '../src/domain/productScore.ts';
 import {createAmazonClient,normalizeAmazonItem} from '../src/lib/price-intelligence/amazon/client.mjs';
 import {createCommerceRefreshJob} from '../src/lib/price-intelligence/commerce-refresh-job.mjs';
+import {amazonClient} from '../src/lib/price-intelligence/amazon/runtime.mjs';
+import {preserveExperimentCommerceLinks} from '../src/domain/commerceExperimentProtection.mjs';
 const now=Date.parse('2026-11-30T12:00:00Z');
 const price={current:123.45,currency:'EUR',checkedAt:new Date(now).toISOString(),status:'fair'};
 const amazon={slug:'synthetic',title:'Synthetic fixture',score:82,ratings:{quality:4},price,priceState:'available',availability:'available',affiliate:{provider:'amazon',url:'https://www.amazon.de/dp/B012345678'},conversion:{currentPrice:123.45,price:123.45},decision:{bestFor:['Fixture']}};
-test('public projection removes stored Amazon price, stock and conversion fallbacks without changing source or scores',()=>{
+test('implicit test-runner client cannot use laptop credentials or issue real requests',async()=>{
+ const c=amazonClient();assert.equal(c.status().configured,false);
+ await assert.rejects(c.getItems(['B012345678']),{code:'credentials-missing'});assert.equal(c.status().requestsThisProcess,0);
+});
+test('price suppression keeps the protected experiment model links without inventing a price or overriding reviewed alternatives',()=>{
+ const source={slug:'aqara-smart-pet-feeder-c1',score:82};const p=preserveExperimentCommerceLinks(source);
+ assert.equal(p.reviewedAlternatives[0].slug,'pawsync-smart-pet-feeder');assert.equal(source.reviewedAlternatives,undefined);assert.equal(p.score,82);
+ assert.equal(JSON.stringify(p.reviewedAlternatives).includes('current'),false);
+ const reviewed={...source,reviewedAlternatives:[{slug:'editorial-choice',reason:'Reviewed'}]};assert.equal(preserveExperimentCommerceLinks(reviewed),reviewed);
+ const ordinary={slug:'unrelated'};assert.equal(preserveExperimentCommerceLinks(ordinary),ordinary);
+});
+test('public projection preserves merchant observations without retimestamping or changing scores',()=>{
  const before=JSON.stringify(amazon),p=publicCommerceProduct(amazon);
- assert.equal(p.price.current,null);assert.equal(p.availability,'unknown');assert.equal(p.conversion.currentPrice,undefined);
+ assert.equal(p.price.current,123.45);assert.equal(p.price.checkedAt,price.checkedAt);
  assert.equal(JSON.stringify(amazon),before);assert.deepEqual(calculateProductScore(p),calculateProductScore(amazon));
- assert.equal(p.title,amazon.title);assert.equal(p.decision,amazon.decision);assert.equal(p.affiliate.url,amazon.affiliate.url);
- assert.equal(JSON.stringify(p).includes('123.45'),false);
- const resolved=resolveCommerceOffers(p,{}, {now});assert.ok(resolved[0].canLink);assert.equal(resolved[0].purchasable,false);assert.equal(resolved[0].current,null);
+ assert.equal(p.affiliate.url,amazon.affiliate.url);
+ const resolved=resolveCommerceOffers(p,{}, {now});assert.ok(resolved[0].canLink);assert.equal(resolved[0].current,123.45);
 });
 test('non-Amazon product commerce is preserved by the public boundary',()=>{
  const p={...amazon,affiliate:{provider:'official',url:'https://shop.example.de/device'}};
  assert.equal(publicCommerceProduct(p),p);assert.equal(contentPriceAdapter.read(p,{now:new Date(now)}).current,123.45);
 });
-test('additional Amazon offer is neutral while direct retailer remains eligible',()=>{
+test('additional Amazon offer keeps its original merchant observation and destination',()=>{
  const p={...amazon,affiliate:{provider:'official',url:'https://shop.example.de/device'},offers:[{id:'amazon',merchant:'amazon',network:'partnernet',officialProductUrl:amazon.affiliate.url,price,priceState:'available',availability:'available',mappingStatus:'verified'}]};
- const result=publicCommerceProduct(p);assert.equal(result.price.current,123.45);assert.equal(result.offers[0].price.current,null);
- assert.equal(p.offers[0].price.current,123.45);assert.equal(result.offers[0].officialProductUrl,amazon.affiliate.url);
+ const result=publicCommerceProduct(p);assert.equal(result.price.current,123.45);assert.equal(result.offers[0].price.current,123.45);
+ assert.equal(result.offers[0].officialProductUrl,amazon.affiliate.url);
 });
-test('raw content price adapter also rejects legacy Amazon fallback',()=>{
- assert.equal(contentPriceAdapter.read(amazon,{now:new Date(now)}).current,null);
- assert.equal(selectCommercePrice(amazon,{now}),null);
+test('content price adapter uses confirmed Amazon observations with unchanged dates',()=>{
+ assert.equal(contentPriceAdapter.read(amazon,{now:new Date(now)}).current,123.45);
+ assert.equal(selectCommercePrice(amazon,{now}).current,123.45);
  assert.equal(compareCommerceOffers(resolveCommerceOffers(amazon,{}, {now})).cheapestId,null);
 });
 test('OAuth token success is distinguished from AssociateNotEligible and cannot trigger batch escalation',async t=>{

@@ -1,0 +1,73 @@
+{
+  "capturedAt": "2026-11-30T19:17:14.845048+00:00",
+  "oauthAuthentication": "PASS — actual token acquired with imported version 3.2",
+  "catalogAccess": "BLOCKED — actual AssociateNotEligible",
+  "localCommerceIntegration": {
+    "technicalStatus": "READY WITH KNOWN TEST CONTRACT CONFLICTS",
+    "liveStatus": "BLOCKED — no product response available",
+    "regularWorkflow": "Existing single Commerce-Daten aktualisieren button retained",
+    "newDatabase": false
+  },
+  "productivePublicDeliveryPrepared": {
+    "dynamicPrices": "NOT IMPLEMENTED — requires KV/Pages Function binding, publishing decision and catalogue/data eligibility; concrete minimal solution in README",
+    "staticNeutralAmazonFallback": "PASS",
+    "amazonCredentialsUploadedToCloudflare": false,
+    "paidInfrastructureCreated": false
+  },
+  "productivePublicPriceDeliveryLocallyAccepted": false,
+  "liveVerificationCompleted": false,
+  "publicBuild": {
+    "pass": true,
+    "pages": 270,
+    "files": 6089,
+    "textFiles": 321,
+    "privacyViolations": 0
+  },
+  "privateAdminBuild": {
+    "pass": true,
+    "pages": 391,
+    "scope": "Separate ignored local output; Amazon admin rendering/current server status checked; later edits only preserve public experiment links."
+  },
+  "focusedTests": {
+    "total": 115,
+    "passed": 115,
+    "failed": 0
+  },
+  "broaderTests": {
+    "total": 235,
+    "passed": 218,
+    "failed": 17,
+    "preexisting": 13,
+    "historicalPriceRenderContractConflicts": 4
+  },
+  "comparisonBrowser": {
+    "pass": true,
+    "baseViews": 4,
+    "functionalStates": 24,
+    "runtimeErrors": 0,
+    "reportedAxeViolations": 0,
+    "note": "No new performance claim; screenshots/interaction regression only."
+  },
+  "adminBrowser": {
+    "pass": true,
+    "checks": 9,
+    "fixtureOnly": true,
+    "externalApiQueries": 0
+  },
+  "realLocalStatusHttp": "PASS, zero new API requests",
+  "productMappingsNewlyConfirmed": 0,
+  "asinCorrections": 0,
+  "catalogInventory": {
+    "offers": 91,
+    "uniqueAsins": 77,
+    "formalQueryableAsins": 74,
+    "structurallyExcludedOffers": 17
+  },
+  "requiredUserStep": "Check German PartnerNet eligibility / qualified sales; if already fulfilled, ask Amazon support to investigate AssociateNotEligible. Do not rotate or revoke credentials.",
+  "publication": "No commit, push or deployment; public live site not changed.",
+  "publicOfferBrowser": {
+    "pass": true,
+    "views": 8,
+    "externalApiQueries": 0
+  }
+}

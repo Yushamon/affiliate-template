@@ -9,6 +9,7 @@ export type PriceSource = {
 };
 
 export type ProductPriceSnapshot = {
+  referenceOnly?: boolean;
   slug: string;
   categoryKey: string;
   current: number | null;

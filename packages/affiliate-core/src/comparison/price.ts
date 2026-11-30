@@ -40,7 +40,9 @@ const snapshotDisplay = (price: Extract<PriceState, { kind: "live" | "value-only
     : null;
 
   return {
-    amountLabel: `ca. ${formatPrice(snapshot.amount, snapshot.currency)}`,
+    amountLabel: snapshot.referenceOnly
+      ? `Preisorientierung: ${formatPrice(snapshot.amount, snapshot.currency)}${date ? ` · ${date}` : ''}${snapshot.sourceLabel ? ` · ${snapshot.sourceLabel}` : ''}`
+      : `ca. ${formatPrice(snapshot.amount, snapshot.currency)}`,
     assessment: snapshot.assessment ?? "unknown",
     assessmentLabel:
       snapshot.assessmentLabel ??

@@ -17,7 +17,7 @@ const official=(overrides={})=>({id:'petlibro-de',merchant:'petlibro',network:'a
 const product=(offers=[])=>({slug:'petlibro-example',productStatus:'active',price:price(149.99),priceState:'available',availability:'available',affiliate:{url:'https://www.amazon.de/dp/B012345678?tag=yusha0f-21'},offers});
 const comparableProduct=(offers=[])=>({...product(offers),affiliate:{provider:'official',url:'https://shop.example.de/device'}});
 const resolve=(data,context)=>resolveCommerceOffers(data,context,{now});
-test('Amazon retains affiliate target and private stored price but publishes no static price',()=>{const r=resolve(product());assert.equal(r.length,1);assert.equal(r[0].merchant,'amazon');assert.equal(r[0].affiliateUrl,product().affiliate.url);assert.equal(r[0].current,null);assert.equal(r[0].price.current,149.99);});
+test('Amazon retains affiliate target and publishes its confirmed merchant price',()=>{const r=resolve(product());assert.equal(r.length,1);assert.equal(r[0].merchant,'amazon');assert.equal(r[0].affiliateUrl,product().affiliate.url);assert.equal(r[0].current,149.99);assert.equal(r[0].price.current,149.99);});
 
 test('existing Amazon short links retain their URL and PartnerNet identity',()=>{const p=product();p.affiliate.url='https://amzn.to/3Twv3YG';const offer=resolve(p)[0];assert.equal(offer.merchant,'amazon');assert.equal(offer.network,'partnernet');assert.equal(offer.affiliateUrl,p.affiliate.url);});
 
@@ -59,7 +59,7 @@ test('verified exact variant supersedes generic same-shop price while retaining 
   const empty=compareCommerceOffers(resolve(p));assert.equal(empty.offers.length,0);assert.equal(empty.hasConfiguredOffers,true);
 });
 
-test('Cockpit preserves both stored prices while only the eligible merchant price is public',async()=>{
+test('Cockpit preserves and publishes independently confirmed merchant prices',async()=>{
   const dir=await fs.mkdtemp(path.join(os.tmpdir(),'pt-two-prices-'));
   try {
     const file=path.join(dir,'p.md');
@@ -71,7 +71,7 @@ test('Cockpit preserves both stored prices while only the eligible merchant pric
     await setManualProductPrice({slug:'petlibro-example',offerId:'legacy',current:'139,95',currency:'EUR',availability:'available'},deps);
     doc=await readProductDocument(file);
     assert.equal(doc.data.price.current,139.95);assert.equal(doc.data.offers[0].price.current,109.95);
-    assert.deepEqual(resolveCommerceOffers(doc.data).map(o=>o.current),[null,109.95]);
+    assert.deepEqual(resolveCommerceOffers(doc.data).map(o=>o.current),[139.95,109.95]);
     await setManualProductPrice({slug:'petlibro-example',offerId:'petlibro-de',current:'',currency:'EUR',availability:'available'},deps);
     doc=await readProductDocument(file);
     assert.equal(doc.data.price.current,139.95);assert.equal(doc.data.offers[0].price.current,null);

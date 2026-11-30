@@ -1,0 +1,65 @@
+{
+  "pass": true,
+  "cases": [
+    {
+      "route": "/produkt/brook-glass-pet-fountain/",
+      "width": 375,
+      "theme": "light",
+      "file": "brook-375-light.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/cat-mate-c300/",
+      "width": 375,
+      "theme": "light",
+      "file": "protected-375-light.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/brook-glass-pet-fountain/",
+      "width": 375,
+      "theme": "dark",
+      "file": "brook-375-dark.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/cat-mate-c300/",
+      "width": 375,
+      "theme": "dark",
+      "file": "protected-375-dark.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/brook-glass-pet-fountain/",
+      "width": 1440,
+      "theme": "light",
+      "file": "brook-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/cat-mate-c300/",
+      "width": 1440,
+      "theme": "light",
+      "file": "protected-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/brook-glass-pet-fountain/",
+      "width": 1440,
+      "theme": "dark",
+      "file": "brook-1440-dark.png",
+      "pass": true
+    },
+    {
+      "route": "/produkt/cat-mate-c300/",
+      "width": 1440,
+      "theme": "dark",
+      "file": "protected-1440-dark.png",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "externalApiQueries": 0,
+  "scope": "Actual public build, neutral Amazon purchase panel and retained experiment alternatives; no fixture product or API data"
+}

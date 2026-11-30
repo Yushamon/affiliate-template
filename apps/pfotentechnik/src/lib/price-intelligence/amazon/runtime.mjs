@@ -64,6 +64,7 @@ export async function testAmazonConnection(documents) {
   } catch (error) { return { ...amazonStatus(), test: { ok: false, error: error.code ?? 'temporary-error', apiProducts: 0 } }; }
 }
 export async function prepareAmazonRefresh(documents) {
+  assertAmazonRefreshAllowed();
   const inventory = amazonInventory(documents);
   if (!amazonStatus().configured || !inventory.eligibleAsins.length) return;
   const api = amazonClient();
@@ -72,6 +73,7 @@ export async function prepareAmazonRefresh(documents) {
   await api.getItems(inventory.eligibleAsins);
 }
 export async function inspectAmazonOffer(document, offerId = 'legacy', documents = [document]) {
+  assertAmazonRefreshAllowed();
   const mapping = amazonInventory(documents).rows.find(r => r.slug === document.slug && r.offerId === offerId);
   if (!mapping || mapping.reason) throw new AmazonError(mapping?.reason || 'missing-asin');
   const result = (await amazonClient().getItems([mapping.asin]))[0];
@@ -79,4 +81,14 @@ export async function inspectAmazonOffer(document, offerId = 'legacy', documents
   if (result.value.current == null) throw new AmazonError('missing-price');
   return { checkedAt: result.value.checkedAt, method: 'amazon-creators-api', mode: 'read-only',
     apiContentPersisted: false, availabilityDetected: result.value.availability };
+}
+
+// A service restart is not evidence that Amazon has lifted its account block.
+// Keep other merchants refreshable without repeatedly probing this account.
+// The explicit connection test remains available after actual account activation.
+export function assertAmazonRefreshAllowed(status = amazonStatus()) {
+  if (status.access === 'account-not-eligible' ||
+      (status.access === 'not-tested' && status.lastProbe?.access === 'account-not-eligible')) {
+    throw new AmazonError('account-not-eligible');
+  }
 }

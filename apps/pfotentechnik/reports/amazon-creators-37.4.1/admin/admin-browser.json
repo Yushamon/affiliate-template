@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": [
+    "missing-credentials-visible-without-eligibility-claim",
+    "controlled-single-connection-test",
+    "read-only-policy-and-live-region",
+    "new-panel-mobile-and-desktop",
+    "generic-403-does-not-claim-missing-sales",
+    "oauth-success-does-not-imply-catalog-access",
+    "offline-is-not-an-account-eligibility-verdict",
+    "only-one-mocked-test-post",
+    "no-secret-or-js-exception"
+  ],
+  "layouts": [
+    {
+      "width": 375,
+      "amazonPanelOverflow": 0
+    },
+    {
+      "width": 1600,
+      "amazonPanelOverflow": 0
+    }
+  ],
+  "testCalls": 1,
+  "errors": [],
+  "failedResponses": [],
+  "visibleWindows": 0,
+  "externalApiQueries": 0,
+  "fixtureOnly": true,
+  "browser": "Installed Google Chrome --headless / CDP",
+  "scope": "Local admin rendering with controlled provider fixtures; never a real Amazon connection proof"
+}

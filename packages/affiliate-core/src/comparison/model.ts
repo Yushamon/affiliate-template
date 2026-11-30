@@ -16,6 +16,7 @@ export type AffiliateLink = {
 export type PriceAssessment = "cheap" | "fair" | "expensive" | "unknown";
 
 export type PriceSnapshot = {
+  referenceOnly?: boolean;
   amount: number;
   currency: string;
   fetchedAt?: string;

@@ -66,7 +66,7 @@ price:
   current: 179
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T09:01:01.086Z"
+  checkedAt: "2026-11-30T19:47:13.333Z"
   source:
     id: "zeromouse.com"
     label: "zeromouse.com"
@@ -84,12 +84,12 @@ conversion:
   showSecondaryCta: true
 
 priceState: "available"
-priceUpdated: "2026-11-30T09:01:01.086Z"
+priceUpdated: "2026-11-30T19:47:13.333Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"
 availabilityReason: "Händler meldet https://schema.org/InStock bei der automatischen Prüfung."
-availabilityUpdated: "2026-11-30T09:01:01.086Z"
+availabilityUpdated: "2026-11-30T19:47:13.333Z"
 editorialStatus: "complete"
 recommendationStatus: "recommended"
 maintenanceStatus: "complete"

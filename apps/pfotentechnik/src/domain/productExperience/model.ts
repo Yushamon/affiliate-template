@@ -272,7 +272,7 @@ const toAlternative = (entry: any, type: string, label: string, reason: string, 
     href: text(data.productUrl, `/produkt/${slug}/`),
     image: media ? { src: media.src ?? media, alt: imageAlt(media, text(data.title, slug)) } : null,
     score: editorialScore(data),
-    priceLabel: price?.formattedCurrent,
+    priceLabel: price?.referenceOnly && price.formattedCurrent ? `Preisorientierung: ${price.formattedCurrent} · ${price.checkedAt ? new Date(price.checkedAt).toLocaleDateString('de-DE',{timeZone:'Europe/Berlin'}) : 'Stand unbekannt'} · ${price.source?.label ?? 'Redaktion'}` : price?.formattedCurrent,
     reason,
     decisionProfile,
     matchKeys: type === "cheaper"

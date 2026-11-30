@@ -27,7 +27,7 @@ const { price, operations, subscriptionCost, commerce } = Astro.props;
 const offers = commerce?.offers ?? [];
 const merchantOffers = offers.map((offer) => {
   // A legacy price belongs to the legacy product mapping, never to another variant/shop.
-  const legacyPrice = offers.length === 1 && offer.legacy && offer.verified && offer.domestic !== false && (!price?.currency || price.currency === offer.currency) ? price?.formattedCurrent : null;
+  const legacyPrice = !price?.referenceOnly && offers.length === 1 && offer.legacy && offer.verified && offer.domestic !== false && (!price?.currency || price.currency === offer.currency) ? price?.formattedCurrent : null;
   const displayPrice = offer.formattedPrice || legacyPrice;
   return { ...offer, displayPrice, historicalPrice: !offer.formattedPrice && Boolean(legacyPrice) && (!operations.priceAvailable || price?.isStale) };
 });
@@ -51,6 +51,11 @@ const hasServiceDetails = Boolean(showService && subscriptionCost && (subscripti
     <h2 id="px2-price-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Zm4 0V5a3 3 0 0 1 6 0v2" /></svg>Preis &amp; Kaufen</h2>
     {hasAffiliateOffers || !merchantOffers.length ? <a href="/affiliate-hinweis/">Affiliate-Link</a> : <span>Direkter Herstellerlink</span>}
   </header>
+
+  {price?.referenceOnly && price.formattedCurrent && <aside class="px2-price__note" data-price-reference>
+    <strong>Redaktionelle Preisorientierung: {price.formattedCurrent}</strong>
+    <p>Dokumentierter Stand {price.checkedAt ? new Date(price.checkedAt).toLocaleDateString('de-DE',{timeZone:'Europe/Berlin'}) : 'unbekannt'} · Quelle im Bestand: {price.source?.label}. Kein aktuelles Händlerangebot und keine bestätigte UVP. Den heutigen Kaufpreis beim Händler prüfen.</p>
+  </aside>}
 
   {unavailableCopy && <aside class:list={["px2-availability", `is-${operations.availability}`]} role="status"><p>{unavailableCopy}</p></aside>}
 

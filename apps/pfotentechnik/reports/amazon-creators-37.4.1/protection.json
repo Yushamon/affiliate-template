@@ -1,0 +1,164 @@
+{
+  "pass": true,
+  "scope": "Targeted commerce/SEO protection checks, not a new SEO audit",
+  "sourceFilesCompared": 1555,
+  "changedSourceFiles": [
+    "apps/pfotentechnik/src/domain/commerceOffers.mjs",
+    "apps/pfotentechnik/src/domain/gift-guide/catalog.ts",
+    "apps/pfotentechnik/src/domain/content/registry.ts",
+    "apps/pfotentechnik/src/domain/price/adapters/contentPriceAdapter.ts",
+    "apps/pfotentechnik/src/lib/price-intelligence/amazon/client.mjs",
+    "apps/pfotentechnik/src/lib/price-intelligence/amazon/runtime.mjs",
+    "apps/pfotentechnik/src/components/admin/AmazonApiStatus.astro",
+    "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
+  ],
+  "unexpectedChanges": [],
+  "allContentSourcesUnchanged": true,
+  "scoreCalculationSourcesUnchanged": true,
+  "pagesCompared": 270,
+  "metadataDifferences": [],
+  "ratingPlacementDifferences": [
+    "vergleiche/beste-futterautomaten-unter-100-euro/index.html",
+    "vergleiche/beste-futterautomaten-mit-edelstahl-napf/index.html",
+    "produkt/oneisall-2-in-1-feeder-water/index.html",
+    "produkt/petkit-puramax-2/index.html",
+    "produkt/sureflap-mikrochip-katzenklappe-connect/index.html",
+    "produkt/petsafe-freshfeed-refrigerated-feeder/index.html",
+    "produkt/catit-pixi-smart-6-meal-feeder/index.html",
+    "produkt/petsafe-healthy-pet-simply-feed/index.html",
+    "produkt/cat-mate-c500/index.html",
+    "produkt/petlibro-granary-dual-feeder/index.html",
+    "produkt/furbo-mini-360/index.html",
+    "produkt/petlibro-granary-camera-feeder/index.html",
+    "produkt/sureflap-mikrochip-katzenklappe/index.html",
+    "produkt/catit-pixi-vision-smart-feeder/index.html",
+    "produkt/petlibro-scout-smart-camera/index.html",
+    "produkt/petsafe-smart-feed-2/index.html",
+    "produkt/petlibro-polar-wet-food-feeder/index.html",
+    "produkt/neakasa-riko/index.html",
+    "produkt/imipaw-3l-automatic-cat-feeder/index.html",
+    "produkt/furbo-360-katzenkamera/index.html",
+    "produkt/oneisall-3-2l-cordless-fountain/index.html",
+    "produkt/petlibro-air-automatic-feeder/index.html",
+    "produkt/petkit-eversweet-solo-se/index.html",
+    "produkt/petlibro-dockstream-rfid-smart/index.html",
+    "produkt/surefeed-microchip-pet-feeder/index.html",
+    "produkt/brook-glass-pet-fountain/index.html",
+    "produkt/petsafe-petporte-smart-flap/index.html",
+    "produkt/honeyguardian-a68/index.html",
+    "produkt/petlibro-one-rfid-smart-feeder/index.html",
+    "produkt/neakasa-m1-plus/index.html",
+    "produkt/enabot-rola-mini/index.html",
+    "produkt/petlibro-dockstream-cordless/index.html",
+    "produkt/oneisall-5l-automatic-cat-feeder/index.html",
+    "produkt/cat-mate-elite-355w/index.html",
+    "produkt/zeromouse-2-0/index.html",
+    "produkt/petlibro-space-smart-feeder/index.html",
+    "produkt/petlibro-air-wifi-feeder/index.html",
+    "produkt/enabot-ebo-air-2/index.html",
+    "produkt/litter-robot-4/index.html",
+    "produkt/reolink-e1-zoom/index.html",
+    "produkt/pettec-cam-360/index.html",
+    "produkt/petlibro-granary-2-vision/index.html",
+    "produkt/petlibro-granary-wifi-feeder/index.html",
+    "produkt/petkit-yumshare-dual-hopper/index.html",
+    "produkt/catit-pixi-standard-trinkbrunnen/index.html",
+    "produkt/pawsync-smart-pet-feeder/index.html",
+    "produkt/sureflap-dualscan-mikrochip-katzenklappe/index.html",
+    "ratgeber/technikgeschenke-haustiere/index.html"
+  ],
+  "sitemapUnchanged": true,
+  "robotsUnchanged": true,
+  "experimentInbound": {
+    "/futterautomat-hund/": {
+      "before": 74,
+      "after": 74
+    },
+    "/katzentrinkbrunnen-dauerbetrieb-urlaub/": {
+      "before": 10,
+      "after": 10
+    },
+    "/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/": {
+      "before": 33,
+      "after": 33
+    },
+    "/katzentrinkbrunnen-ohne-filter/": {
+      "before": 23,
+      "after": 23
+    },
+    "/produkt/aqara-smart-pet-feeder-c1/": {
+      "before": 11,
+      "after": 11
+    },
+    "/produkt/cat-mate-c200/": {
+      "before": 6,
+      "after": 6
+    },
+    "/produkt/cat-mate-c500/": {
+      "before": 32,
+      "after": 32
+    },
+    "/produkt/catit-pixi-smart-6-meal-feeder/": {
+      "before": 9,
+      "after": 9
+    },
+    "/produkt/oneisall-3-5l-cordless-fountain/": {
+      "before": 32,
+      "after": 32
+    },
+    "/produkt/pawsync-smart-pet-feeder/": {
+      "before": 11,
+      "after": 11
+    },
+    "/produkt/petkit-eversweet-solo-2-fountain/": {
+      "before": 13,
+      "after": 13
+    },
+    "/produkt/petkit-eversweet-solo-se/": {
+      "before": 2,
+      "after": 2
+    },
+    "/produkt/petlibro-dockstream-cordless/": {
+      "before": 2,
+      "after": 2
+    },
+    "/produkt/petlibro-polar-wet-food-feeder/": {
+      "before": 26,
+      "after": 26
+    },
+    "/trinkbrunnen-fuer-kitten-sicher/": {
+      "before": 10,
+      "after": 10
+    },
+    "/trinkbrunnen-hund/": {
+      "before": 17,
+      "after": 17
+    },
+    "/trinkbrunnen-seniorenkatzen/": {
+      "before": 12,
+      "after": 12
+    },
+    "/welcher-futterautomat-ist-der-richtige/": {
+      "before": 47,
+      "after": 47
+    },
+    "/wie-funktioniert-ein-futterautomat/": {
+      "before": 19,
+      "after": 19
+    },
+    "/wie-laut-sind-automatische-futterautomaten/": {
+      "before": 9,
+      "after": 9
+    }
+  },
+  "experimentInboundChanges": [],
+  "publicAmazonPriceSchemas": [],
+  "credentialFile": {
+    "gitIgnored": true,
+    "mode": "0o600"
+  },
+  "publicBuildFilesScannedForExactCredentials": 6089,
+  "publicCredentialLeakFiles": [],
+  "trackedCredentialLeakFiles": [],
+  "note": "No raw API product response was obtained or persisted. Price-only public presentation/schema changes are authorized; source content and scoring remain untouched."
+}

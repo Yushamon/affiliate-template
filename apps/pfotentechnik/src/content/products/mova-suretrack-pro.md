@@ -57,12 +57,12 @@ images:
 rating: 2.9
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:52.151Z"
+priceUpdated: "2026-11-30T19:46:59.373Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"
 availabilityReason: "Händler meldet https://schema.org/InStock bei der automatischen Prüfung."
-availabilityUpdated: "2026-11-30T08:58:52.151Z"
+availabilityUpdated: "2026-11-30T19:46:59.373Z"
 editorialStatus: "required"
 recommendationStatus: "recommended"
 maintenanceStatus: "complete"
@@ -239,12 +239,11 @@ evidenceSources:
     sourceType: independentSource
 priceAutomation: automatic
 price:
-  current: 99
+  current: 49
   currency: "EUR"
   status: "unknown"
   variantLabel: "SureTrack Pro"
-  changedAt: "2026-11-30T08:58:52.151Z"
-  checkedAt: "2026-11-30T08:58:52.151Z"
+  checkedAt: "2026-11-30T19:46:59.373Z"
   source:
     id: "de.mova.tech"
     label: "de.mova.tech"

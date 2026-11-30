@@ -1,0 +1,41 @@
+{
+  "focused": {
+    "total": 115,
+    "passed": 115,
+    "failed": 0
+  },
+  "broader": {
+    "total": 235,
+    "passed": 218,
+    "failed": 17
+  },
+  "reproducedBeforeChange": [
+    "all 110 product sources remain byte-identical, including original decisionFacts",
+    "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+    "retailer stock https://schema.org/InStock persists independently of price",
+    "retailer stock https://schema.org/OutOfStock persists independently of price",
+    "retailer stock https://schema.org/Discontinued persists independently of price",
+    "retailer stock undefined persists independently of price",
+    "retailer stock NotAStockValue persists independently of price",
+    "USD price and US InStock never confirm Germany or appear in domestic comparison prices",
+    "successful price-only response preserves a prior manual stock confirmation and its date",
+    "foreign shop InStock with an EUR price cannot establish German availability",
+    "brook-glass-pet-fountain: Cockpit-Einzelprüfung aktualisiert Preis und bewahrt Affiliate-Link",
+    "catit-pixi-standard-trinkbrunnen: Cockpit-Einzelprüfung aktualisiert Preis und bewahrt Affiliate-Link",
+    "philips-pet-series-paw3210-02: Cockpit-Einzelprüfung aktualisiert Preis und bewahrt Affiliate-Link"
+  ],
+  "remainingChangedContractChecks": [
+    "gebaute Vergleiche zeigen neue Produkte samt aktuellen Preisen ohne Duplikate",
+    "brook-glass-pet-fountain: gebaute Produktseite zeigt den Preis",
+    "catit-pixi-standard-trinkbrunnen: gebaute Produktseite zeigt den Preis",
+    "philips-pet-series-paw3210-02: gebaute Produktseite zeigt den Preis"
+  ],
+  "unexplainedNewFailures": [],
+  "note": "The four historical render tests explicitly require the former Amazon prices. Their historical fixtures and assertions remain unchanged. Baseline used a temporary source copy, with changed modules matching task-start SHA and the previous pre-price-suppression build. No tests disabled.",
+  "baselineCount": {
+    "total": 226,
+    "passed": 213,
+    "failed": 13
+  },
+  "liveTestSeparation": "Implicit node --test runtime clients cannot load laptop credentials or overwrite the actual live connection status."
+}

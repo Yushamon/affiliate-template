@@ -113,17 +113,17 @@ export const contentPriceAdapter: PriceAdapter<any> = {
 
     const legacy = legacyCommerceOffer(data);
     const mappingConfirmed = Boolean(selected)||!legacy || legacy.mappingStatus === "verified";
-    const staticAmazonPrice = !selected && legacy?.merchant === "amazon";
     return {
       slug,
       categoryKey: categoryKey(data) || "unbekannt",
-      current: !staticAmazonPrice && !selected?.offer.error && mappingConfirmed && text(raw.currency || "EUR") === "EUR" && data.priceState !== "removed" ? current : null,
+      current: !selected?.offer.error && mappingConfirmed && text(raw.currency || "EUR") === "EUR" && data.priceState !== "removed" ? current : null,
       currency: text(raw.currency) || "EUR",
       status: assessmentValues.has(configuredStatus) ? configuredStatus : "unknown",
       comparisonText: text(raw.comparisonText) || undefined,
       checkedAt: normalizeDate(raw.checkedAt),
       affiliateUrl,
-      source: sourceFrom(data, raw, affiliateUrl),
+      source: sourceFrom(data, raw, selected?.referenceOnly ? undefined : affiliateUrl),
+      referenceOnly: selected?.referenceOnly === true,
       explicitTier: tierValues.has(configuredTier) ? configuredTier : "unknown"
     };
   }

@@ -34,7 +34,7 @@ price:
   current: 2016.67
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T09:00:29.300Z"
+  checkedAt: "2026-11-30T19:47:08.184Z"
   source:
     id: "petwalk.at"
     label: "petwalk.at"
@@ -49,7 +49,7 @@ editorial: { assessmentType: "data-review", evidence: ["manufacturer-documentati
 rating: 3.7
 
 priceState: "available"
-priceUpdated: "2026-11-30T09:00:29.300Z"
+priceUpdated: "2026-11-30T19:47:08.184Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

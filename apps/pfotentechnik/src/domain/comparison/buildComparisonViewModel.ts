@@ -353,10 +353,12 @@ const toComparisonPrice = (
         assessmentLabel: insight.assessmentLabel,
         rangeLabel: insight.formattedRange ?? undefined,
         comparisonText: insight.generatedComparisonText,
-        sourceLabel: insight.source?.label
+        sourceLabel: insight.source?.label,
+        referenceOnly: insight.referenceOnly
       }
     : null;
 
+  if (snapshot?.referenceOnly) return {kind:'value-only',snapshot};
   if (snapshot && resolvedAffiliate) return { kind: "live", link: resolvedAffiliate, snapshot };
   if (snapshot) return { kind: "value-only", snapshot };
   if (resolvedAffiliate) return { kind: "link-only", link: resolvedAffiliate };

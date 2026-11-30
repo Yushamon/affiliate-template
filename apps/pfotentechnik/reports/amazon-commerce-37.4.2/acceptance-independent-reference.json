@@ -1,0 +1,75 @@
+{
+  "status": "READY WITH KNOWN ISSUES",
+  "states": {
+    "before3741": {
+      "publiclyPricedProducts": 87,
+      "amazonPurchaseOptionsWithDisplayedPrice": 71,
+      "otherMerchantOptionsWithDisplayedPrice": 20,
+      "independentReferences": 0,
+      "affiliateTransitions": 95
+    },
+    "after3741": {
+      "publiclyPricedProducts": 20,
+      "amazonPurchaseOptionsWithDisplayedPrice": 0,
+      "otherMerchantOptionsWithDisplayedPrice": 20,
+      "independentReferences": 0,
+      "affiliateTransitions": 95
+    },
+    "corrected": {
+      "publiclyPricedProducts": 26,
+      "amazonPurchaseOptionsWithDisplayedPrice": 0,
+      "otherMerchantOptionsWithDisplayedPrice": 20,
+      "independentReferences": 6,
+      "affiliateTransitions": 95
+    }
+  },
+  "pilotBudgetAllThreeStates": [
+    {
+      "products": 12,
+      "confirmedPrices": 5,
+      "workingBudgetFilter": true,
+      "visibleUpperPriceLimits": 4
+    },
+    {
+      "products": 12,
+      "confirmedPrices": 5,
+      "workingBudgetFilter": true,
+      "visibleUpperPriceLimits": 4
+    },
+    {
+      "products": 12,
+      "confirmedPrices": 5,
+      "workingBudgetFilter": true,
+      "visibleUpperPriceLimits": 4
+    }
+  ],
+  "restoredIndependentReferences": [
+    "pawfit-3",
+    "petkit-puramax-2",
+    "petkit-purobot-crystal-duo",
+    "petsnowy-snow-plus",
+    "pettec-cam-360",
+    "reolink-e1-zoom"
+  ],
+  "currentAmazonOfferRestoration": "Not permitted from legacy HTML/manual Amazon records; no API product access. No timestamps changed.",
+  "creatorsApi": "Preserved without further network request; AssociateNotEligible remains documented.",
+  "newInfrastructure": false,
+  "publicApiAdded": false,
+  "deployed": false,
+  "tests": {
+    "total": 110,
+    "pass": 110,
+    "fail": 0
+  },
+  "browser": {
+    "pass": true,
+    "views": 4
+  },
+  "publicBuild": {
+    "pass": true,
+    "pages": 270,
+    "files": 6090,
+    "textArtifacts": 321,
+    "privacyViolations": 0
+  }
+}

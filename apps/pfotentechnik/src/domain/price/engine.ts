@@ -179,13 +179,13 @@ export const buildPriceIndex = <TProduct>(
 
   const ranges = new Map<string, CategoryPriceRange>();
   for (const [categoryKey, values] of grouped) {
-    const range = buildRange(categoryKey, values, generatedAt);
+    const range = buildRange(categoryKey, values.filter(value => !value.referenceOnly), generatedAt);
     if (range) ranges.set(categoryKey, range);
   }
 
   const insights = snapshots.map((snapshot): ProductPriceInsight => {
     const range = ranges.get(snapshot.categoryKey) ?? null;
-    const assessment = assessmentFor(snapshot, range);
+    const assessment = snapshot.referenceOnly ? 'unknown' as const : assessmentFor(snapshot, range);
     const formatter = moneyFormatter(snapshot.currency);
     const currentFreshness = freshness(snapshot.checkedAt, now.getTime());
 
@@ -209,7 +209,8 @@ export const buildPriceIndex = <TProduct>(
           })()
         : null,
       generatedComparisonText: comparisonText(assessment, range, snapshot.comparisonText),
-      ...currentFreshness
+      ...currentFreshness,
+      isStale: snapshot.referenceOnly || currentFreshness.isStale
     };
   });
 

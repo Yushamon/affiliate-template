@@ -1,0 +1,85 @@
+{
+  "scope": "This task only, layered onto existing 36.2/36.3 work. Credentials, local process data and earlier unrelated changes excluded. No release performed.",
+  "files": [
+    {
+      "file": "apps/pfotentechnik/src/domain/commerceOffers.mjs",
+      "scope": "production",
+      "sha256": "51d9f51a99ce939c8574df16fce73132b18bbfd0dac2b250b66219fff3c1e645"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/gift-guide/catalog.ts",
+      "scope": "production",
+      "sha256": "09b05381ac25ec27bb8214e3864d964508d319b29721a4d7fe68321ec57b1a04"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/content/registry.ts",
+      "scope": "production",
+      "sha256": "421c1f28b114af3d2f3cdc85a29e4bf1e465559371f0995d682aff55e832b565"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/price/adapters/contentPriceAdapter.ts",
+      "scope": "production",
+      "sha256": "afeede462559c7d7fb25a6b0bfeb9dcc2a23798c4d9312bd1dacebf73f738782"
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/amazon/client.mjs",
+      "scope": "production",
+      "sha256": "8ccc33a2b41afdc72577a57c23d8ddf381ee65626e3a9da5665c1ea2406fbd18"
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/amazon/runtime.mjs",
+      "scope": "production",
+      "sha256": "532780c4f52dbb62445fee81f6cefe953a1a13cf9910b8567bc1ca9712fc7ac9"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/admin/AmazonApiStatus.astro",
+      "scope": "production",
+      "sha256": "2e07a847bf2dde22c5425608c98b8f8a07f6f02ee4c1a32b6f316ea617a8fb6f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+      "scope": "production",
+      "sha256": "c4c20ed84f9631a4e4cfce4e24c78bb492cc3dbef259b88aa51d2af9d3142c57"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/commerceExperimentProtection.mjs",
+      "scope": "production",
+      "sha256": "ceef8bda05676162ce2e2035c9ee6103d7f95de14a750c6d5fc572fc2d1b1db1"
+    },
+    {
+      "file": "apps/pfotentechnik/test/amazon-creators-37.4.1.test.mjs",
+      "scope": "QA",
+      "sha256": "751b22abf0c643b04ed189f17cdc1a0343ba72bea9a125f32749cf4b287d7d94"
+    },
+    {
+      "file": "apps/pfotentechnik/test/amazon-public-37.4.1.browser.mjs",
+      "scope": "QA",
+      "sha256": "3e0e36d326a25d490b3da5b0f75d3feebccbe70384c0d1697dc3fa43b7593e06"
+    },
+    {
+      "file": "apps/pfotentechnik/test/amazon-creators-37.4.browser.mjs",
+      "scope": "QA",
+      "sha256": "df488b7122f9b054b0bf5c73eb024e8ee7eb39fb06f2a0c85a5074d1d7735a85"
+    },
+    {
+      "file": "apps/pfotentechnik/test/amazon-cta-hotfix.test.mjs",
+      "scope": "QA",
+      "sha256": "78bdfe5aa47fa8714ed844ca51b5fa788caf576d2c5644101833df21357821c8"
+    },
+    {
+      "file": "apps/pfotentechnik/test/multi-merchant-commerce.test.mjs",
+      "scope": "QA",
+      "sha256": "cdb459a013a2135d6ced569f1b382624db73c3128f7a0928c611299ce66dd7bf"
+    },
+    {
+      "file": "apps/pfotentechnik/test/price-availability-integrity.test.mjs",
+      "scope": "QA",
+      "sha256": "5391be79cfa42656f864d7bcc8d708964e97e90b6e3e681f004fc6ce6634b4e4"
+    },
+    {
+      "file": "apps/pfotentechnik/test/gift-cards-37.3b.test.mjs",
+      "scope": "QA",
+      "sha256": "7d160a1d5ee22e0de4298c70a4586b641a7783c403ba6467077b645883e41482"
+    }
+  ]
+}
