@@ -19,7 +19,44 @@ export type SubscriptionPlan = {
   autoRenew: boolean | null;
   featured?: boolean;
   notes?: string;
+  renewalPrice?: number | null;
+  activationFee?: number | null;
+  compatibleSlugs?: string[];
+  features?: Record<string, boolean | null>;
 };
+
+/** Cash actually due differs from the pro-rata cost of using a prepaid term.
+ * Renewal beyond the documented first term requires evidence or explicit consent
+ * to a constant-current-price scenario. Never infer cancellation from billing. */
+export function subscriptionPaymentSchedule(subscription: SubscriptionData | null | undefined, plan: SubscriptionPlan | undefined,
+  months: number, { now = new Date(), assumeRenewal = false }: {now?: Date | string; assumeRenewal?: boolean} = {}) {
+  const empty = { cash: null, initial: null, allocated: null, remaining: null, monthly: null, assumed: false, reason: 'Tarif nicht ausreichend belegt' };
+  if (!Number.isInteger(months) || months < 1 || !subscription) return empty;
+  if (subscription.status === 'no-subscription' || subscription.status === 'optional-subscription') return {cash:0,initial:0,allocated:0,remaining:0,monthly:0,assumed:false,reason:null};
+  if (!['required-subscription','required-prepaid','service-included'].includes(subscription.status) || !subscription.source || isSubscriptionEvidenceStale(subscription,now)) return empty;
+  const included = Math.max(0, subscription.includedServiceMonths ?? 0), billed = Math.max(0, months-included);
+  if (!billed) return {cash:0,initial:0,allocated:0,remaining:0,monthly:0,assumed:false,reason:null};
+  if (!plan || !subscription.source || isSubscriptionEvidenceStale(subscription,now) || (plan.currency ?? 'EUR') !== 'EUR' ||
+      !Number.isFinite(plan.price) || plan.price == null || plan.price <= 0 || !Number.isInteger(plan.commitmentMonths) || plan.commitmentMonths < 1) return empty;
+  if (plan.activationFee === null) return {...empty,reason:'Aktivierungsgebühr unbekannt'};
+  const period = plan.billingPeriod === 'monthly' ? 1 : plan.billingPeriod === 'annual' ? 12 : plan.commitmentMonths;
+  const paidPeriod = plan.billingMode === 'recurring' && plan.billingPeriod === 'monthly' ? 1 : period;
+  const contractualMonths = Math.max(period,plan.commitmentMonths);
+  const fee = plan.activationFee ?? 0; // No fee is added unless documented; scope is stated separately.
+  const firstTerm = plan.price * Math.ceil(contractualMonths / paidPeriod);
+  const firstCash = plan.price * Math.ceil(Math.min(billed,contractualMonths)/paidPeriod);
+  const initial = included ? 0 : plan.price + fee;
+  const remaining = Math.max(0,firstTerm-firstCash);
+  const beyond = billed > contractualMonths;
+  const renewalKnown = typeof plan.renewalPrice === 'number' && Number.isFinite(plan.renewalPrice) && plan.renewalPrice > 0;
+  if (beyond && !renewalKnown && !assumeRenewal) return {...empty,initial,remaining,reason:'Verlängerungspreis nicht bestätigt'};
+  const renewal = renewalKnown ? plan.renewalPrice! : plan.price;
+  const extra = beyond ? renewal * Math.ceil((billed-contractualMonths)/paidPeriod) : 0;
+  const cash = firstCash + extra + fee;
+  const allocated = plan.price / paidPeriod * Math.min(billed,contractualMonths) + (beyond ? renewal/paidPeriod*(billed-contractualMonths) : 0) + fee;
+  const round = (n:number) => Math.round((n+Number.EPSILON)*100)/100;
+  return {cash:round(cash),initial:round(initial),allocated:round(allocated),remaining:round(remaining),monthly:round(cash/months),assumed:beyond&&!renewalKnown,reason:null};
+}
 
 export type SubscriptionData = {
   status: SubscriptionStatus;
@@ -58,7 +95,7 @@ export const isSubscriptionEvidenceStale = (
   const researched = dateValue(subscription.checkedAt ?? subscription.researchedAt);
   const current = dateValue(now);
   if (researched === null || current === null) return true;
-  return current - researched > staleDays * 86_400_000;
+  return researched > current + 60_000 || current - researched > staleDays * 86_400_000;
 };
 
 const planCostForMonths = (plan: SubscriptionPlan, months: number): number | null => {

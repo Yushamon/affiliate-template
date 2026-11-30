@@ -1,7 +1,8 @@
 ---
+import {gpsOptions,gpsCriteria} from '../../domain/market/gpsCosts.mjs';
 import {feederOptions,filterAvailability,preferenceUseful} from '../../domain/market/filterRelevance.mjs';
-const {id='market-filters',products}=Astro.props;
-const options=feederOptions(products),available=filterAvailability(products,{}, {},options).options;
+const {id='market-filters',products,kind='feeder'}=Astro.props;
+const options=kind==='gps'?gpsOptions(products):feederOptions(products),available=filterAvailability(products,{}, {},options).options;
 const visible=(key,value)=>available.some(o=>o.key===key&&o.value===value&&o.visible);
 const any=(key)=>available.some(o=>o.key===key&&o.visible);
 const count=(key,value)=>available.find(o=>o.key===key&&o.value===value)?.count;
@@ -9,6 +10,11 @@ const groups=[{title:'Futterzugang',rows:[['separation','Futter individuell tren
 const money=(v)=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(Number(v));
 ---
 <form id={id} class="market-filters" data-market-form>
+  {kind==='gps'? <>
+  <fieldset class="market-filters__group" data-filter-group hidden={!gpsCriteria.some(c=>any(c.key))}><legend>Tier & Ortung</legend>{gpsCriteria.map(c=><label class="market-filters__check" data-filter-control={c.key} data-option-key={c.key} data-option-value="yes" hidden={!visible(c.key,'yes')}><input type="checkbox" name={c.key} value="yes"/><span>{c.label}</span><small data-option-count>{count(c.key,'yes')}</small></label>)}</fieldset>
+  <fieldset class="market-filters__group" data-filter-group hidden={!['weight','minPrice','budget','totalBudget','initialBudget'].some(any)}><legend>Gewicht & Kosten</legend>{[['weight','Gerätegewicht bis g'],['minPrice','Gerätepreis ab'],['budget','Gerätepreis bis'],['totalBudget','Gerät + Pflichtdienst bis'],['initialBudget','Anfängliche Zahlung bis']].map(([key,label])=><label class="market-filters__number" data-filter-control={key} hidden={!any(key)}>{label}<select name={key}><option value="">Keine Grenze</option>{options.filter(o=>o.key===key).map(o=><option value={o.value} hidden={!visible(o.key,o.value)} data-option-key={key} data-option-value={o.value}>{key==='weight'?o.value+' g':money(o.value)} · {count(key,o.value)} Geräte</option>)}</select></label>)}</fieldset>
+  <div data-preference-group hidden></div>
+  </> : <>
   <fieldset class="market-filters__group" data-filter-group hidden={!['food','animals','meals'].some(any)}><legend>Fütterung</legend>
     <div data-filter-control="food" hidden={!any('food')}><div class="market-filters__label" id="food-label">Futterart</div><div class="market-filters__segments" role="group" aria-labelledby="food-label">{[['','Alle'],['dry','Trocken'],['wet','Nass']].map(([v,label])=><label data-option-key="food" data-option-value={v} hidden={v!==''&&!visible('food',v)}><input type="radio" name="food" value={v} checked={v===''} /><span>{label} {v&&<small data-option-count>{count('food',v)}</small>}</span></label>)}</div></div>
     <div data-filter-control="animals" hidden={!any('animals')}><div class="market-filters__label" id="animals-label">Anzahl der Tiere</div><div class="market-filters__segments" role="group" aria-labelledby="animals-label">{[['','Alle'],['1','Ein Tier'],['2','Mehrere']].map(([v,label])=><label data-option-key="animals" data-option-value={v} hidden={v!==''&&!visible('animals',v)}><input type="radio" name="animals" value={v} checked={v===''} /><span>{label} {v&&<small data-option-count>{count('animals',v)}</small>}</span></label>)}</div></div>
@@ -18,6 +24,7 @@ const money=(v)=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}
   <fieldset class="market-filters__group" data-filter-group hidden={!any('minPrice')&&!any('budget')}><legend>Gerätepreis</legend><div class="market-filters__prices">{[['minPrice','Ab'],['budget','Bis']].map(([key,label])=><label data-filter-control={key} hidden={!any(key)}>{label}<select name={key}><option value="">Keine Grenze</option>{options.filter(o=>o.key===key).map(o=><option value={o.value} hidden={!visible(key,o.value)} data-option-key={key} data-option-value={o.value}>{money(o.value)} · {count(key,o.value)} Geräte</option>)}</select></label>)}</div><p>Grenzen aus bestätigten Angeboten. Unbekannte Preise erfüllen eine Preisgrenze nicht.</p></fieldset>
   <details class="market-filters__advanced" data-filter-group hidden={!any('capacity')&&!any('cooling')}><summary>Weitere Merkmale</summary><label class="market-filters__number" data-filter-control="capacity" hidden={!any('capacity')}>Mindestens Vorrat<select name="capacity"><option value="">Keine Vorgabe</option>{options.filter(o=>o.key==='capacity').map(o=><option value={o.value} hidden={!visible(o.key,o.value)} data-option-key={o.key} data-option-value={o.value}>{o.value} l · {count(o.key,o.value)} Geräte</option>)}</select></label><label class="market-filters__number" data-filter-control="cooling" hidden={!any('cooling')}>Kühlung<select name="cooling"><option value="">Keine Vorgabe</option>{[['active','Aktive Kühlung'],['any','Aktive Kühlung oder Kühlakku']].map(([value,label])=><option value={value} hidden={!visible('cooling',value)} data-option-key="cooling" data-option-value={value}>{label}</option>)}</select></label></details>
   <details class="market-filters__advanced" data-preference-group hidden={!preferenceUseful(products,{},'withoutApp')&&!preferenceUseful(products,{},'separation')}><summary>Was wäre dir außerdem wichtig?</summary><p>Wünsche sortieren die Auswahl. Sie schließen kein Gerät aus.</p><label class="market-filters__check" data-preference="withoutApp" hidden={!preferenceUseful(products,{},'withoutApp')}><input type="checkbox" name="preferWithoutApp" value="yes" /><span>Ohne App wäre schön</span></label><label class="market-filters__check" data-preference="separation" hidden={!preferenceUseful(products,{},'separation')}><input type="checkbox" name="preferSeparation" value="yes" /><span>Futtertrennung wäre schön</span></label></details>
+  </>}
   <p class="market-filters__error" data-filter-error role="alert" hidden></p>
   <button class="market-filters__reset" type="reset">Alle Filter zurücksetzen</button>
 </form>

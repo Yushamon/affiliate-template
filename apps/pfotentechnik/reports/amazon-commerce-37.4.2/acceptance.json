@@ -1,75 +1,1742 @@
 {
-  "status": "READY WITH KNOWN ISSUES",
-  "states": {
-    "before3741": {
-      "publiclyPricedProducts": 87,
-      "amazonPurchaseOptionsWithDisplayedPrice": 71,
-      "otherMerchantOptionsWithDisplayedPrice": 20,
-      "independentReferences": 0,
-      "affiliateTransitions": 95
+  "status": "LOCAL VERIFIED",
+  "scope": "Existing Amazon HTML commerce refresh and public price restoration; latest explicit user direction supersedes the earlier program-rule gate. No claim of Amazon program compliance.",
+  "coverage": {
+    "stage": "corrected",
+    "artifact": "/Users/boris.buckowitz/ExtensionQA/affiliate-template/apps/pfotentechnik/dist",
+    "definition": "Unique product detail pages with an amount in the primary device-price block or explicitly labelled independent reference; subscription fees and related-product cards excluded. Offer prices are observed displays, not a legality assertion.",
+    "products": 108,
+    "publiclyPricedProducts": 87,
+    "amazonPurchaseOptionsWithDisplayedPrice": 65,
+    "otherMerchantOptionsWithDisplayedPrice": 20,
+    "independentReferences": 6,
+    "affiliateTransitions": 95,
+    "categories": {
+      "futterautomaten": {
+        "products": 38,
+        "priced": 28,
+        "references": 0
+      },
+      "trinkbrunnen": {
+        "products": 27,
+        "priced": 21,
+        "references": 0
+      },
+      "katzenklappen": {
+        "products": 10,
+        "priced": 10,
+        "references": 0
+      },
+      "automatische-katzentoiletten": {
+        "products": 11,
+        "priced": 9,
+        "references": 3
+      },
+      "haustierkameras": {
+        "products": 8,
+        "priced": 8,
+        "references": 2
+      },
+      "gps-tracker": {
+        "products": 14,
+        "priced": 11,
+        "references": 1
+      }
     },
-    "after3741": {
-      "publiclyPricedProducts": 20,
-      "amazonPurchaseOptionsWithDisplayedPrice": 0,
-      "otherMerchantOptionsWithDisplayedPrice": 20,
-      "independentReferences": 0,
-      "affiliateTransitions": 95
+    "pilot": {
+      "products": 12,
+      "confirmedPrices": 5,
+      "workingBudgetFilter": true,
+      "visibleUpperPriceLimits": 4
     },
-    "corrected": {
-      "publiclyPricedProducts": 26,
-      "amazonPurchaseOptionsWithDisplayedPrice": 0,
-      "otherMerchantOptionsWithDisplayedPrice": 20,
-      "independentReferences": 6,
-      "affiliateTransitions": 95
-    }
+    "rows": [
+      {
+        "slug": "aqara-smart-pet-feeder-c1",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis89,98 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "brook-glass-pet-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis111,74 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "cat-mate-335-pet-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis24,65 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "cat-mate-c200",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis24,69 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "cat-mate-c300",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis29,74 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "cat-mate-c500",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis43,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "cat-mate-elite-355w",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis78,39 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "cat-mate-shell-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "catit-pixi-smart-6-meal-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis104,92 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "catit-pixi-smart-trinkbrunnen",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis79,90 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "catit-pixi-standard-trinkbrunnen",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis34,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "catit-pixi-vision-smart-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "www.meintierdiscount.de",
+            "price": "Früherer Anschaffungspreis199 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "devoko-90l-automatisches-katzenklo",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis179,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "enabot-ebo-air-2",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis149,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "enabot-rola-mini",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis139,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "enabot-rola-pettracker",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "feelneedy-fn-w18-8l-katzenbrunnen",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis47,49 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "flappie",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "flappiedoors.com",
+            "price": "Anschaffungspreis429,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "furbo-360-hundekamera",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis44,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "furbo-360-katzenkamera",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis139,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "furbo-mini-360",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis75,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "garmin-alpha-t-20",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis356,56 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "garmin-alpha-tt-25",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "honeyguardian-a305d",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "honeyguardian-a68",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis94,98 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "honeyguardian-smart-pet-feeder-s305d",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "imipaw-3l-automatic-cat-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis34,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "invoxia-biotracker-2026",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Paketpreis inklusive Jahrespaket153,30 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "litter-robot-4",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis799,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "litter-robot-5-pro",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "mova-suretrack-pro",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "de.mova.tech",
+            "price": "Anschaffungspreis49,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "neakasa-m1-lite",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "neakasa-m1-plus",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis359,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "neakasa-riko",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "oneisall-2-2l-cordless-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis24,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "oneisall-2-in-1-feeder-water",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis56,52 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "oneisall-3-2l-cordless-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis60,50 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "oneisall-3-5l-cordless-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Früherer Anschaffungspreis55,68 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "oneisall-5l-automatic-cat-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis45,12 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "oneisall-7l-dog-water-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis50,57 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "onlycat-mikrochip-katzenklappe",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "www.onlycat.com",
+            "price": "Anschaffungspreis335,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "paj-pet-finder-4g-mini",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis58,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "pawbby-smart-pet-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "pawfit-3",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [],
+        "independentReference": true,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "pawsync-smart-pet-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Früherer Anschaffungspreis50,99 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-eversweet-3-pro-uvc",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis64,50 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-eversweet-5-mini",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "petkit-eversweet-max-2-uvc",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "petkit-eversweet-max-cordless",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "petkit-eversweet-solo-2-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis40,84 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-eversweet-solo-se",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis52,22 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-eversweet-ultra",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis220,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-fresh-element-infinity",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "petkit-fresh-element-solo",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis51,40 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-puramax-2",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [],
+        "independentReference": true,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-purobot-crystal-duo",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [],
+        "independentReference": true,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-purobot-max-3",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis439,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-purobot-max-pro-2",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis474,05 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-yumshare-dual-hopper",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis109,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petkit-yumshare-solo-2",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis118,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-air-automatic-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "www.mediamarkt.de",
+            "price": "Anschaffungspreis54,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-air-wifi-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Früherer Anschaffungspreis109,99 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-capsule-dog-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "petlibro-dockstream-2-smart-cordless",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis115,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-dockstream-2-smart",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis105,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-dockstream-cordless",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis56,97 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-dockstream-rfid-smart",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Früherer Anschaffungspreis99,99 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-glacier-ultrafiltration",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-granary-2-vision",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis269,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-granary-camera-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis159,99 €Hinterlegter Preis"
+          },
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis169,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-granary-dual-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis119,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-granary-wifi-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis109,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-luma-smart-litter-box",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis529,99 €Hinterlegter Preis"
+          },
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis799,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-one-rfid-smart-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis139,99 €Hinterlegter Preis"
+          },
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis199,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-polar-wet-food-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis199,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-scout-smart-camera",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis64,28 €Hinterlegter Preis"
+          },
+          {
+            "merchant": "petlibro",
+            "price": "Anschaffungspreis109,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 2
+      },
+      {
+        "slug": "petlibro-space-smart-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis59,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petlibro-stainless-steel-fountain",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis44,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsafe-freshfeed-refrigerated-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Früherer Anschaffungspreis219 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsafe-healthy-pet-simply-feed",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis178,43 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsafe-mikrochip-katzenklappe",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Früherer Anschaffungspreis69,95 €Veralteter Preisstand"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsafe-petporte-smart-flap",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis114,88 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsafe-smart-feed-2",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis188,39 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsafe-streamside-trinkbrunnen",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis57,59 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petsnowy-snow-plus",
+        "category": "automatische-katzentoiletten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [],
+        "independentReference": true,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "pettec-cam-360",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [],
+        "independentReference": true,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "petwalk-medium-tiertuer",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "petwalk.at",
+            "price": "Anschaffungspreis2.016,67 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "philips-pet-series-paw3210-02",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis24,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "prothelis-area-pets",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "reolink-e1-zoom",
+        "category": "haustierkameras",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [],
+        "independentReference": true,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "satellai-collar-go",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "global.satellai.com",
+            "price": "Anschaffungspreis67,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "surefeed-microchip-pet-feeder-connect",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "surefeed-microchip-pet-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis104,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "sureflap-dualscan-mikrochip-katzenklappe",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "www.surepetcare.com",
+            "price": "Anschaffungspreis155,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "sureflap-mikrochip-katzenklappe-connect",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis199,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "sureflap-mikrochip-katzenklappe",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "www.surepetcare.com",
+            "price": "Anschaffungspreis100,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "tractive-cat-6-mini",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis69,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "tractive-dog-6-xl",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis53,35 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "tractive-dog-6",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis41,40 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "weenect-xs",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis26,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "weenect-xt",
+        "category": "gps-tracker",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis29,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "wopet-cube-air-ca10",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "wopet-heritage-view-camera-feeder",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "wopet-patrol-f07-pro",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "wopet-pioneer-f01-plus",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": false,
+        "priceOffers": [],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      },
+      {
+        "slug": "xiaomi-smart-pet-food-feeder-2",
+        "category": "futterautomaten",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis87,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "xiaomi-smart-pet-fountain-2",
+        "category": "trinkbrunnen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "amazon",
+            "price": "Anschaffungspreis44,99 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 1
+      },
+      {
+        "slug": "zeromouse-2-0",
+        "category": "katzenklappen",
+        "hasPublicDevicePrice": true,
+        "priceOffers": [
+          {
+            "merchant": "zeromouse.com",
+            "price": "Anschaffungspreis179,00 €Hinterlegter Preis"
+          }
+        ],
+        "independentReference": false,
+        "affiliateTransitions": 0
+      }
+    ]
   },
-  "pilotBudgetAllThreeStates": [
-    {
-      "products": 12,
-      "confirmedPrices": 5,
-      "workingBudgetFilter": true,
-      "visibleUpperPriceLimits": 4
-    },
-    {
-      "products": 12,
-      "confirmedPrices": 5,
-      "workingBudgetFilter": true,
-      "visibleUpperPriceLimits": 4
-    },
-    {
-      "products": 12,
-      "confirmedPrices": 5,
-      "workingBudgetFilter": true,
-      "visibleUpperPriceLimits": 4
-    }
-  ],
-  "restoredIndependentReferences": [
-    "pawfit-3",
-    "petkit-puramax-2",
-    "petkit-purobot-crystal-duo",
-    "petsnowy-snow-plus",
-    "pettec-cam-360",
-    "reolink-e1-zoom"
-  ],
-  "currentAmazonOfferRestoration": "Not permitted from legacy HTML/manual Amazon records; no API product access. No timestamps changed.",
-  "creatorsApi": "Preserved without further network request; AssociateNotEligible remains documented.",
-  "newInfrastructure": false,
-  "publicApiAdded": false,
-  "deployed": false,
+  "singleReadOnlyHtmlProbe": {
+    "at": "2026-11-30T19:46:28.131Z",
+    "mode": "read-only-single-html-check",
+    "apiRequested": false,
+    "productFilesChanged": false,
+    "ok": true,
+    "current": 43.99,
+    "currency": "EUR",
+    "checkedAt": "2026-11-30T19:46:30.566Z",
+    "method": "amazon-buybox",
+    "availability": "unknown"
+  },
+  "singleAdminPersistenceTest": {
+    "at": "2026-11-30T19:48:59.278Z",
+    "httpStatus": 200,
+    "slug": "furbo-360-katzenkamera",
+    "ok": true,
+    "error": "",
+    "providers": [
+      {
+        "id": "legacy",
+        "provider": "structured-html",
+        "ok": true,
+        "checkedAt": "2026-11-30T19:48:59.220Z",
+        "method": "amazon-buybox"
+      }
+    ]
+  },
   "tests": {
-    "total": 110,
-    "pass": 110,
-    "fail": 0
+    "passed": 147,
+    "failed": 0,
+    "fullSuiteRun": false
+  },
+  "publicBuild": {
+    "passed": true,
+    "pages": 270,
+    "files": 6090,
+    "privacyViolations": 0,
+    "contentStableDuringBuild": true
   },
   "browser": {
     "pass": true,
-    "views": 4
+    "cases": [
+      {
+        "slug": "reolink-e1-zoom",
+        "width": 390,
+        "theme": "light",
+        "file": "reolink-e1-zoom-390-light.png",
+        "pass": true
+      },
+      {
+        "slug": "reolink-e1-zoom",
+        "width": 390,
+        "theme": "dark",
+        "file": "reolink-e1-zoom-390-dark.png",
+        "pass": true
+      },
+      {
+        "slug": "reolink-e1-zoom",
+        "width": 1440,
+        "theme": "light",
+        "file": "reolink-e1-zoom-1440-light.png",
+        "pass": true
+      },
+      {
+        "slug": "reolink-e1-zoom",
+        "width": 1440,
+        "theme": "dark",
+        "file": "reolink-e1-zoom-1440-dark.png",
+        "pass": true
+      },
+      {
+        "slug": "cat-mate-c500",
+        "width": 390,
+        "theme": "light",
+        "file": "cat-mate-c500-390-light.png",
+        "pass": true
+      },
+      {
+        "slug": "cat-mate-c500",
+        "width": 390,
+        "theme": "dark",
+        "file": "cat-mate-c500-390-dark.png",
+        "pass": true
+      },
+      {
+        "slug": "cat-mate-c500",
+        "width": 1440,
+        "theme": "light",
+        "file": "cat-mate-c500-1440-light.png",
+        "pass": true
+      },
+      {
+        "slug": "cat-mate-c500",
+        "width": 1440,
+        "theme": "dark",
+        "file": "cat-mate-c500-1440-dark.png",
+        "pass": true
+      }
+    ],
+    "errors": [],
+    "failedResponses": [],
+    "externalApiQueries": 0
   },
-  "publicBuild": {
-    "pass": true,
-    "pages": 270,
-    "files": 6090,
-    "textArtifacts": 321,
-    "privacyViolations": 0
-  }
+  "protection": {
+    "passed": true,
+    "metadataDifferences": [],
+    "experimentInboundChanges": [],
+    "sitemapUnchanged": true,
+    "robotsUnchanged": true
+  },
+  "sourceChanges": {
+    "files": 29,
+    "allBodiesUnchanged": true,
+    "onlyCommerceFields": true,
+    "baselineMatchesHead": true,
+    "rows": [
+      {
+        "file": "apps/pfotentechnik/src/content/products/onlycat-mikrochip-katzenklappe.md",
+        "changedFields": [
+          "price",
+          "priceUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-rfid-smart.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/zeromouse-2-0.md",
+        "changedFields": [
+          "price",
+          "priceUpdated",
+          "availabilityUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-space-smart-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-scout-smart-camera.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-granary-camera-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/mova-suretrack-pro.md",
+        "changedFields": [
+          "priceUpdated",
+          "availabilityUpdated",
+          "price"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-granary-2-vision.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-granary-2.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-air-wifi-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-granary-dual-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/satellai-collar-go.md",
+        "changedFields": [
+          "priceUpdated",
+          "price"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/sureflap-mikrochip-katzenklappe.md",
+        "changedFields": [
+          "price",
+          "priceUpdated",
+          "availabilityUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-one-rfid-smart-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/flappie.md",
+        "changedFields": [
+          "price",
+          "priceUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-cordless.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/sureflap-dualscan-mikrochip-katzenklappe.md",
+        "changedFields": [
+          "price",
+          "priceUpdated",
+          "availabilityUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-stainless-steel-fountain.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-polar-wet-food-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-air-automatic-feeder.md",
+        "changedFields": [
+          "price",
+          "priceUpdated",
+          "availabilityUpdated",
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-glacier-ultrafiltration.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/furbo-360-katzenkamera.md",
+        "changedFields": [
+          "price",
+          "priceUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-cordless.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-granary-2-vision-duo.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petwalk-medium-tiertuer.md",
+        "changedFields": [
+          "price",
+          "priceUpdated"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-luma-smart-litter-box.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-granary-wifi-feeder.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      },
+      {
+        "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart.md",
+        "changedFields": [
+          "offers"
+        ],
+        "bodyUnchanged": true,
+        "baselineMatchesHead": true,
+        "onlyCommerceFields": true
+      }
+    ]
+  },
+  "amazonCreatorsApiCallsThisCorrection": 0,
+  "credentialsChanged": false,
+  "visibleBrowserWindowsOpened": false,
+  "commit": false,
+  "push": false,
+  "deployment": false
 }

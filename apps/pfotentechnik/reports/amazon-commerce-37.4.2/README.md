@@ -1,36 +1,41 @@
-# 37.4.2 – gezielte Commerce-Korrektur
+# 37.4.2 – Amazon-Preisabruf wiederhergestellt
 
-## Ergänzung: lokaler Admin und gewünschter Amazon-Abruf
+**LOCAL VERIFIED.** Auf ausdrücklichen Nutzerwunsch ist der bestehende automatische HTML-Preisabruf über den zentralen Button **Commerce-Daten aktualisieren** wieder aktiv. Die vorangegangene API-Pflicht und pauschale öffentliche Amazon-Preisunterdrückung sind zurückgenommen. Dies ist eine technische Abnahme und keine Bestätigung der Einhaltung von Amazon-Programmregeln. Der frühere Zwischenstand mit ausschließlich unabhängigen Referenzpreisen ist in `independent-reference-stage.md` dokumentiert und beschreibt nicht mehr die aktuelle Funktion.
 
-Der Nutzer hat ausdrücklich klargestellt, dass „manuell“ den automatisch ausgeführten Amazon-Preisabruf per Commerce-Button meint. Dieser gewünschte Ablauf ist **nicht wiederhergestellt**; die unten beschriebene Quellenkorrektur erfüllt ihn nicht. Der regelkonforme Amazon-Abruf bleibt durch `AssociateNotEligible` blockiert. Ein HTML-Scraping-Fallback wurde nicht aktiviert.
+## Bestehender Ablauf
 
-Der fehlende Astro-Hintergrundserver auf Port 4321 wurde gestartet und der veraltete Admin-Service auf Port 4178 mit aktuellem Quellstand neu gestartet. Cockpit, `/admin/seo/prices/`, gespeicherter Amazon-Status und lesender Commerce-Jobstatus liefern jeweils HTTP 200. Keine Browserfenster geöffnet, keine Amazon-Abfrage ausgelöst und keine Produktpreise geändert. Eine zusätzliche Schutzprüfung verhindert wiederholte automatische Amazon-Versuche bei der bereits belegten Kontosperre auch nach einem Service-Neustart. Der explizite Verbindungstest bleibt für eine spätere tatsächliche Freischaltung erhalten. Dazu bestehen 43 relevante Tests einschließlich zwei neuer Fälle zur Sperre und späteren Wiederfreigabe. Die nachfolgenden Build- und Browsernachweise betreffen die zuvor abgeschlossene öffentliche Quellenkorrektur.
+Im [lokalen Commerce-Admin](http://localhost:4321/admin/seo/prices/) den vorhandenen Button verwenden. Hauptangebote und Zusatzangebote laufen durch denselben bestehenden Aktualisierungsprozess. Für Amazon wird das primäre Kaufformular mit exakter ASIN und EUR-Preis ausgewertet. Preisbestätigung und Verfügbarkeit bleiben getrennt. Unveränderte erfolgreich gelesene Preise erhalten einen neuen echten Bestätigungszeitpunkt. Fehlgeschlagene Abrufe verändern weder den gespeicherten Betrag noch seine Bestätigung. Redaktionell gesperrte Hauptquellen bleiben gesperrt.
 
-Die Entscheidung über Preisorientierung hängt jetzt von der dokumentierten Preisquelle ab, nicht pauschal vom Amazon-Kauflink. Sechs unabhängige manuell gekennzeichnete Preisstände sind wieder sichtbar: Pawfit 3, PETKIT PuraMax 2, PETKIT Purobot Crystal Duo, PetSnowy Snow+, PetTec Cam 360 und Reolink E1 Zoom. Sie erscheinen als datierte Preisorientierung, nicht als heutiges Amazon-Angebot oder bestätigte UVP. Beträge und ursprüngliche Zeitpunkte bleiben unverändert.
+Keine Creators-API-Abfrage findet beim regulären Commerce-Lauf statt. Die bestehende Creators-Anbindung mit Credentials, separatem Verbindungstest, ASIN-Inventar, OAuth, Batch-/Retry-/Cachelogik bleibt erhalten; ihr zuletzt belegter Status ist weiterhin `AssociateNotEligible`. Keine Zugangsdaten geändert. Kein zweiter Aktualisierungsbutton oder neue öffentliche API.
 
-## Tatsächliche Gegenüberstellung
+HTTP-Fehler, CAPTCHA-/Robot-Seiten, unerwartete Ziele, abweichende direkte Ziel-ASINs, uneindeutige Preise und falsche Währungen bestätigen keinen Preis. Es gibt keine Umgehung von Sperren, Proxyrotation oder Login-Automation. Die bestehenden Netzwerk-, Redirect-, Größen- und Zeitlimits bleiben erhalten.
 
-- Produkte mit Gerätepreis auf der Produktdetailseite: **87 vor 37.4.1 → 20 nach 37.4.1 → 26 nach Korrektur**.
-- Amazon-Kaufoptionen mit angezeigtem Betrag: **71 → 0 → 0**. Die alte Zahl umfasst auch ursprünglich falsch der Kaufoption zugeordnete unabhängige Preisstände; sie belegt keine 71 zulässigen aktuellen Amazon-Angebote.
-- Andere Händleroptionen mit Preis: **20 → 20 → 20**.
-- Separat gekennzeichnete unabhängige Preisorientierungen: **0 → 0 → 6**.
-- Affiliate-Kaufübergänge in den primären Produkt-Kaufbereichen: **95 → 95 → 95**.
-- Der vorhandene Vergleichspilot behält in allen drei Ständen **12 Geräte, fünf bestätigte Preise, einen funktionsfähigen Budgetfilter und vier sinnvolle Obergrenzen**. Seine Amazon-Preise waren bereits vor 37.4.1 aus der aktuellen Preisbasis ausgeschlossen.
+## Tatsächliche Preisabdeckung
 
-Gezählt werden ausschließlich Gerätepreise im primären Kaufbereich der 108 vorhandenen Produktdetailseiten; Abokosten, redaktionelle Fließtextbeträge und verwandte Produktkarten werden nicht mitgezählt. [Vorher](before3741.json), [nach 37.4.1](after3741.json), [nach Korrektur einschließlich Produktwelten](corrected.json).
+Gemessen an den primären Gerätepreisbereichen von 108 Produktdetailseiten:
 
-## Auswirkungen und Grenzen
+- Produkte mit öffentlichem Gerätepreis: **87 vor 37.4.1 → 20 nach 37.4.1 → 87 jetzt**.
+- Amazon-Kaufoptionen mit Betrag: **71 → 0 → 65**. Die übrigen sechs früher zugeordneten Beträge sind unabhängige datierte Hersteller-/Redaktionsreferenzen und werden separat angezeigt.
+- Andere Händlerangebote mit Betrag: **20 → 20 → 20**.
+- Separate unabhängige Preisorientierungen: **0 → 0 → 6**.
+- Affiliate-Kaufübergänge im primären Kaufbereich: **95 → 95 → 95**.
+- Vergleichspilot: weiterhin **12 Produkte, fünf bestätigte Preise, funktionsfähiger Budgetfilter, vier Preisobergrenzen**.
 
-Die unabhängigen Preisstände werden auf Produktseiten, im Geschenkefinder, in passenden redaktionellen Preisvergleichen und bei Alternativen mit ihrer Herkunft und ihrem Datum dargestellt. Aktuelle Amazon-Angebote bleiben davon getrennt. Auch ein kürzlich dokumentierter unabhängiger Richtwert wird nicht zur aktuellen Händlerbestätigung. Er erfüllt weder eine strenge Budgetgrenze noch eine automatische Vorbelegung des Gesamtkostenrechners; dort bleibt die manuelle Eingabe möglich. Preisbewertung und Marktbandberechnung verwenden diese Referenzbeträge nicht als aktuelle Marktangebote. Neue strukturierte Amazon-`Offer`-Preise entstehen nicht.
+Die Zahlen bedeuten keine vollständige frische Amazon-Messung aller Geräte. Alte Preisstände bleiben alt; aktuelle Budget-, Sortier- und Kostenrechnerwerte verwenden die bestehende Aktualitätsprüfung. Unabhängige Referenzbeträge werden nicht als aktuelles Amazon-Angebot oder bestätigte UVP dargestellt. Manuelle Gesamtkosteneingabe bleibt möglich. Drei zuvor unterdrückte Amazon-Preis-Schemadarstellungen sind mit der allgemeinen Preisfunktion wieder vorhanden; es wurden keine Bewertungs-Scores oder Review-Strukturdaten erfunden.
 
-Die verbleibende Differenz von 61 Produkten gegenüber dem alten Darstellungsumfang lässt sich aus den vorhandenen Amazon-Händlerpreisen nicht allein durch Umbenennung in „redaktionell“ beheben. Die Programmregeln beschränken die Darstellung von Amazon-Preisen und Verfügbarkeit auf von Amazon ausgelieferte Darstellungen oder regelkonform bezogene API-Daten. Ein manuell kopierter Amazon-Preis und ein HTML-Abruf werden dadurch nicht zulässig. Ein belegter unabhängiger Herstellerpreis ist dagegen als eigene, klar getrennte Orientierung behandelt. Eine UVP wird mangels ausdrücklichen Nachweises nicht behauptet. [Amazon-Programmregeln, Abschnitt 2(b)](https://partnernet.amazon.de/help/operating/policies).
+## Echte Funktionsnachweise
 
-Die kleinste vorhandene Alternative für die betroffenen Amazon-Kaufoptionen bleibt der aktive neutrale Händlerlink. Ein vorhandener verifizierter zusätzlicher Händler mit belastbarem Preis wird weiter genutzt. Weitere unabhängige Preisorientierungen benötigen einen tatsächlich dokumentierten Betrag mit Quelle und Datum; es werden keine Quellen oder Preise ergänzt. Eine pauschale Wiederherstellung der alten automatischen Amazon-HTML-Abrufe erfolgt nicht.
+1. Lesender Einzelabruf Cat Mate C500: **43,99 EUR**, Methode `amazon-buybox`, 30.11.2026 um **20:46:30 MEZ**. Keine Preisdatei geändert, keine Verfügbarkeit aus dem bloßen Preis abgeleitet. Siehe `html-live-check.json`.
+2. Bestehender lokaler Admin-Endpunkt, Furbo-360-Katzenkamera: **HTTP 200, erfolgreich**, Methode `amazon-buybox`, **139,00 EUR** mit echtem Zeitpunkt **20:48:59 MEZ** gespeichert. Siehe `admin-html-single-check.json`.
 
-Der Button **Commerce-Daten aktualisieren**, Haupt-/Zusatzangebote, Fehlerisolierung, Bestätigung unveränderter gültiger Händlerpreise und die bestehende Creators-Anbindung bleiben erhalten. Credentials, OAuth-Verfahren, SDK-konforme Requests, Batch-/Retry-/Cachelogik und `AssociateNotEligible` wurden nicht zurückgesetzt. Es gab keinen weiteren Amazon-Verbindungstest. Keine neue öffentliche API, kein Cloudflare-Dienst und keine kostenpflichtige Infrastruktur wurden angelegt.
+Ein zwischenzeitlicher Nutzerlauf mit altem Dienststand war bereits abgeschlossen: 110 Produkte, 21 erfolgreich, 89 fehlgeschlagen. Seine Commerce-Änderungen wurden erhalten; der neue HTML-Weg wurde danach aktiviert. Es wurde kein zweiter vollständiger Händlerlauf angestoßen.
 
-## Abnahme
+## Prüfung und Grenzen
 
-**110 relevante Tests bestanden**, öffentlicher Production-Build mit 270 Seiten und Privacy-Gate über 6090 Dateien ohne Verletzung. Die neue Quellenprüfung testet auch frische Referenzpreise, falsche Amazon-Umetikettierung, unveränderte Zeitstempel, Budget/TCO-Ausschluss und erhaltene Links. Vier Headless-Browseransichten auf 390×844 und 1440×900 in Hell/Dunkel bestehen. Die frühere Gesamtregressionssammlung ist dadurch nicht pauschal als fehlerfrei erklärt; historische Belege und alte Hash-Sollwerte bleiben unangetastet.
+**147 relevante Tests bestanden.** Production-Build: **270 Seiten**, Public-Privacy-Gate **6090 Dateien, null Verletzungen**. Kein weiterer Preisdateiwechsel während des finalen Builds. Acht tatsächliche Headless-Browseransichten für Amazon-Preis und unabhängigen Referenzpreis auf 390×844 und 1440×900 in Hell/Dunkel bestehen; Stichproben wurden visuell betrachtet. Keine sichtbaren Browserfenster geöffnet.
 
-Status: **READY WITH KNOWN ISSUES** – zulässige unabhängige Preisorientierung wiederhergestellt; aktuelle Amazon-Preisabdeckung weiterhin durch fehlende Katalogberechtigung und fehlende zulässige Auslieferungsform begrenzt. [Messwerte und Status](acceptance.json). Die Arbeiten 36.3/36.4 werden darauf aufgebaut; es gab keine Commits, Pushes oder Deployments. Veröffentlichung und Live-Verifikation sind nicht erfolgt.
+Der gezielte Schutzvergleich bestätigt unveränderte H1, Titel, Metaangaben, Canonicals, Sitemap, Robots sowie sämtliche **398 geschützten eingehenden Experiment-Verlinkungen** einschließlich mehrfacher Links. Die 29 inzwischen geänderten Produktquellen betreffen ausschließlich Commerce-Felder; redaktionelle Texte bleiben unverändert. Dazu gehören die erhaltenen Nutzeraktualisierungen und die ausdrücklich durchgeführte Furbo-Einzelbestätigung. Eine neue vollständige SEO-Prüfung wurde nicht ausgeführt. Zugangsdaten bleiben lokal Git-ignoriert mit Modus 0600; keine Treffer im öffentlichen Build oder in versionierten Dateien.
+
+Die gesamte historische Testsuite wurde hierfür nicht erneut ausgeführt und wird nicht als fehlerfrei erklärt. Kein Commit, Push oder Deployment. Der lokale Admin läuft; öffentliche Veröffentlichung steht weiterhin aus. Die allgemeine Landingpage-Arbeit 36.4 ist durch diese Commerce-Abnahme nicht als abgeschlossen erklärt.
+
+Messwerte: `corrected.json`, `acceptance.json`, `html-protection.json`, `concurrent-commerce-source-changes.json`, `html-browser/results.json`.

@@ -1,0 +1,26 @@
+---
+import {gpsQuote,gpsMoney as money} from '../../domain/market/gpsCosts.mjs';
+const {product:p}=Astro.props;
+const q=gpsQuote(p),sub=p.subscription;
+const date=v=>v?new Date(v).toLocaleDateString('de-DE',{timeZone:'Europe/Berlin'}):'nicht dokumentiert';
+---
+<div class="gps-cost" data-gps-cost>
+ <p class="gps-cost__tariff" data-cost-tariff>{q.plan?`${money(q.plan.price)}${q.plan.billingPeriod==='monthly'?' / Monat':q.plan.billingPeriod==='annual'?' / Jahr':` / ${q.plan.commitmentMonths} Monate`}${q.plan.billingMode==='recurring'?' · laufende Zahlung':' · im Voraus'}`:sub?.status==='no-subscription'?'Kein Pflichtabo':'Pflichtdienst · Tarifpreis offen'}</p>
+ <p class="gps-cost__label">Gerät + Pflichtdienst · <span data-cost-years>3 Jahre</span></p>
+ <p class="gps-cost__total" data-cost-total>{q.total==null?'Gesamtsumme offen':money(q.total)}</p>
+ <p class="gps-cost__hint" data-cost-reason>{q.reason??'Belegte Zahlungen; ohne optionale Extras.'}</p>
+ <details class="gps-cost__details"><summary>Tarif & Zahlungsdetails</summary>
+  {sub?.plans?.length ? <label>Tarif für {p.title}<select data-gps-plan aria-label={`Tarif für ${p.title}`}>{sub.plans.map((plan,i)=><option value={i} selected={i===p.defaultPlan} disabled={plan.compatibleSlugs&&!plan.compatibleSlugs.includes(p.slug)}>{plan.name} · {money(plan.price)}{plan.billingPeriod==='monthly'?' / Monat':plan.billingPeriod==='annual'?' / Jahr':` / ${plan.commitmentMonths} Monate`}</option>)}</select></label> : <p>{sub?.status==='no-subscription'?'Kein verpflichtendes Mobilfunkabo.':'Pflichtdienst: Tarifpreis nicht ausreichend belegt.'}</p>}
+  <dl>{[['Geräteanschaffung',money(p.purchase),'device'],['Pflichtdienst im Zeitraum',money(q.cash),'service'],['Anfänglich zu zahlen',money(q.initial),'initial'],['Zeitanteil des Pflichtdienstes',money(q.allocated),'allocated'],['Weitere Mindestvertragszahlungen',money(q.remaining),'remaining'],['Durchschnitt / Monat',money(q.monthly),'monthly'],['Bekannte einmalige Tarifgebühr',q.knownOneTimeCosts==null?'Nicht gesondert dokumentiert':money(q.knownOneTimeCosts),'fees']].map(([label,value,key])=><div><dt>{label}</dt><dd data-gps-amount={key}>{value}</dd></div>)}</dl>
+  <p data-plan-conditions>{q.plan?`${q.plan.commitmentMonths} Monate Mindestlaufzeit · ${q.plan.billingMode==='recurring'?'wiederkehrende Abrechnung':'Vorauszahlung'} · automatische Verlängerung ${q.plan.autoRenew===true?'laut Tarif vorgesehen':q.plan.autoRenew===false?'nicht vorgesehen':'ungeklärt'}`:''}</p>
+  <p data-plan-notes>{q.plan?.notes}</p>
+  <p>Optionale Zusatzdienste sind nicht eingerechnet. Ein Geräteangebot enthält den Tarif nur, wenn dies ausdrücklich belegt ist. Ein Monatsäquivalent bedeutet keine monatliche Kündbarkeit.</p>
+  {sub?.additionalCostNote&&<p>{sub.additionalCostNote}</p>}
+  {p.requiredHardware&&<p>Kompatibles Alpha-Handgerät zusätzlich erforderlich; sein unbekannter Preis ist nicht mit 0 € angesetzt.</p>}
+  <p>Tarifrecherche: {date(sub?.checkedAt??sub?.researchedAt)}{sub?.source&&<> · <a href={sub.source} target="_blank" rel="noopener noreferrer">Tarifquelle</a></>}</p>
+  <noscript><p>Die Vorauswahl zeigt drei Jahre ohne angenommene Verlängerungspreise. Tarif- und Zeitraumwechsel benötigen JavaScript.</p></noscript>
+ </details>
+</div>
+<style>
+.gps-cost{margin:.4rem 0 .5rem}.gps-cost__tariff{font-size:.75rem;line-height:1.45;font-weight:650}.gps-cost p{margin:.25rem 0}.gps-cost__label{font-size:.7rem;font-weight:650;color:var(--mk-muted)}.gps-cost__total{font-size:1.04rem;line-height:1.4;font-weight:750;min-height:1.5em}.gps-cost__hint{font-size:.7rem;line-height:1.45;color:var(--mk-muted);min-height:1.45em}.gps-cost__details{font-size:.73rem;line-height:1.5}.gps-cost__details summary{min-height:32px;display:flex;align-items:center;cursor:pointer;color:var(--mk-action-ink);font-weight:650}.gps-cost__details summary::after{content:' +';margin-left:.5rem}.gps-cost__details label{display:grid;gap:.3rem}.gps-cost__details select{width:100%;min-width:0;max-width:100%;min-height:44px;background:var(--mk-surface);color:var(--mk-ink);border:1px solid var(--mk-line);border-radius:6px;font:inherit;padding:.35rem}.gps-cost__details dl{margin:.7rem 0}.gps-cost__details dl>div{display:flex;justify-content:space-between;gap:.6rem;margin:.5rem 0}.gps-cost__details dd{margin:0;text-align:right}.gps-cost__details a{color:var(--mk-action-ink)}
+</style>

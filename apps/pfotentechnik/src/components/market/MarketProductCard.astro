@@ -1,39 +1,44 @@
 ---
+import GpsTariffs from './GpsTariffs.astro';
+import {gpsFeatureRows} from '../../domain/market/gpsCosts.mjs';
 import ProductScore from '@affiliate-core/components/ProductScore.astro';
 import OptimizedImage from '@affiliate-core/components/OptimizedImage.astro';
 import {feederFeatureRows,feederProfile,primaryMarketOffer,visibleMarketService,marketModelName,marketCaution} from '../../domain/market/presentation.mjs';
 const {product:p}=Astro.props;
-const primary=primaryMarketOffer(p),features=feederFeatureRows(p);
+const gps=p.kind==='gps';
+const primary=primaryMarketOffer(p),features=gps?gpsFeatureRows(p):feederFeatureRows(p);
 const publicSources=(p.sources??[]).filter(s=>!new URL(s).pathname.endsWith('.js'));
-const service=visibleMarketService(p),caution=marketCaution(p);
+const service=gps?null:visibleMarketService(p),caution=gps?p.caution:marketCaution(p);
 const money=(v:number)=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(v);
 const date=(v:string)=>new Date(v).toLocaleDateString('de-DE');
 ---
-<article class="market-card" data-market-card data-slug={p.slug} aria-labelledby={`model-${p.slug}`}>
+<article class="market-card" data-market-card data-product-kind={p.kind} data-slug={p.slug} aria-labelledby={`model-${p.slug}`}>
   <a class="market-card__image" href={p.href} data-market-details aria-label={`${p.title}: Produktdetails öffnen`}>
     {p.image?<OptimizedImage src={p.image.src} alt={p.image.alt??p.title} width={360} height={320} widths={[135,210,360]} sizes="(max-width: 767px) 122px, (max-width: 1199px) 135px, 210px" priority={p.editorialOrder===0} fit="contain" loading={p.editorialOrder===0?'eager':'lazy'} />:<div class="market-card__missing">Produktbild<br/>nicht verfügbar</div>}
   </a>
   <div class="market-card__decision">
     <div class="market-card__identity"><span>{p.manufacturer??'Produkt im Datencheck'}</span></div>
     <h2 id={`model-${p.slug}`}><a href={p.href} data-market-details aria-label={`${p.title}: Produktdetails öffnen`}>{marketModelName(p)}</a></h2>
-    <p class="market-card__profile">{feederProfile(p)}</p>
+    <p class="market-card__profile">{gps?p.speciesLabel:feederProfile(p)}</p>
     <p class="market-card__fit" data-fit-summary hidden></p>
   </div>
   <dl class="market-card__features">{features.map(f=><div data-known={String(f.known)}><dt>{f.label}</dt><dd aria-label={f.known?undefined:`${f.label}: nicht bestätigt`}>{f.known?f.value:'—'}</dd></div>)}{p.score!=null&&<div class="market-card__rating"><dt class="market-card__sr">Redaktionelle Bewertung</dt><dd><ProductScore value={p.score} scale={100} variant="mark" linkMethodology/></dd></div>}</dl>
   <p class="market-card__limit" hidden={!caution}><span>Beachten</span> {caution}</p>
   <div class="market-card__offer">
-    <p class:list={["market-card__price",p.purchase==null&&"market-card__price--unconfirmed"]}>{p.purchase!=null?money(p.purchase):primary?"Preis direkt beim Händler":""}</p>
+    <p class:list={["market-card__price",p.purchase==null&&"market-card__price--unconfirmed"]}>{p.purchase!=null?money(p.purchase):p.historicalPrice!=null?money(p.historicalPrice):primary?"Preis direkt beim Händler":""}</p>
     <p class="market-card__merchant">{primary?`bei ${primary.label}`:''}</p>
     <p class="market-card__running" hidden={!service}>{service}</p>
+    {gps&&<GpsTariffs product={p}/>}
     {primary?<a class="market-card__buy" href={primary.href} rel={primary.rel} target={primary.target} data-market-merchant>{primary.amazon?'Preis bei Amazon prüfen':'Zum Angebot'} <span aria-hidden="true">↗</span><span class="market-card__sr"> für {p.title} bei {primary.label} (externer Händler)</span></a>:<a class="market-card__buy market-card__buy--quiet" href={p.href} data-market-details>Produkt entdecken <span aria-hidden="true">→</span></a>}
-    <p class="market-card__price-note">{p.purchase!=null?`Stand ${date(p.priceCheckedAt)} · Versand prüfen`:''}</p>
+    <p class="market-card__price-note">{p.purchase!=null?`Stand ${date(p.priceCheckedAt)} · Versand prüfen`:p.historicalPrice!=null?`Früherer Preis · Stand ${date(p.historicalPriceCheckedAt)} · heutigen Preis prüfen`:''}</p>
     {p.offers.some(o=>o.affiliate)&&<p class="market-card__ad">Werbung · Affiliate-Link</p>}
   </div>
   <div class="market-card__footer"><button type="button" data-market-compare={p.slug} aria-pressed="false" hidden><span aria-hidden="true">+</span> Vergleichen</button></div>
   <details class="market-card__why" data-market-why>
     <summary><span>Warum dieses Gerät?</span></summary>
     <div class="market-card__explanation"><p>{p.reason}</p>{p.score!=null&&<p>Redaktioneller Score: <strong>{p.score}/100</strong>. Die persönliche Eignung wird unabhängig davon anhand deiner Anforderungen eingeordnet.</p>}<div data-fit-checks></div><h3>Was das im Alltag bedeutet</h3><dl>{p.decisionFacts.map(f=><div><dt>{f.label}: {f.value}</dt><dd>{f.consequence}</dd></div>)}</dl>
-    <h3>Kosten vor dem Kauf prüfen</h3><p>{service?p.serviceLabel:"Ob zusätzliche Dienste Kosten verursachen, können wir für diese Variante nicht bestätigen. Prüfe die Anbieterbedingungen."} Für einen Kostenvergleich über mehrere Jahre berücksichtige auch Strom, Batterien und benötigtes Verbrauchsmaterial.</p><p>Portionssteuerung: {p.facts.portion}.</p>{p.minimum12!=null&&<p>{money(p.minimum12)} belegte Mindestkosten für ein Jahr, nur Gerät und verpflichtender digitaler Dienst; keine vollständigen Gesamtkosten.</p>}
+    {gps?<><h3>Ortung und Laufzeit einordnen</h3><p>{p.technology}. {p.batteryLabel} · {p.batteryCondition}. Herstellerangaben sind keine von uns gemessenen Alltagslaufzeiten.</p><p>Befestigung: {p.attachment??'vor Kauf prüfen'} · Abmessungen: {p.dimensions??'nicht dokumentiert'} · Laden: {p.charging??'nicht dokumentiert'}.</p><p>{p.technology.includes('VHF')?'VHF benötigt ein kompatibles Handgerät und funktioniert innerhalb der tatsächlichen Funkreichweite. Ein fehlendes Abo macht dieses System nicht zum gleichwertigen Smartphone-Tracker.':'Fernortung benötigt passende Mobilfunk- und Satellitenabdeckung. WLAN und Bluetooth sind je nach Modell zusätzliche Funktionen, keine Garantie für flächendeckende Ortung.'}</p><p>Tarifleistungen gelten nur für das gewählte Angebot. Familienfreigabe, Ausland und zusätzliche Live-Funktionen nicht aus dem Gerätenamen ableiten.</p></>:<>    <h3>Kosten vor dem Kauf prüfen</h3><p>{service?p.serviceLabel:"Ob zusätzliche Dienste Kosten verursachen, können wir für diese Variante nicht bestätigen. Prüfe die Anbieterbedingungen."} Für einen Kostenvergleich über mehrere Jahre berücksichtige auch Strom, Batterien und benötigtes Verbrauchsmaterial.</p><p>Portionssteuerung: {p.facts.portion}.</p>{p.minimum12!=null&&<p>{money(p.minimum12)} belegte Mindestkosten für ein Jahr, nur Gerät und verpflichtender digitaler Dienst; keine vollständigen Gesamtkosten.</p>}
+    </>}
     {p.offers.filter(o=>o!==primary).map(o=><p><a href={o.href} rel={o.rel} target={o.target} data-market-merchant>{o.cta}</a>{o.price!=null&&<span> · {money(o.price)} (Stand {date(o.checkedAt)})</span>}</p>)}
     {publicSources.length>0&&<><h3>Vorhandene Quellen</h3><ul>{publicSources.map((s:string)=><li><a href={s} target="_blank" rel="noopener noreferrer">{new URL(s).hostname}: Herstellerinformation</a></li>)}</ul></>}
     <p>Die persönliche Eignung wird anhand deiner Vorgaben berechnet. Der redaktionelle Score ist davon unabhängig; unbekannte Merkmale sind keine Zusage. Vollständige Quellen und Variantenangaben stehen im <a href={p.href}>Produktcheck</a>.</p>
@@ -53,3 +58,5 @@ const date=(v:string)=>new Date(v).toLocaleDateString('de-DE');
 .market-card__price:empty,.market-card__price-note:empty{display:none}.market-card__price--unconfirmed{font-weight:500;color:var(--mk-muted);font-size:.8rem}.market-card__running[hidden]{display:none}.market-card__offer:has(.market-card__price:empty){justify-content:center}.market-card__offer:has(.market-card__price:empty) .market-card__buy{margin-top:0}
 .market-card h2 a{color:inherit;text-decoration:none}.market-card h2 a:hover{text-decoration:underline;text-underline-offset:3px}
 </style>
+
+<style>@media(max-width:767px){.market-card[data-product-kind=gps]{grid-template-areas:'image decision' 'offer offer' 'specs specs' 'limit limit' 'footer footer' 'why why'}}</style>

@@ -14,6 +14,12 @@ export const feederCriteria = Object.freeze([
 const status = (value, requested) => value == null ? 'unknown' : value === requested ? 'fulfilled' : 'failed';
 export function evaluateRequirement(product,key,value){
  const f=product.facts??{};
+ if(product.kind==='gps'){
+  if(['weight','totalBudget','initialBudget'].includes(key)){
+   const actual=key==='weight'?f.weight:key==='totalBudget'?product.total:product.initial;
+   return actual==null?'unknown':status(actual<=Number(value),true);
+  }
+ }
  if(key==='food')return f.food==null?'unknown':status(f.food.includes(value),true);
  if(key==='animals')return value==='1'?'fulfilled':f.animals??'unknown';
  if(key==='meals')return f.meals==null?'unknown':status(f.meals>=Number(value),true);
@@ -38,6 +44,7 @@ export function selectProducts(products,requirements={},preferences={},sort='edi
   if(sort==='price-desc'){const x=a.product.purchase,y=b.product.purchase;const d=x==null?y==null?0:1:y==null?-1:y-x;if(d)return d;}
   if(sort==='price'){const d=price(a,b,'purchase');if(d)return d;}
   if(sort==='minimum'){const d=price(a,b,'minimum12');if(d)return d;}
+  if(['total','initial','weight'].includes(sort)){const d=sort==='weight'?price({product:{weight:a.product.facts.weight}},{product:{weight:b.product.facts.weight}},'weight'):price(a,b,sort);if(d)return d;}
   if(sort==='meals'){const x=a.product.mealSort,y=b.product.mealSort;const d=x==null?y==null?0:1:y==null?-1:y-x;if(d)return d;}
   return a.product.editorialOrder-b.product.editorialOrder;
  });return rows;

@@ -95,7 +95,11 @@ const productSubscriptionPlanSchema = z.object({
   effectiveMonthlyPrice: z.number().positive().nullable().optional(),
   autoRenew: z.boolean().nullable(),
   featured: z.boolean().default(false),
-  notes: z.string().optional()
+  notes: z.string().optional(),
+  renewalPrice: z.number().positive().nullable().optional(),
+  activationFee: z.number().nonnegative().nullable().optional(),
+  compatibleSlugs: z.array(z.string()).optional(),
+  features: z.record(z.string(), z.boolean().nullable()).optional()
 });
 
 const productSubscriptionSchema = z.object({

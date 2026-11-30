@@ -46,16 +46,18 @@ export function buildMarketProduct(data,{editorialOrder=0,amazonConflicts=new Se
  const checked=inspectDecisionFacts(data);const facts=readFacts(data);
  // Existing quality checks may invalidate a field, never silently choose one conflicting claim.
  for(const field of ['offline','backup','camera'])if(checked.uncertainties.some(u=>/CONFLICT/.test(u.code)&&new RegExp(field==='offline'?'offline|internet':field==='backup'?'strom|notstrom|batterie':'kamera','i').test(u.label??'')))facts[field]=null;
- const offers=resolveCommerceOffers(data,{placement:'market-comparison',pageType:'comparison'},{now:+now}).filter(o=>o.canLink&&(!o.amazonLink||!o.legacy&&!amazonConflicts.has(data.slug)&&!!o.amazonLink.asin&&o.mappingStatus==='verified'&&!!o.verifiedAt&&!!o.evidenceSources?.length));
+ const offers=resolveCommerceOffers(data,{placement:'market-comparison',pageType:'comparison'},{now:+now}).filter(o=>o.canLink&&(!o.amazonLink||!amazonConflicts.has(data.slug)&&!!o.amazonLink.asin&&o.mappingStatus==='verified'));
  const priceOffer=offers.find(o=>o.current!=null&&o.currency==='EUR');
  const purchase=priceOffer?.current??null;
+ const historicalOffer=priceOffer?null:offers.find(o=>o.currency==='EUR'&&o.priceState!=='removed'&&Number.isFinite(o.price?.current)&&o.price.current>0&&Number.isFinite(Date.parse(o.price.checkedAt))&&Date.parse(o.price.checkedAt)<=+now);
+
  const service=data.subscription?.status==='optional-subscription'?0:subscriptionServiceCost(data.subscription,12,now);
  const minimum12=purchase!=null&&service!=null?purchase+service:null;
  const costs=ownershipCostScenarios({subscription:data.subscription??null},{purchase:purchase??''},now);
  return {slug:data.slug,title:data.title,manufacturer:data.manufacturer?.name,href:`/produkt/${data.slug}/`,editorialOrder,score:calculateProductScore(data).score,image:data.images?.thumbnail??data.images?.hero,facts,
  recommendation:data.recommendation??data.description,reason:data.recommendation??data.decision?.bestFor?.slice(0,2).join(' · ')??data.description,
  caution:data.decision?.attention?.[0]??data.weaknesses?.[0]??'Offene Modellmerkmale vor dem Kauf prüfen.',decisionFacts:checked.facts,
- purchase,priceCheckedAt:priceOffer?.price?.checkedAt??null,minimum12,costsComplete:costs.every(c=>c.complete),mealSort:facts.meals,
+ purchase,historicalPrice:historicalOffer?.price.current??null,historicalPriceCheckedAt:historicalOffer?.price.checkedAt??null,primaryOfferId:priceOffer?.id??historicalOffer?.id,priceCheckedAt:priceOffer?.price?.checkedAt??null,minimum12,costsComplete:costs.every(c=>c.complete),mealSort:facts.meals,
  serviceLabel:!data.subscription?'Verpflichtende Dienstkosten nicht ausreichend dokumentiert.':data.subscription.status==='no-subscription'?'Kein verpflichtendes digitales Abo dokumentiert.':data.subscription.status==='optional-subscription'?'Optionaler Dienst; Grundfunktion ohne Pflichtabo.':'Verpflichtenden Dienst und aktuellen Tarif prüfen.',
  costNote:'Strom, Batterien und Verbrauchsmaterialien sind nicht vollständig beziffert. Keine vollständigen Gesamtkosten.',
  offers:offers.map(o=>({id:o.id,label:o.label,href:o.affiliateUrl,rel:o.rel,target:o.target,amazon:!!o.amazonLink,cta:o.amazonLink?'Preis bei Amazon prüfen':`Angebot bei ${o.label} prüfen`,price:o.current,checkedAt:o.price?.checkedAt,affiliate:o.commissionEligible})),

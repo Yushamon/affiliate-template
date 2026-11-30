@@ -16,10 +16,11 @@ type Props = {
   initialVisibleProducts?: number;
   initialSelection?: string[];
   dynamicDifferences?: boolean;
+  readOnly?: boolean;
   id?: string;
 };
 
-const { products, rows, filters, initialSelection, dynamicDifferences = false, id = "direktvergleich" } = Astro.props as Props;
+const { products, rows, filters, initialSelection, dynamicDifferences = false, readOnly = false, id = "direktvergleich" } = Astro.props as Props;
 
 const maximumSelection = Math.min(4, products.length);
 const defaultSelection = initialSelection ?? products
@@ -53,7 +54,8 @@ const rowGroups = Array.from(groupedRows.entries());
 <section
   id={id}
   class="comparison-lab"
-  data-comparison-lab
+  data-comparison-lab={readOnly ? undefined : true}
+  data-comparison-reference={readOnly ? true : undefined}
   data-default-selection={JSON.stringify(defaultSelection)}
   data-max-selection={maximumSelection}
   data-dynamic-differences={dynamicDifferences ? "true" : undefined}
@@ -294,6 +296,7 @@ const rowGroups = Array.from(groupedRows.entries());
               <div
                 class="comparison-lab__row"
                 data-comparison-row
+                data-criterion-key={row.criterion.key}
                 data-difference={String(row.hasDifferences)}
               >
                 <div class="comparison-lab__criterion">
@@ -502,3 +505,7 @@ const rowGroups = Array.from(groupedRows.entries());
     resetComparisonScroll();
   });
 </script>
+
+<style>
+[data-comparison-reference] :is(.comparison-lab__intro,.comparison-lab__picker,.comparison-lab__toolbar,.comparison-lab__filter-drawer,[data-filter-open],[data-filter-backdrop]){display:none!important}
+</style>

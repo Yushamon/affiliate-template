@@ -5,7 +5,7 @@ export const feederQuickFilters=Object.freeze([
  {key:'animals',value:'2',label:'Mehrere Tiere',extra:true},{key:'camera',value:'yes',label:'Mit Kamera',extra:true},
  {key:'backup',value:'yes',label:'Mit Notstrom',extra:true}
 ]);
-export function primaryMarketOffer(p){return p.offers.find(o=>!o.amazon&&o.price!=null)??p.offers[0]??null;}
+export function primaryMarketOffer(p){return p.offers.find(o=>p.primaryOfferId!=null&&o.id===p.primaryOfferId)??p.offers.find(o=>!o.amazon&&o.price!=null)??p.offers[0]??null;}
 export function marketHighlights(p){
  const f=p.facts,labels=[];
  if(f.food?.length)labels.push(f.food.includes('wet')&&f.food.includes('dry')?'Nass- & Trockenfutter':f.food.includes('wet')?'Für Nassfutter':'Für Trockenfutter');

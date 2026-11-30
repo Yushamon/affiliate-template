@@ -1,3 +1,4 @@
+import {gpsOptions,gpsCriteria,gpsQuote,gpsMoney,gpsPlanFacts} from '../../domain/market/gpsCosts.mjs';
 import {filterAvailability,feederOptions,preferenceUseful} from '../../domain/market/filterRelevance.mjs';
 import {feederCriteria,selectProducts,relaxationOptions,fitLabels} from '../../domain/market/smartMatch.mjs';
 // Bounded, local events. No configured external custom-event sink, field values or referrer paths.
@@ -7,6 +8,10 @@ export function marketEvent(action:string,activeCount=0){
  document.dispatchEvent(new CustomEvent('pfotentechnik:interaction',{detail:{component:'feeder-market',pageType:'comparison',action,referrerProvider:source,organicSource:'unknown',viewport:matchMedia('(max-width:767px)').matches?'mobile':'desktop',activeCount:Math.max(0,Math.min(30,Number(activeCount)||0))}}));
 }
 for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
+ const gps=root.dataset.marketKind==='gps';
+ const enhance=()=>{
+ const criteria=gps?gpsCriteria:feederCriteria;
+ let months=36,assumeRenewal=false;
  const products=JSON.parse(root.querySelector('[data-market-data]')!.textContent||'[]');
  const form=root.querySelector<HTMLFormElement>('[data-market-form]')!;
  const sort=root.querySelector<HTMLSelectElement>('[data-market-sort]')!;
@@ -19,8 +24,8 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  const pickers=[...lab.querySelectorAll<HTMLInputElement>('[data-product-picker]')];
  for(const e of lab.querySelectorAll<HTMLElement>('[data-filter-open],[data-filter-drawer],[data-filter-backdrop],[data-selection-reset],.comparison-lab__picker'))e.hidden=true;
  const mobile=matchMedia('(max-width:767px)');
- const extraLabels:Record<string,string>={meals:'Mahlzeiten / Tag',capacity:'Vorrat in Litern',budget:'Gerätepreis bis €',minPrice:'Gerätepreis ab €'};
- const label=(key:string)=>feederCriteria.find(c=>c.key===key)?.label??extraLabels[key]??key;
+ const extraLabels:Record<string,string>={meals:'Mahlzeiten / Tag',capacity:'Vorrat in Litern',budget:'Gerätepreis bis €',minPrice:'Gerätepreis ab €',weight:'Gerätegewicht bis g',totalBudget:'Gerät + Pflichtdienst bis €',initialBudget:'Anfängliche Zahlung bis €'};
+ const label=(key:string)=>criteria.find(c=>c.key===key)?.label??extraLabels[key]??key;
  const element=(key:string)=>form.elements.namedItem(key) as RadioNodeList|HTMLInputElement|HTMLSelectElement;
  function setField(key:string,value:string){const e=element(key);if(e instanceof RadioNodeList)e.value=value;else if(e instanceof HTMLInputElement&&e.type==='checkbox')e.checked=value==='yes';else e.value=value;}
  function inputs(){
@@ -30,7 +35,8 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  }
  function emit(action:string){const s=inputs();marketEvent(action,Object.keys(s.requirements).length+Object.values(s.preferences).filter(Boolean).length);}
  const valueLabel=(key:string,value:string)=>{
-  const criterion=feederCriteria.find(c=>c.key===key);const option=criterion?.options.find(([v])=>v===value);
+  const criterion=criteria.find(c=>c.key===key);const option=criterion?.options.find(([v])=>v===value);
+  if(['weight','totalBudget','initialBudget'].includes(key))return `${label(key)}: ${value}${key==='weight'?' g':' €'}`;
   if(['minPrice','budget'].includes(key))return `${key==='minPrice'?'Preis ab':'Preis bis'} ${new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(Number(value))}`;
   if(key==='meals')return `Mindestens ${value} Mahlzeiten / Tag`;
   if(key==='capacity')return `Vorrat ab ${new Intl.NumberFormat('de-DE').format(Number(value))} l`;
@@ -39,18 +45,53 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
   if(value==='yes')return label(key);
   return option?.[1]??`${label(key)}: ${value}`;
  };
- const allOptions=feederOptions(products);
+ let allOptions=gps?gpsOptions(products):feederOptions(products);
  let wasEmpty=false,filteredCount=products.length;
+ function syncGps(){
+  if(!gps)return;
+  for(const product of products){
+   const card=cards.get(product.slug)!;
+   const planControl=card.querySelector<HTMLSelectElement>('[data-gps-plan]');
+   const index=planControl?Number(planControl.value):product.defaultPlan;
+   const q=gpsQuote(product,months,index,assumeRenewal);
+   product.total=q.total;product.initial=q.initial;
+   Object.assign(product.facts,gpsPlanFacts(product,index));
+   const text=(selector:string,value:string)=>{const e=card.querySelector(selector);if(e)e.textContent=value;};
+   text('[data-cost-tariff]',q.plan?`${gpsMoney(q.plan.price)}${q.plan.billingPeriod==='monthly'?' / Monat':q.plan.billingPeriod==='annual'?' / Jahr':` / ${q.plan.commitmentMonths} Monate`}${q.plan.billingMode==='recurring'?' · laufende Zahlung':' · im Voraus'}`:product.subscription?.status==='no-subscription'?'Kein Pflichtabo':'Pflichtdienst · Tarifpreis offen');
+   text('[data-cost-years]',`${months/12} ${months===12?'Jahr':'Jahre'}`);
+   text('[data-cost-total]',q.total==null?'Gesamtsumme offen':gpsMoney(q.total));
+   text('[data-cost-reason]',q.assumed?'Annahme: heutiger Tarifpreis auch nach Verlängerung.':q.reason??'Belegte Zahlungen; ohne optionale Extras.');
+   for(const [key,value]of Object.entries({device:q.purchase,service:q.cash,initial:q.initial,allocated:q.allocated,remaining:q.remaining,monthly:q.monthly}))text(`[data-gps-amount=${key}]`,gpsMoney(value));
+   text('[data-gps-amount=fees]',q.knownOneTimeCosts==null?'Nicht gesondert dokumentiert':gpsMoney(q.knownOneTimeCosts));
+   text('[data-plan-conditions]',q.plan?`${q.plan.commitmentMonths} Monate Mindestlaufzeit · ${q.plan.billingMode==='recurring'?'wiederkehrende Abrechnung':'Vorauszahlung'} · automatische Verlängerung ${q.plan.autoRenew===true?'laut Tarif vorgesehen':q.plan.autoRenew===false?'nicht vorgesehen':'ungeklärt'}`:'');
+   text('[data-plan-notes]',q.plan?.notes??'');
+   const values:Record<string,string>={'gps-plan':q.plan?.name??(product.subscription?.status==='no-subscription'?'Kein Pflichtabo':'Unbekannt'),'gps-term':q.plan?`${q.plan.commitmentMonths} Monate · ${q.plan.billingMode==='recurring'?'wiederkehrende Zahlung':'Vorauszahlung'}`:'Nicht dokumentiert','gps-initial':gpsMoney(q.initial),'gps-total':q.total==null?'Gesamtsumme offen':gpsMoney(q.total)+(q.assumed?' (Annahme)':'')};
+   for(const [key,value]of Object.entries(values))for(const row of lab.querySelectorAll<HTMLElement>('[data-criterion-key]'))if(row.dataset.criterionKey===key){for(const cell of row.querySelectorAll<HTMLElement>('[data-product-panel]'))if(cell.dataset.productPanel===product.slug)cell.textContent=value;if(key==='gps-total')row.querySelector('strong')!.textContent=`Gerät + Pflichtdienst · ${months/12} Jahre`;}
+  }
+  allOptions=gpsOptions(products);
+  for(const key of ['totalBudget','initialBudget']){
+   const control=element(key) as HTMLSelectElement,active=control.value;
+   const values=new Set([...allOptions.filter(o=>o.key===key).map(o=>o.value),...(active?[active]:[])]);
+   control.replaceChildren(new Option('Keine Grenze',''),...[...values].sort((a,b)=>Number(a)-Number(b)).map(v=>{const o=new Option(gpsMoney(Number(v)),v);o.dataset.optionKey=key;o.dataset.optionValue=v;return o;}));control.value=active;
+  }
+  for(const value of ['price','total','initial','weight']){
+   const numbers=products.map(p=>value==='price'?p.purchase:value==='weight'?p.facts.weight:p[value]).filter(v=>v!=null);
+   const meaningful=new Set(numbers).size>1;
+   for(const option of root.querySelectorAll<HTMLElement>('[data-sort-value],option'))if(option.dataset.sortValue===value||(option instanceof HTMLOptionElement&&option.value===value&&option.parentElement===sort))option.hidden=!meaningful;
+   if(sort.value===value&&!meaningful)sort.value='editorial';
+  }
+ }
  function render(){
+  syncGps();
   const focused=document.activeElement as HTMLElement;const focusTop=focused?.getBoundingClientRect().top;
   const min=element('minPrice')as HTMLInputElement,max=element('budget')as HTMLInputElement;
   max.setCustomValidity(min.value!==''&&max.value!==''&&Number(min.value)>Number(max.value)?'Der Mindestpreis muss unter dem Höchstpreis liegen.':'');
   const valid=form.checkValidity();const error=root.querySelector<HTMLElement>('[data-filter-error]')!;
   error.hidden=valid;if(!valid){error.textContent='Bitte gültige Grenzen eingeben: Der Mindestpreis darf nicht höher als der Höchstpreis sein. Zahlen müssen innerhalb der angegebenen Bereiche liegen.';root.querySelector('[data-result-count]')!.textContent='Preis- oder Mengengrenze prüfen';return;}
   const {requirements,preferences}=inputs();const hasWishes=Object.values(preferences).some(Boolean);for(const option of root.querySelectorAll<HTMLElement>('[data-sort-value=fit],option[value=fit]'))option.hidden=!hasWishes;if(sort.value==='fit'&&!hasWishes){sort.value='editorial';sortState();}const rows=selectProducts(products,requirements,preferences,sort.value);
-  filteredCount=rows.length;for(const c of cards.values())c.hidden=true;
+  filteredCount=rows.length;const visibleSlugs=new Set(rows.map(r=>r.product.slug));for(const [slug,c]of cards)c.hidden=!visibleSlugs.has(slug);let rowIndex=0;
   for(const row of rows){
-   const card=cards.get(row.product.slug)!;card.hidden=false;list.append(card);
+   const card=cards.get(row.product.slug)!;card.hidden=false;if(list.children[rowIndex]!==card)list.insertBefore(card,list.children[rowIndex]??null);rowIndex++;
    const summary=card.querySelector<HTMLElement>('[data-fit-summary]')!;summary.hidden=!row.checks.length&&!row.preferred.length;
    summary.textContent=[row.checks.length?`Passt zu deinen ${row.checks.length} Anforderungen.`:'',row.preferred.length?`${row.preferenceMatches} von ${row.preferred.length} Wünschen erfüllt.`:''].filter(Boolean).join(' ');
    summary.style.color=row.preferred.some(c=>c.status!=='fulfilled')?'var(--mk-muted)':'';
@@ -65,7 +106,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
   for(const [field,key,text]of [['preferWithoutApp','withoutApp','Ohne App'],['preferSeparation','separation','Futtertrennung']])if(preferences[key])chip(`Wunsch: ${text}`,()=>setField(field,''));
   const totalActive=Object.keys(requirements).length+Object.values(preferences).filter(Boolean).length;
   const badge=root.querySelector<HTMLElement>('[data-active-count]')!;badge.textContent=String(totalActive);badge.hidden=totalActive===0;
-  if(totalActive){const reset=document.createElement('button');reset.type='button';reset.className='market__reset-inline';reset.textContent='Alle zurücksetzen';reset.addEventListener('click',()=>form.reset());active.append(reset);}
+  if(totalActive){const reset=document.createElement('button');reset.type='button';reset.className='market__reset-inline';reset.textContent='Persönliche Filter zurücksetzen';reset.addEventListener('click',()=>form.reset());active.append(reset);}
   const availability=filterAvailability(products,requirements,preferences,allOptions).options;
   const candidate=(key:string,value:string)=>availability.find(o=>o.key===key&&o.value===value);
   for(const q of root.querySelectorAll<HTMLButtonElement>('[data-quick-key]')){
@@ -78,7 +119,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
    if(value==='')option.hidden=false;else option.hidden=!state?.visible;
    const count=option.querySelector('[data-option-count]');if(count)count.textContent=String(state?.count??0);
    if(option instanceof HTMLOptionElement&&value!==''){
-    const display=['minPrice','budget'].includes(key)?new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(Number(value)):key==='capacity'?value+' l':value;
+    const display=['minPrice','budget','totalBudget','initialBudget'].includes(key)?new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(Number(value)):key==='capacity'?value+' l':key==='weight'?value+' g':value;
     option.textContent=`${display} · ${state?.count??0} Geräte`;
    }
   }
@@ -102,7 +143,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  form.addEventListener('submit',e=>e.preventDefault());
  form.addEventListener('input',e=>{if((e.target as HTMLInputElement).name.startsWith('prefer'))sort.value='fit';sortState();render();emit('filter');});
  form.addEventListener('reset',()=>setTimeout(()=>{(element('budget')as HTMLInputElement).setCustomValidity('');sort.value='editorial';sortState();render();},0));
- const sortNames:Record<string,string>={editorial:'Empfehlung',score:'Bewertung',fit:'Passend',price:'Gerätepreis','price-desc':'Preis absteigend',minimum:'Mindestkosten',meals:'Mahlzeiten'};
+ const sortNames:Record<string,string>={editorial:'Empfehlung',score:'Bewertung',fit:'Passend',price:'Gerätepreis','price-desc':'Preis absteigend',minimum:'Mindestkosten',meals:'Mahlzeiten',total:'Kosten im Zeitraum',initial:'Anfängliche Zahlung',weight:'Gerätegewicht'};
  const sortMenu=root.querySelector<HTMLDetailsElement>('[data-sort-menu]')!;
  function sortState(){root.querySelector('[data-sort-current]')!.textContent=sortNames[sort.value];for(const b of root.querySelectorAll<HTMLElement>('[data-sort-value]'))b.setAttribute('aria-pressed',String(b.dataset.sortValue===sort.value));}
  sort.addEventListener('input',()=>{sortState();render();});
@@ -124,7 +165,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  function unlock(){document.body.style.overflow=savedOverflow;if(opener?.getClientRects().length)opener.focus();else root.querySelector<HTMLElement>('[data-sort-menu] summary')?.focus();opener=null;}
  const openFilters=root.querySelector<HTMLButtonElement>('[data-open-filters]')!;
  openFilters.addEventListener('click',()=>{
-  if(!mobile.matches){desktopHost.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});form.querySelector<HTMLInputElement>('input')?.focus({preventScroll:true});return;}
+  if(!mobile.matches&&root.dataset.marketMode==='full'){desktopHost.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});form.querySelector<HTMLInputElement>('input')?.focus({preventScroll:true});return;}
   lock(openFilters);mobileHost.append(form);filterDialog.showModal();form.querySelector<HTMLInputElement>('input')?.focus();emit('filter-panel');
  });
  root.querySelector('[data-close-filters]')!.addEventListener('click',()=>filterDialog.close());
@@ -133,13 +174,13 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  filterDialog.addEventListener('click',e=>{if(e.target===filterDialog){const r=filterDialog.getBoundingClientRect();const m=e as MouseEvent;if(m.clientX<r.left||m.clientX>r.right||m.clientY<r.top||m.clientY>r.bottom)filterDialog.close();}});
  const nav=root.closest('body')?.querySelector<HTMLElement>('[data-site-header]');
  function offset(){const height=nav&&['sticky','fixed'].includes(getComputedStyle(nav).position)?nav.getBoundingClientRect().height:0;root.style.setProperty('--mk-nav-height',height+'px');const aside=root.querySelector<HTMLElement>('[data-filter-sidebar]')!;aside.toggleAttribute('data-fits-viewport',aside.scrollHeight<innerHeight-height-24);}
- window.addEventListener('resize',offset,{passive:true});new ResizeObserver(offset).observe(root.querySelector('[data-filter-sidebar]')!);offset();mobile.addEventListener('change',()=>{if(!mobile.matches&&filterDialog.open)filterDialog.close();});
+ window.addEventListener('resize',offset,{passive:true});new ResizeObserver(offset).observe(root.querySelector('[data-filter-sidebar]')!);offset();mobile.addEventListener('change',()=>{if(!mobile.matches&&root.dataset.marketMode==='full'&&filterDialog.open)filterDialog.close();});
  const compareButtons=[...root.querySelectorAll<HTMLButtonElement>('[data-market-compare]')];
  const selected=()=>pickers.filter(p=>p.checked).map(p=>p.value);
  const status=root.querySelector('[data-compare-status]')!;
  function toggle(slug:string){const picker=pickers.find(p=>p.value===slug);if(!picker)return;const n=selected().length;if(!picker.checked&&n>=4){status.textContent='Du kannst bis zu vier Geräte direkt vergleichen. Entferne zuerst ein gewähltes Modell.';return;}picker.checked=!picker.checked;picker.dispatchEvent(new Event('change',{bubbles:true}));syncCompare();emit('compare');}
  function syncCompare(){
-  const slugs=selected();for(const b of compareButtons){const on=slugs.includes(b.dataset.marketCompare!);b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ Vorgemerkt':'+ Vergleichen';b.hidden=false;}
+  const slugs=selected();for(const b of compareButtons){const on=slugs.includes(b.dataset.marketCompare!);b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ Vorgemerkt':'+ Vergleichen';b.hidden=products.length<2;}
   const tray=root.querySelector<HTMLElement>('[data-compare-tray]')!;tray.hidden=slugs.length===0;root.toggleAttribute('data-has-selection',slugs.length>0);root.querySelector('[data-tray-count]')!.textContent=`${slugs.length} von 4 Geräten gewählt`;
   (root.querySelector('[data-open-comparison]')as HTMLButtonElement).disabled=slugs.length<2;
   const chosen=root.querySelector('[data-tray-products]')!;chosen.replaceChildren();
@@ -154,7 +195,11 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  for(const link of root.querySelectorAll('[data-market-merchant]'))link.addEventListener('click',()=>emit('merchant'));
  for(const link of root.querySelectorAll('[data-market-details]'))link.addEventListener('click',()=>emit('detail'));
  for(const d of root.querySelectorAll<HTMLDetailsElement>('[data-market-why]'))d.addEventListener('toggle',()=>{if(d.open)emit('detail');});
+ root.addEventListener('change',e=>{const target=e.target as HTMLInputElement;if(target.matches('[data-gps-years]')){months=Number(target.value)*12;render();sortState();}if(target.matches('[data-gps-renewal]')){assumeRenewal=target.checked;render();sortState();}if(target.matches('[data-gps-plan]')){render();sortState();}if(gps&&target.matches('[data-gps-years],[data-gps-renewal],[data-gps-plan]')){const picker=pickers.find(p=>p.checked);picker?.dispatchEvent(new Event('change',{bubbles:true}));}});
  for(const e of root.querySelectorAll<HTMLElement>('[data-interactive]'))e.hidden=false;
  root.querySelector<HTMLElement>('[data-filter-sidebar]')!.hidden=false;
  syncCompare();sortState();render();const strip=root.querySelector<HTMLElement>('[data-quick-filters]')!;strip.style.minHeight=strip.getBoundingClientRect().height+'px';root.dataset.marketReady='true';emit('view');emit('match');
+ };
+ // Server-rendered information paints before the optional GPS interaction work.
+ if(gps)requestAnimationFrame(()=>requestAnimationFrame(enhance));else enhance();
 }
