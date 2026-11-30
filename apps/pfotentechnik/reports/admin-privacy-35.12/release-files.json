@@ -1,0 +1,513 @@
+{
+  "release": "35.12",
+  "asOf": "2026-11-30",
+  "baseHead": "0e86004a2f77930c26014c2eee1da85315bb053b",
+  "implementationStatus": "READY WITH KNOWN ISSUES",
+  "liveVerification": "PENDING",
+  "sourceFilesAndReports": [
+    {
+      "file": ".gitignore",
+      "bytes": 1315,
+      "sha256": "aa4e5b83c540db8d3290608de501abf9b268e30164a8adb84b31d1d065e677d3",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/astro.admin.config.mjs",
+      "bytes": 686,
+      "sha256": "a2bb944639c33ab1dfac26a94e734f76e812beaec8f573e4f8490f220c062bcc",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/astro.config.mjs",
+      "bytes": 4921,
+      "sha256": "72b80965d59acc70f0f625b32709d0131d926c5e8a86583678a97fb7ce42db04",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/docs/admin-privacy-35.12.md",
+      "bytes": 8989,
+      "sha256": "26f79a115e8abe7aa310511a23b2d876082f7ec17b6cc1b81a40be0379c606ea",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/docs/seo-release-workflow.md",
+      "bytes": 6927,
+      "sha256": "ac1a5cf75a41147d17df4252f0c0207338cecf20359f2c19305a2f30bf2f73e0",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/package.json",
+      "bytes": 21450,
+      "sha256": "2d297d31756b8cb11d160d5ba3361e3af0ec7dba3e8fdac7ba93a66f1c5ff032",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/README.md",
+      "bytes": 10797,
+      "sha256": "2afde193ba827a53e1b9d54fb0155c6311563a7ec871d8bd5cd269e2f3af8223",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/acceptance.json",
+      "bytes": 3014,
+      "sha256": "1b55ffac04a5af40246cf77f020cdf9b8757eb4a71f5d76d8f53416656960705",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/admin-browser.json",
+      "bytes": 1523,
+      "sha256": "fa73a5539d13fe3e52a22a1a4e65f898cb99b8132b96dcbd65483424d208a9a3",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/experiment-protection.json",
+      "bytes": 4612,
+      "sha256": "bccb2447dd5b4a8e3a4fd225241acc59ccef31fe3d087a058a52faa5c61a5cdd",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/hosting-cleanup.json",
+      "bytes": 8782,
+      "sha256": "3bd89fea47d05ef7226db581fecf28a42a59c51fb7d75392bad78b1063c61dc2",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/integrity.json",
+      "bytes": 6171,
+      "sha256": "b32e575acbde035fd1563ba52d32e0e0769c969a12627a57e108fb9cf5c87cca",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/local-runtime.json",
+      "bytes": 2101,
+      "sha256": "dfe8e0a4d2af22cbad4bedf5ffb0cb2bd17dd00a742c1208e939d44678d3f6f7",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-browser.json",
+      "bytes": 2251,
+      "sha256": "ff75fcce7d322a94ff0fd7fe267a50e6daf357951a8e4a4ba531fcbb9d5949af",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-calculator-1600-dark.png",
+      "bytes": 244035,
+      "sha256": "98c007f51d3347ab62e73e1fdd473d953fe050194df389030cdaf868f0d70bc3",
+      "localQaImage": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-calculator-1600-light.png",
+      "bytes": 238255,
+      "sha256": "6a5104beb3b25e1fab7c1c78f76800c566d23007cb448fc467581d7ba6760903",
+      "localQaImage": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-calculator-375-dark.png",
+      "bytes": 257795,
+      "sha256": "446147acc72dd87e302308a921f41315af15456019fe23519ef1cb71733f65a8",
+      "localQaImage": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-calculator-375-light.png",
+      "bytes": 250795,
+      "sha256": "e8c24431ed1544b1ca1aa7d6177eee9279dc97174de20a0f8ac215e88858080e",
+      "localQaImage": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-regression.json",
+      "bytes": 18178,
+      "sha256": "05824d8fb173c061b979c8ba10a3fa1d7fc740df86ef4510d667a7cafed9d397",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/public-scan.json",
+      "bytes": 78,
+      "sha256": "1fbc7e91f9c8a2499e3cfc66da52aa44ec64d193af8b239aac1c3f32f560a976",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/secret-scan.json",
+      "bytes": 391,
+      "sha256": "e2f9409951062f84df1cda5f0c35aab9ff4e9825aaaf7e57b0607a91b033c42e",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/admin-privacy-35.12/tests.json",
+      "bytes": 2127,
+      "sha256": "424e1346081957b4872e6a43c0e521a7d89c588d1e90bdd2a19114eb879ebacd",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/admin-privacy/public-build.mjs",
+      "bytes": 3517,
+      "sha256": "786838cb20ca8845fbeefdf911895c43c57ab48dd8ef2e8438e18364c88d575b",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/admin-privacy/routes.mjs",
+      "bytes": 2411,
+      "sha256": "38504e897366f4969c7f170a0d825c865297083aa4bd735dc5ee1d6e70ab9490",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/release-gate/check-37.4.mjs",
+      "bytes": 4731,
+      "sha256": "b7ac353d71f449d0254a9290fd9e8f3f1b8d7c82f82da7f51c0e0ee7b658c605",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/seo/audit-topical-authority.mjs",
+      "bytes": 4590,
+      "sha256": "a517d32ad3c73ef0c5c78b3206db7c9321a5ea7ea0b5f6940b5b3ec8fb2c991b",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/advisor.astro",
+      "bytes": 605,
+      "sha256": "f05dfa1381fc4d5fff51d2d7deaafb67dede753f9e0275cdd71c7d2222e1a09c",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro",
+      "bytes": 25199,
+      "sha256": "7910f397ec30a96d0159bd4e31a1119e4580118abe2ec1ab14b12f069947d748",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro.bak-seo-cockpit-4.0.0",
+      "bytes": 6673,
+      "sha256": "c12ec937a0b8653c81bd1805007e5605f6c4b509703c95528b81544baf828566",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro.bak-seo-periods-3.0.0",
+      "bytes": 8734,
+      "sha256": "551a923583d5291fffc202690f29401025b5416251ab22cd9e01f85b33dcf132",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/history.astro",
+      "bytes": 2742,
+      "sha256": "c47a409750551401ac2d012f00a03a7b073e4bc2504b76ea924feda3f8cecf76",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/index.astro",
+      "bytes": 2399,
+      "sha256": "e2bdf0d79ba2131f34d9d1216c84addf4a9f9c3fadaff578ecbb41ffa06e1c81",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+      "bytes": 30734,
+      "sha256": "d38aab0940397700ee21af870ee243dfcbcb7ebc86d3165e9582eb78e001a2a6",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
+      "bytes": 54357,
+      "sha256": "5b62b2f372053f642b8b126dffefdf90233ba5c04e8d3493757030deda6247c3",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug]/preview.astro",
+      "bytes": 1423,
+      "sha256": "fe3cf5b492cda25f55da3380942229b2750b69597a91405e6340a7f6caf25ae4",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug].astro",
+      "bytes": 8973,
+      "sha256": "44527e83a40cd68bcedfd79c07f6f113db8dfcb1a0cbf3eba6aa65fe874bd380",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/products/index.astro",
+      "bytes": 5972,
+      "sha256": "c623b81684b7df2ded0b155ac32996e8fc6d4f295fabb2a61110695f70d80650",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/prompts.astro",
+      "bytes": 555,
+      "sha256": "50e41d06025bc6bb9de30faa38e7eae3bf39ccd2eff28103b46d31f17a6dc1b5",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/tasks.astro",
+      "bytes": 386,
+      "sha256": "269d22e8f9595864818bef31472370ddb3b426281aa8e5b15ad70a5aaf5f16ea",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro",
+      "bytes": 20981,
+      "sha256": "f1d523f6aea688764554564acba4f319c193148575c99f36315ca94f97fe93ff",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_foundation.astro",
+      "bytes": 6557,
+      "sha256": "9410a42a755fd18a6ffc40f67165936fe34fe754b8707214da55c1812a53c62b",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/admin-privacy-35.12.browser.mjs",
+      "bytes": 13759,
+      "sha256": "c0a693971f9f29be226a53e9b7d1057765b4f223a9c07676db01a675badd2d39",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/admin-privacy-35.12.test.mjs",
+      "bytes": 4845,
+      "sha256": "f7db9e36544aa01ad3902fb710c815242e066abc7e5a54df685d8dd1121b3e80",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/design-foundation-33.test.mjs",
+      "bytes": 1557,
+      "sha256": "3446be282b440c851fe3a38a91075ddc1801484c412a9dd6f0f9b565b0c24db2",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/indexation-improvements-36.1.test.mjs",
+      "bytes": 11213,
+      "sha256": "c2783c566d109969ec3ccf4a141f8c0314db92601f1c193cb039d3b85960dfcc",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/ownership-costs-36.0.browser.mjs",
+      "bytes": 12878,
+      "sha256": "3449faaff25204bc6d9ea7d35158caa7153c000775a0042fbc12bbee237bd2b6",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/performance-audit.test.mjs",
+      "bytes": 6125,
+      "sha256": "4c8c489fc541c0c0bcdf0afbf182d9f6dc04608d07ef68b3d772137bc0bfe8de",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/product-operations-recovery-37.3a.test.mjs",
+      "bytes": 13104,
+      "sha256": "a2c2ca2736235b203e5699aca81ea14e8844f7d5e23808ef1a4a5c87e4e3a491",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/product-operations.test.mjs",
+      "bytes": 7246,
+      "sha256": "badd6eefe07159172615b9a618343cd4bf5a783a785580de59c761a1b2758e4b",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/release-gate-37.4.test.mjs",
+      "bytes": 9360,
+      "sha256": "f2cde4613f78d4d59bbf87ecbf154e9d1fd5b5a1ba951233cef752ffd3a453b6",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/seo-copilot-architecture-cleanup.test.mjs",
+      "bytes": 5269,
+      "sha256": "0b871e985077778c847b6b7412e49ffd500ed7a654b862fd5837412838f67226",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/seo-copilot-compact-report.test.mjs",
+      "bytes": 1408,
+      "sha256": "9c3327e919e6e9be7a1431a5973b28e67f106f19903131fb8999f88bf7fa14b8",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/seo-price-editor-stability-1.0.0.test.mjs",
+      "bytes": 1492,
+      "sha256": "55013c1c436482ece0ad8375e83772f6c2e1fc16091e68fdf2a80c9e37c5db82",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/seo-recovery-opportunity-33.7.0.test.mjs",
+      "bytes": 2820,
+      "sha256": "855d8638da712d61f34424cc67ff0e589261bcc655666d2f72bd0205f115d2a9",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/topical-authority-center.test.mjs",
+      "bytes": 6375,
+      "sha256": "ba2311817e9390f15789fa47012dd63a3e7a9691b4e57f821abceb9f0f9734a0",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/topical-authority-internal-link-source.test.mjs",
+      "bytes": 1878,
+      "sha256": "3f41c2a248fd9661414be87fda7f85c075978705fbe97c4855d77ceffc5d1cb2",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/topical-authority-journey-model.test.mjs",
+      "bytes": 2048,
+      "sha256": "7846e13eea24f4f90878f97332ac1ae91b18754c3e60e8b228adc343621455ed",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/topical-authority-roadmap-prompts-1.0.1.test.mjs",
+      "bytes": 1780,
+      "sha256": "b1a69ad064f92745d87ecf453c8785109ced93a519ce39e5da7021599ba39739",
+      "localQaImage": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/topical-authority-roadmap-prompts-hotfix-1.0.2.test.mjs",
+      "bytes": 1419,
+      "sha256": "561551e5931bfcef31e7dafa9a7f3a08a2a3ce412f7e5dfcee01c096c4181036",
+      "localQaImage": false
+    }
+  ],
+  "deletedOldRoutePaths": [
+    {
+      "file": "apps/pfotentechnik/src/pages/foundation.astro",
+      "originalSha256": "9410a42a755fd18a6ffc40f67165936fe34fe754b8707214da55c1812a53c62b",
+      "replacement": "apps/pfotentechnik/src/pages/_foundation.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/cockpit.astro",
+      "originalSha256": "7910f397ec30a96d0159bd4e31a1119e4580118abe2ec1ab14b12f069947d748",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/prompts.astro",
+      "originalSha256": "50e41d06025bc6bb9de30faa38e7eae3bf39ccd2eff28103b46d31f17a6dc1b5",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/prompts.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/index.astro",
+      "originalSha256": "e2bdf0d79ba2131f34d9d1216c84addf4a9f9c3fadaff578ecbb41ffa06e1c81",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/index.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro",
+      "originalSha256": "f1d523f6aea688764554564acba4f319c193148575c99f36315ca94f97fe93ff",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/cockpit.astro.bak-seo-cockpit-4.0.0",
+      "originalSha256": "c12ec937a0b8653c81bd1805007e5605f6c4b509703c95528b81544baf828566",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro.bak-seo-cockpit-4.0.0"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/cockpit.astro.bak-seo-periods-3.0.0",
+      "originalSha256": "551a923583d5291fffc202690f29401025b5416251ab22cd9e01f85b33dcf132",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro.bak-seo-periods-3.0.0"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/tasks.astro",
+      "originalSha256": "269d22e8f9595864818bef31472370ddb3b426281aa8e5b15ad70a5aaf5f16ea",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/tasks.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/history.astro",
+      "originalSha256": "c47a409750551401ac2d012f00a03a7b073e4bc2504b76ea924feda3f8cecf76",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/history.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/advisor.astro",
+      "originalSha256": "f05dfa1381fc4d5fff51d2d7deaafb67dede753f9e0275cdd71c7d2222e1a09c",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/advisor.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+      "originalSha256": "5b62b2f372053f642b8b126dffefdf90233ba5c04e8d3493757030deda6247c3",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/media.astro",
+      "originalSha256": "d38aab0940397700ee21af870ee243dfcbcb7ebc86d3165e9582eb78e001a2a6",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/products/index.astro",
+      "originalSha256": "c623b81684b7df2ded0b155ac32996e8fc6d4f295fabb2a61110695f70d80650",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/products/index.astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/products/[slug].astro",
+      "originalSha256": "44527e83a40cd68bcedfd79c07f6f113db8dfcb1a0cbf3eba6aa65fe874bd380",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug].astro"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/admin/seo/products/[slug]/preview.astro",
+      "originalSha256": "fe3cf5b492cda25f55da3380942229b2750b69597a91405e6340a7f6caf25ae4",
+      "replacement": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug]/preview.astro"
+    }
+  ],
+  "preexisting36Work": "Preserved; these files were already uncommitted before 35.12. Only the shared release workflow and optional browser QA output destination changed further.",
+  "localQaReplacementExceptions": [
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-dark.png",
+      "before": "43c0ceb22da9e066aabe4412d24a716fdb73839fbcf4d806a167502a73d4201c",
+      "after": "5c9c9864e816969c07089cddd612d49a3104cd2ecbbec7dab1108985bbb1db35"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-light.png",
+      "before": "57b08b3d7669ff952336285739bf385439d5111a34c76b8ee2d5f5a5dfb53cc0",
+      "after": "8866ce5196f9496b0c358299dc6bc448a393fdf98ea0325e10af19aed2d342c1"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-375-dark.png",
+      "before": "2fd6d4cf9cdaf9c718af1c3776f0b83777c939e5a5b80df9f73a1ffbbd1ea74b",
+      "after": "f8cbce86d565740d4c5772cf98881f88d56fd6b1ff8a7aa8768371a1597d35e8"
+    }
+  ],
+  "privateVerificationLogs": [
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/public-build-final.log",
+      "bytes": 483090,
+      "sha256": "35ab97fbf1b14ee8cd5b8ce3ff8bb9a3078bdf9b84eee5bda96269cb37b2595a"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/admin-build.log",
+      "bytes": 492575,
+      "sha256": "c01822aa12389f5d8882f183d830b67da2e6b5a6256c3dd02e4192f2215337f0"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/full-tests-final.log",
+      "bytes": 171164,
+      "sha256": "e96592b652ed541241e484e71ce780257fa6837ccba4407d0847c5fc236f7c4c"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/privacy-tests.log",
+      "bytes": 1440,
+      "sha256": "b5349125eab450674bc26cbbee06ab6c05772c8bbb93e8d5d7011c2589e7d73a"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/historical-controls.log",
+      "bytes": 35944,
+      "sha256": "d98c7f78be18939b63429ab7f5b04913ed218ee3e968a150b8633c88c1f15bbe"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/admin-browser.log",
+      "bytes": 44,
+      "sha256": "64f195a6b8e18844434266ab7ea60d1d9e452e55141e507427d7d437a9da6ef9"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/admin-privacy-35.12/public-browser.log",
+      "bytes": 65,
+      "sha256": "9e7477ac0226baa403a945cfb86c6e57f46da607fb18bdb8c1ba5275162787c4"
+    }
+  ],
+  "publicArtifacts": {
+    "output": "apps/pfotentechnik/dist",
+    "files": 6045,
+    "canonicals": 269,
+    "privacyFindings": 0
+  },
+  "privateArtifacts": {
+    "output": "apps/pfotentechnik/.admin-dist",
+    "neverPublish": true,
+    "marker": ".local-admin-build.json"
+  },
+  "selfExclusion": "This manifest excludes itself from its own checksum list. PNG QA evidence is ignored by Git; hashes remain recorded as local verification artifacts.",
+  "actions": {
+    "commit": false,
+    "push": false,
+    "deployment": false,
+    "productionDeletion": false
+  }
+}

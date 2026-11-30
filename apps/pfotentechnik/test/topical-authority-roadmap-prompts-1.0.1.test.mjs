@@ -30,7 +30,7 @@ test("Roadmap-Prompts unterscheiden Konsolidierung, Journey, Expansion und Valid
 });
 
 test("Topical-Authority-Seite zeigt beide Roadmap-Prompt-Aktionen", () => {
-  const page = read("src/pages/admin/seo/topical-authority.astro");
+  const page = read("src/pages/_admin/seo/topical-authority.astro");
 
   assert.match(page, /buildTopicalAuthorityRoadmapPrompts/);
   assert.match(page, /roadmapOpportunities/);

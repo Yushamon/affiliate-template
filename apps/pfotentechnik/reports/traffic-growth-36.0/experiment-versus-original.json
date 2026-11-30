@@ -1,0 +1,344 @@
+{
+  "date": "2026-11-30",
+  "definitionUnchanged": true,
+  "treatment": 10,
+  "control": 10,
+  "exactSources": 12,
+  "all20Built": true,
+  "controlsBodyUnchanged": true,
+  "treatmentMarkersRetained": true,
+  "incomingEdgesExpected": 205,
+  "incomingEdgesActual": 206,
+  "incomingEdgeChanges": [
+    {
+      "edge": "/produkt/aqara-smart-pet-feeder-c1/ -> /produkt/pawsync-smart-pet-feeder/",
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "edge": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/ -> /produkt/petkit-eversweet-solo-2-fountain/",
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "edge": "/produkt/oneisall-2-2l-cordless-fountain/ -> /produkt/oneisall-3-5l-cordless-fountain/",
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "edge": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/ -> /produkt/oneisall-3-5l-cordless-fountain/",
+      "expected": 1,
+      "actual": 0
+    },
+    {
+      "edge": "/produkt/petsafe-streamside-trinkbrunnen/ -> /produkt/oneisall-3-5l-cordless-fountain/",
+      "expected": 1,
+      "actual": 0
+    }
+  ],
+  "rows": [
+    {
+      "pair": "P01",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/futterautomat-hund/",
+      "file": "apps/pfotentechnik/src/content/pages/futterautomat-hund.md",
+      "expectedSourceSha256": "da79abe393911f9bbede9c1cff95767994bd46b941cd1b7eb699542533e44977",
+      "currentSha256": "da79abe393911f9bbede9c1cff95767994bd46b941cd1b7eb699542533e44977",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P01",
+      "group": "control",
+      "url": "https://pfotentechnik.de/welcher-futterautomat-ist-der-richtige/",
+      "file": "apps/pfotentechnik/src/content/pages/welcher-futterautomat-ist-der-richtige.md",
+      "expectedSourceSha256": "4d576198a884dba7ed6ba76f6958067381103b0fb51c5f140391b65702ab8f68",
+      "currentSha256": "4d576198a884dba7ed6ba76f6958067381103b0fb51c5f140391b65702ab8f68",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P02",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/wie-funktioniert-ein-futterautomat/",
+      "file": "apps/pfotentechnik/src/content/pages/wie-funktioniert-ein-futterautomat.md",
+      "expectedSourceSha256": "300964401d12179f219b58c01047dec27fdf4a4b34c7388fd90cca80f4b68f17",
+      "currentSha256": "300964401d12179f219b58c01047dec27fdf4a4b34c7388fd90cca80f4b68f17",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P02",
+      "group": "control",
+      "url": "https://pfotentechnik.de/wie-laut-sind-automatische-futterautomaten/",
+      "file": "apps/pfotentechnik/src/content/pages/wie-laut-sind-automatische-futterautomaten.md",
+      "expectedSourceSha256": "b1d941e55c5a2e77d808e144338ad053f107ae107f7cba78c70057117af2a1d4",
+      "currentSha256": "b1d941e55c5a2e77d808e144338ad053f107ae107f7cba78c70057117af2a1d4",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P03",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/katzentrinkbrunnen-ohne-filter/",
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-ohne-filter.md",
+      "expectedSourceSha256": "4d4cbe9e3112419e0cd2f8d58fd6bdf7e44145d9b614f532c0424f7f046a3047",
+      "currentSha256": "4d4cbe9e3112419e0cd2f8d58fd6bdf7e44145d9b614f532c0424f7f046a3047",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P03",
+      "group": "control",
+      "url": "https://pfotentechnik.de/katzentrinkbrunnen-dauerbetrieb-urlaub/",
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-dauerbetrieb-urlaub.md",
+      "expectedSourceSha256": "83a17fee6e1e545c1a9790b03f43af486560e19a7f63df4267a02818e79304b6",
+      "currentSha256": "83a17fee6e1e545c1a9790b03f43af486560e19a7f63df4267a02818e79304b6",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P04",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/trinkbrunnen-seniorenkatzen/",
+      "file": "apps/pfotentechnik/src/content/pages/trinkbrunnen-seniorenkatzen.md",
+      "expectedSourceSha256": "5c098abb37fbce30943ec8c61ffa2d1e64ada22d96fa6d3c3d23c51c1f9aa568",
+      "currentSha256": "5c098abb37fbce30943ec8c61ffa2d1e64ada22d96fa6d3c3d23c51c1f9aa568",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P04",
+      "group": "control",
+      "url": "https://pfotentechnik.de/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/",
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff.md",
+      "expectedSourceSha256": "a8ecd17a75acf213c7073317ce328878c030e839a5dcc2eb26c1b4eb3eb7a43c",
+      "currentSha256": "a8ecd17a75acf213c7073317ce328878c030e839a5dcc2eb26c1b4eb3eb7a43c",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P05",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/trinkbrunnen-fuer-kitten-sicher/",
+      "file": "apps/pfotentechnik/src/content/pages/trinkbrunnen-fuer-kitten-sicher.md",
+      "expectedSourceSha256": "ab2290b6bc6521422d437a881bfd9766408859abb9ddf5ebb9db169e45b6090e",
+      "currentSha256": "ab2290b6bc6521422d437a881bfd9766408859abb9ddf5ebb9db169e45b6090e",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P05",
+      "group": "control",
+      "url": "https://pfotentechnik.de/trinkbrunnen-hund/",
+      "file": "apps/pfotentechnik/src/content/pages/trinkbrunnen-hund.md",
+      "expectedSourceSha256": "8cfd2ab4902330d8a37f7bd35fa22021141412e4f01cfcaa18a7e3774b94862e",
+      "currentSha256": "8cfd2ab4902330d8a37f7bd35fa22021141412e4f01cfcaa18a7e3774b94862e",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P06",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+      "file": "apps/pfotentechnik/src/content/products/aqara-smart-pet-feeder-c1.md",
+      "expectedSourceSha256": "33fe0e470b252b70f4223a7dcb140ccf91a0f6b4fc5718a7e82035ae1f7afab8",
+      "currentSha256": "d33d50481903f52f62bd10870348e41e42dd75d5ba70aa420029999e9a7bcc07",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated",
+        "experience",
+        "evidenceSources"
+      ],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P06",
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/pawsync-smart-pet-feeder/",
+      "file": "apps/pfotentechnik/src/content/products/pawsync-smart-pet-feeder.md",
+      "expectedSourceSha256": "23e1bcb4377c551e11b1bf3194930429fa7132954a884ded6c76bef2249fd400",
+      "currentSha256": "23e1bcb4377c551e11b1bf3194930429fa7132954a884ded6c76bef2249fd400",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P07",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/oneisall-3-5l-cordless-fountain/",
+      "file": "apps/pfotentechnik/src/content/products/oneisall-3-5l-cordless-fountain.md",
+      "expectedSourceSha256": "403262ec6c79e0e4aa280bd26f0d6dba47abced62011f0ff16e3070470bf9865",
+      "currentSha256": "403262ec6c79e0e4aa280bd26f0d6dba47abced62011f0ff16e3070470bf9865",
+      "exactSourceMatch": true,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "experience",
+        "evidenceSources"
+      ],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P07",
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/petlibro-dockstream-cordless/",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-cordless.md",
+      "expectedSourceSha256": "7a1f83ceabdd6b6ae0e9088c0eeaf52e5889a1b95922f1cc9db05e8f720f10f7",
+      "currentSha256": "0f02449f4eae4bed8a8230dc63e1b437da6e073d856ed327e1256b4ac7fc0296",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated",
+        "offers"
+      ],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P08",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/",
+      "file": "apps/pfotentechnik/src/content/products/petkit-eversweet-solo-2-fountain.md",
+      "expectedSourceSha256": "54892b99c3ea81241bf76cef097613ee521bda96ddaa0f2208067cee90feae9b",
+      "currentSha256": "a353911ecaffeb3b4bfb0fef61dd63735bf9decc78eb2cf7b3fb568fd81b1b4e",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated",
+        "experience",
+        "evidenceSources"
+      ],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P08",
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/petkit-eversweet-solo-se/",
+      "file": "apps/pfotentechnik/src/content/products/petkit-eversweet-solo-se.md",
+      "expectedSourceSha256": "027cb355921bdcca6bb84daaf4b1e6b36712e2d82bc0de7efeba7b62ee5f05bd",
+      "currentSha256": "95c9328066c2ebdb827b06a739470948e26205b32b57433374d6e3ffa2bf1ac2",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated",
+        "availability",
+        "availabilityReason",
+        "recommendationStatus",
+        "maintenanceStatus",
+        "availabilityUpdated"
+      ],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P09",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/cat-mate-c200/",
+      "file": "apps/pfotentechnik/src/content/products/cat-mate-c200.md",
+      "expectedSourceSha256": "b091e02fa55756659ad2cafb129543de1fa3d204fd733c60476956a0f312622a",
+      "currentSha256": "36cee8313ed87e7cce81b288569bcc4f0d5127a1e28a0746b3c46b5afa82454c",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated",
+        "experience",
+        "evidenceSources"
+      ],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P09",
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/cat-mate-c500/",
+      "file": "apps/pfotentechnik/src/content/products/cat-mate-c500.md",
+      "expectedSourceSha256": "a5d662b1c95189eb6cb6a960e9c6bb567c31622472dd1d6adef84afd609da067",
+      "currentSha256": "6de8d89bd653ca6a73e41dbb29708989f9d154d5a14a7d49bdb4ae86cdb1f2ba",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated"
+      ],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    },
+    {
+      "pair": "P10",
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/petlibro-polar-wet-food-feeder/",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-polar-wet-food-feeder.md",
+      "expectedSourceSha256": "9e868f729a874752f54f441aaa35d12ecfe931c6ac5e5cad6df450de69eddc34",
+      "currentSha256": "1e7a1e4de0430a28be077da9204871d9a13cb17f4a71011ada65445deb0ed5f0",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "experience",
+        "evidenceSources",
+        "offers"
+      ],
+      "controlBodyUnchanged": null,
+      "treatmentMarkersRetained": true,
+      "built": true
+    },
+    {
+      "pair": "P10",
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/catit-pixi-smart-6-meal-feeder/",
+      "file": "apps/pfotentechnik/src/content/products/catit-pixi-smart-6-meal-feeder.md",
+      "expectedSourceSha256": "32b813ab37af553809f78fd0793a42f24633b587f69c553a6b68692ee250b5dd",
+      "currentSha256": "85a00a242846cf25bacdf6cf2185f317c351583d8c146e3bb129123fda18f620",
+      "exactSourceMatch": false,
+      "differentTopLevelFieldsVersusPreIntervention": [
+        "price",
+        "priceUpdated"
+      ],
+      "controlBodyUnchanged": true,
+      "treatmentMarkersRetained": null,
+      "built": true
+    }
+  ],
+  "technicalIntegrity": false,
+  "strictOriginalProtection": false,
+  "causalInterpretation": "NOT DETERMINABLE: no documented publication/T0; later Commerce changes violate frozen source/price conditions. No causal success evaluation and no T0 reconstruction."
+}

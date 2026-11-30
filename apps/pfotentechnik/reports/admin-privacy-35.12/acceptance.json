@@ -1,0 +1,88 @@
+{
+  "release": "35.12",
+  "asOf": "2026-11-30",
+  "baselineHead": "0e86004a2f77930c26014c2eee1da85315bb053b",
+  "implementationStatus": "READY WITH KNOWN ISSUES",
+  "liveVerification": "PENDING",
+  "finalLiveSecurityApproval": "BLOCKED until removal verified on production, cache and retained deployment URLs",
+  "publicBuild": {
+    "passed": true,
+    "pagesBuilt": 270,
+    "files": 6045,
+    "textArtifacts": 317,
+    "privateRoutes": 0,
+    "privacyViolations": [],
+    "canonicals": 269
+  },
+  "localAdminBuild": {
+    "passed": true,
+    "pagesBuilt": 391,
+    "adminHtmlFiles": 120,
+    "output": ".admin-dist",
+    "privateMarker": true,
+    "loopbackOnly": true
+  },
+  "tests": {
+    "fullSuite": {
+      "total": 1294,
+      "pass": 1277,
+      "fail": 17,
+      "additionalFailures": []
+    },
+    "privacyUnitTests": {
+      "pass": 16,
+      "fail": 0
+    },
+    "historicalContextControl": "Frozen before/final report reconstruction with a changed-link negative control; original historical files unmodified",
+    "localAdminBrowser": {
+      "pass": 16,
+      "fail": 0,
+      "externalQueries": 0
+    },
+    "publicBrowser": {
+      "pass": 15,
+      "fail": 0,
+      "externalQueries": 0
+    },
+    "localDev": {
+      "cases": 14,
+      "passed": true,
+      "temporaryDevServerStoppedAfterVerification": true
+    },
+    "publicRegression": {
+      "pagesCompared": 270,
+      "semanticDifferences": [],
+      "missingPublicFiles": [],
+      "imageAliasOnlyChanges": 18
+    }
+  },
+  "security": {
+    "knownSecretValuesChecked": 3,
+    "secretHits": 0,
+    "originalOAuthPreserved": true,
+    "newAuthenticationArchitecture": false,
+    "sourceOfLiveExpositionEvidence": "../integrated-release-35.11/security.json",
+    "currentLiveRecheck": false
+  },
+  "preservation": {
+    "historicalMonitoringFiles": 565,
+    "historicalMonitoringUnchanged": true,
+    "historicalReports35_5Through35_11Unchanged": true,
+    "sourceProductCommerceScoresAndLedgerUnchanged": true,
+    "routeMovesBytesUnchanged": 15,
+    "qaArtifactException": "Reused public 36.0 runner regenerated three ignored local QA PNGs. Original binary hashes remain in its untouched manifest; exact original bytes are no longer available. Current images and matching 36.0 browser JSON are copied to this report. No monitoring/import/report JSON originals changed."
+  },
+  "knownIssues": [
+    "Exactly the same 17 historical full-suite failure names as 35.11; not disguised as passes.",
+    "Three ignored local 36.0 QA PNGs were regenerated during reuse of its browser runner; original bytes unavailable. Original monitoring/import/report JSON evidence is unchanged. Original PNG hashes remain in the untouched 36.0 manifest.",
+    "Production/retained deployment/cache removal still requires approved deployment and public verification."
+  ],
+  "actions": {
+    "push": false,
+    "deployment": false,
+    "productionDeletion": false,
+    "newGoogleOrBingApiQueries": 0,
+    "indexingRequests": 0,
+    "newSeoAudit": false
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "rows": [
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/futterautomat-hund/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/welcher-futterautomat-ist-der-richtige/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/wie-funktioniert-ein-futterautomat/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/wie-laut-sind-automatische-futterautomaten/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/katzentrinkbrunnen-ohne-filter/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/katzentrinkbrunnen-dauerbetrieb-urlaub/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/trinkbrunnen-seniorenkatzen/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/trinkbrunnen-fuer-kitten-sicher/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/trinkbrunnen-hund/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/pawsync-smart-pet-feeder/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/oneisall-3-5l-cordless-fountain/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/petlibro-dockstream-cordless/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/petkit-eversweet-solo-se/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/cat-mate-c200/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/cat-mate-c500/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "treatment",
+      "url": "https://pfotentechnik.de/produkt/petlibro-polar-wet-food-feeder/",
+      "unchangedSince35_12Start": true
+    },
+    {
+      "group": "control",
+      "url": "https://pfotentechnik.de/produkt/catit-pixi-smart-6-meal-feeder/",
+      "unchangedSince35_12Start": true
+    }
+  ],
+  "all20CurrentSourcesUnchanged": true,
+  "groupsUnchanged": true,
+  "retainedHistoricalEvidence": "../integrated-release-35.11/experiment.json",
+  "originalSourceMatches": 12,
+  "originalSourceDifferences": 8,
+  "incomingEdges": 206,
+  "originalIncomingEdges": 205,
+  "preexistingEdgeDifferences": [
+    {
+      "edge": "/produkt/aqara-smart-pet-feeder-c1/ -> /produkt/pawsync-smart-pet-feeder/",
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "edge": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/ -> /produkt/petkit-eversweet-solo-2-fountain/",
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "edge": "/produkt/oneisall-2-2l-cordless-fountain/ -> /produkt/oneisall-3-5l-cordless-fountain/",
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "edge": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/ -> /produkt/oneisall-3-5l-cordless-fountain/",
+      "expected": 1,
+      "actual": 0
+    },
+    {
+      "edge": "/produkt/petsafe-streamside-trinkbrunnen/ -> /produkt/oneisall-3-5l-cordless-fountain/",
+      "expected": 1,
+      "actual": 0
+    }
+  ],
+  "interpretation": "NOT DETERMINABLE: no documented publication/T0; later Commerce changes violate frozen source/price conditions. No causal success evaluation and no T0 reconstruction.",
+  "currentLinkProtection": "All public HTML link targets/rel compare equal to the 35.12 start artifact. Removed internal foundation is excluded from public use. No experiment definition/price restored, no causal evaluation."
+}

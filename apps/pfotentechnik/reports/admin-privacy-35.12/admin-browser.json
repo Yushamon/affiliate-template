@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "visibleWindows": 0,
+  "localOutput": ".admin-dist",
+  "scope": "Saved real baseline; all API actions mocked; no live queries or service restart",
+  "browser": "Installed Google Chrome Headless / CDP",
+  "checks": [
+    "real-baseline-and-rate",
+    "filters-search-and-url-detail",
+    "sorting",
+    "history-crawls-canonicals-and-experiment",
+    "state-client-missing",
+    "state-token-missing",
+    "state-empty",
+    "state-offline",
+    "mocked-action-test",
+    "mocked-action-full",
+    "mocked-action-selection",
+    "mocked-action-single",
+    "mocked-resume",
+    "reload-persistence",
+    "no-unexpected-js-errors-or-requests",
+    "no-google-queries"
+  ],
+  "screenshots": [],
+  "mockedActions": [
+    {
+      "action": "google.test"
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "mode": "full"
+      }
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "mode": "selection",
+        "group": "product"
+      }
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "mode": "single",
+        "urls": [
+          "https://pfotentechnik.de/"
+        ],
+        "historical": false
+      }
+    },
+    {
+      "action": "google.inspect",
+      "payload": {
+        "resumeRunId": "00000000-0000-4000-8000-000000000035"
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "expected": true,
+      "status": 503,
+      "url": "http://127.0.0.1:4178/api/admin/search/indexation"
+    }
+  ],
+  "googleRequests": 0
+}

@@ -1,0 +1,38 @@
+{
+  "relevant": {
+    "tests": 132,
+    "pass": 132,
+    "fail": 0,
+    "log": "apps/pfotentechnik/.search/amazon-acceptance-37.4/relevant-tests.log",
+    "sha256": "e0102a251797032271e10a4aa6b79c1ef3281d02ffb82a1f77f1f7c8cd1925f6"
+  },
+  "affiliateCore": {
+    "tests": 26,
+    "pass": 26,
+    "fail": 0,
+    "log": "apps/pfotentechnik/.search/amazon-acceptance-37.4/affiliate-tests.log",
+    "sha256": "273d30f5d7f071b23755be3ac88f80b07b30925fb6580adc4a3a8f3256e5c38a"
+  },
+  "adminBrowser": {
+    "passed": true,
+    "checks": 8,
+    "fixtureOnly": true,
+    "realApiQueries": 0
+  },
+  "publicBrowser": {
+    "passed": true,
+    "checks": 15,
+    "visibleWindows": 0
+  },
+  "publicBuild": {
+    "passed": true,
+    "pages": 270,
+    "canonicals": 269
+  },
+  "localAdminBuild": {
+    "passed": true,
+    "pages": 391
+  },
+  "fullSuiteRerun": false,
+  "historicalConflicts": "17 known conflicts from 35.12; historical evidence reused, not reported as a fresh full-suite result."
+}

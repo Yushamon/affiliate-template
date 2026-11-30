@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
 
-const advisorFile = new URL("../src/pages/admin/seo/advisor.astro", import.meta.url);
+const advisorFile = new URL("../src/pages/_admin/seo/advisor.astro", import.meta.url);
 const loaderFile = new URL("../src/lib/seo/advisor/loadWorkPackages.ts", import.meta.url);
 const advisor = fs.readFileSync(advisorFile, "utf8");
 const loader = fs.readFileSync(loaderFile, "utf8");

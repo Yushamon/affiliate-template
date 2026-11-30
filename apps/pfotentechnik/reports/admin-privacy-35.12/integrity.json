@@ -1,0 +1,131 @@
+{
+  "filesChecked": 3343,
+  "byteIdenticalRouteMoves": [
+    {
+      "from": "apps/pfotentechnik/src/pages/foundation.astro",
+      "to": "apps/pfotentechnik/src/pages/_foundation.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/cockpit.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/prompts.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/prompts.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/index.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/index.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/cockpit.astro.bak-seo-cockpit-4.0.0",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro.bak-seo-cockpit-4.0.0",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/cockpit.astro.bak-seo-periods-3.0.0",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/cockpit.astro.bak-seo-periods-3.0.0",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/tasks.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/tasks.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/history.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/history.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/advisor.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/advisor.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/media.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/products/index.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/products/index.astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/products/[slug].astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug].astro",
+      "bytesUnchanged": true
+    },
+    {
+      "from": "apps/pfotentechnik/src/pages/admin/seo/products/[slug]/preview.astro",
+      "to": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug]/preview.astro",
+      "bytesUnchanged": true
+    }
+  ],
+  "missingUnaccountedFiles": [],
+  "changedFiles": [
+    "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-dark.png",
+    "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-light.png",
+    "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-375-dark.png",
+    "apps/pfotentechnik/test/design-foundation-33.test.mjs",
+    "apps/pfotentechnik/test/indexation-improvements-36.1.test.mjs",
+    "apps/pfotentechnik/test/seo-recovery-opportunity-33.7.0.test.mjs",
+    "apps/pfotentechnik/test/topical-authority-roadmap-prompts-1.0.1.test.mjs",
+    "apps/pfotentechnik/test/seo-copilot-architecture-cleanup.test.mjs",
+    "apps/pfotentechnik/test/release-gate-37.4.test.mjs",
+    "apps/pfotentechnik/test/seo-copilot-compact-report.test.mjs",
+    "apps/pfotentechnik/test/topical-authority-internal-link-source.test.mjs",
+    "apps/pfotentechnik/test/topical-authority-journey-model.test.mjs",
+    "apps/pfotentechnik/test/seo-price-editor-stability-1.0.0.test.mjs",
+    "apps/pfotentechnik/test/product-operations-recovery-37.3a.test.mjs",
+    "apps/pfotentechnik/test/performance-audit.test.mjs",
+    "apps/pfotentechnik/test/product-operations.test.mjs",
+    "apps/pfotentechnik/test/topical-authority-center.test.mjs",
+    "apps/pfotentechnik/test/topical-authority-roadmap-prompts-hotfix-1.0.2.test.mjs",
+    "apps/pfotentechnik/docs/seo-release-workflow.md",
+    "apps/pfotentechnik/test/ownership-costs-36.0.browser.mjs"
+  ],
+  "historicalMonitoringFiles": 565,
+  "historicalMonitoringUnchanged": true,
+  "historicalReports35_5Through35_11Unchanged": true,
+  "sourceDataAndEditorialLedgerUnchanged": true,
+  "ignored36QaImageReplacements": [
+    "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-dark.png",
+    "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-light.png",
+    "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-375-dark.png"
+  ],
+  "historicalQaNote": "Reused public 36.0 runner regenerated three ignored local QA PNGs. Original binary hashes remain in its untouched manifest; exact original bytes are no longer available. Current images and matching 36.0 browser JSON are copied to this report. No monitoring/import/report JSON originals changed.",
+  "qaOutputCollisionFixed": "Existing public browser runner now accepts PT_BROWSER_QA_OUTPUT; rerun with reports/admin-privacy-35.12 passed without writing the old 36.0 output.",
+  "ignoredQaImageHashes": [
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-dark.png",
+      "before": "43c0ceb22da9e066aabe4412d24a716fdb73839fbcf4d806a167502a73d4201c",
+      "after": "5c9c9864e816969c07089cddd612d49a3104cd2ecbbec7dab1108985bbb1db35"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-light.png",
+      "before": "57b08b3d7669ff952336285739bf385439d5111a34c76b8ee2d5f5a5dfb53cc0",
+      "after": "8866ce5196f9496b0c358299dc6bc448a393fdf98ea0325e10af19aed2d342c1"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-375-dark.png",
+      "before": "2fd6d4cf9cdaf9c718af1c3776f0b83777c939e5a5b80df9f73a1ffbbd1ea74b",
+      "after": "f8cbce86d565740d4c5772cf98881f88d56fd6b1ff8a7aa8768371a1597d35e8"
+    }
+  ]
+}

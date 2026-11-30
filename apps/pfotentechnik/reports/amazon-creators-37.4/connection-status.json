@@ -1,0 +1,28 @@
+{
+  "configured": false,
+  "connected": false,
+  "access": "credentials-missing",
+  "lastSuccessfulAt": null,
+  "lastError": "credentials-missing",
+  "successfulProducts": 0,
+  "failedProducts": 0,
+  "requestsThisProcess": 0,
+  "quota": null,
+  "retryAt": null,
+  "publicationMode": "read-only; no API content in static output",
+  "eligibility": "unknown",
+  "credentialLocation": ".search/amazon-creators.json",
+  "marketplace": "www.amazon.de",
+  "test": {
+    "ok": false,
+    "error": "credentials-missing",
+    "apiProducts": 0
+  },
+  "coverage": {
+    "offers": 91,
+    "uniqueAsins": 77,
+    "missingAsins": 12,
+    "duplicateAsins": 2,
+    "queryableAsins": 74
+  }
+}

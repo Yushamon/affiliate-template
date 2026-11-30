@@ -12,7 +12,7 @@ linking:
 categoryLabel: "Trinkbrunnen-Wissen"
 categoryPath: "/wissen/"
 publishedAt: "2026-07-13"
-updatedAt: "2026-08-19"
+updatedAt: "2026-11-30"
 author: { name: "PfotenTechnik Redaktion", role: "Redaktion" }
 tags: [katze, trinkbrunnen, pumpe, lautstaerke, wartung]
 hub: { sections: [wissen], title: "Wenn der Katzenbrunnen laut wird", description: "Brummen, Rattern und Plätschern systematisch beheben.", order: 55 }
@@ -67,6 +67,29 @@ Ein freier Wasserfall klingt lauter als eine flache Strömung. Verstellbarer Dur
 ## Wann Ersatz nötig ist
 
 Bleibt Rattern nach Reinigung bestehen, läuft die Pumpe heiß, riecht ungewöhnlich oder ist das Kabel beschädigt, darf sie nicht weiterbetrieben werden. Nutze ein freigegebenes Ersatzteil und stelle bis dahin normale Wassernäpfe bereit.
+
+## Pumpe defekt oder Wasserweg gestört?
+
+Beobachte vor dem Zerlegen, **wo** das Geräusch entsteht und ob tatsächlich Wasser fließt. Erst dann stromlos machen. So vermeidest du einen unnötigen Pumpenkauf, wenn der Wasserweg oder die Aufstellung das Problem verursacht.
+
+| Beobachtung | Abgrenzung | Prüfung im stromlosen Zustand |
+|---|---|---|
+| Wasser fällt hörbar aus einer höheren Stufe | Plätschern statt Motorgeräusch möglich | Filterkasten, Abflussöffnung und Auslauf auf Haare/Futterreste kontrollieren |
+| Pumpengeräusch und schwacher Durchfluss | Ansaugung, Rotor oder Filter können zugesetzt sein | Nur die laut Anleitung zugänglichen Teile öffnen und reinigen |
+| Wasserstand stimmt, Gerät meldet Tankproblem | Sitz und Zusammenbau statt zwingend Motorschaden | Tank, Pumpenabdeckung und Wasserleitung gemäß genauem Modell zusammensetzen |
+| Nach dem Umstellen verändert sich das Brummen | Gehäuse-/Möbelresonanz möglich | Ebenen Stand und Kontaktstellen prüfen; kein Kabel einklemmen |
+
+Die [PETLIBRO-Brunnenhilfe](https://petlibro.com/pages/fountain-faq) nennt bei tropfendem Dockstream-Auslauf insbesondere zugesetzte Filter-/Abflusswege. Beim Dockstream RFID ist außerdem nicht dieselbe separate Pumpenkonstruktion wie bei allen älteren Dockstream-Modellen verbaut. Eine Anleitung zum Herausnehmen einer vollständigen Pumpe passt deshalb nicht automatisch zu dieser Variante.
+
+### „Wireless“ bedeutet nicht automatisch Akkubetrieb
+
+PETKIT beschreibt beim [Vergleich von 3 Pro, Solo 2 und Solo SE](https://www.petkit.com/blogs/blog/eversweet-3-pro-uvc-vs-solo-2-vs-solo-se-which-cat-water-fountain-is-right-for-you) kabellose Pumpenkonstruktionen. Daraus folgt keine Freigabe, Basis oder Steuerteil einzuweichen, und auch kein Nachweis, dass das Gerät ohne seine Stromversorgung läuft. Modell und Pumpengeneration auf dem Typenschild sind für Reinigung und Ersatzteilwahl wichtiger als die Gehäusefarbe.
+
+### Diese Angaben helfen vor einem Ersatzteilkauf
+
+Notiere Modellnummer, Pumpen-/Rotortyp, Anschluss und Nennspannung. Vergleiche die ausdrücklich genannten Modellnummern des Ersatzteils. Die [PETLIBRO-Ersatzpumpe für bestimmte Edelstahl-/Rainbow-Brunnen](https://petlibro.com/collections/fountain-accessories/products/petlibro-replacement-pump-for-stainless-steel-water-fountain) nennt beispielsweise konkrete Modellcodes; das ist keine universelle Dockstream-Kompatibilität. Unklare Zuordnung vor Bestellung beim Anbieter klären. Niemals einen ähnlichen Stecker mit gesicherter elektrischer oder mechanischer Kompatibilität gleichsetzen.
+
+Für den Support sind ein kurzes Geräuschvideo, die Füllhöhe, ein Foto der Modellnummer und die Angabe „Durchfluss vorhanden/fehlend“ aussagekräftiger als nur „Pumpe laut“. Defekte oder beschädigte elektrische Teile nicht probeweise weiterbetreiben. Ein normaler Wassernapf überbrückt die Klärung; das ist keine gemessene Reparatur- oder Haltbarkeitszusage.
 
 ## Geräuschursache gezielt eingrenzen
 

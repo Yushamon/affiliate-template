@@ -30,7 +30,7 @@ test("Hauptnavigation besteht aus vier Arbeitskontexten und rendert keine Pakete
 });
 
 test("Cockpit verwendet das gemeinsame Layout statt einer zweiten HTML-Anwendung", () => {
-  const cockpit = read("src/pages/admin/seo/cockpit.astro");
+  const cockpit = read("src/pages/_admin/seo/cockpit.astro");
   assert.match(cockpit, /import SeoAdminLayout/);
   assert.doesNotMatch(cockpit, /<!doctype html>/i);
   assert.doesNotMatch(cockpit, /<style/);
@@ -77,8 +77,8 @@ test("Auditquellen enthalten keine mehrfach gepflegten physischen Pfade", () => 
 });
 
 test("Produktseiten besitzen einen gemeinsamen Workspace ohne parallelen Store", () => {
-  const index = read("src/pages/admin/seo/products/index.astro");
-  const workspace = read("src/pages/admin/seo/products/[slug].astro");
+  const index = read("src/pages/_admin/seo/products/index.astro");
+  const workspace = read("src/pages/_admin/seo/products/[slug].astro");
   assert.match(index, /readCopilotWorkspace/);
   assert.match(workspace, /readCopilotWorkspace/);
   assert.match(workspace, /SeoFindingList/);
@@ -108,7 +108,7 @@ test("gemeinsames Admin-CSS verwendet die modulare Layer-Architektur ohne import
 
 
 test("Produkt-Static-Paths kapseln ihren Statusfilter für Astros isoliertes Bundle", () => {
-  const workspace = read("src/pages/admin/seo/products/[slug].astro");
+  const workspace = read("src/pages/_admin/seo/products/[slug].astro");
   const functionStart = workspace.indexOf("export async function getStaticPaths()");
   const functionEnd = workspace.indexOf("interface Props", functionStart);
   const staticPaths = workspace.slice(functionStart, functionEnd);
@@ -117,7 +117,7 @@ test("Produkt-Static-Paths kapseln ihren Statusfilter für Astros isoliertes Bun
 });
 
 test("Advisor bewahrt kompakte Arbeitspakete ohne Layout-Doppelung", () => {
-  const advisor = read("src/pages/admin/seo/advisor.astro");
+  const advisor = read("src/pages/_admin/seo/advisor.astro");
   const layout = read("src/layouts/SeoAdminLayout.astro");
   assert.match(advisor, /SeoWorkPackages/);
   assert.match(advisor, /harte Prüfungen bleiben im Release-Gate/i);

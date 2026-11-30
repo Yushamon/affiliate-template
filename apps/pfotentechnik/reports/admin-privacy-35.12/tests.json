@@ -1,0 +1,37 @@
+{
+  "tests": 1294,
+  "pass": 1277,
+  "fail": 17,
+  "failures": [
+    "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+    "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+    "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+    "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben",
+    "all 110 product sources remain byte-identical, including original decisionFacts",
+    "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+    "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+    "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+    "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+    "35.6.1: historical apply refuses to overwrite newer evidence before any write",
+    "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+    "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+    "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+    "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+    "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+    "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+    "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory"
+  ],
+  "additionalFailures": [],
+  "historicalFailureNamesUnchanged": true,
+  "fullLogSha256": "e96592b652ed541241e484e71ce780257fa6837ccba4407d0847c5fc236f7c4c",
+  "discardedPreparationRun": {
+    "log": ".search/admin-privacy-35.12/full-tests.log",
+    "counts": {
+      "tests": 1286,
+      "pass": 1249,
+      "fail": 37
+    },
+    "acceptedAsReleaseEvidence": false,
+    "reason": "This prematurely launched run overlapped a regenerating build and source-path migration; only the final separate completed-artifact run is authoritative."
+  }
+}

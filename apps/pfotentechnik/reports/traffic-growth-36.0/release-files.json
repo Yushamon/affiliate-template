@@ -1,0 +1,169 @@
+{
+  "release": "36.0",
+  "asOf": "2026-11-30",
+  "baseHead": "0e86004a2f77930c26014c2eee1da85315bb053b",
+  "status": "BLOCKED",
+  "liveVerification": "PENDING",
+  "scope": "All tracked changes and untracked deliverables in this clean-at-start 36.0 working tree. No commit/push/deployment. dist and ignored private QA logs are build/verification artifacts, not release sources.",
+  "selfExclusion": "release-files.json is deliberately excluded from its own SHA-256 list.",
+  "files": [
+    {
+      "file": "apps/pfotentechnik/docs/seo-release-workflow.md",
+      "bytes": 5326,
+      "sha256": "c3bebb163742ac90534d5d6e18271e0cde0bccf075dbcca0ec3aabaea6712e02"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/README.md",
+      "bytes": 8949,
+      "sha256": "621ff2b8025a14bb2d2f00fb3442987c9317a1b0a241386a3cd61b193f06599f"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/acceptance.json",
+      "bytes": 2984,
+      "sha256": "f65214904b2096b67c19bce6e1ecbc9b7a8a1c8e9bef1da39ce8f86d81c662cc"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/browser.json",
+      "bytes": 2251,
+      "sha256": "ff75fcce7d322a94ff0fd7fe267a50e6daf357951a8e4a4ba531fcbb9d5949af"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/data-basis.json",
+      "bytes": 9374,
+      "sha256": "28cfc191fa65dd9f2d3105a33bbc8994def911f4eea80c3c85e1b364c07edb15"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/experiment-versus-original.json",
+      "bytes": 14139,
+      "sha256": "4548c99f321436b0d657b90edaddfeef5cd911a751de876ccdf35f9e3b23e803"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/functions-and-measurement.md",
+      "bytes": 10868,
+      "sha256": "6c94c5b2d35bb1acef46d7f2e6fd08840485d92ef73b0fb3225115ebdc3455e2"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/integrity.json",
+      "bytes": 7268,
+      "sha256": "a7bcb3410d65bde0b33c6232bf5ffadff2bdea2d492d9e3e9b2076c8ab4a6499"
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/opportunities.md",
+      "bytes": 13799,
+      "sha256": "208e740916986c1225a7d7c717aae5ed28a6538db855a9860d9346c020805b34"
+    },
+    {
+      "file": "apps/pfotentechnik/research/traffic-growth-36.0/comparison-opportunities.json",
+      "bytes": 141392,
+      "sha256": "82e902e12cc0d3e87fc6e13ed7b4bc5a39aed7d5ad7bfde608c305d6d692a1ab"
+    },
+    {
+      "file": "apps/pfotentechnik/research/traffic-growth-36.0/problem-opportunities.json",
+      "bytes": 83429,
+      "sha256": "3ed10419d3249f23d562273217889d381863b71e43b7f1c28dba4c4dd28a7286"
+    },
+    {
+      "file": "apps/pfotentechnik/research/traffic-growth-36.0/sources.json",
+      "bytes": 7481,
+      "sha256": "01260a6c9102c3c973e09a9b6c717a6dd14e4d2203795ccf0f995db688a7b6cf"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro",
+      "bytes": 11059,
+      "sha256": "4b69d7300edc1db4280f4fa1e09fccd5921beb87906eec1b866152851a388540"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/comparisons/beste-futterautomaten-fuer-zwei-katzen.md",
+      "bytes": 50271,
+      "sha256": "dadce9926d722d8ad2dfa48a5df7fd3e5fe6f16cf288b5ce9b6344f71dd90a5f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-laut-pumpe.md",
+      "bytes": 9004,
+      "sha256": "a3a3ab803c42ed1c7ea8cd1e49e860759c2347751f1ba351cc2423af1fc40fb9"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-yumshare-solo-2.md",
+      "bytes": 24949,
+      "sha256": "fe2455fbf2c36cc7ab41747b781c806d8cd61bdddab1643764315dc448a4a51e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/advisor/ownershipCostProduct.mjs",
+      "bytes": 1201,
+      "sha256": "a369aecbd5ccb4f9f0193654941cee32be5c73b6886fc766fd49345e3d5a026d"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/ownershipCosts.mjs",
+      "bytes": 2846,
+      "sha256": "3ea38162858c6660479f2d920d58e507f6873e20d8345b265d1ac81afb6a4197"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/subscriptionCosts.ts",
+      "bytes": 9598,
+      "sha256": "ddba1490bce5a65e15f1f69d66962203b23e8b6620a1e167b909f0c1b2476ce1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/kaufberatung.astro",
+      "bytes": 6465,
+      "sha256": "2f9946b53375ecbfeca415d70bfd6534f49e9622fd51934167723d20af756688"
+    },
+    {
+      "file": "apps/pfotentechnik/test/ownership-costs-36.0.browser.mjs",
+      "bytes": 12799,
+      "sha256": "d5bd94bdcd424ee3173cb6cc13ff17ea85e1ae58268fac3354b218b78bdbfd74"
+    },
+    {
+      "file": "apps/pfotentechnik/test/ownership-costs-36.0.test.mjs",
+      "bytes": 5528,
+      "sha256": "84ed85633f12948fa0b65fb803620db1779cb426ad44ddeac8a4e178fb4614d6"
+    }
+  ],
+  "privateLogs": [
+    {
+      "file": "apps/pfotentechnik/.search/traffic-growth-36.0/relevant-tests.log",
+      "sha256": "2e10757a70b9d17aad6894c5d78b658e8f3724d3d2ef81d80e8096aabedbca06"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/traffic-growth-36.0/protection-tests.log",
+      "sha256": "5b4c69c82b3ec08e5df09ddc73591770329394129fe9d652e14e3e3065d3fdbb"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/traffic-growth-36.0/build-final.log",
+      "sha256": "455d074e15f211a9f0acb0f4b49d87c23b2b2ab25c84ba173887eab0f8f3ab79"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/traffic-growth-36.0/browser.log",
+      "sha256": "9e7477ac0226baa403a945cfb86c6e57f46da607fb18bdb8c1ba5275162787c4"
+    }
+  ],
+  "verificationArtifacts": [
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-dark.png",
+      "bytes": 243995,
+      "sha256": "43c0ceb22da9e066aabe4412d24a716fdb73839fbcf4d806a167502a73d4201c",
+      "gitIgnored": true,
+      "purpose": "Local headless visual QA, reproducible with test/ownership-costs-36.0.browser.mjs; no production asset."
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-1600-light.png",
+      "bytes": 238286,
+      "sha256": "57b08b3d7669ff952336285739bf385439d5111a34c76b8ee2d5f5a5dfb53cc0",
+      "gitIgnored": true,
+      "purpose": "Local headless visual QA, reproducible with test/ownership-costs-36.0.browser.mjs; no production asset."
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-375-dark.png",
+      "bytes": 257724,
+      "sha256": "2fd6d4cf9cdaf9c718af1c3776f0b83777c939e5a5b80df9f73a1ffbbd1ea74b",
+      "gitIgnored": true,
+      "purpose": "Local headless visual QA, reproducible with test/ownership-costs-36.0.browser.mjs; no production asset."
+    },
+    {
+      "file": "apps/pfotentechnik/reports/traffic-growth-36.0/calculator-375-light.png",
+      "bytes": 250833,
+      "sha256": "db40b95ec0fb606407b6647494d80e37300f5a18564962256b7dc4a9f9983821",
+      "gitIgnored": true,
+      "purpose": "Local headless visual QA, reproducible with test/ownership-costs-36.0.browser.mjs; no production asset."
+    }
+  ]
+}

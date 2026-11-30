@@ -5,9 +5,11 @@ import { safeFetchText } from './safe-fetch.mjs';
 import { extractOfferFromHtml } from './extract-offer.mjs';
 import { availabilityFromOffer } from '../product-operations/policy.mjs';
 import { confirmedPrice } from './frontmatter-price.mjs';
+import { isAmazonTarget } from './amazon/inventory.mjs';
 
 // Main and additional HTML offers share the same price and stock evidence rules.
 export async function fetchStructuredPrice(targetUrl, {fetchText = safeFetchText} = {}) {
+  if (isAmazonTarget(targetUrl)) throw new Error('Amazon wird ausschließlich über die offizielle Creators API geprüft; kein HTML-Fallback.');
   const fetched = await fetchText(targetUrl);
   const offer = extractOfferFromHtml(fetched.html, fetched.resolvedUrl);
   if (!offer) throw new Error('Auf der Händlerseite wurde kein belastbarer strukturierter Preis gefunden.');
@@ -19,6 +21,7 @@ export async function fetchStructuredPrice(targetUrl, {fetchText = safeFetchText
 }
 
 export async function refreshCommerceOffer(offer, options = {}) {
+  if (offer.merchant === 'amazon' || offer.network === 'partnernet' || isAmazonTarget(offer.officialProductUrl) || isAmazonTarget(offer.affiliate?.url)) throw new Error('Amazon-Angebote benötigen den Creators-API-Pfad des bestehenden Commerce-Prozesses.');
   if (offer.commerceDataProvider === 'shopify-product') return refreshOfficialOffer(offer, options);
   const destination = httpsDestination(offer.officialProductUrl);
   if (offer.mappingStatus !== 'verified' || !destination) throw new Error('Offizielle Produkt-URL unresolved.');

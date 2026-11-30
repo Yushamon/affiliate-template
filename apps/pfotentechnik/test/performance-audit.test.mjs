@@ -136,7 +136,7 @@ test("dynamic routes reuse build-scoped content and derived indexes", () => {
 
 test("SEO advisor uses the compact cached work-package snapshot", () => {
   const appRoot = path.resolve(import.meta.dirname, "..");
-  const advisorPage = fs.readFileSync(path.join(appRoot, "src/pages/admin/seo/advisor.astro"), "utf8");
+  const advisorPage = fs.readFileSync(path.join(appRoot, "src/pages/_admin/seo/advisor.astro"), "utf8");
   const workPackageLoader = fs.readFileSync(path.join(appRoot, "src/lib/seo/advisor/loadWorkPackages.ts"), "utf8");
   const contentLoader = fs.readFileSync(path.join(appRoot, "src/lib/seo/advisor/loadContent.ts"), "utf8");
 

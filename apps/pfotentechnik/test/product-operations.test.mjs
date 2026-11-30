@@ -165,7 +165,7 @@ test("archivierte Produkte erscheinen nicht als Aufgaben", () => {
 });
 
 test("SEO-Cockpit übernimmt die Serverantwort ohne Reload und speichert in einem Request", async () => {
-  const source = await fs.readFile(new URL("../src/pages/admin/seo/prices.astro", import.meta.url), "utf8");
+  const source = await fs.readFile(new URL("../src/pages/_admin/seo/prices.astro", import.meta.url), "utf8");
   assert.doesNotMatch(source, /location\.reload|setTimeout\(\s*\(\)\s*=>\s*location/);
   const saveBlock = source.slice(source.indexOf('runOnce(`save:${slug}`'), source.indexOf('document.querySelectorAll<HTMLButtonElement>("[data-check-price]")'));
   assert.equal((saveBlock.match(/\/api\/admin\/prices\/manual/g) || []).length, 1);
@@ -189,7 +189,7 @@ test("SEO-Cockpit übernimmt die Serverantwort ohne Reload und speichert in eine
 });
 
 test("SEO-Preisfilter und sichtbare Aktionen sind gegen CSS-Regression geschützt", async () => {
-  const source = await fs.readFile(new URL("../src/pages/admin/seo/prices.astro", import.meta.url), "utf8");
+  const source = await fs.readFile(new URL("../src/pages/_admin/seo/prices.astro", import.meta.url), "utf8");
   assert.match(source, /PT_SEO_PRICE_WORKFLOW_2_0_1/);
   assert.match(source, /\.ops-table article\[hidden\][\s\S]*?display:\s*none\s*!important/);
   assert.match(source, /grid-template-areas:\s*"product price affiliate availability actions"/);

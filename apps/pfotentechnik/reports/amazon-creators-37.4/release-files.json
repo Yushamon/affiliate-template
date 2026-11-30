@@ -1,0 +1,240 @@
+{
+  "task": "37.4 Amazon Affiliate API",
+  "date": "2026-11-30",
+  "baselineHead": "0e86004a2f77930c26014c2eee1da85315bb053b",
+  "status": "BLOCKED for full production integration; local read-only preparation tested",
+  "apiConnection": "CREDENTIALS MISSING",
+  "files": [
+    {
+      "file": "apps/pfotentechnik/.env.example",
+      "bytes": 816,
+      "sha256": "df14ad38c268b88838ad3abdebb96c4d90f0187da168a0998d0a7de14d662d4a",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/docs/amazon-creators-37.4.md",
+      "bytes": 10657,
+      "sha256": "ec1a883ff806ca1e4a0261997d38ef4ece16b619b325b0fcfbfbae4259f3dd85",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/package.json",
+      "bytes": 21631,
+      "sha256": "d9750a8305a46f98336fa1f4f200bc8fcc9c136b49f42aaba1e0cf07469c1dfd",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/README.md",
+      "bytes": 12456,
+      "sha256": "fed403ce732c4183ce587f348ce20d37838abcaca8d30508835e8d808084aa99",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/acceptance.json",
+      "bytes": 4812,
+      "sha256": "86e4ba5e6b03050929bf0223948e471ceae8e07018a88526a9268e8ebd85a9ca",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/admin-browser.json",
+      "bytes": 829,
+      "sha256": "34c5832f9fbbf891fd37a25073184f000887a27ef58dfa32fa906aa71b5e77a4",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/asin-coverage.json",
+      "bytes": 35457,
+      "sha256": "af57240414670bafffa376308a0b4195a863eb13990c06fffbc521be70c4f17d",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/connection-status.json",
+      "bytes": 675,
+      "sha256": "74d61c011e449efaa7fa1160eedc1eea859f85f8e641ee7953c4c19a0da61265",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/integrity.json",
+      "bytes": 835,
+      "sha256": "b4ca9c25afafe7bfba57694a5a5273dff314d11ac851dd0324df7d8dd7dce48e",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/official-sources.json",
+      "bytes": 2287,
+      "sha256": "44a9adbeab5309c177c9a0bbb6df234754da7acfaf10d2347dffdf745ce5e49c",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-regression.json",
+      "bytes": 18310,
+      "sha256": "3873ab8c67d6dc36e7b3ba71b8e75c17c14c229fce48476d4d7b6049052063c7",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-render/browser.json",
+      "bytes": 2251,
+      "sha256": "ff75fcce7d322a94ff0fd7fe267a50e6daf357951a8e4a4ba531fcbb9d5949af",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-render/calculator-1600-dark.png",
+      "bytes": 244006,
+      "sha256": "d3a30d0021bc0493c005b718c04163fa5d11e6662b9c06487f1a5a0ac2058f33",
+      "localQaArtifact": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-render/calculator-1600-light.png",
+      "bytes": 238271,
+      "sha256": "348a39ae70560b02efbccd708eb2e64c59751286513916ee818ba4dd8b5eec2a",
+      "localQaArtifact": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-render/calculator-375-dark.png",
+      "bytes": 257766,
+      "sha256": "03a22978624e937e260478ca85d22c6822f8c06ca2b58ce3a21c67a64a6552de",
+      "localQaArtifact": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-render/calculator-375-light.png",
+      "bytes": 250832,
+      "sha256": "c4a61565f6c439e92dcc81f6c1173333160d0be89108f2dc8fea198f6c2e89d2",
+      "localQaArtifact": true
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/public-scan.json",
+      "bytes": 78,
+      "sha256": "1fbc7e91f9c8a2499e3cfc66da52aa44ec64d193af8b239aac1c3f32f560a976",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/secret-scan.json",
+      "bytes": 391,
+      "sha256": "e2f9409951062f84df1cda5f0c35aab9ff4e9825aaaf7e57b0607a91b033c42e",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/reports/amazon-creators-37.4/tests.json",
+      "bytes": 982,
+      "sha256": "f27cb856d04a227e52f95af21837b9f51af86c0d62f8ce3b177926e3b85b16bb",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/admin-privacy/public-build.mjs",
+      "bytes": 3646,
+      "sha256": "790de7d0d4801cf4382b73baa702b2451878c612b42e9a9dd22098a53088c7cc",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/scripts/amazon/check.mjs",
+      "bytes": 1552,
+      "sha256": "03fb3f2a05cdefea8284e28becf94cb21398233ba8d220cbc7aac0ccfcc9865b",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/admin/AmazonApiStatus.astro",
+      "bytes": 3924,
+      "sha256": "80a97349a2e8c9bb8724074508a72b0cffe6b823b8ed11b1a44ce6330143c3f9",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/admin/operations-router.mjs",
+      "bytes": 7821,
+      "sha256": "6ebf559b21f3d363a9140c682d1ff7c976a526a268683dc54f502ac29fdc3b16",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/amazon/client.mjs",
+      "bytes": 12216,
+      "sha256": "e51783a88ce7ae4d54095429e7607dc48ef070c0f07a4a54e5be563aa31f702c",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/amazon/inventory.mjs",
+      "bytes": 2203,
+      "sha256": "77b1c35763fd3c36a570ee3287c898424bb638bb4ef9724848ebec7bbc68e9a3",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/amazon/runtime.mjs",
+      "bytes": 5104,
+      "sha256": "96d85227f08ad60dff6de912fa55256e3d075cd15d3e45e2ac67c5f2bb72f508",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh-job.mjs",
+      "bytes": 1650,
+      "sha256": "5a9628c63317d744bd532b4b21e2bdc394c86431dfb5af397de98fb56f3a7725",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+      "bytes": 5949,
+      "sha256": "15c1a92bce0d049d177f3f709d008c103099dff89b552ca89172ad11400a81da",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+      "bytes": 28972,
+      "sha256": "13bf2fc274368bae20397e361474e87485c6c41cb75500c174e008caf56273c2",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
+      "bytes": 54814,
+      "sha256": "7531de69f90102d0192ffcdda150f97df883a0d65ac713bedf10f3ee9561777f",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/amazon-creators-37.4.browser.mjs",
+      "bytes": 9057,
+      "sha256": "3837580e80f55241c79845b1a7b54214487a1053351fc564d9f740a567dd2fa9",
+      "localQaArtifact": false
+    },
+    {
+      "file": "apps/pfotentechnik/test/amazon-creators-37.4.test.mjs",
+      "bytes": 14876,
+      "sha256": "925c7dd05f3befa15e47b6ac83e9c310b687e6d91fcdeec30b4a27975f971431",
+      "localQaArtifact": false
+    }
+  ],
+  "verificationLogs": [
+    {
+      "file": "apps/pfotentechnik/.search/amazon-acceptance-37.4/relevant-tests.log",
+      "sha256": "e0102a251797032271e10a4aa6b79c1ef3281d02ffb82a1f77f1f7c8cd1925f6"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/amazon-acceptance-37.4/affiliate-tests.log",
+      "sha256": "273d30f5d7f071b23755be3ac88f80b07b30925fb6580adc4a3a8f3256e5c38a"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/amazon-acceptance-37.4/public-build-final.log",
+      "sha256": "e90b47be33f5bd5c83f3e704830c7071fc89aecc06a608dfa5bc4ac1b969c193"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/amazon-acceptance-37.4/admin-build.log",
+      "sha256": "bef5daa305e3fb0880ba8f55faa4bee24bdebf2541e7fb4303c7e4daff74be4b"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/amazon-acceptance-37.4/public-browser.log",
+      "sha256": "9e7477ac0226baa403a945cfb86c6e57f46da607fb18bdb8c1ba5275162787c4"
+    },
+    {
+      "file": "apps/pfotentechnik/.search/amazon-acceptance-37.4/admin-browser.log",
+      "sha256": "e36c5e97ab51fdf5e4a42832df905533483a1f53e0e3b21da50dbb372753f1dd"
+    }
+  ],
+  "scope": "Only 37.4 modifications/deliverables; previous 36.0 and 35.12 work preserved. This manifest excludes itself. Local QA PNGs are Git-ignored but explicitly hashed.",
+  "localConfiguration": {
+    "credentialFile": ".search/amazon-creators.json",
+    "gitIgnored": true,
+    "permissions": "0600",
+    "actualCredentialsPresent": false,
+    "valuesIncludedInManifest": false
+  },
+  "liveCatalogQueries": 0,
+  "liveOAuthQueries": 0,
+  "productFilesPersisted": 0,
+  "push": false,
+  "deployment": false
+}

@@ -1,0 +1,309 @@
+{
+  "asOf": "2026-11-30",
+  "gsc": {
+    "generatedAt": "2026-11-30T09:26:04.389Z",
+    "property": "sc-domain:pfotentechnik.de",
+    "ranges": {
+      "7d": {
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "metrics": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 21.7
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9
+        },
+        "disclosedQueries": 1,
+        "disclosedPages": 3,
+        "selectedPages": []
+      },
+      "28d": {
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "metrics": {
+          "clicks": 0,
+          "impressions": 13,
+          "ctr": 0,
+          "position": 19.8
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 7.9
+        },
+        "disclosedQueries": 2,
+        "disclosedPages": 20,
+        "selectedPages": []
+      },
+      "3m": {
+        "startDate": "2026-09-01",
+        "endDate": "2026-11-29",
+        "metrics": {
+          "clicks": 0,
+          "impressions": 60,
+          "ctr": 0,
+          "position": 10.7
+        },
+        "previous": {
+          "clicks": 20,
+          "impressions": 730,
+          "ctr": 2.74,
+          "position": 23.7
+        },
+        "disclosedQueries": 5,
+        "disclosedPages": 50,
+        "selectedPages": []
+      },
+      "6m": {
+        "startDate": "2026-06-03",
+        "endDate": "2026-11-29",
+        "metrics": {
+          "clicks": 20,
+          "impressions": 790,
+          "ctr": 2.53,
+          "position": 22.7
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        "disclosedQueries": 121,
+        "disclosedPages": 148,
+        "selectedPages": [
+          {
+            "page": "/produkt/petkit-yumshare-solo-2/",
+            "clicks": 1,
+            "impressions": 26,
+            "ctr": 3.85,
+            "position": 8.2
+          },
+          {
+            "page": "/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+            "clicks": 0,
+            "impressions": 12,
+            "ctr": 0,
+            "position": 50
+          },
+          {
+            "page": "/katzentrinkbrunnen-laut-pumpe/",
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 8
+          }
+        ]
+      },
+      "12m": {
+        "startDate": "2025-11-30",
+        "endDate": "2026-11-29",
+        "metrics": {
+          "clicks": 20,
+          "impressions": 790,
+          "ctr": 2.53,
+          "position": 22.7
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        "disclosedQueries": 121,
+        "disclosedPages": 148,
+        "selectedPages": [
+          {
+            "page": "/produkt/petkit-yumshare-solo-2/",
+            "clicks": 1,
+            "impressions": 26,
+            "ctr": 3.85,
+            "position": 8.2
+          },
+          {
+            "page": "/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+            "clicks": 0,
+            "impressions": 12,
+            "ctr": 0,
+            "position": 50
+          },
+          {
+            "page": "/katzentrinkbrunnen-laut-pumpe/",
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 8
+          }
+        ]
+      }
+    }
+  },
+  "bing": {
+    "generatedAt": "2026-11-16T09:01:47.463Z",
+    "ranges": {
+      "7d": {
+        "startDate": "2026-11-08",
+        "endDate": "2026-11-14",
+        "metrics": {
+          "clicks": 13,
+          "impressions": 524,
+          "ctr": 2.48,
+          "position": null
+        },
+        "previous": {
+          "clicks": 18,
+          "impressions": 541,
+          "ctr": 3.33,
+          "position": null
+        },
+        "disclosedQueries": 0,
+        "disclosedPages": 0,
+        "selectedPages": []
+      },
+      "28d": {
+        "startDate": "2026-10-18",
+        "endDate": "2026-11-14",
+        "metrics": {
+          "clicks": 56,
+          "impressions": 1890,
+          "ctr": 2.96,
+          "position": null
+        },
+        "previous": {
+          "clicks": 41,
+          "impressions": 1462,
+          "ctr": 2.8,
+          "position": null
+        },
+        "disclosedQueries": 0,
+        "disclosedPages": 0,
+        "selectedPages": []
+      },
+      "3m": {
+        "startDate": "2026-08-15",
+        "endDate": "2026-11-14",
+        "metrics": {
+          "clicks": 118,
+          "impressions": 3862,
+          "ctr": 3.06,
+          "position": null
+        },
+        "previous": null,
+        "disclosedQueries": 0,
+        "disclosedPages": 0,
+        "selectedPages": []
+      }
+    },
+    "limitations": "Nur historische CSV-Gesamtwerte, keine Seiten-/Query-Zuordnung. Keine API neu konfiguriert."
+  },
+  "graph": {
+    "generatedAt": "2026-11-24T07:58:33.816Z",
+    "nodes": 260,
+    "edges": 66115,
+    "limitations": "Bestehenden Graph gelesen, nicht neu auditiert oder generiert; 36.0 ergänzt keine Canonicals."
+  },
+  "indexation": {
+    "observedOn": "2026-11-24",
+    "publicTotal": 269,
+    "indexed": 69,
+    "selected": [
+      {
+        "url": "https://pfotentechnik.de/katzentrinkbrunnen-laut-pumpe/",
+        "type": "guide",
+        "status": "indexed",
+        "verdict": "PASS",
+        "coverageState": "Gesendet und indexiert",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsState": "ALLOWED",
+        "googleCanonical": "https://pfotentechnik.de/katzentrinkbrunnen-laut-pumpe/",
+        "userCanonical": "https://pfotentechnik.de/katzentrinkbrunnen-laut-pumpe/",
+        "lastCrawlTime": "2026-11-12T20:19:25Z",
+        "observedAt": "2026-11-24T09:40:34.407Z"
+      },
+      {
+        "url": "https://pfotentechnik.de/kaufberatung/",
+        "type": "utility",
+        "status": "not-indexed",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL ist Google nicht bekannt",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "googleCanonical": "",
+        "userCanonical": "",
+        "lastCrawlTime": "",
+        "observedAt": "2026-11-24T09:40:39.006Z"
+      },
+      {
+        "url": "https://pfotentechnik.de/produkt/petkit-yumshare-solo-2/",
+        "type": "product",
+        "status": "indexed",
+        "verdict": "PASS",
+        "coverageState": "Gesendet und indexiert",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsState": "ALLOWED",
+        "googleCanonical": "https://pfotentechnik.de/produkt/petkit-yumshare-solo-2/",
+        "userCanonical": "https://pfotentechnik.de/produkt/petkit-yumshare-solo-2/",
+        "lastCrawlTime": "2026-10-31T05:37:49Z",
+        "observedAt": "2026-11-24T09:41:30.497Z"
+      },
+      {
+        "url": "https://pfotentechnik.de/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+        "type": "comparison",
+        "status": "indexed",
+        "verdict": "PASS",
+        "coverageState": "Gesendet und indexiert",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "robotsState": "ALLOWED",
+        "googleCanonical": "https://pfotentechnik.de/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+        "userCanonical": "https://pfotentechnik.de/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+        "lastCrawlTime": "2026-10-14T18:09:01Z",
+        "observedAt": "2026-11-24T09:42:34.721Z"
+      }
+    ],
+    "limits": "Gespeicherte echte Google-Messung, keine erneute API-Messung für diese Analyse."
+  },
+  "inputs": [
+    {
+      "file": "src/data/seo/gsc-dashboard-ranges.json",
+      "sha256": "d5c9790cf07734882365cbb6c178e116f9d7f85f65c63c5a9310ea95d5f8dd12"
+    },
+    {
+      "file": "src/data/seo/bing-dashboard-ranges.json",
+      "sha256": "b8727dbe885330a5c4c446c6fd7096c99145f964bb4bb064150f06b643d050b5"
+    },
+    {
+      "file": "src/generated/content-graph.json",
+      "sha256": "b8817f05d39f1b3e2d9c75dee0f5ee84898d94745c1fbc2fd6d9085cdd8a9a9b"
+    },
+    {
+      "file": "research/editorial-findings.json",
+      "sha256": "0b92d2c67a8309415b977564469ecc236847a94f4711117224cd2780753cc257"
+    },
+    {
+      "file": ".search/indexation/acceptance-35.8/canonical-results.csv",
+      "sha256": "55c9a91e76393542ac710e5db0ee01d816bb5bef7aacdd91561377b75ddcd0c9"
+    }
+  ],
+  "methodologicalLimits": [
+    "Zeitfenster nicht addieren; Query-Zeilen sind unvollständig und nicht mit Seitenimpressionen zu summieren.",
+    "Google und Bing haben abweichende Zeiträume; keine kanalübergreifende prozentuale Erfolgsbehauptung.",
+    "Keine erfundenen Suchvolumina, SEO-Scores oder Traffic-Prognosen.",
+    "Keine erneuten technischen/redaktionellen Gesamtaudits, keine Indexierungsanträge."
+  ],
+  "editorialLedger": {
+    "file": "research/editorial-findings.json",
+    "unchanged": true,
+    "use": "PTE-0004/0005 Firmwarehinweise nur modellpassend; PTE-0011 alte Solo-Generation nicht auf P572 übertragen; PTE-0012 Standard/Connect getrennt; PTE-0013 Adventure-Dossier nicht verdoppeln."
+  }
+}

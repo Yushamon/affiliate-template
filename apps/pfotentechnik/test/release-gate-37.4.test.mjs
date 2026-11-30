@@ -33,11 +33,11 @@ test('37.4: the whole historical snapshot still detects changed content and affi
  const changedText=fixtureDom(current),node=[...snapshotNodes(changedText)].find(n=>n.nodeName==='#text'&&n.value==='Geschützter Originaltext');node.value='Nicht genehmigte Inhaltsänderung';assert.notDeepEqual(protectedSnapshotAt(changedText,options),expected);
  const changedLink=fixtureDom(current),a=[...snapshotNodes(changedLink)].find(n=>n.tagName==='a');a.attrs.find(a=>a.name==='href').value='https://example.com/replaced-affiliate';assert.notDeepEqual(protectedSnapshotAt(changedLink,options),expected);
 });
-test('37.4: sitemap equals every indexable public canonical, excluding only noindex foundation',()=>{
+test('37.4: sitemap equals every public canonical; internal foundation stays outside the public build',()=>{
  const scan=scanBuild(),indexable=scan.pages.filter(p=>!p.robots.split(/[\s,]+/).includes('noindex'));
  assert.deepEqual(indexable.map(p=>p.url).sort(),scan.sitemap);
- const missing=scan.pages.filter(p=>!scan.sitemap.includes(p.url));assert.deepEqual(missing.map(p=>p.route),['/foundation/']);assert.match(missing[0].robots,/(?:^|,)noindex(?:,|$)/);
- for(const page of scan.pages){assert.deepEqual(page.canonical,[origin+page.route]);assert.deepEqual(page.schemaErrors,[],page.route);if(page.route!=='/foundation/')assert.equal(page.h1.filter(Boolean).length,1,page.route)}
+ const missing=scan.pages.filter(p=>!scan.sitemap.includes(p.url));assert.deepEqual(missing,[]);assert.ok(!scan.pages.some(p=>p.route==='/foundation/'));
+ for(const page of scan.pages){assert.deepEqual(page.canonical,[origin+page.route]);assert.deepEqual(page.schemaErrors,[],page.route);assert.equal(page.h1.filter(Boolean).length,1,page.route)}
  assert.ok(indexable.some(p=>p.route==='/ratgeber/technikgeschenke-haustiere/'));
  assert.ok(scan.sitemap.every(url=>!['/admin/','/api/','/foundation/'].some(prefix=>new URL(url).pathname.startsWith(prefix))));
 });

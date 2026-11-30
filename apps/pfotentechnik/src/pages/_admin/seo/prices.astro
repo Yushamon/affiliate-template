@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import SeoAdminLayout from "../../../layouts/SeoAdminLayout.astro";
+import AmazonApiStatus from "../../../components/admin/AmazonApiStatus.astro";
 import { resolveCommerceOffers } from '../../../domain/commerceOffers.mjs';
 import { commerceCockpitMarkup } from '../../../lib/price-intelligence/commerce-view.mjs';
 import {
@@ -61,6 +62,7 @@ const metrics = [
   </section>
 
   <datalist id="ops-providers"><option value="amazon"/><option value="petlibro"/><option value="tractive"/></datalist>
+  <AmazonApiStatus />
   <p class="ops-inventory">Datenbestand: {([['products','Produkte'],['withPrice','mit gespeichertem Preis'],['withAffiliate','mit Händlerziel'],['knownAvailability','mit Statusangabe']] as const).map(([key,label])=><button type="button" data-metric-filter={key}><strong data-metric={key}>{dashboard[key]}</strong> {label}</button>)}. Gespeichert bedeutet nicht aktuell bestätigt.</p>
   <section class="ops-metrics" aria-label="Produktpflege-Kennzahlen">
     {metrics.map(([key, label]) => (
@@ -663,7 +665,9 @@ const metrics = [
         if (job.status === 'failed') throw new Error(job.error || 'Commerce-Lauf fehlgeschlagen.');
         if (job.status === 'completed') {
           const sourceFailures = job.results.reduce((count: number, result: any) => count + (result.providerResults || []).filter((p: any) => !p.ok).length, 0);
-          setStatus(`${job.completed} von ${job.total} Produkten geprüft: ${job.succeeded} Produkte mit bestätigter Aktualisierung, ${job.failed} ohne bestätigtes Ergebnis; ${sourceFailures} Quellen ohne Bestätigung. Fehlgeschlagene Prüfungen erneuern keine Preisbestätigung.`);
+          const amazonReadOnly = job.results.filter((result: any) => (result.providerResults || []).some((p: any) => p.ok && p.value?.mode === 'read-only')).length;
+          setStatus(`${job.completed} von ${job.total} Produkten geprüft: ${job.succeeded} Produkte mit erfolgreichem Quellenergebnis, ${job.failed} ohne bestätigtes Ergebnis; ${sourceFailures} Quellen ohne Bestätigung. Davon ${amazonReadOnly} mit lokaler Amazon-Leseprüfung; Amazon-API-Werte wurden nicht in Produktdateien gespeichert. Fehlgeschlagene Prüfungen erneuern keine Preisbestätigung.`);
+          document.dispatchEvent(new CustomEvent('commerce:updated'));
           break;
         }
         setStatus(job.total == null ? 'Produktbestand wird geladen …' : `${job.completed} von ${job.total} Produkten geprüft · ${job.currentTitle || 'Händlerangebote werden geprüft'}. Der Lauf läuft auch beim Neuladen weiter.`);

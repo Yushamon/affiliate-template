@@ -1,0 +1,85 @@
+{
+  "asOf": "2026-11-30",
+  "baselineHead": "0e86004a2f77930c26014c2eee1da85315bb053b",
+  "releaseStatus": "BLOCKED",
+  "localImplementationChecks": "PASS",
+  "productionBuild": "PASS",
+  "liveVerification": "PENDING",
+  "trafficSuccess": "PENDING; no publication/T0",
+  "blocker": "Preexisting unauthenticated static admin cockpit exposes Search Analytics; default production build still embeds that payload. Not repaired or bypassed in 36.0.",
+  "tests": [
+    {
+      "log": ".search/traffic-growth-36.0/relevant-tests.log",
+      "tests": 107,
+      "pass": 107,
+      "fail": 0,
+      "sha256": "2e10757a70b9d17aad6894c5d78b658e8f3724d3d2ef81d80e8096aabedbca06"
+    },
+    {
+      "log": ".search/traffic-growth-36.0/protection-tests.log",
+      "tests": 93,
+      "pass": 93,
+      "fail": 0,
+      "sha256": "5b4c69c82b3ec08e5df09ddc73591770329394129fe9d652e14e3e3065d3fdbb"
+    }
+  ],
+  "currentTestTotal": 200,
+  "headlessChecks": 15,
+  "fullSuite": {
+    "rerunFor36": false,
+    "lastEvidence": "../integrated-release-35.11/acceptance.json",
+    "lastRunTotal": 1268,
+    "lastRunPass": 1251,
+    "lastRunFail": 17,
+    "classificationSource": "../integrated-release-35.11/historical-conflicts.json",
+    "historicalFailureCount": 17,
+    "limits": "Historical evidence, not a fresh full-suite pass or assertion of identical current complete failures. Relevant suites rerun and green; historical guards unchanged. These 17 alone do not automatically block the release."
+  },
+  "rendering": {
+    "visibleWindows": 0,
+    "headless": true,
+    "widths": [
+      375,
+      1600
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "noJavaScriptExceptions": true,
+    "changedContentRendered": 3,
+    "comparisonDetails": "Existing background accordion opened for reading check; new comparison remains in that existing disclosure."
+  },
+  "protected": {
+    "experimentSources20": true,
+    "experimentIncomingEdgesNoAdditionalChange": true,
+    "historyDataUnchanged": true,
+    "editorialLedgerUnchanged": true,
+    "searchCommerceScoringPreserved": true,
+    "noUnexpectedProtectedChanges": true
+  },
+  "dataCoverage": {
+    "publishedProducts": 108,
+    "freshPurchasePrices": 74,
+    "freshFilterRanges": 0,
+    "zeroFilterRangeReason": "Existing model/offer/freshness constraints do not currently produce an eligible range; no timestamp rewritten. Manual annual assumptions available."
+  },
+  "canonicalInventory": {
+    "before": 269,
+    "after": 269,
+    "newUrls": 0
+  },
+  "sourcePolicy": "22 sources, primary sources for technical claims; forum/search snippets labelled as such, no fabricated search volume or forecasts.",
+  "delivery": {
+    "problemOpportunities": 25,
+    "comparisonOpportunities": 16,
+    "contentPackages": 3,
+    "publicFunction": "1/3/5-year ownership cost calculator",
+    "push": false,
+    "deployment": false,
+    "commit": false,
+    "indexingRequests": 0,
+    "newGoogleMeasurements": 0,
+    "bingReconfigured": false
+  }
+}

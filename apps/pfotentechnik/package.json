@@ -7,7 +7,7 @@
     "test": "node --test test/*.test.mjs",
     "test:current": "npm test",
     "dev": "astro dev --background",
-    "build": "astro build",
+    "build": "astro build && node scripts/admin-privacy/public-build.mjs",
     "preview": "astro preview",
     "audit:products": "node scripts/audit-product-data.mjs",
     "audit:products:strict": "node scripts/audit-product-data.mjs --strict",
@@ -249,7 +249,13 @@
     "qa:gift-guide": "node scripts/gift-guide/visual-37.3.mjs",
     "gsc:inspect": "node scripts/gsc/inspect.mjs",
     "gsc:monitor:weekly": "node scripts/gsc/inspect.mjs --weekly-due",
-    "test:gsc-indexation": "node --test test/gsc-indexation-monitoring-35.8.test.mjs"
+    "test:gsc-indexation": "node --test test/gsc-indexation-monitoring-35.8.test.mjs",
+    "build:admin": "astro build --config astro.admin.config.mjs",
+    "preview:admin": "astro preview --config astro.admin.config.mjs --host 127.0.0.1",
+    "check:public-privacy": "node scripts/admin-privacy/public-build.mjs",
+    "amazon:status": "node scripts/amazon/check.mjs",
+    "amazon:test": "node scripts/amazon/check.mjs --test",
+    "amazon:read-only": "node scripts/amazon/check.mjs --read-all"
   },
   "dependencies": {
     "@affiliate-core/core": "*",

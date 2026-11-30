@@ -8,7 +8,7 @@ const app = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const strict = process.argv.includes("--strict");
 
 const requiredFiles = [
-  "src/pages/admin/seo/topical-authority.astro",
+  "src/pages/_admin/seo/topical-authority.astro",
   "src/lib/seo/topical-authority/loadTopicalAuthority.ts",
   "src/layouts/SeoAdminLayout.astro",
   "test/topical-authority-center.test.mjs",
@@ -22,7 +22,7 @@ const checks = requiredFiles.map((file) => ({
 
 const read = (file) => fs.readFileSync(path.join(app, file), "utf8");
 const layout = read("src/layouts/SeoAdminLayout.astro");
-const page = read("src/pages/admin/seo/topical-authority.astro");
+const page = read("src/pages/_admin/seo/topical-authority.astro");
 const loader = read("src/lib/seo/topical-authority/loadTopicalAuthority.ts");
 const tests = read("test/topical-authority-center.test.mjs");
 

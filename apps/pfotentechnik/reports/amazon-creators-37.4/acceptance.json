@@ -1,0 +1,173 @@
+{
+  "task": "37.4 Amazon Affiliate API",
+  "asOf": "2026-11-30",
+  "releaseStatus": "BLOCKED",
+  "scope": "Tested read-only Creators API preparation in the existing Commerce workflow; not a completed production Amazon price integration.",
+  "apiConnection": "CREDENTIALS MISSING",
+  "eligibility": "UNKNOWN",
+  "realApiTest": {
+    "performed": false,
+    "reason": "credentials-missing",
+    "realCatalogRequests": 0,
+    "realAuthenticationRequests": 0,
+    "productsFetched": 0
+  },
+  "implemented": [
+    "Current Creators API client, DE marketplace, OAuth client credentials",
+    "Exact ASIN inventory and quarantine",
+    "Batching/deduplication, serialized request spacing, bounded retries and Retry-After",
+    "Ephemeral 24-hour maximum content cache, no image downloads, metadata-only durable status",
+    "Existing Commerce job prepare hook and per-offer read-only source",
+    "Amazon HTML fallback blocked, unrelated merchants preserved",
+    "Local Admin status and one-item connection-test action",
+    "Privacy boundary extended for Amazon modules and credentials"
+  ],
+  "notImplementedOrVerified": [
+    "Actual PartnerNet activation and account access",
+    "Real one-product and representative-group acceptance",
+    "Full real Amazon read after small acceptance and quota check",
+    "Production API price/availability/image publication with enforceable expiry; no API values persisted to public sources",
+    "Blanket compliance signoff for existing legacy public Amazon price/availability displays"
+  ],
+  "coverage": {
+    "offers": 91,
+    "uniqueAsins": 77,
+    "missingAsins": 12,
+    "duplicateAsins": [
+      {
+        "asin": "B0CWKXG6Z8",
+        "offers": 2,
+        "slugs": [
+          "petlibro-granary-dual-feeder",
+          "petlibro-granary-wifi-feeder"
+        ]
+      },
+      {
+        "asin": "B00O0UIPTY",
+        "offers": 2,
+        "slugs": [
+          "surefeed-microchip-pet-feeder-connect",
+          "surefeed-microchip-pet-feeder"
+        ]
+      }
+    ],
+    "eligibleAsins": [
+      "B0B9XZ96PH",
+      "B0D5DP2V53",
+      "B0CMV42FVF",
+      "B08B6G8PKZ",
+      "B01MXDFB28",
+      "B01AUYLVU8",
+      "B009GODTTK",
+      "B0B9462LW1",
+      "B093M57335",
+      "B095PZRWB1",
+      "B0FMRB7Z2S",
+      "B0DZHHNLFG",
+      "B0DNHX4FDJ",
+      "B0FH33SX4J",
+      "B0BWN22T25",
+      "B0C4XXBY44",
+      "B0F8LNT9H7",
+      "B0BYGVLRHV",
+      "B0CKSDL2V6",
+      "B0CY2942F7",
+      "B0H4QZMTSY",
+      "B0CFTFRZ43",
+      "B0DG59SQ5P",
+      "B0CSKBWBF6",
+      "B0FN737L9G",
+      "B0G4DX3QR8",
+      "B0FJX69D2R",
+      "B0DMF2LH3Y",
+      "B0C772KDKT",
+      "B0D8VHHK8N",
+      "B0GQTVYXKX",
+      "B082F7J7LW",
+      "B0GKPQ4MYM",
+      "B0CXPG7K79",
+      "B0B4W8FDBV",
+      "B09SHH7TDS",
+      "B0GX9Y5GYM",
+      "B0CD7N5X3K",
+      "B0D9QJZ7FG",
+      "B0FLXZH359",
+      "B0H35RM32J",
+      "B0FJFB6YXB",
+      "B0DMNN4CSZ",
+      "B0GSZ7CWWH",
+      "B0C2J7JXZ4",
+      "B0BYCTMWB4",
+      "B0DB1THM28",
+      "B0CX8WZWDM",
+      "B0FPGGFLLH",
+      "B0FPXF3CPK",
+      "B0FV8WJTFB",
+      "B0DY18Z91T",
+      "B0F93VQD7G",
+      "B0CHRYJLH1",
+      "B0F8NFVVZD",
+      "B00VIXRB6O",
+      "B0756GW8SJ",
+      "B00MA3TH2M",
+      "B07ZJF8MW5",
+      "B08FTPKD8Y",
+      "B0CLD3Z1TT",
+      "B07BBN2C8J",
+      "B0CWVKLXR8",
+      "B01N6WPMW3",
+      "B0F18235L4",
+      "B07HFHZ3GJ",
+      "B0GKGDZ726",
+      "B0G52NY6HZ",
+      "B0D6Z4L6BW",
+      "B0CHMZCYZC",
+      "B0G7KPLBLB",
+      "B0B5LCVT9M",
+      "B0DN9Z6P31",
+      "B0DPX61N3C"
+    ]
+  },
+  "productPersistence": "None for API data; product sources, scores, editorial sources and experiment data unchanged",
+  "verification": {
+    "relevant": {
+      "tests": 132,
+      "pass": 132,
+      "fail": 0,
+      "log": "apps/pfotentechnik/.search/amazon-acceptance-37.4/relevant-tests.log",
+      "sha256": "e0102a251797032271e10a4aa6b79c1ef3281d02ffb82a1f77f1f7c8cd1925f6"
+    },
+    "affiliateCore": {
+      "tests": 26,
+      "pass": 26,
+      "fail": 0,
+      "log": "apps/pfotentechnik/.search/amazon-acceptance-37.4/affiliate-tests.log",
+      "sha256": "273d30f5d7f071b23755be3ac88f80b07b30925fb6580adc4a3a8f3256e5c38a"
+    },
+    "adminBrowser": {
+      "passed": true,
+      "checks": 8,
+      "fixtureOnly": true,
+      "realApiQueries": 0
+    },
+    "publicBrowser": {
+      "passed": true,
+      "checks": 15,
+      "visibleWindows": 0
+    },
+    "publicBuild": {
+      "passed": true,
+      "pages": 270,
+      "canonicals": 269
+    },
+    "localAdminBuild": {
+      "passed": true,
+      "pages": 391
+    },
+    "fullSuiteRerun": false,
+    "historicalConflicts": "17 known conflicts from 35.12; historical evidence reused, not reported as a fresh full-suite result."
+  },
+  "manualSteps": "../../docs/amazon-creators-37.4.md",
+  "push": false,
+  "deployment": false
+}

@@ -8,7 +8,7 @@ description: >-
   Futterautomaten für zwei Katzen nach Zugangskontrolle, getrennten Futterplätzen, Futterarten, Portionierung, App und
   Konfliktrisiko vergleichen.
 publishedAt: "2026-07-09"
-updatedAt: "2026-07-30"
+updatedAt: "2026-11-30"
 author:
   name: PfotenTechnik Redaktion
   role: Redaktion
@@ -330,6 +330,28 @@ Bei zwei Katzen ist nicht die Behältergröße die wichtigste Frage, sondern:
 Diese Unterscheidung entscheidet über die passende Bauart.
 
 Ein Doppelschalen-Automat schafft zwei Plätze, kontrolliert aber keine Identität. Ein Dual-Hopper bevorratet zwei Futtersorten, besitzt aber weiterhin nur einen Ausgabepunkt. Ein Mikrochip-Napf schützt eine Ration, plant jedoch keine automatische Folge von Mahlzeiten.
+
+## SureFeed oder PETLIBRO One RFID für zwei Katzen?
+
+Beide Konzepte können den Zugang zu Futter begrenzen, übernehmen aber unterschiedliche Aufgaben. Diese Gegenüberstellung ergänzt den Bauartenvergleich; sie ändert keine Scores oder Rangplätze. Grundlage sind die offiziellen [SureFeed-Produktinformationen](https://www.surepetcare.com/en-gb/pet-feeder/microchip-pet-feeder), die [Connect-Ausführung](https://www.surepetcare.com/en-gb/pet-feeder/microchip-pet-feeder-connect) und die [One-RFID-Modell-FAQ von PETLIBRO](https://petlibro.com/products/one-rfid-smart-feeder-for-pet). Britische oder US-Preise sind dabei keine deutschen Kaufpreise.
+
+| Kaufentscheidung | SureFeed Standard | SureFeed Connect | PETLIBRO One RFID |
+|---|---|---|---|
+| Womit öffnet sich der Zugang? | Eingelernter Tierchip oder passender Halsbandtag | Tierchip oder passender Halsbandtag | Eigener PETLIBRO-Halsbandtag; kein implantierter Mikrochip |
+| Woher kommt das Futter? | Du füllst den geschützten Napf | Du befüllst den Napf; Waage unterstützt das Portionieren | Trockenfutter wird aus einem Vorrat zeitgesteuert ausgegeben |
+| Welche Zusatzfunktion entscheidet? | Geschützter Zugang ohne Connect-App-System | Portionswaage und App-Auswertung; Hubbedarf beim konkreten Paket prüfen | Zugang und zeitgesteuerte Vorratsausgabe in einem System |
+| Was bleibt bei zwei getrennten Rationen offen? | Zwei geschützte Futterplätze einplanen | Zwei getrennt nutzbare Plätze und Systemkosten einplanen | Laut Modell-FAQ nur ein gekoppelter Tag je Gerät; ein Gerät ersetzt keine zwei individuell geschützten Rationen |
+
+**Wähle den SureFeed-Typ**, wenn du eine bereits eingefüllte Portion schützen möchtest und das Tier einen kompatiblen implantierten Chip trägt. **Prüfe One RFID**, wenn zusätzlich geplante Trockenfutterausgaben aus einem Vorrat gewünscht sind und ein Halsbandtag für die konkrete Katze infrage kommt. Der Aufpreis der Connect-Version lohnt sich fachlich nur, wenn deren Mess-/App-Funktionen tatsächlich gebraucht werden; sie wird dadurch nicht zum Vorratsautomaten.
+
+### Vor dem Kauf mit beiden Katzen prüfen
+
+- Kann jede Katze ihren Platz ruhig erreichen, ohne von der anderen abgefangen zu werden?
+- Soll dieselbe Futtersorte geteilt oder müssen zwei Rationen getrennt bleiben?
+- Wird der nötige Halsbandtag toleriert, oder ist Zugang über den implantierten Chip entscheidend?
+- Sind bei zwei Geräten auch Batterien, benötigter Hub und andere laufende Posten im Budget enthalten?
+
+Ein offener oder gerade geöffneter Napf ist keine nachgewiesene vollständige Isolation gegen jedes Mitfressen. Für die Gewöhnung und Beobachtung des konkreten Tierpaars bleibt Zeit einzuplanen. Die [SureFeed-Produktseite](/produkt/surefeed-microchip-pet-feeder/), [SureFeed Connect](/produkt/surefeed-microchip-pet-feeder-connect/) und [PETLIBRO One RFID](/produkt/petlibro-one-rfid-smart-feeder/) führen zu den hinterlegten Einzelangaben. Im [Kostenrechner](/kaufberatung/#gesamtkosten) bleiben fehlende Batterie- und Zubehörkosten sichtbar, statt als kostenlos zu gelten.
 
 ## Erst das Problem bestimmen, dann das Modell wählen
 

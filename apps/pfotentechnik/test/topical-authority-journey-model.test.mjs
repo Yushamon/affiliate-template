@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 const app = path.join(ROOT, "apps", "pfotentechnik");
 const page = fs.readFileSync(
-  path.join(app, "src", "pages", "admin", "seo", "topical-authority.astro"),
+  path.join(app, "src", "pages", "_admin", "seo", "topical-authority.astro"),
   "utf8",
 );
 const registry = fs.readFileSync(

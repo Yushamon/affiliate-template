@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const pagePath = path.join(appRoot, "src/pages/admin/seo/prices.astro");
+const pagePath = path.join(appRoot, "src/pages/_admin/seo/prices.astro");
 const readPage = () => fs.readFile(pagePath, "utf8");
 
 test("Preis-Editor schützt aktive und ungespeicherte Eingaben", async () => {

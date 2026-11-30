@@ -68,6 +68,20 @@ const planCostForMonths = (plan: SubscriptionPlan, months: number): number | nul
   return plan.price * Math.ceil(months / periodMonths);
 };
 
+export const subscriptionServiceCost = (
+  subscription: SubscriptionData | null | undefined,
+  months: number,
+  now: Date | string = new Date()
+): number | null => {
+  if (!subscription || !Number.isInteger(months) || months < 0) return null;
+  if (subscription.status === "unknown") return null;
+  if (subscription.status === "no-subscription") return 0;
+  const plans = subscription.plans ?? [];
+  const plan = plans.find(p => p.featured) ?? plans.find(p => typeof p.price === "number") ?? plans[0];
+  if (!plan || isSubscriptionEvidenceStale(subscription, now)) return null;
+  return planCostForMonths(plan, Math.max(0, months - (subscription.includedServiceMonths ?? 0)));
+};
+
 const paymentLabel = (plan: SubscriptionPlan): string => {
   if (plan.billingPeriod === "monthly") return `${money(plan.price ?? 0, plan.currency)} / Monat`;
   if (plan.billingPeriod === "annual") return `${money(plan.price ?? 0, plan.currency)} / Jahr`;
@@ -125,16 +139,17 @@ export const buildSubscriptionCostModel = ({
           : optional
             ? "Preis des optionalen Dienstes aktuell prüfen"
             : "Kostenstatus aktuell prüfen";
-  const activeMonths = (months: number) => Math.max(0, months - (subscription.includedServiceMonths ?? 0));
   const total = (months: number) => {
     if (!(typeof devicePrice === "number" && devicePrice > 0)) return null;
     if (noSubscription) return devicePrice;
     if (!(planPriceCurrent && featuredPlan)) return null;
-    const service = planCostForMonths(featuredPlan, activeMonths(months));
+    const service = subscriptionServiceCost(subscription, months, now);
     return service === null ? null : devicePrice + service;
   };
   const tco12 = total(12);
   const tco24 = total(24);
+  const tco36 = total(36);
+  const tco60 = total(60);
 
   return {
     ...status,
@@ -175,7 +190,9 @@ export const buildSubscriptionCostModel = ({
     devicePriceLabel: typeof devicePrice === "number" && devicePrice > 0 ? money(devicePrice, deviceCurrency) : "Preis beim Händler prüfen",
     totals: {
       months12: tco12 === null ? null : { value: tco12, label: money(tco12, deviceCurrency) },
-      months24: tco24 === null ? null : { value: tco24, label: money(tco24, deviceCurrency) }
+      months24: tco24 === null ? null : { value: tco24, label: money(tco24, deviceCurrency) },
+      months36: tco36 === null ? null : { value: tco36, label: money(tco36, deviceCurrency) },
+      months60: tco60 === null ? null : { value: tco60, label: money(tco60, deviceCurrency) }
     },
     totalScenarioLabel: optional ? "mit optionalem Dienst" : "mit dem gezeigten Tarif",
     totalDisclaimer: "Rechenbeispiel auf Basis der aktuell recherchierten Tarife; künftige Tarifänderungen sind nicht eingerechnet."

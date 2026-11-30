@@ -1,0 +1,39 @@
+<section class="seo-card" data-amazon-api aria-labelledby="amazon-api-title">
+  <h2 id="amazon-api-title">Amazon Creators API · Deutschland</h2>
+  <p data-amazon-api-status aria-live="polite">Lokalen API-Status laden …</p>
+  <p>Produktdaten werden zunächst ausschließlich lokal geprüft. Keine API-Preise oder Bilder werden dauerhaft in Produktdateien oder öffentliche statische Seiten geschrieben. Der bestehende Commerce-Lauf verwendet dieselbe Amazon-Quelle.</p>
+  <p>Amazon-Preise und Verfügbarkeit gelten nur zum angegebenen Abrufzeitpunkt und können sich ändern. Maßgeblich sind die Angaben bei Amazon zum Kaufzeitpunkt. Fehlende Preise sind nicht 0 €.</p>
+  <button type="button" data-amazon-api-test>Verbindung mit einer vorhandenen ASIN testen</button>
+  <p>Zugangsdaten nur lokal unter <code>.search/amazon-creators.json</code> oder in den dokumentierten Server-Umgebungsvariablen hinterlegen. Keine Kennwörter hier eingeben.</p>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-amazon-api]').forEach(root => {
+    const text = root.querySelector<HTMLElement>('[data-amazon-api-status]')!;
+    const button = root.querySelector<HTMLButtonElement>('[data-amazon-api-test]')!;
+    const config = JSON.parse(document.querySelector('[data-ops-config]')?.textContent || '{}');
+    const service = config.serviceUrl || 'http://127.0.0.1:4178';
+    const labels: Record<string,string> = { 'credentials-missing':'Zugangsdaten fehlen', 'not-tested':'Noch nicht geprüft', available:'Durch API bestätigt',
+      'account-not-eligible':'Amazon bestätigt: Konto derzeit nicht berechtigt', 'activation-or-tag-required':'Aktivierung oder Tracking-Zuordnung prüfen',
+      'invalid-credentials':'Zugangsdaten ungültig', 'rate-limited':'Rate Limit erreicht', 'temporary-error':'Temporärer technischer Fehler',
+      'access-denied-unknown':'Zugriff abgewiesen; Ursache nicht eindeutig', 'unsupported-marketplace-or-version':'Marktplatz oder Zugangsversion nicht unterstützt',
+      'invalid-local-config':'Lokale Konfigurationsdatei ungültig' };
+    const render = (status: any) => {
+      text.textContent = `${status.configured ? 'Konfiguriert' : 'Nicht konfiguriert'} · ${status.connected ? 'Verbunden' : 'Nicht verbunden'} · ${labels[status.access] || status.access || 'Unbekannt'}. Letzter erfolgreicher Abruf: ${status.lastSuccessfulAt ? new Date(status.lastSuccessfulAt).toLocaleString('de-DE') : 'keiner'}. Produkte gelesen: ${status.successfulProducts ?? 0}; fehlgeschlagen: ${status.failedProducts ?? 0}. Quota: ${status.quota ?? 'nicht von Amazon übermittelt'}. Letzter Fehler: ${labels[status.lastError] || status.lastError || 'keiner'}.${status.test ? ` Verbindungstest: ${status.test.ok ? 'erfolgreich' : 'nicht erfolgreich'}; ${status.test.apiProducts ?? 0} Produkte gelesen.` : ''}`;
+    };
+    async function load(test = false) {
+      if (!['127.0.0.1','localhost','[::1]'].includes(location.hostname)) { button.disabled = true; text.textContent = 'Nur im lokalen Admin verfügbar.'; return; }
+      button.disabled = true;
+      try {
+        const response = await fetch(service + '/api/admin/amazon/' + (test ? 'test' : 'status'), { method: test ? 'POST' : 'GET', cache:'no-store',
+          headers: test ? {'content-type':'application/json'} : {}, ...(test ? {body:'{}'} : {}), signal: AbortSignal.timeout(30000) });
+        if (!response.ok) throw Error();
+        render(await response.json());
+      } catch { text.textContent = 'Lokaler Amazon-Status nicht erreichbar. Aktuellen Admin-Service starten; kein Beleg für fehlende Kontoberechtigung.'; }
+      finally { button.disabled = false; }
+    }
+    button.addEventListener('click', () => load(true));
+    document.querySelector('[data-check-all]')?.addEventListener('click', () => setTimeout(() => load(), 3000));
+    document.addEventListener('commerce:updated', () => load());
+    load();
+  });
+</script>

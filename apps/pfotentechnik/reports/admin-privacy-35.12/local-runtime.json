@@ -1,0 +1,90 @@
+{
+  "pages": [
+    {
+      "route": "/admin/seo/",
+      "status": 200,
+      "bytes": 133432
+    },
+    {
+      "route": "/admin/seo/cockpit/",
+      "status": 200,
+      "bytes": 517305,
+      "cockpitAnalytics": true
+    },
+    {
+      "route": "/admin/seo/prices/",
+      "status": 200,
+      "bytes": 1855616
+    },
+    {
+      "route": "/admin/seo/products/",
+      "status": 200,
+      "bytes": 32063
+    },
+    {
+      "route": "/admin/seo/products/petkit-yumshare-solo-2/",
+      "status": 200,
+      "bytes": 21403
+    },
+    {
+      "route": "/admin/seo/products/petkit-yumshare-solo-2/preview/",
+      "status": 404,
+      "bytes": 366605,
+      "expectedStatus": 404,
+      "reason": "Preview is deliberately restricted to draft models; published-model preview must remain unavailable."
+    },
+    {
+      "route": "/admin/seo/advisor/",
+      "status": 200,
+      "bytes": 580480
+    },
+    {
+      "route": "/admin/seo/history/",
+      "status": 200,
+      "bytes": 40090
+    },
+    {
+      "route": "/admin/seo/tasks/",
+      "status": 200,
+      "bytes": 116470
+    },
+    {
+      "route": "/admin/seo/prompts/",
+      "status": 200,
+      "bytes": 138930
+    },
+    {
+      "route": "/admin/seo/media/",
+      "status": 200,
+      "bytes": 29961
+    },
+    {
+      "route": "/admin/seo/topical-authority/",
+      "status": 200,
+      "bytes": 219296
+    },
+    {
+      "route": "/foundation/",
+      "status": 200,
+      "bytes": 378019
+    },
+    {
+      "route": "/admin/seo/products/petlibro-granary-2/preview/",
+      "status": 200,
+      "expectedStatus": 200,
+      "draftNotice": true
+    }
+  ],
+  "allPagesAvailable": true,
+  "service": {
+    "http": 200,
+    "localOnly": true,
+    "googleConfigured": true,
+    "googleConnected": true,
+    "bingConfigured": false
+  },
+  "externalApiQueries": 0,
+  "scope": "Read-only local dev pages and cached provider status only; no connection test, sync, inspection or mutation.",
+  "devPort": 4324,
+  "privateStaticBuildDraftPreview": "Existing opt-in flag PFOTENTECHNIK_DRAFT_PREVIEW=1; dev supports draft previews automatically."
+}

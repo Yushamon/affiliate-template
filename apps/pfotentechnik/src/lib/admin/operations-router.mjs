@@ -37,9 +37,24 @@ const errorStatus = (error) =>
         ? 409
         : 422;
 
-export async function handleOperationsRoute({ request, response, requestUrl, origin, json, assertJsonRequest, readJsonBody, editorialService = { read: readProductEditorial, save: saveProductEditorial } }) {
+export async function handleOperationsRoute({ request, response, requestUrl, origin, json, assertJsonRequest, readJsonBody, amazonService, editorialService = { read: readProductEditorial, save: saveProductEditorial } }) {
   const pathname = requestUrl.pathname;
   try {
+    if (pathname.startsWith('/api/admin/amazon/')) {
+      if (!/^(?:127\.0\.0\.1|localhost|\[::1\])(?::\d{1,5})?$/i.test(request.headers?.host ?? '') || !['127.0.0.1','localhost','[::1]'].includes(requestUrl.hostname) || !['127.0.0.1','::1','::ffff:127.0.0.1'].includes(request.socket?.remoteAddress)) {
+        json(response, 403, {error:'Local admin only'}, origin); return true;
+      }
+      const { amazonStatus, testAmazonConnection } = await import('../price-intelligence/amazon/runtime.mjs');
+      if (request.method === 'GET' && pathname === '/api/admin/amazon/status') {
+        json(response, 200, (amazonService?.status ?? amazonStatus)(), origin); return true;
+      }
+      if (request.method === 'POST' && pathname === '/api/admin/amazon/test') {
+        assertJsonRequest(request);
+        const { listPriceDocuments } = await import('../price-intelligence/service.mjs');
+        json(response, 200, await (amazonService?.test ?? testAmazonConnection)(await listPriceDocuments()), origin); return true;
+      }
+      json(response, 404, {error:'Unknown Amazon action'}, origin); return true;
+    }
     if (request.method === 'GET' && pathname === '/api/admin/products/editorial') {
       json(response, 200, await editorialService.read(requestUrl.searchParams.get('slug')), origin);
       return true;

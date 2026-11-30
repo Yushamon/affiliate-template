@@ -1,13 +1,14 @@
 import {randomUUID} from 'node:crypto';
 
 // Own the queue in the admin process. A browser reload/disconnect cannot cancel it.
-export function createCommerceRefreshJob({listDocuments, check}) {
+export function createCommerceRefreshJob({listDocuments, check, prepare}) {
   let latest = null;
   const snapshot = () => latest ? structuredClone(latest) : null;
   async function run(job) {
     try {
       const documents = await listDocuments();
       job.total = documents.length;
+      if (prepare) await prepare(documents);
       for (const document of documents) {
         job.currentSlug = document.slug;
         job.currentTitle = document.data?.title ?? document.slug;

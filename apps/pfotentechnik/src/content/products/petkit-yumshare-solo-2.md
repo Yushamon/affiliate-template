@@ -3,6 +3,7 @@ title: PETKIT YumShare Solo 2
 slug: petkit-yumshare-solo-2
 type: product
 layout: product
+showEditorialContent: true
 testStatus: editorial-review
 productStatus: active
 description: >-
@@ -22,7 +23,7 @@ category:
   path: /smarte-futterautomaten/
 productUrl: /produkt/petkit-yumshare-solo-2/
 publishedAt: "2026-07-12"
-updatedAt: "2026-08-19"
+updatedAt: "2026-11-30"
 author:
   name: PfotenTechnik Redaktion
   role: Redaktion
@@ -441,6 +442,27 @@ Die 1080p-Kamera bietet Livebild, Ereigniserfassung und Zwei-Wege-Audio. Sie kan
 Der Solo 2 unterstützt laut PETKIT 2,4- und 5-GHz-WLAN. Gespeicherte Mahlzeiten sollen bei einem WLAN-Ausfall weiterlaufen.
 
 Für die Backup-Stromversorgung nennt die aktuelle PETKIT-Produktseite fünf AAA-Alkaline-Batterien und wirbt mit bis zu 14 Tagen Reserve. Im Batteriebetrieb ist die Kamera laut Hersteller deaktiviert; die lokale Futterausgabe bleibt damit klar von den Kamera- und Cloudfunktionen zu trennen.
+
+## Solo 2 offline oder Kamera aus: welche Funktion fehlt?
+
+Die folgenden Prüfschritte beziehen sich auf den **YUMSHARE Solo 2, Modell P572**. Nicht auf den älteren Fresh Element Solo und nicht automatisch auf jede Dual-Hopper-Revision übertragen. PETKIT trennt auf seiner [Modellübersicht zu Kamera- und Solo-Futterautomaten](https://www.petkit.com/blogs/blog/yumshare-camera-feeders-vs-fresh-element-solo-which-automatic-cat-feeder-is-right-for-you) gespeicherte Fütterungen, Kamerabetrieb und Netzverbindung. Das sind Herstellerangaben; ein eigener Ausfalltest liegt uns nicht vor.
+
+| Beobachtung | Zuerst unterscheiden | Sinnvoller nächster Schritt |
+|---|---|---|
+| App meldet offline, Futter kommt planmäßig | Verbindungsausfall statt mechanischem Ausfall | Direkt am Gerät Ausgabe prüfen; danach Heimnetz und App-Verbindung getrennt untersuchen |
+| Nach Stromausfall kein Kamerabild | Notbetrieb statt Kameradefekt möglich | Stromversorgung prüfen: Laut Hersteller wird die Kamera im Batteriemodus abgeschaltet |
+| Befehl erscheint in der App, Napf bleibt leer | Befehl oder Ereignis ist kein Mengennachweis | Nicht wiederholt blind fernfüttern; eine Person prüft Vorrat, Auslass und reale Ausgabe vor Ort |
+| Livebild vorhanden, ältere Videos fehlen | Livezugriff und gespeicherte Videos sind unterschiedliche Funktionen | Aktuellen Care+-Umfang und Speicherzugriff im eigenen Konto prüfen; keinen notwendigen Fütterungs-Abozwang daraus ableiten |
+
+### Ein überschaubarer Test vor der ersten Abwesenheit
+
+Richte eine kleine Testmahlzeit in deiner Anwesenheit ein und wiege die tatsächlich ankommende Menge. Prüfe zuerst bei regulärer Stromversorgung, ob ein bereits gespeicherter Plan ohne Internetverbindung ausgeführt wird. Prüfe den dokumentierten Batteriemodus separat und rechne dabei nicht mit dem Kamerabild. Eine erfolgreiche Prüfung des eigenen Geräts ist ein Haushaltscheck, keine Garantie für jede Firmware oder eine spätere störungsfreie Nutzung.
+
+**Vor einem Zurücksetzen** Modellnummer, Firmware-/App-Version, Uhrzeit der letzten erfolgreichen Ausgabe und genaue Fehlermeldung notieren. Ein Reset kann zusätzliche Neueinrichtung verlangen und ist keine erste Maßnahme gegen jeden Offline-Hinweis. Die konkrete Resetfolge nur aus der passenden Anleitung übernehmen.
+
+### Wann ist ein anderer Gerätetyp sinnvoller?
+
+Wenn eine zweite Katze nicht an dieselbe Ration gelangen darf, löst die Kamera das Zugangsproblem nicht. Der [Vergleich für zwei Katzen](/vergleiche/beste-futterautomaten-fuer-zwei-katzen/) trennt Vorratsausgabe von geschütztem Zugang. Für einen Kauf ohne Kamerabedarf ist der vorhandene [Vergleich ohne WLAN](/vergleiche/beste-futterautomaten-ohne-wlan/) eine andere Geräteklasse; für ein eigenes Budget nutze den [Kostenrechner](/kaufberatung/#gesamtkosten). Der deutsche Preis optionaler Care+-Funktionen bleibt ohne belastbare regionale Angabe offen.
 
 ## Solo 2 oder Dual-Hopper 2?
 

@@ -9,7 +9,7 @@ const read = (relative) => fs.readFileSync(path.join(app, relative), "utf8");
 
 const audit = read("scripts/seo/audit-search-recovery.mjs");
 const loader = read("src/lib/seo/loadRecovery.ts");
-const cockpit = read("src/pages/admin/seo/cockpit.astro");
+const cockpit = read("src/pages/_admin/seo/cockpit.astro");
 const preflight = read("scripts/seo/release-preflight.mjs");
 const pkg = JSON.parse(read("package.json"));
 

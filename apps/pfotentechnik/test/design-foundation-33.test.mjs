@@ -8,7 +8,7 @@ const app = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (file) => fs.readFileSync(path.join(app, file), "utf8");
 const tokens = read("src/styles/pfotentechnik-design-tokens.css");
 const foundation = read("src/styles/foundation/foundation-33.css");
-const preview = read("src/pages/foundation.astro");
+const preview = read("src/pages/_foundation.astro");
 
 test("33.0.0 tokens are opt-in and preserve legacy theme tokens", () => {
   assert.match(tokens, /\[data-pt-foundation\]/);

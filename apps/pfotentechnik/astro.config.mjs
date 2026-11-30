@@ -5,6 +5,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
 import { isPublishedProduct } from "./src/domain/productPublication.mjs";
+import adminRoutes from "./scripts/admin-privacy/routes.mjs";
 
 const appRoot = fileURLToPath(new URL(".", import.meta.url));
 const siteUrl = "https://pfotentechnik.de";
@@ -103,7 +104,7 @@ export default defineConfig({
     breakpoints: [480, 768, 960, 1200]
   },
   // Schneller lokaler Produktions-Build ohne Sitemap-Serialisierung.
-  integrations: fastBuild ? [] : [
+  integrations: [adminRoutes(), ...(fastBuild ? [] : [
     sitemap({
       filter: (page) => {
         const normalized = normalizePath(page);
@@ -126,7 +127,7 @@ export default defineConfig({
         };
       }
     })
-  ],
+  ])],
   vite: {
     build: {
       // Astro verwendet diesen Grenzwert auch für inlineStylesheets: "auto".

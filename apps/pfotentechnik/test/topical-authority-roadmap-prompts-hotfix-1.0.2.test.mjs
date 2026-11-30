@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
-const FILE = path.join(ROOT, "apps", "pfotentechnik", "src", "pages", "admin", "seo", "topical-authority.astro");
+const FILE = path.join(ROOT, "apps", "pfotentechnik", "src", "pages", "_admin", "seo", "topical-authority.astro");
 
 test("Roadmap-Prompts greifen erst nach Initialisierung der Rohdaten zu", () => {
   const source = fs.readFileSync(FILE, "utf8");

@@ -10,7 +10,7 @@ const read = (relative) =>
 
 test("Navigation und Seite sind integriert", () => {
   const layout = read("src/layouts/SeoAdminLayout.astro");
-  const page = read("src/pages/admin/seo/topical-authority.astro");
+  const page = read("src/pages/_admin/seo/topical-authority.astro");
 
   assert.match(layout, /\/admin\/seo\/topical-authority\//);
   assert.match(page, /SeoAdminLayout/);
@@ -97,7 +97,7 @@ test("Audit akzeptiert gültige CSS-Formatierungen", () => {
 
 
 test("Topical-Authority-Seite enthält keine bekannten UTF-8-Fehlkodierungen", () => {
-  const page = read("src/pages/admin/seo/topical-authority.astro");
+  const page = read("src/pages/_admin/seo/topical-authority.astro");
 
   for (const broken of ["Ã¼", "Ã¤", "Ã¶", "âœ", "â€“", "â†"]) {
     assert.equal(page.includes(broken), false, `Fehlkodierung gefunden: ${broken}`);

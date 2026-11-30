@@ -30,6 +30,8 @@ import { createCommerceRefreshJob } from './commerce-refresh-job.mjs';
 import { productOfferSchema } from '../../content/schema/commerce.mjs';
 import { affiliatePrograms } from '../../config/affiliate-programs.mjs';
 import { httpsDestination } from '../../../../../packages/affiliate-core/src/affiliate/networks.mjs';
+import { inspectAmazonOffer, prepareAmazonRefresh } from './amazon/runtime.mjs';
+import { isAmazonTarget } from './amazon/inventory.mjs';
 
 const appRoot = path.resolve(fileURLToPath(new URL("../../..", import.meta.url)));
 const productsDir = process.env.PFOTENTECHNIK_PRODUCT_FIXTURES || path.join(appRoot, "src", "content", "products");
@@ -139,6 +141,12 @@ export async function checkDocumentPrice(document, options = {}) {
   const targetUrl = legacyPriceTarget(data);
   if (!targetUrl) throw new Error("Für dieses Produkt ist keine Händler-URL hinterlegt.");
 
+  // Do not store expiring Amazon API content in durable editorial/experiment files.
+  if (isAmazonTarget(targetUrl)) {
+    const result = await (options.inspectAmazon ?? inspectAmazonOffer)(document, 'legacy', await (options.listAmazonDocuments ?? listPriceDocuments)());
+    return resultFromDocument(document, result);
+  }
+
   const offer = await fetchStructuredPrice(targetUrl, options);
   const {checkedAt, sourceLabel, detectedAvailability: availability} = offer;
 
@@ -178,7 +186,7 @@ export async function checkDocumentPrice(document, options = {}) {
   });
 }
 
-export async function checkProductPrice(slugInput, {find = findDocument, checkLegacy = checkDocumentPrice, refresh = refreshCommerceOffer, persist = updateProductOffer, log=find===findDocument?searchLog:()=>{}} = {}) {
+export async function checkProductPrice(slugInput, {find = findDocument, checkLegacy = checkDocumentPrice, refresh = refreshCommerceOffer, persist = updateProductOffer, inspectAmazon = inspectAmazonOffer, listAmazonDocuments = listPriceDocuments, log=find===findDocument?searchLog:()=>{}} = {}) {
   const slug = validateSlug(slugInput);
   return dedupePriceCheck(slug, async () => {
     const document = await find(slug);
@@ -193,11 +201,12 @@ export async function checkProductPrice(slugInput, {find = findDocument, checkLe
       } catch { return false; }
     });
     if (allowsAutomaticPriceCheck(document.data) && legacyTarget && !hasExactOfficialSource) {
-      tasks.push({id:'legacy',provider:'structured-html',run:()=>checkLegacy(document)});
+      tasks.push({id:'legacy',provider:isAmazonTarget(legacyTarget)?'amazon-creators-api':'structured-html',run:()=>checkLegacy(document)});
     }
     for (const offer of document.data.offers ?? []) {
       tasks.push({id:offer.id,provider:offer.commerceDataProvider,run:async()=>{
         try {
+          if (offer.merchant === 'amazon' || offer.network === 'partnernet' || isAmazonTarget(offer.officialProductUrl) || isAmazonTarget(offer.affiliate?.url)) return await inspectAmazon(document, offer.id, await listAmazonDocuments());
           const next = await refresh(offer);
           await persist(document.file, offer.id, current => {
             if (['officialProductUrl','variantId','expectedSku','program','mappingStatus','commerceDataProvider'].some(key => current?.[key] !== offer[key])) throw new Error('Händlerzuordnung wurde während der Prüfung geändert; erneut prüfen.');
@@ -205,6 +214,7 @@ export async function checkProductPrice(slugInput, {find = findDocument, checkLe
           });
           return {checkedAt:next.price.checkedAt};
         } catch(error) {
+          if (offer.merchant === 'amazon' || offer.network === 'partnernet' || isAmazonTarget(offer.officialProductUrl) || isAmazonTarget(offer.affiliate?.url)) throw error;
           await persist(document.file, offer.id, current => ({...current,lastAttemptAt:new Date().toISOString(),error:String(error.message).slice(0,400)}));
           throw error;
         }
@@ -246,7 +256,8 @@ export async function checkAllProductPrices({ limit = Number.MAX_SAFE_INTEGER, i
   };
 }
 
-const commerceRefreshJob = createCommerceRefreshJob({listDocuments: listPriceDocuments, check: checkProductPrice});
+const commerceRefreshJob = createCommerceRefreshJob({listDocuments: listPriceDocuments, check: checkProductPrice,
+  prepare: async documents => { try { await prepareAmazonRefresh(documents); } catch { /* Per-offer results record the safe error; other merchants continue. */ } }});
 export const startCommerceRefresh = () => commerceRefreshJob.start();
 export const getCommerceRefresh = () => commerceRefreshJob.get();
 

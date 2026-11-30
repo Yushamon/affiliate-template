@@ -51,12 +51,14 @@ test('36.1: sechs enge Inhaltsausnahmen, bestehende Linkziele erhalten und alle 
 test('36.1: alle Canonicals behalten Robots/Sitemap, Status und serverseitigen Hauptinhalt',()=>{
  const model=buildIndexationModel();const current=scanBuild();assert.deepEqual(model.pages.map(p=>p.url),current.pages.map(p=>p.url));assert.equal(model.summary.sitemap,current.sitemap.length);assert.equal(model.summary.technicalIssues,1);assert.deepEqual(model.pages.filter(p=>p.technicalIssues.length).map(p=>[p.route,p.technicalIssues]),[['/ratgeber/technikgeschenke-haustiere/',['HTTP_NOT_CHECKED']]]);assert.deepEqual(model.brokenInternalLinks,[]);
  for(const p of model.pages){if(p.route==='/ratgeber/technikgeschenke-haustiere/'){assert.equal(p.http,null);assert.ok(p.mainText.length);assert.deepEqual(p.canonical,[p.url]);assert.ok(p.sitemapIncluded);continue}assert.equal(p.http.status,200);assert.deepEqual(p.http.canonical,[p.url]);assert.equal(p.http.redirects,0);assert.ok(p.mainText.length);assert.deepEqual(p.schemaErrors,[]);assert.equal(p.pageQueries,null)}
- assert.equal(model.pages.find(p=>p.route==='/foundation/').sitemapIncluded,false);
+ assert.equal(model.pages.some(p=>p.route==='/foundation/'),false);
  assert.equal(model.liveHttp.redirectCases.length,3);for(const r of model.liveHttp.redirectCases){assert.equal(r.initialStatus,301);assert.equal(r.redirects,r.url==='http://www.pfotentechnik.de/'?2:1);assert.equal(r.finalStatus,200)}
 });
 
 test('36.1: Vorher/Nachher zeigt nur belegte Kontextverbesserungen und historische Indexquellen',()=>{
- const m=buildIndexationModel();const evidenceLink=a=>a.source==='/produkt/petlibro-granary-camera-feeder/'&&a.target==='/futterautomat-katze/';const reviewedEvidenceLinks=m.addedContext.filter(evidenceLink);assert.equal(reviewedEvidenceLinks.length,1,'exact auto-link in the reviewed external test title');const originalLinks=m.addedContext.filter(a=>a.source!=='/ratgeber/technikgeschenke-haustiere/'&&!evidenceLink(a));assert.equal(originalLinks.length,12);assert.equal(m.addedContext.length-originalLinks.length-reviewedEvidenceLinks.length,9);assert.equal(m.summary.zeroContextProducts,0);
+ // This is the frozen 36.1 intervention, not a claim that later authorized
+ // content additions can never create another link. Original reports stay intact.
+ const report=JSON.parse(fs.readFileSync(path.join(app,'reports/indexation-improvements-36.1.json'),'utf8'));const m={...report,addedContext:report.addedContextLinks,baselineSummary:report.before};const evidenceLink=a=>a.source==='/produkt/petlibro-granary-camera-feeder/'&&a.target==='/futterautomat-katze/';const reviewedEvidenceLinks=m.addedContext.filter(evidenceLink);assert.equal(reviewedEvidenceLinks.length,1,'exact auto-link in the reviewed external test title');const originalLinks=m.addedContext.filter(a=>a.source!=='/ratgeber/technikgeschenke-haustiere/'&&!evidenceLink(a));assert.equal(originalLinks.length,12);assert.equal(m.addedContext.length-originalLinks.length-reviewedEvidenceLinks.length,9);assert.equal(m.summary.zeroContextProducts,0);
  assert.ok(m.summary.productsWithoutHistoricallyIndexedContext<m.baselineSummary.productsWithoutHistoricallyIndexedContext);
  for(const a of originalLinks)assert.equal(a.sourceHistoricallyIndexed,true);for(const a of m.addedContext.filter(a=>a.source==='/ratgeber/technikgeschenke-haustiere/'))assert.equal(a.sourceHistoricallyIndexed,false);
  const dog=m.pages.find(p=>p.route==='/produkt/tractive-dog-6/'),xl=m.pages.find(p=>p.route==='/produkt/tractive-dog-6-xl/');assert.notDeepEqual(dog.valueReview.productSpecifications,xl.valueReview.productSpecifications);
@@ -69,13 +71,33 @@ test('36.1: Ähnlichkeit ist ein nachvollziehbarer Prüfhinweis, kein automatisc
 });
 
 test('36.1: Indexierungsansicht im vorhandenen Cockpit enthält Provenienz und Experiment-Schutz',()=>{
- const d=loadIndexation();assert.equal(d.rows.length,scanBuild().pages.length);assert.equal(d.rows.filter(r=>r.protected).length,20);assert.equal(d.gsc.apiAvailable,false);assert.equal(d.phase,'after-build');
- const html=fs.readFileSync(path.join(app,'dist/admin/seo/cockpit/index.html'),'utf8');assert.match(html,/<section[^>]*data-indexation-overview/);assert.equal([...html.matchAll(/<tr[^>]+data-indexation-row/g)].length,scanBuild().pages.length);assert.match(html,/2026-11-02/);assert.match(html,/Keine URL-Query-Paare/);assert.match(html,/noindex/);
- const source=fs.readFileSync(path.join(app,'src/pages/admin/seo/cockpit.astro'),'utf8');assert.match(source,/<IndexationOverview/);
+ const d=loadIndexation();const historicalReport=JSON.parse(fs.readFileSync(path.join(app,'reports/indexation-improvements-36.1.json'),'utf8'));assert.equal(d.rows.length,historicalReport.scope.canonicals);assert.deepEqual(d.rows.map(r=>r.route).sort(),historicalReport.pages.map(r=>r.route).sort());assert.equal(d.rows.filter(r=>r.protected).length,20);assert.equal(d.gsc.apiAvailable,false);assert.equal(d.phase,'after-build');
+ const html=fs.readFileSync(path.join(app,'.admin-dist/admin/seo/cockpit/index.html'),'utf8');assert.match(html,/<section[^>]*data-indexation-overview/);assert.equal([...html.matchAll(/<tr[^>]+data-indexation-row/g)].length,d.rows.length);assert.match(html,/2026-11-02/);assert.match(html,/Keine URL-Query-Paare/);assert.match(html,/noindex/);
+ const source=fs.readFileSync(path.join(app,'src/pages/_admin/seo/cockpit.astro'),'utf8');assert.match(source,/<IndexationOverview/);
 });
 
 test('36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben',()=>{
  execFileSync(process.execPath,['scripts/indexation/apply.mjs'],{cwd:app,stdio:'pipe'});
  execFileSync(process.execPath,['scripts/indexation/report.mjs','--check'],{cwd:app,stdio:'pipe'});
  assert.throws(()=>execFileSync(process.execPath,['scripts/indexation/capture.mjs'],{cwd:app,stdio:'pipe'}));
+});
+
+// Independent reconstruction against the original before-source snapshot.
+// Positive and negative controls retain exact link protection without freezing
+// the current production site's legitimate later links.
+const historicalContextDelta = pages => {
+ const delta=[];
+ for(const page of pages){
+  const old=baseline.pages.find(p=>p.route===page.route),counts=new Map();
+  for(const link of old?.links.filter(l=>l.contextual)??[]){const k=JSON.stringify([link.target,link.anchor]);counts.set(k,(counts.get(k)??0)+1)}
+  for(const link of page.contextualOutgoing){const k=JSON.stringify([link.target,link.anchor]),count=counts.get(k)??0;if(count)counts.set(k,count-1);else delta.push({source:page.route,target:link.target,anchor:link.anchor})}
+ }
+ return delta.sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)));
+};
+test('36.1: historical link report matches its frozen before/final data and rejects a changed target',()=>{
+ const report=JSON.parse(fs.readFileSync(path.join(app,'reports/indexation-improvements-36.1.json'),'utf8'));
+ const expected=report.addedContextLinks.map(({source,target,anchor})=>({source,target,anchor})).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)));
+ assert.deepEqual(historicalContextDelta(report.pages),expected);
+ const changed=structuredClone(report.pages),page=changed.find(p=>p.contextualOutgoing.length);page.contextualOutgoing[0].target='/unapproved-control/';
+ assert.notDeepEqual(historicalContextDelta(changed),expected);
 });

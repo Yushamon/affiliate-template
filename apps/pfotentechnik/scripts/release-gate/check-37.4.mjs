@@ -13,7 +13,7 @@ const sources=sourceInventory(),products=sources.filter(p=>p.collection==='produ
 const hints=products.reduce((sum,p)=>sum+(p.data.decisionFacts?.length??0),0);assert.equal(products.length,110);assert.equal(hints,437);
 const integration=await verifyIntegration(),scan=scanBuild(),indexable=scan.pages.filter(p=>!p.robots.split(/[\s,]+/).includes('noindex'));
 assert.deepEqual(indexable.map(p=>p.url).sort(),scan.sitemap);
-const missing=scan.pages.filter(p=>!scan.sitemap.includes(p.url));assert.deepEqual(missing.map(p=>p.route),['/foundation/']);assert.match(missing[0].robots,/\bnoindex\b/);
+const missing=scan.pages.filter(p=>!scan.sitemap.includes(p.url));assert.deepEqual(missing,[]);assert.ok(!scan.pages.some(p=>p.route==='/foundation/'));
 const listed=[];for(const name of fs.readdirSync(path.join(app,'dist')).filter(n=>/^sitemap.*\.xml$/.test(n)))for(const [,url] of fs.readFileSync(path.join(app,'dist',name),'utf8').matchAll(/<loc>(.*?)<\/loc>/g))if(!url.endsWith('.xml'))listed.push(url.replaceAll('&amp;','&'));
 assert.equal(listed.length,new Set(listed).size,'No duplicate sitemap URLs');
 for(const p of scan.pages){assert.deepEqual(p.canonical,[origin+p.route]);assert.deepEqual(p.schemaErrors,[],p.route)}
