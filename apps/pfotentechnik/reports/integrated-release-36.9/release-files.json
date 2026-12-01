@@ -1,0 +1,2817 @@
+{
+  "scope": "Review manifest, not an upload list. Integrated dirty source includes pre-existing work 36.3–36.8A/Commerce; only 36.9 delta is attributed to this task.",
+  "headUnchanged": true,
+  "initialSourceSnapshot": ".search/integrated-release-36.9/source-baseline.json (local, never publish)",
+  "workingTreeAtStart": "working-tree-at-start.txt",
+  "integratedChangedOrUntrackedPublicSourceFiles": [
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/akku-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "214cfc661b1ac6ffc4ce1dbc56f11fd066e314aeb8ac916c3c3adfd0da71c7eb"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/ausgabe-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "478b1a86f3e7469cdfd25da7829a03b15ead0f57da83bbf81aa56bd0fb71f18f"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/ausland-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "41b74553ca1a9ed43eee6f95489e0406a2133dac5337ad044ede4a8db857d943"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/chip-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "0f802e671c060f204b6d29ef81f02629c2fec820661a51587d8bbad10c00e494"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/filter-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "59598790cb9305f3f11e249590a9b5bb35646a5b3b88212a01d7fff2bb48dd26"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/glas-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "1b95ebb7340665f7d86c79629eb9cf9c10787cf0ada24036106e0143417df0e4"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/kosten-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "d94619dbb9459b8aa32aa50e6c7b71cc3100eaff0cc4539a0a82fdaabbe55cd7"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/laden-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "a8df0102cd32cbcdd387354ba009f434e3518da1d7ea10101ca32804994fd184"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/metall-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "11e8bc5811361c796834f303f72b8bf4857277684e26399b5448690c8a3bac4b"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/pumpe-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "7fcfdc649ddee9b35313e67e4182cfd02d4ff926045467ec9be88e567f8667a4"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/sommerzeit-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "250d7dbd6dd695157f70fd16a93b52ea7938cdd2444e94dfec5a9f423d76bbe5"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/streu-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "8bb698821dd396d8dabe73e26e5e29fac9a4c87df24d037ba4aa786b8eead853"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/strom-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "40f1d690dbbc7c4f64c87a1e6ea9b923a7c890ec7792f6876720a5ebbe2a09d4"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/wasser-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "b1b997c7b799611aa799ec49b11328f5c9dedfac0cac7184d107de1be201fd12"
+    },
+    {
+      "file": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/wlan-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "0b5eed470ac705c8d7424026fbf40f0da1220b015d1f117ec5aea07437ed00cf"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/akku-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "5f4d5d71bac81a70bc6dd10a66591ffac03e96b21a026de2211b8c9c1606f4fa"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/akku-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "214cfc661b1ac6ffc4ce1dbc56f11fd066e314aeb8ac916c3c3adfd0da71c7eb"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausgabe-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "4ba01b499dd8af78a197d82c30219be7d9003a8631b5b2ad60858a711f7e5a46"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausgabe-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "478b1a86f3e7469cdfd25da7829a03b15ead0f57da83bbf81aa56bd0fb71f18f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausland-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "1f8fdeef5c94ea36510dac72fa5ec2b0635d12b1a8f2dda954fda7af74f6ca3e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausland-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "41b74553ca1a9ed43eee6f95489e0406a2133dac5337ad044ede4a8db857d943"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/chip-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "71e77cf9c34fa72a2b5a44fdc2aa1c7422636288f0ee1a6345fcee430b5f97c4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/chip-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "0f802e671c060f204b6d29ef81f02629c2fec820661a51587d8bbad10c00e494"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/filter-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "afa63f66f478f0fd7e16ac4b3bfcb3e1d7763cde30e446ef8f66cb76d3ff2632"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/filter-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "59598790cb9305f3f11e249590a9b5bb35646a5b3b88212a01d7fff2bb48dd26"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/glas-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "d73768d60c5894198f79e9e6f87c5ac587519df081345ed01e402c908e731ddc"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/glas-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "1b95ebb7340665f7d86c79629eb9cf9c10787cf0ada24036106e0143417df0e4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/kosten-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "8726d5223a65baabdc9bad51302dfc753317af5ad23ed915f614ab927158627c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/kosten-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "d94619dbb9459b8aa32aa50e6c7b71cc3100eaff0cc4539a0a82fdaabbe55cd7"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/laden-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "dfb2f7041d7f695e31e84c1fce25825620dbf2a965cc4525e8b7693ed1a9fa67"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/laden-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "a8df0102cd32cbcdd387354ba009f434e3518da1d7ea10101ca32804994fd184"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/metall-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "02836d4a33ec402c4b3c978286515d430ab91add80752c0a43a082bed81e9edc"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/metall-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "11e8bc5811361c796834f303f72b8bf4857277684e26399b5448690c8a3bac4b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/pumpe-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "21f491fc0afc71df338377f01dafd0038071fe376a5f10d7451b6d45889631c6"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/pumpe-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "7fcfdc649ddee9b35313e67e4182cfd02d4ff926045467ec9be88e567f8667a4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/sommerzeit-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "5c7bbafe66b451a0de0fd834b8e9e2ae9215f8fb1d30da0af3d1c5f2f63e26ab"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/sommerzeit-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "250d7dbd6dd695157f70fd16a93b52ea7938cdd2444e94dfec5a9f423d76bbe5"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/streu-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "455ee3c6275d59e955df1662892fac4b9e3ef6fb8fac827d09858500bc475cee"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/streu-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "8bb698821dd396d8dabe73e26e5e29fac9a4c87df24d037ba4aa786b8eead853"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/strom-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "338093cd17e288c0d7b089786cec4f97fe8e99f620be47d8071f7514a3586a4f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/strom-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "40f1d690dbbc7c4f64c87a1e6ea9b923a7c890ec7792f6876720a5ebbe2a09d4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wasser-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "797859c382f329cf956f5d905ce0eaf04567565bc1b37a4f54672d0ad3d2c37b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wasser-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "b1b997c7b799611aa799ec49b11328f5c9dedfac0cac7184d107de1be201fd12"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wlan-hero.svg",
+      "gitStatus": "A ",
+      "sha256": "750ade20470337c1a29a6e1ebec5fc987ef801dc7a0557d3e20ed4d07d7c088f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wlan-schema.svg",
+      "gitStatus": "A ",
+      "sha256": "0b5eed470ac705c8d7424026fbf40f0da1220b015d1f117ec5aea07437ed00cf"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/catit-pixi-trinkbrunnenfilter/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "c27d6103d6fced659f51657ae619feb73e04a739b71befe26791fb0562eea15d"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/catit-pixi-trinkbrunnenfilter/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "3f4fcdd20c6d69571c3c6e4804edbdd2eba0f89ce600f6af8fe2bf0a87e892ab"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/catit-pixi-trinkbrunnenfilter/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "a49b2c7a5927936796a593feb7e579d58cda1bf5bf2e7495592e8aa180b3c49a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "83bfa5160c4ac5d265cc397193b59c7785da39cf972eee7f7f35b914801f0a83"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "87549c4083c2a54a431f9c89c0c5719adcd91c6c2b120bb99ac82ddf6c91bee5"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "16c913dad2378662f7d74a72c73e936b925527bb96cecc1c6000acb2a3592867"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-elite-wandverkleidung-308w/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "a94098a3db5a01b996a3b836953a3cb2527a97d2af25c77ebeb0145b32301e01"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-elite-wandverkleidung-308w/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "c791c41b10b4e01298044558ee65769ac114f58dd67c4e2cd4a25fe9d47a3d5f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-elite-wandverkleidung-308w/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "514786dfd9337d65286e094749147ce875ce5e7a4381226ac7211e244a75909c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "62c458ac03743c5a8889b03339edd81f5a20c305a83de7041a8bca40a28ec835"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "7ca6b60bf9e5bfddb576b13228aa2d3ecf6567b7055e5f8e9709accec9306e39"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "1da60cfb4c68756af93ec4edf82c47580a38cecbffcb3b3b2f4149145fb2a743"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-replacement-pump-pet-fountain-354/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "d689168d37a7b0bd2bd807e11d44c3ac23192798d1dcb51a8cef05e5516e069a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-replacement-pump-pet-fountain-354/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "8d882812cc2a8dd8d775af66de6542f0919d2273a3e9dd3661f45bde0138fdb1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/closerpets-replacement-pump-pet-fountain-354/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "d42dcc5d0640141a656162bcde544f15c3342890496ee34d05182035e77038c8"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petkit-petkit-filter-unit-3-0-5-pcs/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "01d31bc70c338f4c08d0231d5cc9c25dfab88afb11b73d012436c5bc9a1e3086"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petkit-petkit-filter-unit-3-0-5-pcs/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "8e82d9ab6485496bd4eb70304fcf96b707a8d5d32b62453d6bfc615b61772978"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petkit-petkit-filter-unit-3-0-5-pcs/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "d44ae179107c06d7578cc0f40bd39870789d42608e0342d67d9582dd214f2a9c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petkit-petkit-filter-unit-rect/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "1a7bf83e5c4c2c44954366d94158dc0d6490d56cb0ef279a2599d2819720165f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petkit-petkit-filter-unit-rect/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "0e6fd675fdc17b574ee6bb04cd4a1e80703aae539c585d0283c0e4488c76729e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petkit-petkit-filter-unit-rect/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "535eedc7bcef19fba2fa2631d9ad1422425072e3c5aaa31a9fd65852336e5064"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-dockstream-2-smart-fountain-replacement-filter/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "a9e070570f5ab7826075f698b7f26cb743b3ff5db764d6857099e87c0cffd28a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-dockstream-2-smart-fountain-replacement-filter/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "05b939d6289bf0c0a9c2fd824e60a9e7c275730e0e1a5050a4ba6db391d98e99"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-dockstream-2-smart-fountain-replacement-filter/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "a5447b67fb20d3383fe05c651506f77acecaeb58203d67fd8253d8edac96f6a3"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-luma-ersatz-aktivkohlefilter/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "03b3e5cc128a76c350600a7cb70773c00b64bceba03d77b7eb310858d1dfd464"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-luma-ersatz-aktivkohlefilter/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "4d9b4679f01ce5f67859d4031b19bfee7a7ac0b18cbf1b25f32d8f04a5a39838"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-luma-ersatz-aktivkohlefilter/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "8e5dc97f7cd6188784085d42f8c5587bbf6f0ad62fd638541d81b0222c574bac"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-pet-food-desiccant-bag/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "174bc8c185978c8fbafdc692ad4741bcbdf876610141b4b14b5bbcdc4f959b12"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-pet-food-desiccant-bag/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "4aba074547b702660a44ac3aab2099a2b134f9f5451b4a52feee574267966a61"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/petlibro-pet-food-desiccant-bag/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "10ec724ee22fa0f0627b94d31e3288aa193e6cd0b98c6017a5fa004ee64764cd"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/surefeed-edelstahlschalen/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "0a9df0e8b86a8bd2015fafef7d980f19884f55d2d37b3b013ee6b2ecf549c8b0"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/surefeed-edelstahlschalen/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "90dba9a2acb37b72fde6a623e2802058773287ffd91e62f2d7947feb8161934b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/surefeed-edelstahlschalen/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "da3e5deecb721da2c65d30530d55a0cd1e66bdaad2f0d5902a5af7e1d9f810d4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/sureflap-katzenklappen-montageadapter/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "c800d52b96c7bae7478dba9c0eb8f401ec9349065d2a682e99f067a014fdbd04"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/sureflap-katzenklappen-montageadapter/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "82dfa59d5d6dbc279e0cef9f99a4c785591fe84cecb546c4d803c084288a5c88"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/sureflap-katzenklappen-montageadapter/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "527577fffc9b127b027425a4e3049fd25037422200621330f600b2f5a2b1cdf3"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/sureflap-rfid-halsbandanhaenger/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "6bba9c494bca46b33256868c93a52d4dfab65f7276a2a80bbf27a75ebdbfeaf8"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/sureflap-rfid-halsbandanhaenger/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "bf117e011ca5ace2c11dfd134fba1a3b07c2e1d0b8cde6fc28abd18c54c718e3"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/sureflap-rfid-halsbandanhaenger/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "7c00eefd4f5c953c26c8d47ff0f536aea212ea2108ffb3d2cf02b02f8f7e9195"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/surepetcare-hub/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "fe36c856ac21aa9f42cfed628832ca53c2c473a15932de364ca4600b2e7fbdf7"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/surepetcare-hub/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "800cef852b9ed1fd4a3d74d67052fc92cc107f51f13aaef7d098e17cd204ca25"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/surepetcare-hub/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "4c1475b879c2ad6e97051cb1cdbad8bc5f48f8edcc7756beff5bb048af4bc4a8"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/tractive-dog-6-gummiklammern/comparison.webp",
+      "gitStatus": "A ",
+      "sha256": "de8b3759cd44318c17a727b38fafdf2c46e384fa5220aac0e28cae4fa9335ccc"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/tractive-dog-6-gummiklammern/hero.webp",
+      "gitStatus": "A ",
+      "sha256": "b415adc842a39d35de7bb5e4352bc5983a7308edbd49718c4ad372b31a66d851"
+    },
+    {
+      "file": "apps/pfotentechnik/src/assets/images/products/tractive-dog-6-gummiklammern/thumbnail.webp",
+      "gitStatus": "A ",
+      "sha256": "ff8040001712a3b0f06c591607e2227f8cf6f8aeb912d2a5911611b81e8bdf0c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/accessories/AccessoryCard.astro",
+      "gitStatus": "A ",
+      "sha256": "d5e419971a28600f4f77f274886044fef5b4dc66a4220c1e7d74a63a08894e53"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/accessories/AccessoryProductPage.astro",
+      "gitStatus": "A ",
+      "sha256": "f3a9c196d25d01f7bf4f9a6d93daae73164b550e3dd19ae7ab376b5da9af4122"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/accessories/DeviceAccessories.astro",
+      "gitStatus": "A ",
+      "sha256": "fbe9be609cc338622f6faafc3ec138fea1f5794433e7980c6e77e351b1796e54"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/accessories/accessories.css",
+      "gitStatus": "A ",
+      "sha256": "5ff7dea5cf10ddff45cfd95151e5c351af10b13d96f4c08581f090a90e937465"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/accessories/finderClient.ts",
+      "gitStatus": "A ",
+      "sha256": "9e2c8261667e4cc615913c96db67b7384ec74894885a7a1de4313300ca35b0c2"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/advisor/DecisionJourney.astro",
+      "gitStatus": "M ",
+      "sha256": "f6f32fb1c53958ca08bb95d11cf5975c09b81940729b973684412bb0625d468b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/editorial/EditorialTool.astro",
+      "gitStatus": "A ",
+      "sha256": "8b9e36140e7c463a25a6be859f26f29e4587bcb21186819bc91f42f3bf7db9da"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/editorial/editorialToolClient.ts",
+      "gitStatus": "A ",
+      "sha256": "f7fd12b5fadd8e720a9f0a22c4ea813579cc8879fb4b24e45d64525557c5ad4b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+      "gitStatus": "M ",
+      "sha256": "61d812880cb594d61424d122bee486c3a7197bacbf97f3c67123ea9543fa0b25"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/CategoryDetails.astro",
+      "gitStatus": "A ",
+      "sha256": "3cadb4af883d5338dabc1bc2cfad0470d43047d2cc8e2ddc7fe6253f48ac2385"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+      "gitStatus": "M ",
+      "sha256": "aded5f6c244d2bae693b771a0680349c90f45acc9ab8ee4d80cee090c19f05ed"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketFilters.astro",
+      "gitStatus": "M ",
+      "sha256": "42a8b40d4fb1a0faf5dea20976dde22d60e92c155cd1897716a8722515c44931"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketProductCard.astro",
+      "gitStatus": "M ",
+      "sha256": "7fa9e786465a1360669ba6ccc1bcf96174902039b9c7b2ad64f8deacbea635e5"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/feeder-card.css",
+      "gitStatus": "M ",
+      "sha256": "ddebc028f2e4aec2ac39322a4dad7625d006556837087bf9ba7e98cecb525d05"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/gps-premium.css",
+      "gitStatus": "M ",
+      "sha256": "927e2859b271587a7f0bf4ecf11a494660378198c0c9435a75dca946a5e3f2de"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/marketClient.ts",
+      "gitStatus": "M ",
+      "sha256": "81e65d9222ff83f7174357f601b286dcc3f64a2fffaaa80e097ac69d78406036"
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/premium-market.css",
+      "gitStatus": "M ",
+      "sha256": "8b4202cda63268b7b7bcdfcccae21eefe36dc70926f41e69828c0c64acde973d"
+    },
+    {
+      "file": "apps/pfotentechnik/src/config/affiliate-programs.mjs",
+      "gitStatus": "M ",
+      "sha256": "c110aa95a211f5affe012bd723ce6c7429773e5b19346084c96b7a186f839628"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content.config.ts",
+      "gitStatus": "M ",
+      "sha256": "cd40dba7639c903b82dcf2f68512d21e6c00065d43176d6be77b9a6e957ce357"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/automatische-katzentoilette-laufende-kosten.md",
+      "gitStatus": "A ",
+      "sha256": "885ed22ecf34fe2dd051a768feb985bbb301c2fe1bf4651c0da2aad8b55cd314"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md",
+      "gitStatus": "A ",
+      "sha256": "7e82720e301495c82962dd51b64c2adb7b06c565513def1bb9fb8f5a8b4f17d1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/futterautomat-gibt-kein-futter-aus.md",
+      "gitStatus": "A ",
+      "sha256": "645e857c555f6391f02c44754c9a90957a189dd4bc73b90708cac134b58f5752"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/futterautomat-und-sommerzeit.md",
+      "gitStatus": "A ",
+      "sha256": "f18cbafe30431b2ee1df0a4685e196bed39cf8e32587454dc8f1c478c6ee99a9"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/gps-tracker-akku-schnell-leer.md",
+      "gitStatus": "A ",
+      "sha256": "ed8a9cecd89c85bbd9d2eff2aafac2b09f62607d3b81708f156d8f9f6d098591"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/gps-tracker-im-ausland.md",
+      "gitStatus": "A ",
+      "sha256": "23fb69b6017a2303430bd6a6a1b2159c74e95bf926fb2679f82863a593b58295"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/gps-tracker-richtig-laden.md",
+      "gitStatus": "A ",
+      "sha256": "bafcb4a0ec96791fd9051a0219b2902f87d815d79a53f5f2a821a24805ffb60e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md",
+      "gitStatus": "A ",
+      "sha256": "9748a2a3cae80aaf6d7b411794e49055ddad27680c95eac00f8a27f620cfd743"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzenklappe-erkennt-chip-nicht.md",
+      "gitStatus": "A ",
+      "sha256": "7ac20efd97b34c67db27fe8a6f90d262b2417c26d4b4d53f1c798d7b73fff670"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzenklappe-in-glas-einbauen.md",
+      "gitStatus": "A ",
+      "sha256": "7975a59c9dd9e95ea95cd4176a9df98ce22608c346046492dbe700f5a5d8bb50"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzenklappe-in-metalltuer-einbauen.md",
+      "gitStatus": "A ",
+      "sha256": "54eec4cfaf495370f00295e8049c74a69c7c9f68a98d8e7a3e372c8dd8ef4fa5"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md",
+      "gitStatus": "A ",
+      "sha256": "0779132c7075a03e0e734cb3d9974121a192434d3e5e193b40e4392e019f8ec0"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md",
+      "gitStatus": "A ",
+      "sha256": "dd9abcc54e863872796b9045ab2a14c0c079937cfd7915ea35ff6dfb11cfd855"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-stromverbrauch.md",
+      "gitStatus": "A ",
+      "sha256": "2f87d9ce4af61b68b8e8d9bf3cc6754297c9fb42a2faf6d8efbca547d5deed5c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-verliert-wasser.md",
+      "gitStatus": "A ",
+      "sha256": "cd456b665bb3dc932405524d9c9fa33955eecd5c001df6341800256a3035f37e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/catit-pixi-trinkbrunnenfilter.md",
+      "gitStatus": "A ",
+      "sha256": "5a766492226fa5783bd6a78d40f2f06336a3eb92f081246129121d34ad931062"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack.md",
+      "gitStatus": "A ",
+      "sha256": "c2f6554cd0365edbca3ac8f42d399691459be5a9ed97d33487f85e233a65c59b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md",
+      "gitStatus": "A ",
+      "sha256": "c92621eff50dbfa1f8d8beb6cc9927b2d40f52e896a67dc6cc56996d430aec18"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943.md",
+      "gitStatus": "A ",
+      "sha256": "404d66552a077a607a52b788189326fca3c3738740ee53f39b4f2f290c1f4ec9"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-electronic-id-disc-310.md",
+      "gitStatus": "A ",
+      "sha256": "2c5a10691e390f5229a5a892c9a83ea9825ec022b9cf13f157d833a8ab57b8be"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-elite-wandverkleidung-308w.md",
+      "gitStatus": "A ",
+      "sha256": "f0eea2bb8afa348ed752624101e28703a1412768276b6bf229370a155e2d7877"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946.md",
+      "gitStatus": "A ",
+      "sha256": "acb37eba2f04ec7d82a4ae21a8b03c014758e7366d08b7d68e4fcaba5c971317"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954.md",
+      "gitStatus": "A ",
+      "sha256": "478055e99270d25def0c10913a2e4d675ee280905091413404c42b3eda76ce00"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947.md",
+      "gitStatus": "A ",
+      "sha256": "cc6a90e8da38c2fea97b15a63dbd32a9a9280b4335f78b27a562ceaa90f7c29a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944.md",
+      "gitStatus": "A ",
+      "sha256": "57edd29a66fc7437bbc05c38456fd218b049d2329b58d16c992b5c4786c320c9"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339.md",
+      "gitStatus": "A ",
+      "sha256": "0d6f407e5ddb221ebcc6fc75bebf6c84305fcb799725abd4923347796b9ce9f5"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder.md",
+      "gitStatus": "A ",
+      "sha256": "6b98384a35c4fe65ebd556cae0801c8489dc3ebca876a58be9e4341b28b08b9a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c300-pet-feeder.md",
+      "gitStatus": "A ",
+      "sha256": "8117baca26db779e7565bf5a7c3117917b5e2821f7e827d6bc99f90ff605121f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c500-pet-feeder.md",
+      "gitStatus": "A ",
+      "sha256": "79085a667f5afd94cebab7a82aa82fe9981b97ce7e350a7a2effd688c5b9a484"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-power-supply-pet-fountain-948e.md",
+      "gitStatus": "A ",
+      "sha256": "97e31fc9eaabe2c444009e1b750c5147cc4db0cea4bd871d9c41faba681fb1ac"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-pump-pet-fountain-354.md",
+      "gitStatus": "A ",
+      "sha256": "7bed83c2cf2fb7f0822140a0ea2e63380045d9124c35893a0c4d3f747cc40c21"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/furbo-360-katzenkamera.md",
+      "gitStatus": "M ",
+      "sha256": "8a89f0c66afb6335913c441f59f34bf68a9102ee759f6dd967c0056df88d4199"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/oneisall-8pcs-carbon-filters-for-dog-water-fountain.md",
+      "gitStatus": "A ",
+      "sha256": "3fefefac08f44029790b2570615a31b92111050211e12b53a4d4bbd5931f41c2"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement.md",
+      "gitStatus": "A ",
+      "sha256": "43d73b4477708e158832283fd6e527ed0b325ff92552ac35934b46ee87355d5e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement.md",
+      "gitStatus": "A ",
+      "sha256": "2dfbc04cad2712a22407a17b4bd3472d93f098b6266db3e040f4b1abd0731c34"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/oneisall-oneisall-7l-dog-water-fountain-pump-replacement.md",
+      "gitStatus": "A ",
+      "sha256": "951b6f77acc1a6b8a4578a554cf0a74e9ab18042d87496f45c85f8a1a9979fd7"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-fountain-cube-c.md",
+      "gitStatus": "A ",
+      "sha256": "ac5a8b7de1de11196f70c133238f36a8e61074d69ccc1e7ffc98f1946a8b6653"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro.md",
+      "gitStatus": "A ",
+      "sha256": "d52a4a757d1ae2f408f8f9f762e4a31eca801c0ba6ce46143b2659ffbe299127"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-pet-odor-eliminator-n50-2-0.md",
+      "gitStatus": "A ",
+      "sha256": "66902697889862976191a3cb33bd9dd37f11d29e62d4ff24e574fec34dcfb617"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-petkit-crystal-litter-set.md",
+      "gitStatus": "A ",
+      "sha256": "7347489e3b9dc6e9f1a89d6bb9fb3102d492bfd9e18f810101bdd2e13eefa8da"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-3-0-5-pcs.md",
+      "gitStatus": "A ",
+      "sha256": "28b39469613459243867fc0f887e82e2703d19096df35eb9121d2f738d4e067a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-rect.md",
+      "gitStatus": "A ",
+      "sha256": "342a06383cec1ba3154c9da3e3622689f6d650e8488d31430f419154b3d71f95"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs.md",
+      "gitStatus": "A ",
+      "sha256": "b350a29265333b249735046410974d031e399204a5fc0c12098b9a72971cf58d"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain-replacement-filter.md",
+      "gitStatus": "A ",
+      "sha256": "1958772eaa64d19ca84f200552955c188842e8e06c06aab0e9e76b74370d4073"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-fountain-replacement-filter.md",
+      "gitStatus": "A ",
+      "sha256": "038e882e046d2624c7c5a5225a05d215d5ba8245c2522195eb7244dfa32f45e0"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-glacier-replacement-filter.md",
+      "gitStatus": "A ",
+      "sha256": "b1a9d520cf1ca98dc1fe7b46227494be1ff5b0a30d06e8b963157b5ea68f8ddf"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-granary-2-trockenmittelbeutel.md",
+      "gitStatus": "A ",
+      "sha256": "eeb161fb18f0c7f8c7eaa61b28ba18f710272404952905317b78bfee1fec10d8"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-granary-slow-feeder-bowl.md",
+      "gitStatus": "A ",
+      "sha256": "dccb249b61c1e667480c427c8b708ef060c909ffd5ef14c70058a19653e02792"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-abfallbehalter-einlagen.md",
+      "gitStatus": "A ",
+      "sha256": "345937c92c4a07fd272cd7c700b7e6e4fab7c97e69087e88d9a40b4179744b3f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-bodenplatte-fur-teppichboden.md",
+      "gitStatus": "A ",
+      "sha256": "32d7b139e6111d8edef59a2b278635aa0656595e8b065556c06be76d49839b7a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-aktivkohlefilter.md",
+      "gitStatus": "A ",
+      "sha256": "dd853acd6c9d6c73610e18a6884cdfcf960954fd95e63a3a51f358f58d50b084"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-katzenstreumatte.md",
+      "gitStatus": "A ",
+      "sha256": "c9e26d8597a4a2cf2eb4524e384132dd0031d7969b942896c2686c45ea7410a2"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-streu-auffangmatte.md",
+      "gitStatus": "A ",
+      "sha256": "a8da9c61a895b3cec50b4f6f6169710f3b628c4f5c4981f54f827e97317a4c76"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-pet-food-desiccant-bag.md",
+      "gitStatus": "A ",
+      "sha256": "815c42cf83d46a639cf7687f852ac6f9c06d931c490a3c3e593c2240c04daaf6"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md",
+      "gitStatus": "A ",
+      "sha256": "939e82b03b241f9b788631c423721d2fd1488675bcefa71c9894f4edef5ca5e2"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/petlibro-rfid-collar-tag.md",
+      "gitStatus": "A ",
+      "sha256": "7dde4ea908da2fe99b46d2cce45edf8ee38d253277e4124544d255793843c55e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/philips-paw0010-wasserfilter.md",
+      "gitStatus": "A ",
+      "sha256": "1603eb65c8644783d4b395d36bd30abc3f256818fe0a17f812f65b2030f0624e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/slofe3d-surefeed-cover-bar.md",
+      "gitStatus": "A ",
+      "sha256": "310a5e07869745594d7e71bae983bfc34d1307f7c685acf52ed2dafe8fcf2ea4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/slofe3d-surefeed-napfadapter.md",
+      "gitStatus": "A ",
+      "sha256": "68f18fd17b5fb79f2e68d067c5f03f00b9c5c05c50688e655b6de3a98e6ede7e"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/surefeed-connect-halbschalen.md",
+      "gitStatus": "A ",
+      "sha256": "b5ce7d29edb87f80742462d8b46eda8856156cca832550cd00942ed060fa5a82"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/surefeed-edelstahlschalen.md",
+      "gitStatus": "A ",
+      "sha256": "b282cb020a5467444fbdd2b5d0212c8e1f89ffea6c68765287443201a7ecae94"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/surefeed-matte.md",
+      "gitStatus": "A ",
+      "sha256": "8bc134b9e8cdeeb61c855a5095557346e6b0a9e78c74bf5cb4c956ec17aff687"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/surefeed-schalen.md",
+      "gitStatus": "A ",
+      "sha256": "6f900306d2ffc9eeb2ef9109bd438b2b42c9288a9e9df7e0e8eaf73ddf84e280"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/surefeed-split-schalen.md",
+      "gitStatus": "A ",
+      "sha256": "8220ab246bb3843ccd1b3e3c9cc04545312978434847cffc57bde5d0afd11def"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/sureflap-ersatz-kunststoffklappe.md",
+      "gitStatus": "A ",
+      "sha256": "bfaf651d58ffdc67fe24572f8fa4bf2c024b3e292215c842994e7e4a83af0988"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/sureflap-katzenklappen-montageadapter.md",
+      "gitStatus": "A ",
+      "sha256": "d79db3406baacd437a2e3654e6350a033a979d43d63132cfc05f7459455c60e8"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/sureflap-katzenklappen-tunnel.md",
+      "gitStatus": "A ",
+      "sha256": "f7264e73ae907de21ea6e805300f8942eae6aa40889c7b4839c5d0558ea2fa97"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/sureflap-rfid-halsbandanhaenger.md",
+      "gitStatus": "A ",
+      "sha256": "d2b6443549534356222e5db51f56480fb546ff2e4e9debd4edc6a4ae045badf3"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/surepetcare-hub.md",
+      "gitStatus": "A ",
+      "sha256": "7d634afa0f376455178d5871ec27494c6c393f347ff4b42dc3698bec593bbb45"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/tractive-cat-6-mini-ladekabel.md",
+      "gitStatus": "A ",
+      "sha256": "d1e587453360ce4a3b18b87cf1dcf95081040922be07902f5eeed6e283f42865"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/tractive-cat-6-mini-rogz-halsband.md",
+      "gitStatus": "A ",
+      "sha256": "2861cf4de8976ea3335a1775a9ef2d8d14e38fa458a1742fa3f8641d00ff9af1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-gummiklammern.md",
+      "gitStatus": "A ",
+      "sha256": "d27a6816dd6b0653604dc199deaed4cd75c60eaa3f1cd73b81dc25d889d0f9b3"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-textilklammern.md",
+      "gitStatus": "A ",
+      "sha256": "4c615ce8826af27c4f855040f12a54642ca70380df20b4017c581e59f4ee17eb"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-usb-c-ladekabel.md",
+      "gitStatus": "A ",
+      "sha256": "b280f1cff2fc481fe567a65011d80740fab34134f14f5d827997281d396ee0ea"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-xl-gummiklammern.md",
+      "gitStatus": "A ",
+      "sha256": "217523992bcd83271b540bb67856e6ad035b93fb85417a1d3afb316ceeba5d14"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/weenect-xs-cats-silikonhuellen.md",
+      "gitStatus": "A ",
+      "sha256": "fbac9f992a4c86825d1633095bd2cbed8eeb9e7a4d4bdb6e2d2252729be9c37f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/weenect-xs-dogs-silikonhuellen.md",
+      "gitStatus": "A ",
+      "sha256": "a68dff2b8e412dae8a7932f8aa8b3f22bf5d79cf960ff520dd4bb43ca6ead497"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/weenect-xs-ladekabel.md",
+      "gitStatus": "A ",
+      "sha256": "c4f5f43149e06a19f7eba8076d31ab902877c78e7145431385c057e02066247f"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/weenect-xt-klettverschluesse.md",
+      "gitStatus": "A ",
+      "sha256": "5e61a83706ce8b1c85c6374279fe769a2ed34547d0f9281034cf69a5347f8fab"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/weenect-xt-ladekabel.md",
+      "gitStatus": "A ",
+      "sha256": "61e3c2b9024598774ecacf3bf2f372f131e8fc63dbded0a0bfcef203feece445"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/products/weenect-xt-silikonhuellen.md",
+      "gitStatus": "A ",
+      "sha256": "e1798b751c958d47a60192a3f4188d30c415003449ff7864e6aca9aad093dc67"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/schema/accessory.mjs",
+      "gitStatus": "A ",
+      "sha256": "47fa15ce49896e9ce6ca5260db7b61e8590926c120e1034dda51b5d57a3e5384"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/schema/base.ts",
+      "gitStatus": "M ",
+      "sha256": "6555237ebc0a8b82194caa017e4580e51e440ca9def59fc8efb5d665bc67408b"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/schema/consumables.mjs",
+      "gitStatus": "M ",
+      "sha256": "e7609ec3c994c6ab0f0d47cd3764e46335a020467221e691fab507966369366c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/schema/product.ts",
+      "gitStatus": "M ",
+      "sha256": "d13ac8feae3c1a9593ac3435818f4d0048a674259ee31324638cc7e0088d8f67"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/accessories.mjs",
+      "gitStatus": "A ",
+      "sha256": "c8137ecb50d1b7000fd4b074963322f363b45a90ae0d128a6d4d86d81be208f4"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/accessoryCompatibility.mjs",
+      "gitStatus": "A ",
+      "sha256": "185723e426dd2f7b33dd6ceb62689f824817f3adc337fa5a4e099e146e9c2fd1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/content/registry.ts",
+      "gitStatus": "M ",
+      "sha256": "c67700e1c14d89f05ca5b4c234fa576cca7c555c2100a8c38aa0d02d677bce82"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/content/related.ts",
+      "gitStatus": "M ",
+      "sha256": "97062adac54d505b448e9a05c7a376c980dbf22991e5aa3beccba0b3d4602b44"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/editorialTools.mjs",
+      "gitStatus": "A ",
+      "sha256": "edbd6883761ed70d8c8b8cce057fc6f0a760791a5d26c7a3ec369a474674faf7"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/guideExperience/model.ts",
+      "gitStatus": "M ",
+      "sha256": "a9c411a9d6021e47df61d2a96a18e6864f2bf4808b6988a140465eb7bb65d43c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/buildCategoryProduct.mjs",
+      "gitStatus": "A ",
+      "sha256": "52b4edd726f8af52ca4ec7d0f173f4c78b6261ed427363c5d1d5c94523035283"
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/categoryDecision.mjs",
+      "gitStatus": "A ",
+      "sha256": "53f8649fe504380af578c5025ce75da62dfc7e857722cf99afc4b53b901e2abf"
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+      "gitStatus": "M ",
+      "sha256": "0a2102ef02cf623798d5ace99831a6161522f97eb825a11cf8f751d58bdb90cc"
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+      "gitStatus": "M ",
+      "sha256": "869ff9d890a03be8db1009f824e02906f0702fea2a87d84afed3b6fed070145a"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/[slug].astro",
+      "gitStatus": "M ",
+      "sha256": "ac7dbdbe34a46a49b3229e5c42f4ea39e88b8e9f1e45489653bf626768be0ad8"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/produkt/[product].astro",
+      "gitStatus": "M ",
+      "sha256": "991ab0f2e31612a0cb9532f44f9e2287434e322a3b87a15ae0eeb7135bf8ede1"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro",
+      "gitStatus": "A ",
+      "sha256": "abcc33a9d1aa1794af20a5ba3499900ffbfe28395992fd4672cb6a8f32d9c70c"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/vergleiche/[comparison].astro",
+      "gitStatus": "M ",
+      "sha256": "fc648ec1c93adee032ecda383eca638d2b43a7d42cf42174fa2da75be2bd95f2"
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/zubehoer.astro",
+      "gitStatus": "A ",
+      "sha256": "a7c4d0e3ffd359e76525f0ecde94b12b2b9ac775d8167e54eed5acfe6eb7faaa"
+    },
+    {
+      "file": "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css",
+      "gitStatus": "M ",
+      "sha256": "f0c05e33dda363fe298dc5828d85744ae29a43b05fe0f96c3b30263b34395909"
+    },
+    {
+      "file": "packages/affiliate-core/src/affiliate/networks.mjs",
+      "gitStatus": "M ",
+      "sha256": "e7c97732260463a32203b412f2cf39cff7565bb0ecb9f7ee8b3911cf9fc9a9a3"
+    },
+    {
+      "file": "packages/affiliate-core/src/components/home/HomePage.astro",
+      "gitStatus": "M ",
+      "sha256": "717644e51e846d776ec344aefba3337a6b4ad04b3edfbd87a8306045ba5d7681"
+    }
+  ],
+  "task369ExistingSourceChanges": [
+    {
+      "file": "src/styles/pfotentechnik-home-hero.css",
+      "before": "b3f0935d4babacdc55bb7a8e19b880af31ceeb1808365b400c9a083df4e11b4a",
+      "after": "f0c05e33dda363fe298dc5828d85744ae29a43b05fe0f96c3b30263b34395909"
+    },
+    {
+      "file": "src/components/advisor/DecisionJourney.astro",
+      "before": "ee40b18b6752958455eaca05a6d6f220be3c0178b0537b128f10ec75cf5d98e8",
+      "after": "f6f32fb1c53958ca08bb95d11cf5975c09b81940729b973684412bb0625d468b"
+    },
+    {
+      "file": "src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md",
+      "before": "15f251e63dfa1d453705c92f337c47e1cf1f6f294c427751c0ddebcd06789e1b",
+      "after": "c92621eff50dbfa1f8d8beb6cc9927b2d40f52e896a67dc6cc56996d430aec18"
+    },
+    {
+      "file": "src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md",
+      "before": "f8c573fbbf2ba183a7d566451fb61ce5e933234c0ea2993820e9ad3c0caf0b83",
+      "after": "939e82b03b241f9b788631c423721d2fd1488675bcefa71c9894f4edef5ca5e2"
+    },
+    {
+      "file": "src/content/products/philips-paw0010-wasserfilter.md",
+      "before": "0abf38bc8d557d31e09981c5130715ba75b63ebe8000c9efb8524898f3bad7ee",
+      "after": "1603eb65c8644783d4b395d36bd30abc3f256818fe0a17f812f65b2030f0624e"
+    },
+    {
+      "file": "src/content/products/furbo-360-katzenkamera.md",
+      "before": "de0b34185e70f85c2a45031739a3ed1a40adeac1a6fc3381268181d56ab4a8f0",
+      "after": "8a89f0c66afb6335913c441f59f34bf68a9102ee759f6dd967c0056df88d4199"
+    },
+    {
+      "file": "src/content/products/petkit-petkit-crystal-litter-set.md",
+      "before": "a63cb538f7e1a729a7bf9aadce50bab4bf6334cbff89b2a56bfd0e988f6d7992",
+      "after": "7347489e3b9dc6e9f1a89d6bb9fb3102d492bfd9e18f810101bdd2e13eefa8da"
+    },
+    {
+      "file": "src/content/pages/katzenklappe-in-metalltuer-einbauen.md",
+      "before": "d04eb6c5e8f02dc13b7f7ebeff2531d24b5d861af56893b12d1f2c89bbbdd107",
+      "after": "54eec4cfaf495370f00295e8049c74a69c7c9f68a98d8e7a3e372c8dd8ef4fa5"
+    },
+    {
+      "file": "src/content/pages/automatische-katzentoilette-laufende-kosten.md",
+      "before": "a830d0fd67a4e52eda02b473a9ee3f61d78292f2674df60edbcc50c900af6129",
+      "after": "885ed22ecf34fe2dd051a768feb985bbb301c2fe1bf4651c0da2aad8b55cd314"
+    },
+    {
+      "file": "src/content/pages/gps-tracker-im-ausland.md",
+      "before": "3e2b1a33da629bacb5b7fdbff77970401502ef17151e196d61269961a57ec4b7",
+      "after": "23fb69b6017a2303430bd6a6a1b2159c74e95bf926fb2679f82863a593b58295"
+    },
+    {
+      "file": "src/content/pages/futterautomat-gibt-kein-futter-aus.md",
+      "before": "50207e1e77a38ff7373d0423714a97a54ac23a0e216472f04e6a1d233ae46849",
+      "after": "645e857c555f6391f02c44754c9a90957a189dd4bc73b90708cac134b58f5752"
+    },
+    {
+      "file": "src/content/pages/futterautomat-und-sommerzeit.md",
+      "before": "d44eada6ada77e391c56750dfd0bf8232167734ec4c1239646aff1301a42457c",
+      "after": "f18cbafe30431b2ee1df0a4685e196bed39cf8e32587454dc8f1c478c6ee99a9"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md",
+      "before": "3f9bcac95b58727ff8d4d59ac2d3046f0a649c6292b151485975e7a311929e56",
+      "after": "0779132c7075a03e0e734cb3d9974121a192434d3e5e193b40e4392e019f8ec0"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-verliert-wasser.md",
+      "before": "c654d1ca2ca045769e06fbd2eb86c3320df855c92c28e08ac758974e7640eec6",
+      "after": "cd456b665bb3dc932405524d9c9fa33955eecd5c001df6341800256a3035f37e"
+    },
+    {
+      "file": "src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md",
+      "before": "07dfc6ab3f7b0e93db8f9624cb2d293c1f9a3375229c7eb0c761ab95b974f788",
+      "after": "7e82720e301495c82962dd51b64c2adb7b06c565513def1bb9fb8f5a8b4f17d1"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-stromverbrauch.md",
+      "before": "b9b954073a61688f2012332a24360823335cdad38e3cda7fd5e8971a3202eec4",
+      "after": "2f87d9ce4af61b68b8e8d9bf3cc6754297c9fb42a2faf6d8efbca547d5deed5c"
+    },
+    {
+      "file": "src/content/pages/katzenklappe-erkennt-chip-nicht.md",
+      "before": "005f74a94f0bf4467c3af80329f505000222e18ce7b77d9b30f79a60ab2c9ef0",
+      "after": "7ac20efd97b34c67db27fe8a6f90d262b2417c26d4b4d53f1c798d7b73fff670"
+    },
+    {
+      "file": "src/content/pages/gps-tracker-akku-schnell-leer.md",
+      "before": "f352c84e537aee112a03156a3be1f6e6d8711c36f830b5795862d1b1645c3aac",
+      "after": "ed8a9cecd89c85bbd9d2eff2aafac2b09f62607d3b81708f156d8f9f6d098591"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md",
+      "before": "e574e3809e17c04e3ba998a96659fefeefa3e3eae81358135d8d88e84f133c40",
+      "after": "dd9abcc54e863872796b9045ab2a14c0c079937cfd7915ea35ff6dfb11cfd855"
+    },
+    {
+      "file": "src/content/pages/katzenklappe-in-glas-einbauen.md",
+      "before": "ed7f741d8729026f1b6e6f2780055dfad3b581003306e8e4c959bca1d13859a2",
+      "after": "7975a59c9dd9e95ea95cd4176a9df98ce22608c346046492dbe700f5a5d8bb50"
+    },
+    {
+      "file": "src/content/pages/gps-tracker-richtig-laden.md",
+      "before": "d5ecf4e91cb2d11506cace14e8b03094c4eeb8caf9a269e39f162e6e87ed3f3b",
+      "after": "bafcb4a0ec96791fd9051a0219b2902f87d815d79a53f5f2a821a24805ffb60e"
+    },
+    {
+      "file": "src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md",
+      "before": "01344fd1c3765e219cbd5689d14cb5b21b42ad4275971be7bd46e79762f4f8d4",
+      "after": "9748a2a3cae80aaf6d7b411794e49055ddad27680c95eac00f8a27f620cfd743"
+    },
+    {
+      "file": "../../packages/affiliate-core/src/components/home/HomePage.astro",
+      "before": "5f326c577973f072d48a8f704efd8f1f64207f09692c51b20940dd26b5fe8b33",
+      "after": "717644e51e846d776ec344aefba3337a6b4ad04b3edfbd87a8306045ba5d7681",
+      "scope": "Baseline immediately before the concrete accessibility fix; outside initial app-only snapshot."
+    }
+  ],
+  "task369ReviewArtifacts": [
+    {
+      "file": "scripts/integrated-release-36.9/accessory-review.mjs",
+      "bytes": 6766,
+      "sha256": "b74a1565137e217f3b09dd2dcfa171ee4b39b302b9a34784dff14e52513ab111"
+    },
+    {
+      "file": "scripts/integrated-release-36.9/classify-tests.py",
+      "bytes": 4580,
+      "sha256": "e32e220be3471776cbc1499d6d58c30601c6001133e594feb1bdd9989bbb5228"
+    },
+    {
+      "file": "scripts/integrated-release-36.9/editorial-fixes.mjs",
+      "bytes": 3262,
+      "sha256": "d5dd0a4c980cec07118490c98758ef07cacf6a056ba9e78829c02f01f0f3e3da"
+    },
+    {
+      "file": "scripts/integrated-release-36.9/editorial-review.mjs",
+      "bytes": 8244,
+      "sha256": "b0b9d8b83bc0b3195484a7a800fc248616095639b60175007fc56d8f86338759"
+    },
+    {
+      "file": "scripts/integrated-release-36.9/final-proof.mjs",
+      "bytes": 8073,
+      "sha256": "5b919dda0eda27e9adbbcd10fec41122f59be3d578078f8fafdafda37cc9460e"
+    },
+    {
+      "file": "scripts/integrated-release-36.9/lighthouse.mjs",
+      "bytes": 3064,
+      "sha256": "64d58ceb574f8f436cc407299afe0e7baf441d428dad8dedd07007e62d24be29"
+    },
+    {
+      "file": "scripts/integrated-release-36.9/public-inventory.mjs",
+      "bytes": 5230,
+      "sha256": "efd7c840a84e6e8855abf8572bc1ad1cd910b6a8363cb30d5ac94c7b10ca7a58"
+    },
+    {
+      "file": "reports/integrated-release-36.9/README.md",
+      "bytes": 14894,
+      "sha256": "8da25b525ba561284d0b1742ba36be207f631f3e7ef2a54a3db9b55e4db93fe1"
+    },
+    {
+      "file": "reports/integrated-release-36.9/acceptance.json",
+      "bytes": 4232,
+      "sha256": "975da548eba03a820afdeba92e78314299dcbc6cebb2939ec46409aad4ff42fd"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/catit-pixi-trinkbrunnenfilter-1440-dark.png",
+      "bytes": 144661,
+      "sha256": "5669ae3fc728b7476743088db18030eca01ce8c9c5fe49ae02ccd7b52d40efb8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/catit-pixi-trinkbrunnenfilter-1440-light.png",
+      "bytes": 143856,
+      "sha256": "ab61de70273401232ba2272645ffbe5213c21b460108cd3df06a825a7b81f328"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/catit-pixi-trinkbrunnenfilter-390-dark.png",
+      "bytes": 69963,
+      "sha256": "3e4d1e4f2b5f8e64200ee25533d1decbec1f3eacb9eeacb73f3530f408eada38"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/catit-pixi-trinkbrunnenfilter-390-light.png",
+      "bytes": 68115,
+      "sha256": "94c017ad96124e1becd31c2e292a49d8a5cdd0eff60f160113849b7df6a96dd0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-dark-conditional.png",
+      "bytes": 175303,
+      "sha256": "d6404e56621b3f3d5a51fdf5b7ecd681d0165ba204d9c863ffafd1848c9fad9e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-dark-costs.png",
+      "bytes": 175016,
+      "sha256": "cb8778a2d3cbc5db0099874e860b2e753bccef2e2f4890d9d3cd3851f88be69e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-dark-dog6.png",
+      "bytes": 149651,
+      "sha256": "68192817737b17a1c686cca2bc5592d607770b48a99d48c76a99140dfdb71463"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-dark-entry.png",
+      "bytes": 177000,
+      "sha256": "28a50f982d9814c412545538067161750c6621ccc38af3ea9eed0c3a7fcccd09"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-light-conditional.png",
+      "bytes": 173701,
+      "sha256": "a8ab1cc20d4f8d81253bf5c71505489c78be96560ac9a05730a9de034b4d0368"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-light-costs.png",
+      "bytes": 172242,
+      "sha256": "498dd2636664090821a529da2a1655ccf37af0c3c8d5696da17e3d45c1918270"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-light-dog6.png",
+      "bytes": 147887,
+      "sha256": "94dd6c5a2dd4e8f5f8451d81d8576a3b13d6aa8d91f4baac4ac97d2ee013d44d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-1440-light-entry.png",
+      "bytes": 174312,
+      "sha256": "8f3507cee0bd882b704b1c0b154169aa5b086ef8f1dbac70b3808e44a929856b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-dark-conditional.png",
+      "bytes": 74611,
+      "sha256": "0b7141758a1cea383a958b0cf017d7df9624b6fc81882be6def058b0666c00ec"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-dark-costs.png",
+      "bytes": 67951,
+      "sha256": "1bf0cc067cf3a10b3380ed584a3f68430a3b55252daef71873701cf2bd3ed081"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-dark-dog6.png",
+      "bytes": 75034,
+      "sha256": "c1b2531d1d7f3cbb6de3662567c9fe1871e7e5e4a207a8d39915ee91154f66db"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-dark-entry.png",
+      "bytes": 65452,
+      "sha256": "c99931f324a5cd06410b08a86293d2cf2200c2dd45d7a134bf658dcaafa3a657"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-light-conditional.png",
+      "bytes": 73655,
+      "sha256": "4fc9f920cd74393ce92bd80035a4ba4e560df48271925f1293d8cad9fb628bc0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-light-costs.png",
+      "bytes": 66598,
+      "sha256": "372746aed0a4635c2610312a4af75734b8bf7395933ebeecb6ca020acc81a81f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-light-dog6.png",
+      "bytes": 73553,
+      "sha256": "7a30b97337c2fa8d7ab9828f46e1b62dc00ecfd62974c855c86a107c07f01de9"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-320-light-entry.png",
+      "bytes": 64141,
+      "sha256": "e2fe6cc116660286eb9ecc792465f43bb79d2a1daea26020f53972a35ef2d009"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-dark-conditional.png",
+      "bytes": 83148,
+      "sha256": "a57e36a25ed84b51f62a0f7005c70ebd86be0aa7a7a6fa9e9d9f51365883e9c3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-dark-costs.png",
+      "bytes": 76627,
+      "sha256": "9dfc87a130d08e1138139801c77b064dbe1b98308b49bb2b8c05217cf20ac24b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-dark-dog6.png",
+      "bytes": 78179,
+      "sha256": "51f5b869be05967fccaaf1a36a0330d00a0e6af75ec70ab71b60fcb0f7bb1b3d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-dark-entry.png",
+      "bytes": 68688,
+      "sha256": "6b1c72698498e77019d1cc580415852c1367bc4d1759f115efd7bea353ced374"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-light-conditional.png",
+      "bytes": 81834,
+      "sha256": "285e65c3b0d8cf579f8787df423ec21fcc3db53d68c0f41fda6abd563fc709d0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-light-costs.png",
+      "bytes": 75441,
+      "sha256": "95ce6ae13ea010973220fafd2ebc8d8b321afabe508eed64fc0489e665dd4b8d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-light-dog6.png",
+      "bytes": 76490,
+      "sha256": "e0905976ce21d3cb334761eb71ff4092b6c3ff70f84588e64fdf59cc34b1a082"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-390-light-entry.png",
+      "bytes": 67261,
+      "sha256": "50ac6a9159e8b5f65b2c7b52675834811a2d540574b72fa2bee6e20adf5425c8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/finder-no-javascript.png",
+      "bytes": 50747,
+      "sha256": "9cf0e986063785c035cce9b6c630152572321f1abd94852a19db0b5da4c4e379"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/petlibro-dockstream-2-smart-1440-dark.png",
+      "bytes": 137193,
+      "sha256": "f262ab5c1010c204e42d1d33f421c475c18204c8e4993780b1bbeefaaeac9f98"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/petlibro-dockstream-2-smart-1440-light.png",
+      "bytes": 135829,
+      "sha256": "d717d2ebfe7fcdbb5bea2716d32ace9fe4300d173f2b9a7446c5f5cfa3a79800"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/petlibro-dockstream-2-smart-390-dark.png",
+      "bytes": 85675,
+      "sha256": "a34eda126b4e79c93a75ce289908577e06f295d8fa1b0eb0fdbacff09d22310e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/petlibro-dockstream-2-smart-390-light.png",
+      "bytes": 84053,
+      "sha256": "ce09cd3ba1d48accda3a43d405a89bb05aa027e528fbf29edaebd79415963966"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/results.json",
+      "bytes": 14750,
+      "sha256": "27a52fc34d2979caf4805199721c446881a657b5cf17e02d2e33838cfe7c60bc"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/slofe3d-surefeed-napfadapter-1440-dark.png",
+      "bytes": 151292,
+      "sha256": "66f27c8842d8fa0ac3ff54b44e1eafd3ad5cf331e235153f217bf41bbb83a6ab"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/slofe3d-surefeed-napfadapter-1440-light.png",
+      "bytes": 150650,
+      "sha256": "8426fc20f0ee3a45de2ff323c049a0e35da6b5ea4212103ccfa29e2adfc4fc5b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/slofe3d-surefeed-napfadapter-390-dark.png",
+      "bytes": 73512,
+      "sha256": "83f02dee0adfa8495770e19ffb8a178678e410be768df99dab06f6f30405f9f3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/slofe3d-surefeed-napfadapter-390-light.png",
+      "bytes": 71841,
+      "sha256": "c09f1354704168c06feceb042efd1386497264f1f32686718b3c0cb7e075cdf3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/sureflap-ersatz-kunststoffklappe-1440-dark.png",
+      "bytes": 180560,
+      "sha256": "ed6b34377523b09c03e9e9b21546ca44e46d22e736e50aa3f97558188c44e47c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/sureflap-ersatz-kunststoffklappe-1440-light.png",
+      "bytes": 180302,
+      "sha256": "5b1d23a6da7c3c75b4bfad638f76b871f10e7c7c512d2929f45ca1d70320707e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/sureflap-ersatz-kunststoffklappe-390-dark.png",
+      "bytes": 76571,
+      "sha256": "1159a8564d0f976f446d7816f6e69e1bd4b514a357b15518e3f7f2f21d140b9c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessories/browser/sureflap-ersatz-kunststoffklappe-390-light.png",
+      "bytes": 74138,
+      "sha256": "1f1abd79da1fd44c78191e7b0d28b88aeaeeeb8f07767793d9e880fce2f7c877"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessory-browser.log",
+      "bytes": 97,
+      "sha256": "a4aaaf395a5aa8ac32415ca1310e23400544c60770ebcda1587b171452499c16"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessory-review.json",
+      "bytes": 272713,
+      "sha256": "c929d433280a9a91864ca5c224686167830cb1a816eeba0d1d23643d2dba601b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessory-review.log",
+      "bytes": 694,
+      "sha256": "1c47eee0bd00205047b0e57215b045e745c1b6512483025cecd326b00c3595b4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessory-review.md",
+      "bytes": 81956,
+      "sha256": "c1833967aa16f5dc13ab9817d4414cadbaa382e6c46a5be0c4f3422f820d4613"
+    },
+    {
+      "file": "reports/integrated-release-36.9/accessory-source-review.json",
+      "bytes": 212341,
+      "sha256": "1e7a219f657f40b15cf1c64b3f140c961ed49b696cc0b13b1c98ee9f93b8e2ec"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_automatische-katzentoiletten_1440-dark.png",
+      "bytes": 204132,
+      "sha256": "c82416bb6c1f7f8541c0f618480b6900120ef82badea1cc030f0873aaea57865"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_automatische-katzentoiletten_1440-light.png",
+      "bytes": 203899,
+      "sha256": "1fa98bf1b128783ba5259b09c9ddd35036ac98fe09dd8eb765e87452525ba2ce"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_automatische-katzentoiletten_390-dark.png",
+      "bytes": 94016,
+      "sha256": "e40086b781809fd4e6737ad0ae70308eebe7207cc8e35fa3c3e404f96545304d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_automatische-katzentoiletten_390-light.png",
+      "bytes": 93321,
+      "sha256": "0e9514b42b2f74297d88668fa9af858b92de5c6fc25496565651d71f100b7ac8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_gps-tracker_1440-dark.png",
+      "bytes": 281778,
+      "sha256": "0d69dff4a28061f52ab35b304fa4335e726d1814200a5a61b816f41e353c7d45"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_gps-tracker_1440-light.png",
+      "bytes": 281130,
+      "sha256": "2b31510f5f44de2a658c03b7e8a73da34d975209292d99b98e8465b14bb033be"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_gps-tracker_390-dark.png",
+      "bytes": 123781,
+      "sha256": "041f55ffbd1d1241690baa6a6f9b7faad8f8126c4de8a4ab2b4075755533e507"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_gps-tracker_390-light.png",
+      "bytes": 123352,
+      "sha256": "9519c9d5d7725c72c5728bc85505e34ea613c9635526579cb84b2a6fe56970cb"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_haustierkameras_1440-dark.png",
+      "bytes": 160473,
+      "sha256": "eb68b9166b2563d9e9bd8442cb9ade5e3380b91c262de0603da6db511472a306"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_haustierkameras_1440-light.png",
+      "bytes": 159923,
+      "sha256": "a703ba13a129858e9eaf75693248106a769dcff9b259410421a919f651288e9f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_haustierkameras_390-dark.png",
+      "bytes": 81853,
+      "sha256": "74a6e9b5e68fcb4afe9a73c21fe9e373c482189208a21639e1079a19b12fa668"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_haustierkameras_390-light.png",
+      "bytes": 81271,
+      "sha256": "3b0e710299157ff86c5dced3358943cb53439268f9bf23f7fbcac34d0cce621c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzenklappen_1440-dark.png",
+      "bytes": 160247,
+      "sha256": "e04173b6fc2e340a767f38396abaf59ae183ffd17a9bb586765704809cef538f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzenklappen_1440-light.png",
+      "bytes": 159887,
+      "sha256": "1eb22a37a011cde1a26922e00041136d0cec23d91e4339cc737508b10ee0e686"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzenklappen_390-dark.png",
+      "bytes": 79850,
+      "sha256": "5786327ab078ca2ffce17e86a0cb754be3e532e1b7b38ea04f4995bd6f657e57"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzenklappen_390-light.png",
+      "bytes": 79568,
+      "sha256": "d098597022f43cc8d2804a595c99ec3c37f80639e068fd2aa6feb95b7f5273d2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-pumpe-laeuft-nicht_1440-dark.png",
+      "bytes": 142652,
+      "sha256": "84c09ad96edf7aaf42559a6d220fafa8e9f5824277555934d4f9a9544329bae3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-pumpe-laeuft-nicht_1440-light.png",
+      "bytes": 141539,
+      "sha256": "2c050365b395cffab0efff336425ec747e2baba8febb4698490f339ba0b0552a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-pumpe-laeuft-nicht_390-dark.png",
+      "bytes": 66235,
+      "sha256": "966e9f98ab51bdd231776fdd52b6601dbaaaf668c14c49e497f611ed204728ee"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-pumpe-laeuft-nicht_390-light.png",
+      "bytes": 65691,
+      "sha256": "9f23089b8876954cfce52e1a33f3c129bdf74eb3217aa3a16c095bd169acda6a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-stromverbrauch_1440-dark.png",
+      "bytes": 136304,
+      "sha256": "7d39672f0da52d6c248c36124462a09cd984e3c3ce7ee074765d1b60adb0dd16"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-stromverbrauch_1440-light.png",
+      "bytes": 135037,
+      "sha256": "f66876f328736f4254ce66d66ed46e96a958fce9c1074f54e4d1057eb2166cfe"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-stromverbrauch_390-dark.png",
+      "bytes": 69234,
+      "sha256": "3df6ebc4d7b6a6d93fe5158a00423b1585bdf26150d475c49c8d514d5c6d6847"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_katzentrinkbrunnen-stromverbrauch_390-light.png",
+      "bytes": 68771,
+      "sha256": "355d409b3ceef94e32acf3cd1a9a2943839199b16bb270133ec7de29f1d969b2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_kaufberatung_1440-dark.png",
+      "bytes": 127704,
+      "sha256": "ffa8e4b5ed2d9b3df8c2249282abbe42dafb2d006f3d9c127352adb3bbe8b36b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_kaufberatung_1440-light.png",
+      "bytes": 126337,
+      "sha256": "8f46f024d486f39e5689249ff9509ef8d5d2b5a962fd5c2adc2da80fb5b35744"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_kaufberatung_390-dark.png",
+      "bytes": 72009,
+      "sha256": "15a0a17271f0b770dbee768c2b8794929547b4ed77971f9e76c2ca5e213de9ea"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_kaufberatung_390-light.png",
+      "bytes": 70787,
+      "sha256": "9245f36122e6476d29b87119da40ac16e2a2115f202b15cac3a5a16cde2917a4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_catit-pixi-trinkbrunnenfilter_1440-dark.png",
+      "bytes": 144661,
+      "sha256": "5669ae3fc728b7476743088db18030eca01ce8c9c5fe49ae02ccd7b52d40efb8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_catit-pixi-trinkbrunnenfilter_1440-light.png",
+      "bytes": 143856,
+      "sha256": "ab61de70273401232ba2272645ffbe5213c21b460108cd3df06a825a7b81f328"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_catit-pixi-trinkbrunnenfilter_390-dark.png",
+      "bytes": 69963,
+      "sha256": "3e4d1e4f2b5f8e64200ee25533d1decbec1f3eacb9eeacb73f3530f408eada38"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_catit-pixi-trinkbrunnenfilter_390-light.png",
+      "bytes": 68115,
+      "sha256": "94c017ad96124e1becd31c2e292a49d8a5cdd0eff60f160113849b7df6a96dd0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_petlibro-dockstream-2-smart_1440-dark.png",
+      "bytes": 371304,
+      "sha256": "256efc8500b13b93d05adb1da48a47f6208c23c3eeea89fd578d1f752c95eba8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_petlibro-dockstream-2-smart_1440-light.png",
+      "bytes": 370930,
+      "sha256": "84518f91a6fe6da9c85f99ccf784df5a2d171f94a6777ff152f8e8c5c7ba03b6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_petlibro-dockstream-2-smart_390-dark.png",
+      "bytes": 156007,
+      "sha256": "86f59e51c60da5bbad7f32e2778ea06d3500f843b91a2554a0d04eee3be942cf"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_petlibro-dockstream-2-smart_390-light.png",
+      "bytes": 155559,
+      "sha256": "aab36cca72641b2dfd5dd47a028c31a26b3dc0f62499850fc1ad4e777fea0d34"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_tractive-dog-6_1440-dark.png",
+      "bytes": 387700,
+      "sha256": "ade512733ff85ffd162aee52c4de76124e79c3fb1eb9336ae77edd7aaa3732a8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_tractive-dog-6_1440-light.png",
+      "bytes": 386642,
+      "sha256": "ab0867af35bd0f7acab0ab8b6cb69ead74f09c7432ef15f7e10c26bc2026425b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_tractive-dog-6_390-dark.png",
+      "bytes": 175402,
+      "sha256": "7efd4508ff412149aa1f6c9fed51ed32c757ef9d57167901983f127f159385b2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_produkt_tractive-dog-6_390-light.png",
+      "bytes": 174759,
+      "sha256": "99adade39f41fe03df955c8a28d2c6dac7d29ccfeda649530f0a5210d6aed816"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_so-bewerten-wir_1440-dark.png",
+      "bytes": 109380,
+      "sha256": "3cf9ef8f68e5dd3b6974a1d3beb147b9dfdb4356899f2f2a56a762b175e6d244"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_so-bewerten-wir_1440-light.png",
+      "bytes": 109167,
+      "sha256": "501a53d346dbc2de67b79242473db274e279ce2ec4bcf1aa303ce107a22e09af"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_so-bewerten-wir_390-dark.png",
+      "bytes": 76708,
+      "sha256": "18d73fcd397b1e712aefcacd88123e1d87eeff22a6c497852a4295de2ca91f46"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_so-bewerten-wir_390-light.png",
+      "bytes": 76142,
+      "sha256": "9ae7d1dda5d086e77d370db4fa5f4eaa09c29d708d33760fbbd169f694a2ea3c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_trinkbrunnen_1440-dark.png",
+      "bytes": 202391,
+      "sha256": "26cc19f30dd3575bbb0151e4be0644708e9f656deb0decdbeef2c9625162113c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_trinkbrunnen_1440-light.png",
+      "bytes": 202197,
+      "sha256": "3120eefd84b7fd22fb5e2184aa7e29e3b5791a166aaa02865cbc820b8d72a3a4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_trinkbrunnen_390-dark.png",
+      "bytes": 90326,
+      "sha256": "2b7b545fc9ab96b040aea6ae325fd24e3411ad70ed77b5867d4195ac11d52443"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_trinkbrunnen_390-light.png",
+      "bytes": 90117,
+      "sha256": "f949222cfe5ce559eed7fad6fbe707d17ab7f1a5d8593cb92081188c88ed1185"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_1440-dark.png",
+      "bytes": 101228,
+      "sha256": "4849894e88ee9069e2e9e6dbc0ab274c16ade545886ab75a4bc97a898d302906"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_1440-light.png",
+      "bytes": 238240,
+      "sha256": "300c8688e0318f8d293aa89a178d58535ccfbb858ff95509062222659ed98aeb"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_390-dark.png",
+      "bytes": 72107,
+      "sha256": "83e71047d1c9ae06d3886fff725ed1593eb52968d2b251a4d5f53ca314196304"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_390-light.png",
+      "bytes": 126784,
+      "sha256": "530f0418c0d7e911b5ce98fdb27719cbbf032cf7744883e0e229473ea207fc24"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-automatische-katzentoiletten_1440-dark.png",
+      "bytes": 224560,
+      "sha256": "23221648fd8fe6ea80ba3e624220e9fa519dbb154523516a3bb0db4dfc5a16e4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-automatische-katzentoiletten_1440-light.png",
+      "bytes": 221305,
+      "sha256": "f48cda7ffdc4f89ccc9440a24b33ed351163f4c2af1fff6a7ac80a13ea93ff77"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-automatische-katzentoiletten_390-dark.png",
+      "bytes": 78912,
+      "sha256": "675f3b82ff9e0592fc624b7504c265124c8ef30a6d8a9816335daf11e4a33758"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-automatische-katzentoiletten_390-light.png",
+      "bytes": 76824,
+      "sha256": "aa116066c6cd1401eb56e95be3b6b97070b8c871cb652a76bd07fb9f26566432"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-futterautomaten-fuer-katzen_1440-dark.png",
+      "bytes": 195261,
+      "sha256": "0a6ca6887fb511862596bdef03cdf4a526bf0f00c9d13cb13e0a087e25d1ce14"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-futterautomaten-fuer-katzen_1440-light.png",
+      "bytes": 193332,
+      "sha256": "dcd708ff3bcd3ad65367e35f36185a035e04c9554b109ba7a7da45232941b3fc"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-futterautomaten-fuer-katzen_390-dark.png",
+      "bytes": 76813,
+      "sha256": "f77f40a62b2addb418cdddb039087735c38e6baeb7a3c4ca143d4b274c13a309"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-futterautomaten-fuer-katzen_390-light.png",
+      "bytes": 74954,
+      "sha256": "0716f76b131ad0887c3a685f56ec4af27cfdd7d749ef8f7c142f615cdccdceb0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-gps-tracker-fuer-hunde_1440-dark.png",
+      "bytes": 232036,
+      "sha256": "dd78b23fd758ba16d3840192ab6fc1f275b616e23b8eb3f4a9b3dbb102312d0e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-gps-tracker-fuer-hunde_1440-light.png",
+      "bytes": 228801,
+      "sha256": "969289e0599937f2b4bbb7eda7b9d8b79b1d3cf7c5b78e304b002a5cc06a80aa"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-gps-tracker-fuer-hunde_390-dark.png",
+      "bytes": 82342,
+      "sha256": "0de7fc9fc327f50a137358155536efbb298abec0775c02def65773f55ff26d74"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-gps-tracker-fuer-hunde_390-light.png",
+      "bytes": 80215,
+      "sha256": "66835095101e22dfc3f972fa900d6ad44d68eecd5fe78752080e3df41cf4f2e2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-haustierkameras_1440-dark.png",
+      "bytes": 226736,
+      "sha256": "231039e38f6586db732590653d6ece5a3ee8ec43181935e7e668ea23b714d8b3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-haustierkameras_1440-light.png",
+      "bytes": 223436,
+      "sha256": "09e15fd60c801d7f1a1ae5274ba5f4f905a3f9a4df0d8a9a9f2a76a7e9acf179"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-haustierkameras_390-dark.png",
+      "bytes": 78631,
+      "sha256": "06cf1138bf791c93fa264afcebf454dc9db8f8c203754d7594a8e4002f21667b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-haustierkameras_390-light.png",
+      "bytes": 76316,
+      "sha256": "2210de03f48bee974f984487b2f6e446bc9a31bddeb22181baa72253a72f4c15"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-mikrochip-katzenklappen_1440-dark.png",
+      "bytes": 204388,
+      "sha256": "7b424794dcdaba72dff7ef91ec24a6ad48f85e5d6867cdef867f6a98232ffb41"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-mikrochip-katzenklappen_1440-light.png",
+      "bytes": 199956,
+      "sha256": "6eff2a860f7c0327384f3a44bf2a61fe562743b904261395268578854b1592b4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-mikrochip-katzenklappen_390-dark.png",
+      "bytes": 75719,
+      "sha256": "cef3033a0847d9ad6251630bd24c9849a913bff19c8e2800f698f94726535af8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-mikrochip-katzenklappen_390-light.png",
+      "bytes": 73709,
+      "sha256": "75563d7c74241269b14aaa2ab8345b5e137b63641b35e28c2e951114f6354bbb"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-trinkbrunnen-fuer-katzen_1440-dark.png",
+      "bytes": 237425,
+      "sha256": "dd4622e0705038599461c941b19d2a39b3539eb1e3540b2b0b9fbff351c52909"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-trinkbrunnen-fuer-katzen_1440-light.png",
+      "bytes": 234564,
+      "sha256": "6da9d59d79783cddf79071909178c7ac3d6db7be3a0a279749a95a51e1800f9b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-trinkbrunnen-fuer-katzen_390-dark.png",
+      "bytes": 80932,
+      "sha256": "dd146582dfd454f70b1b50861c1bbceceaeec48b2960819663624b58af85cfa0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_vergleiche_beste-trinkbrunnen-fuer-katzen_390-light.png",
+      "bytes": 78953,
+      "sha256": "e2d87f76f70f73fa5dd2f3e14901ea823b62f1b578f6794aac3e68b9acb28082"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_wissen_1440-dark.png",
+      "bytes": 271868,
+      "sha256": "ccfac989adcc0c66a5405e2e71a79949173bc693eb003b7830f9035c5fa78234"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_wissen_1440-light.png",
+      "bytes": 274529,
+      "sha256": "23b235ffac13221a769b2808b2d2a89ff37eda80b5de753bfaaac099b8ad0b67"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_wissen_390-dark.png",
+      "bytes": 109848,
+      "sha256": "56a2fcc1cc0ab2ef7686fc28a62f190d52f645fca18d81c0652be17bcd131076"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_wissen_390-light.png",
+      "bytes": 104994,
+      "sha256": "e49b506ca085879f8c326bc87f8e3138208139a7ba24c996bc1b6c2fb751275c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_zubehoer_1440-dark.png",
+      "bytes": 177000,
+      "sha256": "28a50f982d9814c412545538067161750c6621ccc38af3ea9eed0c3a7fcccd09"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_zubehoer_1440-light.png",
+      "bytes": 174312,
+      "sha256": "8f3507cee0bd882b704b1c0b154169aa5b086ef8f1dbac70b3808e44a929856b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_zubehoer_390-dark.png",
+      "bytes": 68688,
+      "sha256": "6b1c72698498e77019d1cc580415852c1367bc4d1759f115efd7bea353ced374"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/_zubehoer_390-light.png",
+      "bytes": 67261,
+      "sha256": "50ac6a9159e8b5f65b2c7b52675834811a2d540574b72fa2bee6e20adf5425c8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/home-1440-dark.png",
+      "bytes": 1001298,
+      "sha256": "4f3d9f4cf01175c585ad9283589efe6f51ff3d565b106729d7acfd1a0817b300"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/home-1440-light.png",
+      "bytes": 1001244,
+      "sha256": "59b2c132539ee1961640c7dc57525cdcec0f649c602a37d41abb0f183e2d98ad"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/home-390-dark.png",
+      "bytes": 183710,
+      "sha256": "d35b7337f251cc0d5fc2944c10aea344254ee00382aebae2b3fa9c5eeeeba3ef"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/home-390-light.png",
+      "bytes": 183660,
+      "sha256": "009aaea7e5ea3e7d978155ebd71941e052bd0e97fac5f8e476d065f2b61ab5a3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/results.json",
+      "bytes": 38929,
+      "sha256": "0eac1a4ac019f1aa267ef9a983a2999fd94565598ccda511cfe26a0f4c506cb5"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/small-_.png",
+      "bytes": 163553,
+      "sha256": "62e25a36238e9ddbb87da613200804a89fbd5338d9b313d302b2bed2f5d89e37"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/small-_kaufberatung_.png",
+      "bytes": 64982,
+      "sha256": "8d481e8e9418de3dfcd4db42e30360531f3171924bd5ffac8dd9ad067e85baff"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/small-_vergleiche_beste-gps-tracker-fuer-hunde_.png",
+      "bytes": 74915,
+      "sha256": "e2037c53abc25a58459433493cde4ee3af0543a1b358bf2ae59be40f8098a299"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser/small-_zubehoer_.png",
+      "bytes": 65452,
+      "sha256": "c99931f324a5cd06410b08a86293d2cf2200c2dd45d7a134bf658dcaafa3a657"
+    },
+    {
+      "file": "reports/integrated-release-36.9/browser.log",
+      "bytes": 49,
+      "sha256": "2408e0788aefafdaedea2b6b46120f10dc1c98355207c7d78aa1a98d864a754b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/build-final.log",
+      "bytes": 513558,
+      "sha256": "84db4c9e5b9cb5796b4953df6c5c812fb3c21b0af52f34783929482f6c9bf5c7"
+    },
+    {
+      "file": "reports/integrated-release-36.9/build.log",
+      "bytes": 513029,
+      "sha256": "a95117db3452eb9f478a68171c663624b59d2fb61a1d209e89facd75c56f2046"
+    },
+    {
+      "file": "reports/integrated-release-36.9/commerce-and-costs.json",
+      "bytes": 124417,
+      "sha256": "65da0815c04cae2be513b130db4892100a0b21025d9c24f8f341201d5c2a8368"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-1440-light-diagram.png",
+      "bytes": 159653,
+      "sha256": "9d36cadd05d834d71dfef98a87a944550d3be74aac169ee1a8fa2f6f43371834"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-1440-light-hero.png",
+      "bytes": 144402,
+      "sha256": "4831466927b653048ced2ba09710733205d254cc385aa783b1ef37e03ced95e6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-320-dark-diagram.png",
+      "bytes": 67300,
+      "sha256": "0d067dfd21d9556e30a018e79d6536a2468cb2e404bdb8463e8eac211a4fe4b7"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-320-dark-hero.png",
+      "bytes": 62711,
+      "sha256": "ad0ef0d3f69d052082b9eadbb29f586d44c3bbcfdb6f35ab3f6c0a7f51c672cf"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-390-light-diagram.png",
+      "bytes": 85434,
+      "sha256": "08dc10aace895cecf8aa85bbb168d4b8a8b66da20df9fb038b8fcd35cbc5d54c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-390-light-hero-image.png",
+      "bytes": 52941,
+      "sha256": "ff7ec6e8acd8807bc1e611087055772eb6fc4d8cf0c1e16268912614bcedf54c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-laufende-kosten-390-light-hero.png",
+      "bytes": 67531,
+      "sha256": "5ec4953f30fe4c8dad8923d1bed08ebde15d80f1bf5360e9c441e2de418eb2f6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-ohne-spezialstreu-1440-light-diagram.png",
+      "bytes": 131306,
+      "sha256": "398411973099811866dbc89a913ac93991480906f49acb58d202da9358282c74"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-ohne-spezialstreu-1440-light-hero.png",
+      "bytes": 154023,
+      "sha256": "5791d971aba9d6c2f61a7e7ef0b37d163bc33326c5e6b04e34ec45948a554330"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-ohne-spezialstreu-390-light-diagram.png",
+      "bytes": 75682,
+      "sha256": "a4c8d72a3cdf5cb960aa533e1eabae5dd93a48a68465ac3513fe9087e3582a0e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-ohne-spezialstreu-390-light-hero-image.png",
+      "bytes": 48580,
+      "sha256": "86f7122ac13f4e75c61131e936742d34721604f68442f4ed9e28d8e60f9bbb16"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/automatische-katzentoilette-ohne-spezialstreu-390-light-hero.png",
+      "bytes": 73993,
+      "sha256": "1ff5a2a96011afea66ccc1d2c6685c271fba5dc992bcdcb741c5b902b89d6a09"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-gibt-kein-futter-aus-1440-light-diagram.png",
+      "bytes": 144817,
+      "sha256": "6795480f581aa87b042e439030c00a95c8c2746fe01507e021f822eb3b57e14c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-gibt-kein-futter-aus-1440-light-hero.png",
+      "bytes": 133025,
+      "sha256": "6d2382c884fd65b06a373f79dec72d1a03d198fe8815f2586750816d26469724"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-gibt-kein-futter-aus-390-light-diagram.png",
+      "bytes": 73158,
+      "sha256": "0c7ae0e84e611dea311c66ec7e35e05b0c04df33c2c3a6ede427e6463ccf3d40"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-gibt-kein-futter-aus-390-light-hero-image.png",
+      "bytes": 48635,
+      "sha256": "bfd454ddcc97f131b9325cec65b371c35687636ca8f526225d2d04ded3014203"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-gibt-kein-futter-aus-390-light-hero.png",
+      "bytes": 64345,
+      "sha256": "02130fed6e725bfa8637065b487f7931a2f8a56231f03cdae2d27241f3a8a20c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-gibt-kein-futter-aus-decision-tree.png",
+      "bytes": 96712,
+      "sha256": "956be7a22331d16bba771e6de15dda7aa39e8078ff5073aa302736058ec19ea0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-und-sommerzeit-1440-light-diagram.png",
+      "bytes": 165974,
+      "sha256": "cd3653351799b1336348707480563a4424a1f9b78feab47464fcffd319eb0672"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-und-sommerzeit-1440-light-hero.png",
+      "bytes": 143084,
+      "sha256": "258aad5be373a02f775c2775094a19082a70f70c3f64ef763385f866a805957e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-und-sommerzeit-390-light-diagram.png",
+      "bytes": 90217,
+      "sha256": "7fe1bdb85c0b15cb80ca08c5cb05dbab8765f70dd3c6612a7808b46d76e03f01"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-und-sommerzeit-390-light-hero-image.png",
+      "bytes": 51381,
+      "sha256": "b4f54c0180e20e0e06d08d1ce56810e0fe1437d3efd8b1b8e19fe9f60b8f7788"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/futterautomat-und-sommerzeit-390-light-hero.png",
+      "bytes": 69285,
+      "sha256": "22054edd8715f61b8c34577872c4dfc1c722be27b7b5199f66af7ca76f57540e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-akku-schnell-leer-1440-light-diagram.png",
+      "bytes": 173787,
+      "sha256": "bd0eedeff4cd2bd627d79a9389b5aef4411bbe9c4fa243e42f446a3273704459"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-akku-schnell-leer-1440-light-hero.png",
+      "bytes": 140376,
+      "sha256": "adb056b60fa7da98d90042ee1b324d4fab374e4862370853ef13be524acdf29c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-akku-schnell-leer-390-light-diagram.png",
+      "bytes": 87133,
+      "sha256": "7ea5d55f9607dbfa77b9e62958230a82517cdb80d3846245d0c28a3f7db0164f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-akku-schnell-leer-390-light-hero-image.png",
+      "bytes": 50973,
+      "sha256": "51187b289e629d394da09d11f6b19922ec205e417f5d0deb1e253485d70e882f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-akku-schnell-leer-390-light-hero.png",
+      "bytes": 72898,
+      "sha256": "a8108639b59b21680e00d43b9ea7d4dd640b93076c9dcb29ef11ed67907dd709"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-im-ausland-1440-light-diagram.png",
+      "bytes": 150971,
+      "sha256": "0941ff3b68a41afb778748e4727e591642fd58d167bf183aef536918ccf0989a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-im-ausland-1440-light-hero.png",
+      "bytes": 139222,
+      "sha256": "3500cce26c50d32d6ebdd03cc988439828b8ab7b5ddf0d41f47eb926a4e02a6d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-im-ausland-390-light-diagram.png",
+      "bytes": 88057,
+      "sha256": "9eb54f9144b7adce92ad9bb94928fb7d102b2e6733e6144ea05e90ae41dd93af"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-im-ausland-390-light-hero-image.png",
+      "bytes": 49786,
+      "sha256": "02583a9c1c805500694f201252fa3f2bf3c03af6185cdba4da8b21987f081bf6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-im-ausland-390-light-hero.png",
+      "bytes": 68163,
+      "sha256": "d268424317f79ff4a255712c12ff6048fee69f7861b6bfbd5459d1257091f120"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-richtig-laden-1440-light-diagram.png",
+      "bytes": 160078,
+      "sha256": "60eee4843348b03c5b1ccdb2782b7d82d61d7da387758f077d502f79262ba0a6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-richtig-laden-1440-light-hero.png",
+      "bytes": 141141,
+      "sha256": "a0fe4ebfb05556dd1f4e1eca6facb67bf1b26dbb613439d2292c786c788f9905"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-richtig-laden-390-light-diagram.png",
+      "bytes": 88825,
+      "sha256": "e87c8844acf123a18cec9145fedf3f53015ab96780e205a3c8a24679d6410dc6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-richtig-laden-390-light-hero-image.png",
+      "bytes": 48337,
+      "sha256": "9ba6afffc58216df9ed3428f9f38425ee09d9d2cd39291d085a716507893c4c5"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/gps-tracker-richtig-laden-390-light-hero.png",
+      "bytes": 70915,
+      "sha256": "3b9360be21880206466aea00c7c217833cdae25c59bec66c38ea65b36a121f18"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-1440-light-diagram.png",
+      "bytes": 148520,
+      "sha256": "ba6bfd77306076678b8ad532008a17a6209bb3bbc524b43b153ac9274b1fe9cf"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-1440-light-hero.png",
+      "bytes": 142839,
+      "sha256": "fc8c08f86fc3c0faf1ee14c390dd0db8700dc2d1e0c8b12804e8ea5ec57765e3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-390-light-diagram.png",
+      "bytes": 84170,
+      "sha256": "4686cd292336a6f9d4dfa656c31496c3b1a4be8ac8699fb6b10df419924e2599"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-390-light-hero-image.png",
+      "bytes": 47150,
+      "sha256": "f296e05d5a916657293528720071e1e313dc9de6e255e0ecd821f756c1cfb764"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-390-light-hero.png",
+      "bytes": 71245,
+      "sha256": "17211ded1794bee44cf575d46f829bc7905824b95c8871827d29c7479a950beb"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-erkennt-chip-nicht-1440-light-diagram.png",
+      "bytes": 141328,
+      "sha256": "64774270a3f861fc694f4ef9fd96555de00bf0945cd9d5c9b2204ab3c4938cad"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-erkennt-chip-nicht-1440-light-hero.png",
+      "bytes": 135609,
+      "sha256": "4ae29e9263f46f0cc89dabd4d7ef048f6eac212112d8ea57798258b9cca10e2c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-erkennt-chip-nicht-390-light-diagram.png",
+      "bytes": 83708,
+      "sha256": "fd486f0bcd8c0021e79205f8bbfcbb4d9d0f7f25c4ad0093fbae2c241984eaa3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-erkennt-chip-nicht-390-light-hero-image.png",
+      "bytes": 50208,
+      "sha256": "7875bfda0a6fb1ca3cb8053b61c211883ca163fca219835e1a1b55f179279f3d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-erkennt-chip-nicht-390-light-hero.png",
+      "bytes": 67355,
+      "sha256": "d4d579b9a2c318987fe08c8767a524e1a6842aa1d8d15f70157d3d1d53291ed5"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-1440-light-diagram.png",
+      "bytes": 156062,
+      "sha256": "b47ae6ecbe5a68ab0f395bfbd05e2d050c696a67f73525c789184bbddfd04c5e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-1440-light-hero.png",
+      "bytes": 141019,
+      "sha256": "1f84babb22a921f951c7e7770b239dc7798b891b0478d2d99e1cbeaec9cc57e8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-320-dark-diagram.png",
+      "bytes": 75530,
+      "sha256": "bd89bfae66cdc2b82ac9374b5c43a87d71c390af2f423826670814d46454aeb2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-320-dark-hero.png",
+      "bytes": 61665,
+      "sha256": "cdfbcb9de52d381531010a97116e25a15f1c062443c38b152afa5879e23077ba"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-390-light-diagram.png",
+      "bytes": 87539,
+      "sha256": "8874c5bcb21dc379cac028a765d7c9b267b66f6ab2554411ee927b27ea8e416c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-390-light-hero-image.png",
+      "bytes": 51143,
+      "sha256": "67236069b85707e2b052fec8bf88d8f5a3557bd741104adb5f451522087ea4a4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-glas-einbauen-390-light-hero.png",
+      "bytes": 68807,
+      "sha256": "166cfa0bb0d333e5fb38ec1ed9c570b6258cbbf03727415e38f7ed841b969b56"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-metalltuer-einbauen-1440-light-diagram.png",
+      "bytes": 141674,
+      "sha256": "fce31b8b2655696bfd820251f4e7a970703f6c826e73b007125771a44659e170"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-metalltuer-einbauen-1440-light-hero.png",
+      "bytes": 131905,
+      "sha256": "11f5973b7f5a22d043783d44cbb74931dff42db9b4966c3468aca5414bec20d8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-metalltuer-einbauen-390-light-diagram.png",
+      "bytes": 85381,
+      "sha256": "c4c974083bf41b1891abc549760f4308f8a0074af1dd92c3f6f908b1c38705c5"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-metalltuer-einbauen-390-light-hero-image.png",
+      "bytes": 48045,
+      "sha256": "26befe3244111ad792e31c969a44744a67024b9cc35285ece329e94e390a07a0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzenklappe-in-metalltuer-einbauen-390-light-hero.png",
+      "bytes": 68090,
+      "sha256": "66e6529a7480f3893d83851e8c78fab0b5be84a20ae15d2dd472b32b6122bb76"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-filter-richtig-einsetzen-1440-light-diagram.png",
+      "bytes": 147209,
+      "sha256": "c7a718efffcc955744155381243e60f56c14c719df70db06571809745e829248"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-filter-richtig-einsetzen-1440-light-hero.png",
+      "bytes": 128410,
+      "sha256": "da25e6af01a39d5dca49c4fc30704482bb5a16f5514683a6c4e0a94049a907df"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-filter-richtig-einsetzen-390-light-diagram.png",
+      "bytes": 84007,
+      "sha256": "1317aa93d68437552416987cf87d44f83823f571289719d5410a16f1acc47c88"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-filter-richtig-einsetzen-390-light-hero-image.png",
+      "bytes": 47812,
+      "sha256": "116c7ec7977ce713befd5241eac4ec2d1a570635dd02892d2063ccb0bdd609b4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-filter-richtig-einsetzen-390-light-hero.png",
+      "bytes": 65720,
+      "sha256": "c773e2b61d9b08ade6a694a539d9f44a91a0256fc244947820dfba1b079ec122"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-1440-light-diagram.png",
+      "bytes": 140304,
+      "sha256": "99148adde9e55a8c82c2134ec477340cd0e3826fbde938fd858a0bf01b786e89"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-1440-light-hero.png",
+      "bytes": 141539,
+      "sha256": "2c050365b395cffab0efff336425ec747e2baba8febb4698490f339ba0b0552a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-320-dark-diagram.png",
+      "bytes": 72314,
+      "sha256": "a78bcf89b56d6786b28dd1776e5f37b26f14a1e4d2638d13d7cdf4b8465746a7"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-320-dark-hero.png",
+      "bytes": 61321,
+      "sha256": "e6ef0b3312576cb090703f4b984514e6b6dd5052ee6121d9dbad1956eb3752cf"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-390-light-diagram.png",
+      "bytes": 89555,
+      "sha256": "cca3bb797f1fe9d85a073d446d9b67cb1c99525e9230357f288e83cb7ed4e857"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-390-light-hero-image.png",
+      "bytes": 53116,
+      "sha256": "81ed3782296798363428db0f18a0a15217695b505a4aae6bc021031c68bab8fc"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-390-light-hero.png",
+      "bytes": 65691,
+      "sha256": "9f23089b8876954cfce52e1a33f3c129bdf74eb3217aa3a16c095bd169acda6a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-decision-tree.png",
+      "bytes": 104202,
+      "sha256": "adecaed052b4d4b1e87b99b3081b391dcf1ee5541d6ca281d04f7ef3f6fe648c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-1440-light-diagram.png",
+      "bytes": 159656,
+      "sha256": "abcd754db4a854e2276bb45679541e78fb79049c5a648bc924a60afca6f06c61"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-1440-light-hero.png",
+      "bytes": 135037,
+      "sha256": "f66876f328736f4254ce66d66ed46e96a958fce9c1074f54e4d1057eb2166cfe"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-320-dark-diagram.png",
+      "bytes": 70200,
+      "sha256": "41fdd36d5e6ae9a16c5805067d99d273aba0821779b226c2c0f4bbdf5fa6476f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-320-dark-hero.png",
+      "bytes": 61112,
+      "sha256": "807bd33edeb9ab533a687f3086c862802ff819376ec01d61ca58e60464a4dcf6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-390-light-diagram.png",
+      "bytes": 81816,
+      "sha256": "cf5b75b65c77c2b459cba5d9309b945d81eabd2cd2035305f5a9bc531e9991ef"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-390-light-hero-image.png",
+      "bytes": 50116,
+      "sha256": "f98471d6f93d6f6c23a8f22ecf30e7825a048b4024f2804b746fcd15e3ba2dd0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-stromverbrauch-390-light-hero.png",
+      "bytes": 68771,
+      "sha256": "355d409b3ceef94e32acf3cd1a9a2943839199b16bb270133ec7de29f1d969b2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-verliert-wasser-1440-light-diagram.png",
+      "bytes": 132583,
+      "sha256": "9896c69a55b3aaf3200292abf3d865dac8eec8bcadc6a5057c38813b9d8d5483"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-verliert-wasser-1440-light-hero.png",
+      "bytes": 135915,
+      "sha256": "f62329fd2d84f3dedac461abf83eeb8b1766e19bb5fbc600464e4cf3fe0fc31e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-verliert-wasser-390-light-diagram.png",
+      "bytes": 73874,
+      "sha256": "03f42c859d9b83db4c222e1e64b1448b61e573142e6ec6b79d88905b8c7e9876"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-verliert-wasser-390-light-hero-image.png",
+      "bytes": 49670,
+      "sha256": "53071d6aef06d314805a7ece9028c0576b60bbe72084a5feffce6335600788fd"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/katzentrinkbrunnen-verliert-wasser-390-light-hero.png",
+      "bytes": 68490,
+      "sha256": "77a5c3ad69e703d885c915d7c8d4b3f584f3541c18acb1f89cccba7ae6987983"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/results.json",
+      "bytes": 51899,
+      "sha256": "4a843296995875d11d139e0b17b459b11d6836f8f12c9a88d52c4cf267209d6f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-mixed-1440-dark.png",
+      "bytes": 106025,
+      "sha256": "fd05f18be4c4c6dc17952edb4636c5889a0947a2f4ea421620aece2cbad01e74"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-mixed-1440-light.png",
+      "bytes": 105146,
+      "sha256": "673772e308f3272731654205f9810f984742fcd13094a629bbe6006ea79da27d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-mixed-320-dark.png",
+      "bytes": 52777,
+      "sha256": "ca590c356069eb42994b0b06a1d8d14a4b6d627c23e2546c9ee8c4133625730e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-mixed-320-light.png",
+      "bytes": 53011,
+      "sha256": "ee2e261ffe5d2d156caa75ddcb74e9562c4c8d5bd296b361757be5c76c880f9a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-mixed-390-dark.png",
+      "bytes": 62146,
+      "sha256": "41cfdab56245df10395bd91230106bd89a647db8afdc119b3754788c1b7eed62"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-mixed-390-light.png",
+      "bytes": 61982,
+      "sha256": "2acbf26d21b20399c7e39823f83cef779d2ab89458cba353651566bdcb556394"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-ownership-1440-dark.png",
+      "bytes": 167748,
+      "sha256": "8179f643bf0249f22f3e24cd05e08ad0bc6f26f584fe75faac38574855b4a9b3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-ownership-1440-light.png",
+      "bytes": 167124,
+      "sha256": "178b02aa74c8debbe5a38b1a0094f2d10f5f6cd93e185c44cf2a03206a2fba9c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-ownership-320-dark.png",
+      "bytes": 52057,
+      "sha256": "b34c9a6be5fd13e8dc2ab494089d11b63c3c5c06861535bda690fae5a4fe5aca"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-ownership-320-light.png",
+      "bytes": 51080,
+      "sha256": "b0058689f169a9d58b49b386c9abf5882537dfba44dd18fd825b9ad5903a673e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-ownership-390-dark.png",
+      "bytes": 61799,
+      "sha256": "65033d3feed048d4df09fd1f083615d26c9b7250f0c5dcdcffc2bcb07c42f328"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-ownership-390-light.png",
+      "bytes": 61289,
+      "sha256": "f31544f622f14819970f83126b09a69c51b525cbc674b5206cb7157ed2f31dad"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-portion-1440-dark.png",
+      "bytes": 114259,
+      "sha256": "2b661660634371f3328c205adec2f403a9b24d43c43c5bf879d6369ed9d6f304"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-portion-1440-light.png",
+      "bytes": 113339,
+      "sha256": "5a1ba129a9f8c0290f3b46f0e9d8ba6b1b868e489a80facfb4f44ef9c48746c6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-portion-320-dark.png",
+      "bytes": 59091,
+      "sha256": "b2525ad839f2461b5f7e00875e91297e514b4f150364acfb28b8cbfd5219d1f6"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-portion-320-light.png",
+      "bytes": 58142,
+      "sha256": "dff8e5ba3928e677ef8e45764320562970c16d0977e5c34cf888d669e8862971"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-portion-390-dark.png",
+      "bytes": 78930,
+      "sha256": "9fb6aafe03a7f5528dadc4f703440df58abf3441fedec0558c23f81ad11899bc"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-portion-390-light.png",
+      "bytes": 78850,
+      "sha256": "42fe5366d8ef23734872cc1acda2df726f8b662c3116b40d1e594f7f468fe544"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-power-1440-dark.png",
+      "bytes": 149171,
+      "sha256": "4943c633d156fbff748bda3d7e65158f46eb07aa79c03eb41663a038d54198a1"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-power-1440-light.png",
+      "bytes": 148024,
+      "sha256": "4161e191e4f56a0daf00efa17b8a617bcebd2cad6e1354ede9ed64cc67a36597"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-power-320-dark.png",
+      "bytes": 58827,
+      "sha256": "4a57c7bb61963589e4a85f12f56603e32a833997877a4e117b5135d19a867ffe"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-power-320-light.png",
+      "bytes": 58181,
+      "sha256": "265a9f74503c3c68d186d06caf8ba048100619641c4e67bd04eaf508f4bcac41"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-power-390-dark.png",
+      "bytes": 77611,
+      "sha256": "e01a3627c493fae64c7095ece3262023b72d84c50eff6eec007d8f595f2a3664"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial/browser/tool-power-390-light.png",
+      "bytes": 77309,
+      "sha256": "94e662294665bd3266a7d2ba26b431473d705296234f5f2293c418d450bec00a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial-browser.log",
+      "bytes": 71,
+      "sha256": "b8c5a2159ffd06bc611065be2194908780c446c3927809017576a428cdfacbb5"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial-review.json",
+      "bytes": 32789,
+      "sha256": "a2b5e364d53f717918b6e7f144157a711dc3a84d1a042841e1f8a3d719410be3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/editorial-review.md",
+      "bytes": 12296,
+      "sha256": "cc8a2170dbb4fff838160f330e6b50025372da9797d889c4643635509f1eb988"
+    },
+    {
+      "file": "reports/integrated-release-36.9/final-proof.json",
+      "bytes": 7092,
+      "sha256": "70312b84b3d8b8001c4422e38bd5e3ad749b4eb5a675a2c123938980ff434cdd"
+    },
+    {
+      "file": "reports/integrated-release-36.9/final-proof.log",
+      "bytes": 2338,
+      "sha256": "e88222cb23a3ac684729b31c664e9ba5ccd7c6d038c74a95e9564bee6327b1fa"
+    },
+    {
+      "file": "reports/integrated-release-36.9/full-suite-analysis.json",
+      "bytes": 28449,
+      "sha256": "1c051a00fa2cda2fe77b89b70b16a171d09c26d2d26b195c903e1c1ec0b1285b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/full-suite-failure-names.json",
+      "bytes": 7854,
+      "sha256": "3439c75ae75acfbece0776af1ac13e2b4259610e36eeabf60707a17bfe8fcfa0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/full-workspace-tests.log",
+      "bytes": 247125,
+      "sha256": "9f036d92ea3545063f94a8b80b64f403ebc778f6144a4c7d83f1d8e5e0dd0766"
+    },
+    {
+      "file": "reports/integrated-release-36.9/git-head-at-start.txt",
+      "bytes": 41,
+      "sha256": "0b8b2bf250c5afe6bb13c724f6f52ccad6a39e2fd4a9b16db58dfca626540143"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/1024-dark.png",
+      "bytes": 651387,
+      "sha256": "45f7ea25972e0166d28df9b07947b840d8543ae9012cf6e38db65a70580e24ae"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/1024-light.png",
+      "bytes": 651132,
+      "sha256": "cb0a98cadbc46ed612cf84a735c407b5515b321712fe52b3e223decd8b494215"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/1440-dark.png",
+      "bytes": 1001298,
+      "sha256": "4f3d9f4cf01175c585ad9283589efe6f51ff3d565b106729d7acfd1a0817b300"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/1440-light.png",
+      "bytes": 1001244,
+      "sha256": "59b2c132539ee1961640c7dc57525cdcec0f649c602a37d41abb0f183e2d98ad"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/1920-dark.png",
+      "bytes": 1375352,
+      "sha256": "ed51ce1edecefe506a9fabfa08cd4282a5c1997e317773e7c7703b90148e9b1e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/1920-light.png",
+      "bytes": 1375371,
+      "sha256": "79494105a8e3e0deeace833f6f4e9250cac4d8b04e91dfcb1b2bac8632130e15"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/320-dark.png",
+      "bytes": 151402,
+      "sha256": "3a424afa71a3ec75c1abfc86cd5ae40befacb66bdff3bf4010237ffea9fde76e"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/320-light.png",
+      "bytes": 151283,
+      "sha256": "55d024799ec7251c11fc1feef5395ad8333de04475b218de9a4fdc4cbba61e54"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/320-text-200-dark.png",
+      "bytes": 194770,
+      "sha256": "379373a80a29593801fea001e411977cd7fa6633eb9ea2ab396c878b8b550c25"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/320-text-200-light.png",
+      "bytes": 195122,
+      "sha256": "7e24770503707ba5b5345b0c1a8b9c8ca5fc9ba6ee8f0e53f35f7048ff04011d"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/375-dark.png",
+      "bytes": 177686,
+      "sha256": "cf4ecd5e2e1a7ecc3315e301df9b4a512ff87bfc41e504902bd4bd9208aadc6b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/375-light.png",
+      "bytes": 177598,
+      "sha256": "87ca7271a7b12953904af68be7aff63eac751439e44a9e90cbdef408b4e17e65"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/390-dark.png",
+      "bytes": 183710,
+      "sha256": "d35b7337f251cc0d5fc2944c10aea344254ee00382aebae2b3fa9c5eeeeba3ef"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/390-light.png",
+      "bytes": 183660,
+      "sha256": "009aaea7e5ea3e7d978155ebd71941e052bd0e97fac5f8e476d065f2b61ab5a3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/430-dark.png",
+      "bytes": 209257,
+      "sha256": "e83cc26df5fb9dd63be770a81030a97c4ac4d1206d00b9d7ac2c0ad0e396bbfe"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/430-light.png",
+      "bytes": 208988,
+      "sha256": "ef5061f2c87e40e4457b5f117a3c62846450a5f6ba1d25d77556e633b18745e9"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/768-dark.png",
+      "bytes": 391656,
+      "sha256": "598f721679636f2aa79319bab38b6033265109d70f11c55da54f25313fbae930"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/768-light.png",
+      "bytes": 391510,
+      "sha256": "41a11e19f0b0ea01953bf6a024b0f27caf54d48deac6e45e084027f77a986152"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-accessibility-final/results.json",
+      "bytes": 37640,
+      "sha256": "74a61222cc233a763262acc879bc5e798d1cb990304a320b8d083823fdc80229"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-browser.log",
+      "bytes": 44,
+      "sha256": "0ffe44fe0ea265272cffac767bddc9c43f0093e6b7304268382796d3cd90c8c0"
+    },
+    {
+      "file": "reports/integrated-release-36.9/home-tests.log",
+      "bytes": 539,
+      "sha256": "e928b10e3b3592f41b908932428d890522b0f42a98858e6d6506cc5ef7521786"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_-desktop.json",
+      "bytes": 963382,
+      "sha256": "7c4c7c68c448105ca9586f8d81d1d53ef164eef94d53e945a5b5ef94992ace15"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_-mobile.json",
+      "bytes": 768108,
+      "sha256": "cad6a05ec7e0f812f88517d77abedcc740c075d3d12e22e3fa081449cdb9d0a8"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_katzentrinkbrunnen-stromverbrauch_-desktop.json",
+      "bytes": 796265,
+      "sha256": "205316cbd6077c376cd3c394b608574a0fa8fc5a18b9e5e598ca8ab71ef6ab78"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_katzentrinkbrunnen-stromverbrauch_-mobile.json",
+      "bytes": 738122,
+      "sha256": "01321383d90bd323f101fd866cb32aa5cc8968eeb188aaca0e99164201368b4b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_vergleiche_beste-futterautomaten-fuer-katzen_-desktop.json",
+      "bytes": 988275,
+      "sha256": "8c9f29bd4e726b534bbb46940673b21e14c035ca9d9a8709d8b9bada0df923a4"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_vergleiche_beste-futterautomaten-fuer-katzen_-mobile.json",
+      "bytes": 867030,
+      "sha256": "3b03ab695d9411beff8d7eb40d9e4a686388f46b2601a5750511e1ce981a997b"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_vergleiche_beste-gps-tracker-fuer-hunde_-desktop.json",
+      "bytes": 1302020,
+      "sha256": "19a3c83bee60666a19825ce945b75c867491a77e6a7bedd53d70aa646aa90520"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/after/lighthouse-_vergleiche_beste-gps-tracker-fuer-hunde_-mobile.json",
+      "bytes": 916917,
+      "sha256": "49abe729401db03e2b82ffb4a529390716e4b2f02ed28a8ba037cc0a08ddb46a"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/final-home/lighthouse-_-desktop.json",
+      "bytes": 956835,
+      "sha256": "1eca69ea5258f992eb7d8ae10b9e2ca9544668652c02d721465e57abe0bf320c"
+    },
+    {
+      "file": "reports/integrated-release-36.9/lab/final-home/lighthouse-_-mobile.json",
+      "bytes": 760118,
+      "sha256": "9b8d100d197cfb6a4fc273005564ed73d4b59be65adab0a8d0b72e1c5456e8aa"
+    },
+    {
+      "file": "reports/integrated-release-36.9/live-checks.md",
+      "bytes": 3328,
+      "sha256": "5ded20efd84fafcd655a8103d8c303351e228cd8a83e0c5386e009b0527d0d38"
+    },
+    {
+      "file": "reports/integrated-release-36.9/merchant-links.json",
+      "bytes": 209318,
+      "sha256": "0cda807ba565dc73dbffc40dede133759905b760ab0a08d9af125375869c97c3"
+    },
+    {
+      "file": "reports/integrated-release-36.9/new-public-urls.json",
+      "bytes": 14313,
+      "sha256": "5230ded62ae8e2a43f9e548e7dc2a41bc8ad9854e026d0a635dcfa71a5895724"
+    },
+    {
+      "file": "reports/integrated-release-36.9/performance-home-final.log",
+      "bytes": 334,
+      "sha256": "849e79dcf31cbca01f2550753ded9e76a7faa971c1b7ec36f6c8aeb137459448"
+    },
+    {
+      "file": "reports/integrated-release-36.9/performance.json",
+      "bytes": 2827,
+      "sha256": "c265345e0516a146da54a570a18d1d969a9631e2b93ab1398c69fd0351416e68"
+    },
+    {
+      "file": "reports/integrated-release-36.9/performance.log",
+      "bytes": 1548,
+      "sha256": "045f69af3700c19435bce50233292e521528a633b0c849a79ba87ecbdb28ecbb"
+    },
+    {
+      "file": "reports/integrated-release-36.9/price-consistency.json",
+      "bytes": 20894,
+      "sha256": "858197cb677d41ae31273dc12e3389b51ec0d5838bee396758f907d84219edb7"
+    },
+    {
+      "file": "reports/integrated-release-36.9/privacy-gate.json",
+      "bytes": 78,
+      "sha256": "48719c12075571cd9d381e3b944d031307a62867b17f5ecbc3c4d34a2c06e4f2"
+    },
+    {
+      "file": "reports/integrated-release-36.9/public-inventory.json",
+      "bytes": 7269,
+      "sha256": "486714c6500205ee7b4bac68fb777b0ad46e633c3cd12137d3801cb6ce0099ae"
+    },
+    {
+      "file": "reports/integrated-release-36.9/public-inventory.log",
+      "bytes": 515,
+      "sha256": "9800d7086f8b77cdf09872634fa11808ce67e8d1fae9128820a3c9d8c65583cc"
+    },
+    {
+      "file": "reports/integrated-release-36.9/public-pages.json",
+      "bytes": 1430889,
+      "sha256": "a11e9abb543fec392b928e8979971467fddedd3d73fbfe037a29151c90daf14f"
+    },
+    {
+      "file": "reports/integrated-release-36.9/release-build-accessibility.log",
+      "bytes": 513142,
+      "sha256": "82ba418dcf5a283b1dd277e8a6f7a1e9a84e59265e0de3064b654b2c1dfa88e9"
+    },
+    {
+      "file": "reports/integrated-release-36.9/release-build-final.log",
+      "bytes": 513448,
+      "sha256": "5d9fbf6c88a82a8c9ec73a2ca25c5323fdef02775e0062f21ab6918847dd29a7"
+    },
+    {
+      "file": "reports/integrated-release-36.9/release-build.log",
+      "bytes": 513338,
+      "sha256": "66548282734de6df37013ec6448a5da3dba28fc3873c2a709e70471ab2156ef1"
+    },
+    {
+      "file": "reports/integrated-release-36.9/targeted-tests.log",
+      "bytes": 13728,
+      "sha256": "0af72620a62cabd3a6815f1fa550b84c94fd31c5a176bed8f9517109a8f2d1a9"
+    },
+    {
+      "file": "reports/integrated-release-36.9/working-tree-at-start.txt",
+      "bytes": 8507,
+      "sha256": "b0cb1661844302460deb18b935188bf1af0cddc5ecc5b4abe318a8cf28a0c39e"
+    },
+    {
+      "file": "test/integrated-release-36.9.accessories.browser.mjs",
+      "bytes": 13963,
+      "sha256": "e80d02393a3d6a3069a5fa814d34daa33126854219330ff4c4719906983c38b2"
+    },
+    {
+      "file": "test/integrated-release-36.9.browser.mjs",
+      "bytes": 14401,
+      "sha256": "d899f2059ec03019bc408a6bfbbb851fbcffbbcd0847ee3375ca07bc88c79a51"
+    },
+    {
+      "file": "test/integrated-release-36.9.editorial.browser.mjs",
+      "bytes": 10811,
+      "sha256": "720533619d632d364f7ab103b2eb56743174731361eca7562f8e6a25db228b6c"
+    },
+    {
+      "file": "test/integrated-release-36.9.home.browser.mjs",
+      "bytes": 10464,
+      "sha256": "1bfba2883a0a0257157e8bca61aca6fc13617b50762f6d14d9c1e4b07f172e7f"
+    }
+  ],
+  "publicUploadRootOnly": "apps/pfotentechnik/dist",
+  "neverUpload": [
+    "repository root",
+    ".admin-dist",
+    ".search",
+    ".gsc",
+    "credentials",
+    "research",
+    "reports",
+    "test fixtures"
+  ],
+  "committed": false,
+  "deployed": false,
+  "integratedChangedBuildAndConfigFiles": []
+}

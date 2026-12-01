@@ -1,0 +1,151 @@
+{
+  "task": "36.9",
+  "decisionDate": "2026-12-01",
+  "status": "READY WITH KNOWN ISSUES",
+  "scope": "Integrated local production build; no deployment or new external API/merchant requests.",
+  "releaseGroups": {
+    "A": "READY",
+    "B": "READY WITH KNOWN ISSUES",
+    "C": "READY WITH KNOWN ISSUES",
+    "D": "READY",
+    "E": "READY WITH KNOWN ISSUES"
+  },
+  "publicInventory": {
+    "html": 351,
+    "indexable": 347,
+    "sitemap": 347,
+    "mainProducts": 108,
+    "accessoryProducts": 65,
+    "newReachableRoutes": 81,
+    "newIndexableRoutes": 78
+  },
+  "actualUnresolvedReleaseBlockers": [],
+  "deferredIndependentIndexing": [
+    "closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952",
+    "petkit-petkit-crystal-litter-set",
+    "petlibro-polar-stainless-steel-food-bowl-2"
+  ],
+  "accessoryAssessment": {
+    "products": 65,
+    "classes": {
+      "Veröffentlichungsreife eigenständige Produktseite": 15,
+      "Vor eigenständiger Indexierung verbessern": 3,
+      "Nützlicher Katalogeintrag mit gestalterischen Einschränkungen": 47
+    },
+    "independentIndexingRecommended": 62,
+    "deferredIndexing": [
+      "closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952",
+      "petkit-petkit-crystal-litter-set",
+      "petlibro-polar-stainless-steel-food-bowl-2"
+    ],
+    "images": 15,
+    "withPrice": 59,
+    "withMerchant": 60,
+    "withAffiliate": 14,
+    "source": "Alle 65 aktuellen Markdown-Dateien, Hersteller-/Variantenbelege und die bestehende öffentliche Commerce-Auflösung; keine neue Live-Abfrage."
+  },
+  "tests": {
+    "fullSuite": {
+      "tests": 1465,
+      "passed": 1418,
+      "failed": 47,
+      "pfotentechnik": {
+        "tests": 1439,
+        "passed": 1392,
+        "failed": 47
+      },
+      "affiliateCore": {
+        "tests": 26,
+        "passed": 26,
+        "failed": 0
+      }
+    },
+    "fullSuiteRuns": 1,
+    "fullSuiteGreen": false,
+    "failureClassification": {
+      "SUPERSEDED PRICE-DISPLAY CONTRACT": 7,
+      "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT": 17,
+      "COMMERCE FIXTURE/POLICY DRIFT": 9,
+      "ROUTING CONTRACT DRIFT": 6,
+      "AUTHORIZED CATALOG EXPANSION": 1,
+      "PUBLIC REGRESSION FIXED": 1,
+      "LEGACY COMPARISON-SELECTION CONTRACT": 1,
+      "SAVED HTTP BASELINE COVERAGE DRIFT": 1,
+      "ACCESSORY SCOPE/SCHEMA CONTRACT DRIFT": 4
+    },
+    "subsequentTargetedTests": {
+      "passed": 153,
+      "failed": 0
+    },
+    "subsequentHomeTests": {
+      "passed": 5,
+      "failed": 0
+    },
+    "fullSuiteRerunAfterFixes": false
+  },
+  "productionBuild": {
+    "pass": true,
+    "htmlPages": 351,
+    "log": "release-build-final.log"
+  },
+  "privacy": {
+    "passed": true,
+    "files": 6462,
+    "textFiles": 465,
+    "violations": []
+  },
+  "browser": {
+    "integrated": {
+      "pass": true,
+      "evidence": "browser/results.json"
+    },
+    "editorial": {
+      "pass": true,
+      "evidence": "editorial/browser/results.json"
+    },
+    "accessories": {
+      "pass": true,
+      "evidence": "accessories/browser/results.json"
+    },
+    "home": {
+      "pass": true,
+      "evidence": "home-accessibility-final/results.json"
+    }
+  },
+  "screenshots": 260,
+  "seoProtection": {
+    "winnerURLs": 49,
+    "experimentURLs": 20,
+    "uniqueProtectedURLs": 66,
+    "metadataChanges": 0,
+    "protectedIncomingLinksBefore": 398,
+    "protectedIncomingLinksAfter": 398,
+    "changedLinkRelationships": 0,
+    "robotsUnchanged": true,
+    "newOrphanRoutes": 0,
+    "brokenInternalTargets": 0
+  },
+  "commerce": {
+    "publicMerchantLinkOccurrences": 469,
+    "localLinkPolicyIssues": 0,
+    "comparisonNumericOfferChecks": 71,
+    "comparisonProductPriceMismatches": 0,
+    "liveMerchantRequests": 0,
+    "newCreatorsAPIQueries": 0,
+    "oldAmazonPricesPreserved": true,
+    "externalPricesStockShippingNewlyVerified": false
+  },
+  "performanceEvidence": "performance.json",
+  "sourceDelta": {
+    "appExistingFilesChanged": 22,
+    "sharedExistingFilesChanged": 1,
+    "evidence": "final-proof.json"
+  },
+  "liveChecks": "live-checks.md",
+  "liveVerificationComplete": false,
+  "credentialsChanged": false,
+  "commits": 0,
+  "pushes": 0,
+  "deployments": 0,
+  "indexingRequests": 0
+}

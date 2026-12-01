@@ -5,6 +5,8 @@ import Breadcrumbs from "@affiliate-core/components/Breadcrumbs.astro";
 import FAQ from "@affiliate-core/components/FAQ.astro";
 import RelatedArticles from "@affiliate-core/components/RelatedArticles.astro";
 import AutoLinkContent from "@affiliate-core/components/AutoLinkContent.astro";
+import EditorialTool from "../components/editorial/EditorialTool.astro";
+import { toolForPage } from "../domain/editorialTools.mjs";
 import HealthBridge from "../components/HealthBridge.astro";
 import EditorialEvidence from "../components/EditorialEvidence.astro";
 import CategoryExperience from "../components/category/CategoryExperience.astro";
@@ -46,13 +48,13 @@ const assembledPage = assembleContentPage(page.data);
 const categoryModel = buildCategoryViewModel({ page, pages, products, comparisons });
 const guideModel = categoryModel ? undefined : buildGuideExperienceModel({ page, pages, products, comparisons, assembled: assembledPage });
 const author = page.data.author ?? siteMeta.defaultAuthor;
-const publishedAt = page.data.publishedAt ?? siteMeta.articleDefaults.publishedAt;
+const publishedAt = page.data.publicationPending ? undefined : page.data.publishedAt ?? siteMeta.articleDefaults.publishedAt;
 const updatedAt = page.data.updatedAt ?? page.data.publishedAt ?? siteMeta.articleDefaults.updatedAt;
 const ogImage = page.data.ogImage ?? page.data.heroImage ?? { src: defaultHero, alt: page.data.title };
 const optimizedOgImage = await getCachedImage({ src: ogImage.src, width: 1200, quality: "high" });
 const internalLinkDefinitions = getInternalLinkDefinitions({ pages, products, comparisons, manufacturers });
 const sourceContexts = getSourceContexts(page.data);
-const relatedEntries = await getRelatedContent({
+const relatedEntries = page.data.related?.automatic === false ? [] : await getRelatedContent({
   currentSlug: page.data.slug,
   title: page.data.title,
   description: page.data.description,
@@ -103,6 +105,7 @@ const readingTimeMinutes = Math.max(1, Math.ceil(plainBody.split(" ").filter(Boo
     <>
       <GuideExperience
         model={guideModel}
+        illustrated={page.data.tags.includes("evergreen-36-8a")}
         headings={headings}
         author={author}
         publishedAt={publishedAt}
@@ -116,7 +119,9 @@ const readingTimeMinutes = Math.max(1, Math.ceil(plainBody.split(" ").filter(Boo
           sourceContexts={sourceContexts}
           maxLinksPerPage={7}
         >
+          {toolForPage(page.data.slug) && <p><a href="#editorial-tool">Direkt zur passenden Rechenhilfe ↓</a></p>}
           <Content />
+          {toolForPage(page.data.slug)&&<EditorialTool kind={toolForPage(page.data.slug)}/> }
         </AutoLinkContent>
         <Fragment slot="after-content">
           <EditorialEvidence profile={assembledPage.informationGain} />

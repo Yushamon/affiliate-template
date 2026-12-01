@@ -1,0 +1,1267 @@
+{
+  "task": "36.8A",
+  "notADeployment": true,
+  "scope": "36.8A only; preexisting 36.6/36.7 and unrelated changes retained; source files shared where specified. No credentials, caches or dist files.",
+  "files": [
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/akku-schema.svg",
+      "shared": false,
+      "bytes": 1032,
+      "sha256": "214cfc661b1ac6ffc4ce1dbc56f11fd066e314aeb8ac916c3c3adfd0da71c7eb"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/ausgabe-schema.svg",
+      "shared": false,
+      "bytes": 1655,
+      "sha256": "478b1a86f3e7469cdfd25da7829a03b15ead0f57da83bbf81aa56bd0fb71f18f"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/ausland-schema.svg",
+      "shared": false,
+      "bytes": 1689,
+      "sha256": "41b74553ca1a9ed43eee6f95489e0406a2133dac5337ad044ede4a8db857d943"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/chip-schema.svg",
+      "shared": false,
+      "bytes": 1709,
+      "sha256": "0f802e671c060f204b6d29ef81f02629c2fec820661a51587d8bbad10c00e494"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/filter-schema.svg",
+      "shared": false,
+      "bytes": 1782,
+      "sha256": "59598790cb9305f3f11e249590a9b5bb35646a5b3b88212a01d7fff2bb48dd26"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/glas-schema.svg",
+      "shared": false,
+      "bytes": 1827,
+      "sha256": "1b95ebb7340665f7d86c79629eb9cf9c10787cf0ada24036106e0143417df0e4"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/kosten-schema.svg",
+      "shared": false,
+      "bytes": 1267,
+      "sha256": "d94619dbb9459b8aa32aa50e6c7b71cc3100eaff0cc4539a0a82fdaabbe55cd7"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/laden-schema.svg",
+      "shared": false,
+      "bytes": 1169,
+      "sha256": "a8df0102cd32cbcdd387354ba009f434e3518da1d7ea10101ca32804994fd184"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/metall-schema.svg",
+      "shared": false,
+      "bytes": 1087,
+      "sha256": "11e8bc5811361c796834f303f72b8bf4857277684e26399b5448690c8a3bac4b"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/pumpe-schema.svg",
+      "shared": false,
+      "bytes": 1630,
+      "sha256": "7fcfdc649ddee9b35313e67e4182cfd02d4ff926045467ec9be88e567f8667a4"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/sommerzeit-schema.svg",
+      "shared": false,
+      "bytes": 1361,
+      "sha256": "250d7dbd6dd695157f70fd16a93b52ea7938cdd2444e94dfec5a9f423d76bbe5"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/streu-schema.svg",
+      "shared": false,
+      "bytes": 1535,
+      "sha256": "8bb698821dd396d8dabe73e26e5e29fac9a4c87df24d037ba4aa786b8eead853"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/strom-schema.svg",
+      "shared": false,
+      "bytes": 1464,
+      "sha256": "40f1d690dbbc7c4f64c87a1e6ea9b923a7c890ec7792f6876720a5ebbe2a09d4"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/wasser-schema.svg",
+      "shared": false,
+      "bytes": 1193,
+      "sha256": "b1b997c7b799611aa799ec49b11328f5c9dedfac0cac7184d107de1be201fd12"
+    },
+    {
+      "path": "apps/pfotentechnik/public/images/editorial/evergreen-36.8a/wlan-schema.svg",
+      "shared": false,
+      "bytes": 1493,
+      "sha256": "0b5eed470ac705c8d7424026fbf40f0da1220b015d1f117ec5aea07437ed00cf"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/README.md",
+      "shared": false,
+      "bytes": 12450,
+      "sha256": "9b52af9c914b4341b3ec01d70a1635c533134fa6074236e68b94eff9a3c1bd4f"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/acceptance.json",
+      "shared": false,
+      "bytes": 2166,
+      "sha256": "e36af3785b98b4ec44bca0330823a674e9d1c2685d50fcfd8935366eac653c5c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 159435,
+      "sha256": "37014e112409f89e4d8d02770f057ce2db77dc8c137902665be55fefc96a64a5"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-1440-light-hero.png",
+      "shared": false,
+      "bytes": 144402,
+      "sha256": "4831466927b653048ced2ba09710733205d254cc385aa783b1ef37e03ced95e6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-320-dark-diagram.png",
+      "shared": false,
+      "bytes": 67817,
+      "sha256": "6c404fbebc1ccd931c117741b8294d15542d4dd98440f90bef25afe8b7241204"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-320-dark-hero.png",
+      "shared": false,
+      "bytes": 62711,
+      "sha256": "ad0ef0d3f69d052082b9eadbb29f586d44c3bbcfdb6f35ab3f6c0a7f51c672cf"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-390-light-diagram.png",
+      "shared": false,
+      "bytes": 86178,
+      "sha256": "1a176270e25e62bee0607d4e2bc71b981283b5533220cd254dff02d008037140"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 52941,
+      "sha256": "ff7ec6e8acd8807bc1e611087055772eb6fc4d8cf0c1e16268912614bcedf54c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-laufende-kosten-390-light-hero.png",
+      "shared": false,
+      "bytes": 67531,
+      "sha256": "5ec4953f30fe4c8dad8923d1bed08ebde15d80f1bf5360e9c441e2de418eb2f6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-ohne-spezialstreu-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 128869,
+      "sha256": "4c5b6f21ef599c94a44a8d0f079a52f87641130ffaec31909d02aecca9a22b42"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-ohne-spezialstreu-1440-light-hero.png",
+      "shared": false,
+      "bytes": 154023,
+      "sha256": "5791d971aba9d6c2f61a7e7ef0b37d163bc33326c5e6b04e34ec45948a554330"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-ohne-spezialstreu-390-light-diagram.png",
+      "shared": false,
+      "bytes": 73398,
+      "sha256": "daa994f21319a377dead4b753e134b80d73969dce401a86745edb58b916805f7"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-ohne-spezialstreu-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 48580,
+      "sha256": "86f7122ac13f4e75c61131e936742d34721604f68442f4ed9e28d8e60f9bbb16"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/automatische-katzentoilette-ohne-spezialstreu-390-light-hero.png",
+      "shared": false,
+      "bytes": 73993,
+      "sha256": "1ff5a2a96011afea66ccc1d2c6685c271fba5dc992bcdcb741c5b902b89d6a09"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-gibt-kein-futter-aus-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 144724,
+      "sha256": "fa3447cfa77d2ad5e958a15efa16f672053b70a49603e694262b4d27e3995ea3"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-gibt-kein-futter-aus-1440-light-hero.png",
+      "shared": false,
+      "bytes": 133025,
+      "sha256": "6d2382c884fd65b06a373f79dec72d1a03d198fe8815f2586750816d26469724"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-gibt-kein-futter-aus-390-light-diagram.png",
+      "shared": false,
+      "bytes": 73822,
+      "sha256": "a33abf110e623e88681ab046cdf0965d8cfb13f7c1e26bc23051f2f9e54233c1"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-gibt-kein-futter-aus-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 48635,
+      "sha256": "bfd454ddcc97f131b9325cec65b371c35687636ca8f526225d2d04ded3014203"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-gibt-kein-futter-aus-390-light-hero.png",
+      "shared": false,
+      "bytes": 64345,
+      "sha256": "02130fed6e725bfa8637065b487f7931a2f8a56231f03cdae2d27241f3a8a20c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-gibt-kein-futter-aus-decision-tree.png",
+      "shared": false,
+      "bytes": 96712,
+      "sha256": "956be7a22331d16bba771e6de15dda7aa39e8078ff5073aa302736058ec19ea0"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-und-sommerzeit-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 164747,
+      "sha256": "0ae6fe99263b6c1bbe9d39b1ac4cce7b1eacb8ae071b8f7788da9cbc4ec876e9"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-und-sommerzeit-1440-light-hero.png",
+      "shared": false,
+      "bytes": 143084,
+      "sha256": "258aad5be373a02f775c2775094a19082a70f70c3f64ef763385f866a805957e"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-und-sommerzeit-390-light-diagram.png",
+      "shared": false,
+      "bytes": 88474,
+      "sha256": "0867bdc26b0a888eb254e6e30cb9dfbe71e9d42631639775ffb82e34152d7fc3"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-und-sommerzeit-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 51381,
+      "sha256": "b4f54c0180e20e0e06d08d1ce56810e0fe1437d3efd8b1b8e19fe9f60b8f7788"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/futterautomat-und-sommerzeit-390-light-hero.png",
+      "shared": false,
+      "bytes": 69285,
+      "sha256": "22054edd8715f61b8c34577872c4dfc1c722be27b7b5199f66af7ca76f57540e"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-akku-schnell-leer-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 170795,
+      "sha256": "f3188b6d41c1f612a9e052afd14c365ad7771593ac099656c999c47e8586dc91"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-akku-schnell-leer-1440-light-hero.png",
+      "shared": false,
+      "bytes": 140376,
+      "sha256": "adb056b60fa7da98d90042ee1b324d4fab374e4862370853ef13be524acdf29c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-akku-schnell-leer-390-light-diagram.png",
+      "shared": false,
+      "bytes": 88189,
+      "sha256": "027206fdb8d82385b142ecd7c8560526d02e3ceb70421551f42e147e639bbfc4"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-akku-schnell-leer-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 50973,
+      "sha256": "51187b289e629d394da09d11f6b19922ec205e417f5d0deb1e253485d70e882f"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-akku-schnell-leer-390-light-hero.png",
+      "shared": false,
+      "bytes": 72898,
+      "sha256": "a8108639b59b21680e00d43b9ea7d4dd640b93076c9dcb29ef11ed67907dd709"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-im-ausland-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 145023,
+      "sha256": "8ece3c241306b7eedcf90a1b50a4f5cf7a34314ee8f434a80561eafe1f68f4e6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-im-ausland-1440-light-hero.png",
+      "shared": false,
+      "bytes": 139222,
+      "sha256": "3500cce26c50d32d6ebdd03cc988439828b8ab7b5ddf0d41f47eb926a4e02a6d"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-im-ausland-390-light-diagram.png",
+      "shared": false,
+      "bytes": 90605,
+      "sha256": "0360cb06832715eb5c288be2d560618d3c0e4272f2bb689f9a3696d8bff52d6e"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-im-ausland-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 49786,
+      "sha256": "02583a9c1c805500694f201252fa3f2bf3c03af6185cdba4da8b21987f081bf6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-im-ausland-390-light-hero.png",
+      "shared": false,
+      "bytes": 68163,
+      "sha256": "d268424317f79ff4a255712c12ff6048fee69f7861b6bfbd5459d1257091f120"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-richtig-laden-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 157125,
+      "sha256": "e4666cdc46148c30500e8e4f3b33c7d9d158a23df9b9c87abdbd7fd450f3ff48"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-richtig-laden-1440-light-hero.png",
+      "shared": false,
+      "bytes": 141141,
+      "sha256": "a0fe4ebfb05556dd1f4e1eca6facb67bf1b26dbb613439d2292c786c788f9905"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-richtig-laden-390-light-diagram.png",
+      "shared": false,
+      "bytes": 88820,
+      "sha256": "feee5128572d2bd45f12dd772941d4582d48eb6b6eeb12b8de15361a251d1657"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-richtig-laden-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 48342,
+      "sha256": "896aa7754d4574473c79ce2063d3118fa01a02a7b3e307e0a6d17e755a04baaf"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/gps-tracker-richtig-laden-390-light-hero.png",
+      "shared": false,
+      "bytes": 70915,
+      "sha256": "93f70e0c5612fc8e93a08e674aca0b957064b78a4321e7b313c6d04864599d27"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 148266,
+      "sha256": "9dbe898ecb2e979f9105eeefa9d15fc20d23d3057e56ff2e481f94d6ee404fb6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-1440-light-hero.png",
+      "shared": false,
+      "bytes": 142839,
+      "sha256": "fc8c08f86fc3c0faf1ee14c390dd0db8700dc2d1e0c8b12804e8ea5ec57765e3"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-390-light-diagram.png",
+      "shared": false,
+      "bytes": 84151,
+      "sha256": "44020e3cd763edb7a821ac6960625cd799069292d3b5ddb56657c50b8b2873ed"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 47150,
+      "sha256": "f296e05d5a916657293528720071e1e313dc9de6e255e0ecd821f756c1cfb764"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/haustiergeraete-mit-24-ghz-wlan-verbinden-390-light-hero.png",
+      "shared": false,
+      "bytes": 71245,
+      "sha256": "17211ded1794bee44cf575d46f829bc7905824b95c8871827d29c7479a950beb"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-erkennt-chip-nicht-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 141330,
+      "sha256": "2822a7d2e2d21ba106e9e761a0bbc01d59f1820981fcbbdef4a2254e8f967956"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-erkennt-chip-nicht-1440-light-hero.png",
+      "shared": false,
+      "bytes": 135609,
+      "sha256": "4ae29e9263f46f0cc89dabd4d7ef048f6eac212112d8ea57798258b9cca10e2c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-erkennt-chip-nicht-390-light-diagram.png",
+      "shared": false,
+      "bytes": 84229,
+      "sha256": "012a7ef29db81d3357bb95cc1b9e277690d566d7b454bbf14b11613ddd0198d9"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-erkennt-chip-nicht-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 50208,
+      "sha256": "7875bfda0a6fb1ca3cb8053b61c211883ca163fca219835e1a1b55f179279f3d"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-erkennt-chip-nicht-390-light-hero.png",
+      "shared": false,
+      "bytes": 67355,
+      "sha256": "d4d579b9a2c318987fe08c8767a524e1a6842aa1d8d15f70157d3d1d53291ed5"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 156921,
+      "sha256": "a64f69b3a03150f6094f73c7052462bfa1c5959b66b5099c1aaeefd4feaa927d"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-1440-light-hero.png",
+      "shared": false,
+      "bytes": 141019,
+      "sha256": "1f84babb22a921f951c7e7770b239dc7798b891b0478d2d99e1cbeaec9cc57e8"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-320-dark-diagram.png",
+      "shared": false,
+      "bytes": 72486,
+      "sha256": "6a4894ac91726e1192078cdfe487a466fce82401fb5b56e835fb1244ce40fdec"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-320-dark-hero.png",
+      "shared": false,
+      "bytes": 61665,
+      "sha256": "cdfbcb9de52d381531010a97116e25a15f1c062443c38b152afa5879e23077ba"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-390-light-diagram.png",
+      "shared": false,
+      "bytes": 89529,
+      "sha256": "554c39dbadce9c91935c094095692a078d4e48ba3cd5b71bdff28fa2634172c9"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 51143,
+      "sha256": "67236069b85707e2b052fec8bf88d8f5a3557bd741104adb5f451522087ea4a4"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-glas-einbauen-390-light-hero.png",
+      "shared": false,
+      "bytes": 68807,
+      "sha256": "166cfa0bb0d333e5fb38ec1ed9c570b6258cbbf03727415e38f7ed841b969b56"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-metalltuer-einbauen-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 140399,
+      "sha256": "886c07ea942f055db02f90aeaf8269378f98e74793d785786ef7a4727a0bf1c8"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-metalltuer-einbauen-1440-light-hero.png",
+      "shared": false,
+      "bytes": 131905,
+      "sha256": "11f5973b7f5a22d043783d44cbb74931dff42db9b4966c3468aca5414bec20d8"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-metalltuer-einbauen-390-light-diagram.png",
+      "shared": false,
+      "bytes": 86444,
+      "sha256": "68499c7568ba04e8f971e274188034155b8c10d52f30749bc2394f136736bb99"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-metalltuer-einbauen-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 48045,
+      "sha256": "4e3788b3e8858184ed6a84dc9611654c3367c05ff0adaf552c100dc8c3302218"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzenklappe-in-metalltuer-einbauen-390-light-hero.png",
+      "shared": false,
+      "bytes": 68090,
+      "sha256": "66e6529a7480f3893d83851e8c78fab0b5be84a20ae15d2dd472b32b6122bb76"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-filter-richtig-einsetzen-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 145981,
+      "sha256": "b870c8dabb99483a413a48857730924699c6db2fa4f129f7b5c3af4af2c84319"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-filter-richtig-einsetzen-1440-light-hero.png",
+      "shared": false,
+      "bytes": 128410,
+      "sha256": "da25e6af01a39d5dca49c4fc30704482bb5a16f5514683a6c4e0a94049a907df"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-filter-richtig-einsetzen-390-light-diagram.png",
+      "shared": false,
+      "bytes": 83047,
+      "sha256": "ce22485202429eba4df1652f178aa7d8fcc2b6e913da09410a0ee1515a178474"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-filter-richtig-einsetzen-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 47812,
+      "sha256": "116c7ec7977ce713befd5241eac4ec2d1a570635dd02892d2063ccb0bdd609b4"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-filter-richtig-einsetzen-390-light-hero.png",
+      "shared": false,
+      "bytes": 65720,
+      "sha256": "c773e2b61d9b08ade6a694a539d9f44a91a0256fc244947820dfba1b079ec122"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 139516,
+      "sha256": "5f5ee2ab89246a1b40fe59c2ea4ed16de2b0681abca4cf3ec4c8aa3d91112d6b"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-1440-light-hero.png",
+      "shared": false,
+      "bytes": 141539,
+      "sha256": "2c050365b395cffab0efff336425ec747e2baba8febb4698490f339ba0b0552a"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-320-dark-diagram.png",
+      "shared": false,
+      "bytes": 71966,
+      "sha256": "94216af69e291c0ce32eb19524f88f48a5f1ac3a14acf33392d6511bf0ee2160"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-320-dark-hero.png",
+      "shared": false,
+      "bytes": 61321,
+      "sha256": "e6ef0b3312576cb090703f4b984514e6b6dd5052ee6121d9dbad1956eb3752cf"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-390-light-diagram.png",
+      "shared": false,
+      "bytes": 89995,
+      "sha256": "46aa975c4912b658eb416b5e50be307a0711b78cb6b937290a4056da95bf130a"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 53116,
+      "sha256": "81ed3782296798363428db0f18a0a15217695b505a4aae6bc021031c68bab8fc"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-390-light-hero.png",
+      "shared": false,
+      "bytes": 65691,
+      "sha256": "9f23089b8876954cfce52e1a33f3c129bdf74eb3217aa3a16c095bd169acda6a"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-pumpe-laeuft-nicht-decision-tree.png",
+      "shared": false,
+      "bytes": 104202,
+      "sha256": "adecaed052b4d4b1e87b99b3081b391dcf1ee5541d6ca281d04f7ef3f6fe648c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 156437,
+      "sha256": "727825fd81984d77fadfd1b7ba7840e4109bfd131a7d1ac4cd11bd81c04051f9"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-1440-light-hero.png",
+      "shared": false,
+      "bytes": 135037,
+      "sha256": "f66876f328736f4254ce66d66ed46e96a958fce9c1074f54e4d1057eb2166cfe"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-320-dark-diagram.png",
+      "shared": false,
+      "bytes": 69878,
+      "sha256": "c4f976e0f98f149747e4857f30647af3141f670bf53eb20a37ea12ac7b17d3be"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-320-dark-hero.png",
+      "shared": false,
+      "bytes": 61112,
+      "sha256": "f0f501dd0ae6ec12ff4c6129886a591cd6c2948b0fa36357395c8c8f6473c7c4"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-390-light-diagram.png",
+      "shared": false,
+      "bytes": 85088,
+      "sha256": "6e679edeae4ee49f3c6da4e7f561194eabc1aaccd25f1244d52469b556750cdc"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 50116,
+      "sha256": "f98471d6f93d6f6c23a8f22ecf30e7825a048b4024f2804b746fcd15e3ba2dd0"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-stromverbrauch-390-light-hero.png",
+      "shared": false,
+      "bytes": 68771,
+      "sha256": "355d409b3ceef94e32acf3cd1a9a2943839199b16bb270133ec7de29f1d969b2"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-verliert-wasser-1440-light-diagram.png",
+      "shared": false,
+      "bytes": 125525,
+      "sha256": "a02d0e4ebb2727d1604942704d7ddfdd8a5ec0bb2b9dedbe112673a9baad8c14"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-verliert-wasser-1440-light-hero.png",
+      "shared": false,
+      "bytes": 135915,
+      "sha256": "f62329fd2d84f3dedac461abf83eeb8b1766e19bb5fbc600464e4cf3fe0fc31e"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-verliert-wasser-390-light-diagram.png",
+      "shared": false,
+      "bytes": 76780,
+      "sha256": "0817c3d5fbc8270869c9e36f1a5c70fcc0fdba6614f8d70875b70e6e7feed3d0"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-verliert-wasser-390-light-hero-image.png",
+      "shared": false,
+      "bytes": 49670,
+      "sha256": "53071d6aef06d314805a7ece9028c0576b60bbe72084a5feffce6335600788fd"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/katzentrinkbrunnen-verliert-wasser-390-light-hero.png",
+      "shared": false,
+      "bytes": 68490,
+      "sha256": "77a5c3ad69e703d885c915d7c8d4b3f584f3541c18acb1f89cccba7ae6987983"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/results.json",
+      "shared": false,
+      "bytes": 51899,
+      "sha256": "4a843296995875d11d139e0b17b459b11d6836f8f12c9a88d52c4cf267209d6f"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-mixed-1440-dark.png",
+      "shared": false,
+      "bytes": 106025,
+      "sha256": "fd05f18be4c4c6dc17952edb4636c5889a0947a2f4ea421620aece2cbad01e74"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-mixed-1440-light.png",
+      "shared": false,
+      "bytes": 105146,
+      "sha256": "673772e308f3272731654205f9810f984742fcd13094a629bbe6006ea79da27d"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-mixed-320-dark.png",
+      "shared": false,
+      "bytes": 52777,
+      "sha256": "ca590c356069eb42994b0b06a1d8d14a4b6d627c23e2546c9ee8c4133625730e"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-mixed-320-light.png",
+      "shared": false,
+      "bytes": 53011,
+      "sha256": "ee2e261ffe5d2d156caa75ddcb74e9562c4c8d5bd296b361757be5c76c880f9a"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-mixed-390-dark.png",
+      "shared": false,
+      "bytes": 62146,
+      "sha256": "41cfdab56245df10395bd91230106bd89a647db8afdc119b3754788c1b7eed62"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-mixed-390-light.png",
+      "shared": false,
+      "bytes": 61982,
+      "sha256": "2acbf26d21b20399c7e39823f83cef779d2ab89458cba353651566bdcb556394"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-ownership-1440-dark.png",
+      "shared": false,
+      "bytes": 167748,
+      "sha256": "8179f643bf0249f22f3e24cd05e08ad0bc6f26f584fe75faac38574855b4a9b3"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-ownership-1440-light.png",
+      "shared": false,
+      "bytes": 167124,
+      "sha256": "178b02aa74c8debbe5a38b1a0094f2d10f5f6cd93e185c44cf2a03206a2fba9c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-ownership-320-dark.png",
+      "shared": false,
+      "bytes": 52057,
+      "sha256": "b34c9a6be5fd13e8dc2ab494089d11b63c3c5c06861535bda690fae5a4fe5aca"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-ownership-320-light.png",
+      "shared": false,
+      "bytes": 51080,
+      "sha256": "b0058689f169a9d58b49b386c9abf5882537dfba44dd18fd825b9ad5903a673e"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-ownership-390-dark.png",
+      "shared": false,
+      "bytes": 61799,
+      "sha256": "65033d3feed048d4df09fd1f083615d26c9b7250f0c5dcdcffc2bcb07c42f328"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-ownership-390-light.png",
+      "shared": false,
+      "bytes": 61289,
+      "sha256": "f31544f622f14819970f83126b09a69c51b525cbc674b5206cb7157ed2f31dad"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-portion-1440-dark.png",
+      "shared": false,
+      "bytes": 114259,
+      "sha256": "2b661660634371f3328c205adec2f403a9b24d43c43c5bf879d6369ed9d6f304"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-portion-1440-light.png",
+      "shared": false,
+      "bytes": 113339,
+      "sha256": "5a1ba129a9f8c0290f3b46f0e9d8ba6b1b868e489a80facfb4f44ef9c48746c6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-portion-320-dark.png",
+      "shared": false,
+      "bytes": 59091,
+      "sha256": "b2525ad839f2461b5f7e00875e91297e514b4f150364acfb28b8cbfd5219d1f6"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-portion-320-light.png",
+      "shared": false,
+      "bytes": 58142,
+      "sha256": "dff8e5ba3928e677ef8e45764320562970c16d0977e5c34cf888d669e8862971"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-portion-390-dark.png",
+      "shared": false,
+      "bytes": 78930,
+      "sha256": "9fb6aafe03a7f5528dadc4f703440df58abf3441fedec0558c23f81ad11899bc"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-portion-390-light.png",
+      "shared": false,
+      "bytes": 78850,
+      "sha256": "42fe5366d8ef23734872cc1acda2df726f8b662c3116b40d1e594f7f468fe544"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-power-1440-dark.png",
+      "shared": false,
+      "bytes": 148873,
+      "sha256": "ffd792da1d4d8db61760a5a45c94dfd32c3cb748c828ee389455ac770a501da7"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-power-1440-light.png",
+      "shared": false,
+      "bytes": 147850,
+      "sha256": "63d9d1f6847236830b35f81e5d2b33d9ef8eb24a800e82ad3a132487764d837b"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-power-320-dark.png",
+      "shared": false,
+      "bytes": 58861,
+      "sha256": "1ec665273c3957d146fc5544a812abe8432981e0e2cf218d839b52180ca1ec58"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-power-320-light.png",
+      "shared": false,
+      "bytes": 58234,
+      "sha256": "bb2a5100e4c62c42e58e7025ebdeead947ad9e757be9836f8639fd282137f7fa"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-power-390-dark.png",
+      "shared": false,
+      "bytes": 77611,
+      "sha256": "e01a3627c493fae64c7095ece3262023b72d84c50eff6eec007d8f595f2a3664"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/browser/tool-power-390-light.png",
+      "shared": false,
+      "bytes": 77309,
+      "sha256": "94e662294665bd3266a7d2ba26b431473d705296234f5f2293c418d450bec00a"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/build.log",
+      "shared": false,
+      "bytes": 510360,
+      "sha256": "38b14d4bdfc8b5ef9c9340f47a33c0cc9ad1681a7ecf996982eb057a97027051"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/cannibalization.md",
+      "shared": false,
+      "bytes": 8351,
+      "sha256": "b79dca584f4b5e0b0397ef28e940b2919915254c5e36496e79b42fd73b1ff484"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/commerce-source-protection.json",
+      "shared": false,
+      "bytes": 1243,
+      "sha256": "bcdaf7cd7a2be533f933052c449aa5ae9a00b3b63e2882e948a95a02e610663b"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/content-quality.json",
+      "shared": false,
+      "bytes": 10725,
+      "sha256": "fca947ae1070d8d06b30ab4f1760b6cc2bce86c21ab002f1e5c7a38ae6a6da2c"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/existing-markdown-sha256.json",
+      "shared": false,
+      "bytes": 39952,
+      "sha256": "73aab216411e6fb65d75b592311ab46a8b981ca5a23596936dee0484b60f48d5"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/lab/after/lighthouse-_futtermenge-katze_-mobile.json",
+      "shared": false,
+      "bytes": 1054286,
+      "sha256": "07c6509d7d092098dd13851e0b395b2ffa14fc6ff43b405a9ec610cf9a721ad7"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/lab/after/lighthouse-_katzenklappe-in-glas-einbauen_-mobile.json",
+      "shared": false,
+      "bytes": 754156,
+      "sha256": "5a2c6c84650e13870c10b837089238c587f44c7e29a87f5f6fba2229a10116fe"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/lab/after/lighthouse-_katzentrinkbrunnen-stromverbrauch_-mobile.json",
+      "shared": false,
+      "bytes": 739509,
+      "sha256": "f3ae9c291b7ff67030e6f34f5e1b97c434c06eb6afee26a47a844f1984c9ed79"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/lab/before/lighthouse-_futtermenge-katze_-mobile.json",
+      "shared": false,
+      "bytes": 1054898,
+      "sha256": "8da54fcc26cc7f18aeac96dd7bd0185f155a38b9547432c4c3ce0e30538498d3"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/performance.json",
+      "shared": false,
+      "bytes": 1098,
+      "sha256": "0d2b68fc8befde5ec4cd5f398cf209bfc37a85baa6660eaf53c4ea03936a8293"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/protection.json",
+      "shared": false,
+      "bytes": 2427,
+      "sha256": "3d515afc2a2bf785a422c289093661034e4ef9c5b68d32bcf0a2ecaf7eab11b9"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/protection.log",
+      "shared": false,
+      "bytes": 2225,
+      "sha256": "10f406d5decf08cdc0ea3df7986eab9eaa61fc3feb782f5d13e65cabbad52f51"
+    },
+    {
+      "path": "apps/pfotentechnik/reports/evergreen-36.8a/tests.log",
+      "shared": false,
+      "bytes": 11237,
+      "sha256": "ba6fcd43c4dff1994b9c9602b5e25a5684ab6f6c6e2f7ab6f6209fbc4573f2b7"
+    },
+    {
+      "path": "apps/pfotentechnik/research/evergreen-36.8a/bing-evidence.json",
+      "shared": false,
+      "bytes": 3453,
+      "sha256": "f4fce6e565e4681dd055b56954dd026ad187df230ef0992da0b8b97d9fc68958"
+    },
+    {
+      "path": "apps/pfotentechnik/research/evergreen-36.8a/cohort.json",
+      "shared": false,
+      "bytes": 27173,
+      "sha256": "308824773105fe3cda93c519d908c9b12959d1bba34e4e381ad128a459c96d3a"
+    },
+    {
+      "path": "apps/pfotentechnik/research/evergreen-36.8a/images.json",
+      "shared": false,
+      "bytes": 7475,
+      "sha256": "7b0b62d481693c7ad20a025d871bd4d487f2ffd556895975f094233686cfce70"
+    },
+    {
+      "path": "apps/pfotentechnik/research/evergreen-36.8a/keyword-evidence.json",
+      "shared": false,
+      "bytes": 3329,
+      "sha256": "673a3f488fcec7639dbb6d068edfc3cb5c1309a1c0fe2ca860a7d8d1b0642566"
+    },
+    {
+      "path": "apps/pfotentechnik/research/evergreen-36.8a/sources.json",
+      "shared": false,
+      "bytes": 12319,
+      "sha256": "2a1c9ecd8c4e51a57ebaf8b07ff425ac10efb885619d6214e159deb9b63e7338"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/articles.mjs",
+      "shared": false,
+      "bytes": 62282,
+      "sha256": "e1ca53649b072238ca8751e275bdec01f54f485c0f09ead8e0eb5953146303c2"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/build-content.mjs",
+      "shared": false,
+      "bytes": 5407,
+      "sha256": "2951dfceefaa10eb2af8c579df731700c7f19e6c9be6d02e4b4920ed921dc330"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/detail-images.mjs",
+      "shared": false,
+      "bytes": 5651,
+      "sha256": "d98220598fa2df93167972472f156f0c31d1d423d93bc7f2a373ee529340d4eb"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/images.mjs",
+      "shared": false,
+      "bytes": 8951,
+      "sha256": "aafa0a450ed4b87060290c7cee4b50e5e9b7364a292c9b4c8a096a37b830fcd8"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/lighthouse.mjs",
+      "shared": false,
+      "bytes": 2933,
+      "sha256": "31167cd12a35c7577014ed45d38e563981ee3d96c344075211f0c445e7d6acc0"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/protection.py",
+      "shared": false,
+      "bytes": 6770,
+      "sha256": "72811ae0c4d803b2284395d4707a3f4ca3e305aaa0ac2eeb5a65f0a8888c7460"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/quality.py",
+      "shared": false,
+      "bytes": 3684,
+      "sha256": "2702f8c058139b194c325a01496e65e2e60229e31b247d7925f3944be842a413"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/report.mjs",
+      "shared": false,
+      "bytes": 15089,
+      "sha256": "520379dad6c9eabaa40f75dd0965e260eacec2ead7afad0ecdd821a96c28a3ff"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/evergreen-36.8a/sources.mjs",
+      "shared": false,
+      "bytes": 6418,
+      "sha256": "daa5b3472786be81101bfa49610ae0710f7f6ff5cb1ce3db6a5bdc45bdd52d6e"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/akku-hero.svg",
+      "shared": false,
+      "bytes": 1763,
+      "sha256": "5f4d5d71bac81a70bc6dd10a66591ffac03e96b21a026de2211b8c9c1606f4fa"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/akku-schema.svg",
+      "shared": false,
+      "bytes": 1032,
+      "sha256": "214cfc661b1ac6ffc4ce1dbc56f11fd066e314aeb8ac916c3c3adfd0da71c7eb"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausgabe-hero.svg",
+      "shared": false,
+      "bytes": 2436,
+      "sha256": "4ba01b499dd8af78a197d82c30219be7d9003a8631b5b2ad60858a711f7e5a46"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausgabe-schema.svg",
+      "shared": false,
+      "bytes": 1655,
+      "sha256": "478b1a86f3e7469cdfd25da7829a03b15ead0f57da83bbf81aa56bd0fb71f18f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausland-hero.svg",
+      "shared": false,
+      "bytes": 1763,
+      "sha256": "1f8fdeef5c94ea36510dac72fa5ec2b0635d12b1a8f2dda954fda7af74f6ca3e"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/ausland-schema.svg",
+      "shared": false,
+      "bytes": 1689,
+      "sha256": "41b74553ca1a9ed43eee6f95489e0406a2133dac5337ad044ede4a8db857d943"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/chip-hero.svg",
+      "shared": false,
+      "bytes": 1842,
+      "sha256": "71e77cf9c34fa72a2b5a44fdc2aa1c7422636288f0ee1a6345fcee430b5f97c4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/chip-schema.svg",
+      "shared": false,
+      "bytes": 1709,
+      "sha256": "0f802e671c060f204b6d29ef81f02629c2fec820661a51587d8bbad10c00e494"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/filter-hero.svg",
+      "shared": false,
+      "bytes": 2103,
+      "sha256": "afa63f66f478f0fd7e16ac4b3bfcb3e1d7763cde30e446ef8f66cb76d3ff2632"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/filter-schema.svg",
+      "shared": false,
+      "bytes": 1782,
+      "sha256": "59598790cb9305f3f11e249590a9b5bb35646a5b3b88212a01d7fff2bb48dd26"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/glas-hero.svg",
+      "shared": false,
+      "bytes": 1730,
+      "sha256": "d73768d60c5894198f79e9e6f87c5ac587519df081345ed01e402c908e731ddc"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/glas-schema.svg",
+      "shared": false,
+      "bytes": 1827,
+      "sha256": "1b95ebb7340665f7d86c79629eb9cf9c10787cf0ada24036106e0143417df0e4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/kosten-hero.svg",
+      "shared": false,
+      "bytes": 1569,
+      "sha256": "8726d5223a65baabdc9bad51302dfc753317af5ad23ed915f614ab927158627c"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/kosten-schema.svg",
+      "shared": false,
+      "bytes": 1267,
+      "sha256": "d94619dbb9459b8aa32aa50e6c7b71cc3100eaff0cc4539a0a82fdaabbe55cd7"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/laden-hero.svg",
+      "shared": false,
+      "bytes": 1715,
+      "sha256": "dfb2f7041d7f695e31e84c1fce25825620dbf2a965cc4525e8b7693ed1a9fa67"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/laden-schema.svg",
+      "shared": false,
+      "bytes": 1169,
+      "sha256": "a8df0102cd32cbcdd387354ba009f434e3518da1d7ea10101ca32804994fd184"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/metall-hero.svg",
+      "shared": false,
+      "bytes": 2040,
+      "sha256": "02836d4a33ec402c4b3c978286515d430ab91add80752c0a43a082bed81e9edc"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/metall-schema.svg",
+      "shared": false,
+      "bytes": 1087,
+      "sha256": "11e8bc5811361c796834f303f72b8bf4857277684e26399b5448690c8a3bac4b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/pumpe-hero.svg",
+      "shared": false,
+      "bytes": 2168,
+      "sha256": "21f491fc0afc71df338377f01dafd0038071fe376a5f10d7451b6d45889631c6"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/pumpe-schema.svg",
+      "shared": false,
+      "bytes": 1630,
+      "sha256": "7fcfdc649ddee9b35313e67e4182cfd02d4ff926045467ec9be88e567f8667a4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/sommerzeit-hero.svg",
+      "shared": false,
+      "bytes": 2551,
+      "sha256": "5c7bbafe66b451a0de0fd834b8e9e2ae9215f8fb1d30da0af3d1c5f2f63e26ab"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/sommerzeit-schema.svg",
+      "shared": false,
+      "bytes": 1361,
+      "sha256": "250d7dbd6dd695157f70fd16a93b52ea7938cdd2444e94dfec5a9f423d76bbe5"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/streu-hero.svg",
+      "shared": false,
+      "bytes": 1617,
+      "sha256": "455ee3c6275d59e955df1662892fac4b9e3ef6fb8fac827d09858500bc475cee"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/streu-schema.svg",
+      "shared": false,
+      "bytes": 1535,
+      "sha256": "8bb698821dd396d8dabe73e26e5e29fac9a4c87df24d037ba4aa786b8eead853"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/strom-hero.svg",
+      "shared": false,
+      "bytes": 1974,
+      "sha256": "338093cd17e288c0d7b089786cec4f97fe8e99f620be47d8071f7514a3586a4f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/strom-schema.svg",
+      "shared": false,
+      "bytes": 1464,
+      "sha256": "40f1d690dbbc7c4f64c87a1e6ea9b923a7c890ec7792f6876720a5ebbe2a09d4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wasser-hero.svg",
+      "shared": false,
+      "bytes": 1749,
+      "sha256": "797859c382f329cf956f5d905ce0eaf04567565bc1b37a4f54672d0ad3d2c37b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wasser-schema.svg",
+      "shared": false,
+      "bytes": 1193,
+      "sha256": "b1b997c7b799611aa799ec49b11328f5c9dedfac0cac7184d107de1be201fd12"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wlan-hero.svg",
+      "shared": false,
+      "bytes": 1711,
+      "sha256": "750ade20470337c1a29a6e1ebec5fc987ef801dc7a0557d3e20ed4d07d7c088f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/assets/images/editorial/evergreen-36.8a/wlan-schema.svg",
+      "shared": false,
+      "bytes": 1493,
+      "sha256": "0b5eed470ac705c8d7424026fbf40f0da1220b015d1f117ec5aea07437ed00cf"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/editorial/EditorialTool.astro",
+      "shared": false,
+      "bytes": 5769,
+      "sha256": "8b9e36140e7c463a25a6be859f26f29e4587bcb21186819bc91f42f3bf7db9da"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/editorial/editorialToolClient.ts",
+      "shared": false,
+      "bytes": 3136,
+      "sha256": "f7fd12b5fadd8e720a9f0a22c4ea813579cc8879fb4b24e45d64525557c5ad4b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+      "shared": true,
+      "bytes": 11954,
+      "sha256": "61d812880cb594d61424d122bee486c3a7197bacbf97f3c67123ea9543fa0b25"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content.config.ts",
+      "shared": true,
+      "bytes": 901,
+      "sha256": "cd40dba7639c903b82dcf2f68512d21e6c00065d43176d6be77b9a6e957ce357"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/automatische-katzentoilette-laufende-kosten.md",
+      "shared": false,
+      "bytes": 8929,
+      "sha256": "a830d0fd67a4e52eda02b473a9ee3f61d78292f2674df60edbcc50c900af6129"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md",
+      "shared": false,
+      "bytes": 7795,
+      "sha256": "07dfc6ab3f7b0e93db8f9624cb2d293c1f9a3375229c7eb0c761ab95b974f788"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/futterautomat-gibt-kein-futter-aus.md",
+      "shared": false,
+      "bytes": 8235,
+      "sha256": "50207e1e77a38ff7373d0423714a97a54ac23a0e216472f04e6a1d233ae46849"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/futterautomat-und-sommerzeit.md",
+      "shared": false,
+      "bytes": 6915,
+      "sha256": "d44eada6ada77e391c56750dfd0bf8232167734ec4c1239646aff1301a42457c"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/gps-tracker-akku-schnell-leer.md",
+      "shared": false,
+      "bytes": 8883,
+      "sha256": "f352c84e537aee112a03156a3be1f6e6d8711c36f830b5795862d1b1645c3aac"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/gps-tracker-im-ausland.md",
+      "shared": false,
+      "bytes": 7690,
+      "sha256": "3e2b1a33da629bacb5b7fdbff77970401502ef17151e196d61269961a57ec4b7"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/gps-tracker-richtig-laden.md",
+      "shared": false,
+      "bytes": 8156,
+      "sha256": "d5ecf4e91cb2d11506cace14e8b03094c4eeb8caf9a269e39f162e6e87ed3f3b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md",
+      "shared": false,
+      "bytes": 7752,
+      "sha256": "01344fd1c3765e219cbd5689d14cb5b21b42ad4275971be7bd46e79762f4f8d4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzenklappe-erkennt-chip-nicht.md",
+      "shared": false,
+      "bytes": 9295,
+      "sha256": "005f74a94f0bf4467c3af80329f505000222e18ce7b77d9b30f79a60ab2c9ef0"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzenklappe-in-glas-einbauen.md",
+      "shared": false,
+      "bytes": 9672,
+      "sha256": "ed7f741d8729026f1b6e6f2780055dfad3b581003306e8e4c959bca1d13859a2"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzenklappe-in-metalltuer-einbauen.md",
+      "shared": false,
+      "bytes": 8584,
+      "sha256": "d04eb6c5e8f02dc13b7f7ebeff2531d24b5d861af56893b12d1f2c89bbbdd107"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md",
+      "shared": false,
+      "bytes": 7951,
+      "sha256": "3f9bcac95b58727ff8d4d59ac2d3046f0a649c6292b151485975e7a311929e56"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md",
+      "shared": false,
+      "bytes": 9384,
+      "sha256": "e574e3809e17c04e3ba998a96659fefeefa3e3eae81358135d8d88e84f133c40"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-stromverbrauch.md",
+      "shared": false,
+      "bytes": 7087,
+      "sha256": "b9b954073a61688f2012332a24360823335cdad38e3cda7fd5e8971a3202eec4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-verliert-wasser.md",
+      "shared": false,
+      "bytes": 8490,
+      "sha256": "c654d1ca2ca045769e06fbd2eb86c3320df855c92c28e08ac758974e7640eec6"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/schema/base.ts",
+      "shared": true,
+      "bytes": 2055,
+      "sha256": "6555237ebc0a8b82194caa017e4580e51e440ca9def59fc8efb5d665bc67408b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/content/related.ts",
+      "shared": true,
+      "bytes": 7368,
+      "sha256": "97062adac54d505b448e9a05c7a376c980dbf22991e5aa3beccba0b3d4602b44"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/editorialTools.mjs",
+      "shared": false,
+      "bytes": 2279,
+      "sha256": "edbd6883761ed70d8c8b8cce057fc6f0a760791a5d26c7a3ec369a474674faf7"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/guideExperience/model.ts",
+      "shared": true,
+      "bytes": 9482,
+      "sha256": "a9c411a9d6021e47df61d2a96a18e6864f2bf4808b6988a140465eb7bb65d43c"
+    },
+    {
+      "path": "apps/pfotentechnik/src/pages/[slug].astro",
+      "shared": true,
+      "bytes": 6086,
+      "sha256": "ac7dbdbe34a46a49b3229e5c42f4ea39e88b8e9f1e45489653bf626768be0ad8"
+    },
+    {
+      "path": "apps/pfotentechnik/test/editorial-evergreen-36.8a.browser.mjs",
+      "shared": false,
+      "bytes": 10793,
+      "sha256": "ec94695703a204f90d259249c2062577571a77e9972b95c482949c407592cef2"
+    },
+    {
+      "path": "apps/pfotentechnik/test/editorial-evergreen-36.8a.test.mjs",
+      "shared": false,
+      "bytes": 4531,
+      "sha256": "c80f2d0a550432b946f046815a3ba25ddbf5cbd1a05ad1c3869cbe2c4e6580be"
+    }
+  ]
+}

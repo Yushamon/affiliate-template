@@ -10,14 +10,15 @@ interface Props {
   model: GuideExperienceModel;
   headings: any[];
   author: any;
-  publishedAt: Date | string;
+  publishedAt?: Date | string;
+  illustrated?: boolean;
   updatedAt: Date | string;
   readingTimeMinutes: number;
 }
-const { model, headings, author, publishedAt, updatedAt, readingTimeMinutes } = Astro.props;
+const { model, headings, author, publishedAt, updatedAt, readingTimeMinutes, illustrated = false } = Astro.props;
 ---
 
-<div class="pt-guide" data-guide-experience="34.3" data-guide-kind={model.kind} data-guide={model.slug}>
+<div class:list={["pt-guide", {"pt-guide--illustrated": illustrated}]} data-guide-experience="34.3" data-guide-kind={model.kind} data-guide={model.slug}>
   <header class:list={["pt-guide__hero", { "pt-guide__hero--text": !model.heroImage }]}>
     <div class="pt-guide__hero-copy">
       <p class="pt-guide__eyebrow pt-eyebrow">{model.eyebrow}</p>
@@ -156,4 +157,16 @@ const { model, headings, author, publishedAt, updatedAt, readingTimeMinutes } = 
     .pt-guide__next nav b { grid-column: 2; white-space: normal; }
     .pt-guide__depth dl div { grid-template-columns: 1fr; gap: .4rem; }
   }
+  .pt-guide--illustrated .pt-guide__toc :global(.pt-toc__summary) { grid-template-columns: minmax(0, 1fr) 20px; gap: 8px; padding: 16px; }
+  .pt-guide--illustrated .pt-guide__toc :global(.pt-toc__title) { gap: 8px; }
+  .pt-guide--illustrated .pt-guide__toc :global(.pt-toc__title strong) { font-size: 1rem; }
+  .pt-guide--illustrated .pt-guide__toc :global(.pt-toc__icon) { width: 28px; height: 28px; flex-basis: 28px; }
+  .pt-guide--illustrated .pt-guide__toc :global(.pt-toc__meta) { grid-column: 1; grid-row: 2; margin-left: 36px; font-size: .8rem; }
+  .pt-guide--illustrated .pt-guide__toc :global(.pt-toc__chevron) { grid-column: 2; grid-row: 1 / 3; }
+  .pt-guide--illustrated .pt-guide__prose :global(figure:has(img[src*="evergreen-36.8a"])) { margin-inline: 0; }
+  /* Technical drawings need their whole canvas; opt-in leaves existing guides unchanged. */
+  .pt-guide--illustrated .pt-guide__hero h1 { font-size: clamp(2rem, 3.8vw, 3.25rem); line-height: 1.06; max-width: 26ch; overflow-wrap: break-word; hyphens: auto; }
+  .pt-guide--illustrated .pt-guide__hero-copy { padding-block: clamp(1.5rem, 4vw, 3rem); }
+  .pt-guide--illustrated .pt-guide__hero-media { align-self: center; aspect-ratio: 4 / 3; width: 100%; max-height: none; }
+  .pt-guide--illustrated .pt-guide__hero-media :global(img) { object-fit: contain; }
 </style>

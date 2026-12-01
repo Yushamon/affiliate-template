@@ -1,3 +1,5 @@
+import {categoryConfig,categoryCriteria,categoryOptions,spaceAssessment} from '../../domain/market/categoryDecision.mjs';
+import {ownershipCostScenarios} from '../../domain/ownershipCosts.mjs';
 import {gpsCostCopy,gpsDetailRows} from '../../domain/market/gpsPresentation.mjs';
 import {gpsOptions,gpsCriteria,gpsQuote,gpsMoney,gpsPlanFacts} from '../../domain/market/gpsCosts.mjs';
 import {filterAvailability,feederOptions,preferenceUseful} from '../../domain/market/filterRelevance.mjs';
@@ -9,9 +11,9 @@ export function marketEvent(action:string,activeCount=0){
  document.dispatchEvent(new CustomEvent('pfotentechnik:interaction',{detail:{component:'feeder-market',pageType:'comparison',action,referrerProvider:source,organicSource:'unknown',viewport:matchMedia('(max-width:767px)').matches?'mobile':'desktop',activeCount:Math.max(0,Math.min(30,Number(activeCount)||0))}}));
 }
 for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
- const gps=root.dataset.marketKind==='gps';
+ const gps=root.dataset.marketKind==='gps',category=categoryConfig[root.dataset.marketKind!],compact=gps||!!category;
  const enhance=()=>{
- const criteria=gps?gpsCriteria:feederCriteria;
+ const criteria=category?categoryCriteria(root.dataset.marketKind):gps?gpsCriteria:feederCriteria;
  let months=36,assumeRenewal=false;
  const products=JSON.parse(root.querySelector('[data-market-data]')!.textContent||'[]');
  const form=root.querySelector<HTMLFormElement>('[data-market-form]')!;
@@ -32,7 +34,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  function inputs(){
   const values=Object.fromEntries(new FormData(form)),requirements:Record<string,string>={};
   for(const [key,value]of Object.entries(values))if(!key.startsWith('prefer')&&value!=='')requirements[key]=String(value);
-  return {requirements,preferences:{withoutApp:values.preferWithoutApp?'yes':'',separation:values.preferSeparation?'yes':''}};
+  return {requirements,preferences:category?Object.fromEntries(criteria.map(c=>[c.key,values['prefer_'+c.key]?'yes':''])):{withoutApp:values.preferWithoutApp?'yes':'',separation:values.preferSeparation?'yes':''}};
  }
  function emit(action:string){const s=inputs();marketEvent(action,Object.keys(s.requirements).length+Object.values(s.preferences).filter(Boolean).length);}
  const valueLabel=(key:string,value:string)=>{
@@ -46,7 +48,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
   if(value==='yes')return label(key);
   return option?.[1]??`${label(key)}: ${value}`;
  };
- let allOptions=gps?gpsOptions(products):feederOptions(products);
+ let allOptions=category?categoryOptions(products):gps?gpsOptions(products):feederOptions(products);
  let wasEmpty=false,filteredCount=products.length;
  function syncGps(){
   if(!gps)return;
@@ -107,7 +109,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
   const active=root.querySelector('[data-active-filters]')!;active.replaceChildren();
   const chip=(text:string,remove:()=>void)=>{const b=document.createElement('button');b.type='button';b.textContent=text+' ×';b.setAttribute('aria-label',text+' entfernen');b.addEventListener('click',()=>{remove();render();emit('filter');});active.append(b);};
   for(const [key,value]of Object.entries(requirements))chip(valueLabel(key,value),()=>setField(key,''));
-  for(const [field,key,text]of [['preferWithoutApp','withoutApp','Ohne App'],['preferSeparation','separation','Futtertrennung']])if(preferences[key])chip(`Wunsch: ${text}`,()=>setField(field,''));
+  for(const [field,key,text]of (category?criteria.map(c=>['prefer_'+c.key,c.key,c.label]):[['preferWithoutApp','withoutApp','Ohne App'],['preferSeparation','separation','Futtertrennung']]))if(preferences[key])chip(`Wunsch: ${text}`,()=>setField(field,''));
   const totalActive=Object.keys(requirements).length+Object.values(preferences).filter(Boolean).length;
   const badge=root.querySelector<HTMLElement>('[data-active-count]')!;badge.textContent=String(totalActive);badge.hidden=totalActive===0;
   if(totalActive){const reset=document.createElement('button');reset.type='button';reset.className='market__reset-inline';reset.textContent='Persönliche Filter zurücksetzen';reset.addEventListener('click',()=>form.reset());active.append(reset);}
@@ -201,10 +203,27 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
  for(const d of root.querySelectorAll<HTMLDetailsElement>('[data-market-why]'))d.addEventListener('toggle',()=>{if(d.open)emit('detail');});
  const costOptions=root.querySelector<HTMLDetailsElement>('.gps-options');if(costOptions){document.addEventListener('click',e=>{if(!costOptions.contains(e.target as Node))costOptions.open=false;});costOptions.addEventListener('keydown',e=>{if(e.key==='Escape'){costOptions.open=false;costOptions.querySelector('summary')?.focus();}});}
  root.addEventListener('change',e=>{const target=e.target as HTMLInputElement;if(target.matches('[data-gps-years]')){months=Number(target.value)*12;render();sortState();}if(target.matches('[data-gps-renewal]')){assumeRenewal=target.checked;render();sortState();}if(target.matches('[data-gps-plan]')){render();sortState();}if(gps&&target.matches('[data-gps-years],[data-gps-renewal],[data-gps-plan]')){const picker=pickers.find(p=>p.checked);picker?.dispatchEvent(new Event('change',{bubbles:true}));}});
- if(gps)for(const button of root.querySelectorAll<HTMLButtonElement>('[data-card-disclosure]')){
+ if(compact)for(const button of root.querySelectorAll<HTMLButtonElement>('[data-card-disclosure]')){
   const panel=document.getElementById(button.dataset.cardDisclosure!) as HTMLDetailsElement|null;if(!panel)continue;
   panel.dataset.enhanced='true';const summary=panel.querySelector<HTMLElement>(':scope>summary');if(summary)summary.hidden=true;button.hidden=false;
   const sync=()=>button.setAttribute('aria-expanded',String(panel.open));button.addEventListener('click',()=>{panel.open=!panel.open;sync();});panel.addEventListener('toggle',sync);sync();
+ }
+ if(category)for(const product of products){
+  const card=cards.get(product.slug)!;
+  const space=()=>{const values=Object.fromEntries([...card.querySelectorAll<HTMLInputElement>('[data-space-axis]')].map(e=>[e.dataset.spaceAxis,e.value]));const out=card.querySelector('[data-space-result]');if(out)out.textContent=spaceAssessment(product.facts.dimensions,values);};
+  for(const e of card.querySelectorAll('[data-space-axis]'))e.addEventListener('input',space);
+  const calculate=()=>{
+   const fields=[...card.querySelectorAll<HTMLInputElement|HTMLSelectElement>('[data-category-cost]')];
+   const out=card.querySelector('[data-category-cost-result]')!;
+   if(fields.some(e=>!e.checkValidity())){out.textContent='Bitte gültige, nicht negative Angaben eingeben; höchstens 24 Betriebsstunden pro Tag.';return;}
+   const values=Object.fromEntries(fields.map(e=>[e.dataset.categoryCost!,e.value]));
+   const q=ownershipCostScenarios({subscription:product.subscription},values).find(q=>q.years===Number(values.years))!;
+   // Reuse the established calculator. Extra one-off hardware is an explicit user assumption.
+   const extra=values.extras===''?null:Number(values.extras);
+   const amount=q.subtotal?gpsMoney(q.subtotal.low+(extra??0)):null;
+   out.textContent=(q.complete&&extra!=null?'Deine vollständige Modellrechnung: ':'Deine Teilsumme: ')+(amount??'noch nicht beziffert')+' für '+values.years+' Jahre. '+(q.missing.length?'Offen: '+q.missing.join(', ')+'. ':'')+(extra==null?'Notwendige Einmalkomponenten noch offen. ':'')+q.assumptions.join('; ')+'. Eigene konstante Preis- und Verbrauchsannahmen; keine bestätigten Händler-Gesamtkosten.';
+  };
+  for(const e of card.querySelectorAll('[data-category-cost]'))e.addEventListener('input',calculate);
  }
  for(const e of root.querySelectorAll<HTMLElement>('[data-interactive]'))e.hidden=false;
  root.querySelector<HTMLElement>('[data-filter-sidebar]')!.hidden=false;

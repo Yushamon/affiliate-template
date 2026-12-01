@@ -1,12 +1,12 @@
 # Product Standard 3 Audit
 
-- Produkte: 110
+- Produkte: 175
 - Blockiert: 0
-- Verbesserungsbedarf: 17
+- Verbesserungsbedarf: 82
 - Gut: 3
 - Stark: 90
 - Fehler: 0
-- Warnungen: 69
+- Warnungen: 264
 
 ## Übersicht
 
@@ -21,14 +21,79 @@
 | petsafe-mikrochip-katzenklappe | 60 | needs-work | 4 |
 | petwalk-medium-tiertuer | 60 | needs-work | 4 |
 | cat-mate-elite-355w | 70 | needs-work | 3 |
+| catit-pixi-trinkbrunnenfilter | 70 | needs-work | 3 |
+| closerpets-3-stage-filter-cartridges-pet-fountain-4-pack | 70 | needs-work | 3 |
+| closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952 | 70 | needs-work | 3 |
+| closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943 | 70 | needs-work | 3 |
+| closerpets-electronic-id-disc-310 | 70 | needs-work | 3 |
+| closerpets-elite-wandverkleidung-308w | 70 | needs-work | 3 |
+| closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946 | 70 | needs-work | 3 |
+| closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954 | 70 | needs-work | 3 |
+| closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947 | 70 | needs-work | 3 |
+| closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944 | 70 | needs-work | 3 |
+| closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339 | 70 | needs-work | 3 |
+| closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder | 70 | needs-work | 3 |
+| closerpets-replacement-ice-pack-c300-pet-feeder | 70 | needs-work | 3 |
+| closerpets-replacement-ice-pack-c500-pet-feeder | 70 | needs-work | 3 |
+| closerpets-replacement-power-supply-pet-fountain-948e | 70 | needs-work | 3 |
+| closerpets-replacement-pump-pet-fountain-354 | 70 | needs-work | 3 |
 | enabot-rola-mini | 70 | needs-work | 3 |
 | furbo-360-katzenkamera | 70 | needs-work | 3 |
 | furbo-mini-360 | 70 | needs-work | 3 |
 | litter-robot-4 | 70 | needs-work | 3 |
+| oneisall-8pcs-carbon-filters-for-dog-water-fountain | 70 | needs-work | 3 |
+| oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement | 70 | needs-work | 3 |
+| oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement | 70 | needs-work | 3 |
+| oneisall-oneisall-7l-dog-water-fountain-pump-replacement | 70 | needs-work | 3 |
 | pawfit-3 | 70 | needs-work | 3 |
+| petkit-fountain-cube-c | 70 | needs-work | 3 |
+| petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro | 70 | needs-work | 3 |
+| petkit-pet-odor-eliminator-n50-2-0 | 70 | needs-work | 3 |
+| petkit-petkit-crystal-litter-set | 70 | needs-work | 3 |
+| petkit-petkit-filter-unit-3-0-5-pcs | 70 | needs-work | 3 |
+| petkit-petkit-filter-unit-rect | 70 | needs-work | 3 |
+| petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs | 70 | needs-work | 3 |
+| petlibro-capsule-dog-fountain-replacement-filter | 70 | needs-work | 3 |
+| petlibro-dockstream-2-smart-fountain-replacement-filter | 70 | needs-work | 3 |
+| petlibro-glacier-replacement-filter | 70 | needs-work | 3 |
+| petlibro-granary-2-trockenmittelbeutel | 70 | needs-work | 3 |
+| petlibro-granary-slow-feeder-bowl | 70 | needs-work | 3 |
+| petlibro-luma-abfallbehalter-einlagen | 70 | needs-work | 3 |
+| petlibro-luma-bodenplatte-fur-teppichboden | 70 | needs-work | 3 |
+| petlibro-luma-ersatz-aktivkohlefilter | 70 | needs-work | 3 |
+| petlibro-luma-ersatz-katzenstreumatte | 70 | needs-work | 3 |
 | petlibro-luma-smart-litter-box | 70 | needs-work | 3 |
+| petlibro-luma-streu-auffangmatte | 70 | needs-work | 3 |
+| petlibro-pet-food-desiccant-bag | 70 | needs-work | 3 |
+| petlibro-polar-stainless-steel-food-bowl-2 | 70 | needs-work | 3 |
+| petlibro-rfid-collar-tag | 70 | needs-work | 3 |
+| philips-paw0010-wasserfilter | 70 | needs-work | 3 |
 | prothelis-area-pets | 70 | needs-work | 3 |
 | reolink-e1-zoom | 70 | needs-work | 3 |
+| slofe3d-surefeed-cover-bar | 70 | needs-work | 3 |
+| slofe3d-surefeed-napfadapter | 70 | needs-work | 3 |
+| surefeed-connect-halbschalen | 70 | needs-work | 3 |
+| surefeed-edelstahlschalen | 70 | needs-work | 3 |
+| surefeed-matte | 70 | needs-work | 3 |
+| surefeed-schalen | 70 | needs-work | 3 |
+| surefeed-split-schalen | 70 | needs-work | 3 |
+| sureflap-ersatz-kunststoffklappe | 70 | needs-work | 3 |
+| sureflap-katzenklappen-montageadapter | 70 | needs-work | 3 |
+| sureflap-katzenklappen-tunnel | 70 | needs-work | 3 |
+| sureflap-rfid-halsbandanhaenger | 70 | needs-work | 3 |
+| surepetcare-hub | 70 | needs-work | 3 |
+| tractive-cat-6-mini-ladekabel | 70 | needs-work | 3 |
+| tractive-cat-6-mini-rogz-halsband | 70 | needs-work | 3 |
+| tractive-dog-6-gummiklammern | 70 | needs-work | 3 |
+| tractive-dog-6-textilklammern | 70 | needs-work | 3 |
+| tractive-dog-6-usb-c-ladekabel | 70 | needs-work | 3 |
+| tractive-dog-6-xl-gummiklammern | 70 | needs-work | 3 |
+| weenect-xs-cats-silikonhuellen | 70 | needs-work | 3 |
+| weenect-xs-dogs-silikonhuellen | 70 | needs-work | 3 |
+| weenect-xs-ladekabel | 70 | needs-work | 3 |
+| weenect-xt-klettverschluesse | 70 | needs-work | 3 |
+| weenect-xt-ladekabel | 70 | needs-work | 3 |
+| weenect-xt-silikonhuellen | 70 | needs-work | 3 |
 | catit-pixi-smart-trinkbrunnen | 80 | good | 2 |
 | petkit-puramax-2 | 80 | good | 2 |
 | petsafe-streamside-trinkbrunnen | 80 | good | 2 |
@@ -187,51 +252,99 @@
 - **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
 - **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
 
-### enabot-rola-mini · 70/100
-
-- **WARNING · SPECS_THIN:** Nur 0 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
-- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
-- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
-
-### furbo-360-katzenkamera · 70/100
-
-- **WARNING · SPECS_THIN:** Nur 0 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
-- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
-- **WARNING · EVIDENCE_THIN:** Nur 1 Evidenzarten hinterlegt. Herstellerunterlagen, technische Dokumentation oder Vergleichsanalyse ergänzen.
-
-### furbo-mini-360 · 70/100
-
-- **WARNING · SPECS_THIN:** Nur 0 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
-- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
-- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
-
-### litter-robot-4 · 70/100
-
-- **WARNING · SPECS_THIN:** Nur 0 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
-- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
-- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
-
-### pawfit-3 · 70/100
-
-- **WARNING · SPECS_THIN:** Nur 3 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
-- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
-- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
-
-### petlibro-luma-smart-litter-box · 70/100
-
-- **WARNING · SPECS_THIN:** Nur 0 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
-- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
-- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
-
-### prothelis-area-pets · 70/100
+### catit-pixi-trinkbrunnenfilter · 70/100
 
 - **WARNING · SPECS_THIN:** Nur 1 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
 - **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
 - **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
 
-### reolink-e1-zoom · 70/100
+### closerpets-3-stage-filter-cartridges-pet-fountain-4-pack · 70/100
 
-- **WARNING · SPECS_THIN:** Nur 0 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-electronic-id-disc-310 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-elite-wandverkleidung-308w · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-ice-pack-c300-pet-feeder · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-ice-pack-c500-pet-feeder · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-power-supply-pet-fountain-948e · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
+- **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
+- **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
+
+### closerpets-replacement-pump-pet-fountain-354 · 70/100
+
+- **WARNING · SPECS_THIN:** Nur 2 technische Daten hinterlegt. Mindestens vier kaufrelevante Spezifikationen pflegen.
 - **WARNING · STRENGTHS_THIN:** Nur 0 Stärken hinterlegt. Mindestens zwei belastbare Stärken ergänzen.
 - **WARNING · WEAKNESSES_MISSING:** Keine klare Schwäche hinterlegt. Mindestens eine reale Einschränkung ergänzen.
 

@@ -1,0 +1,84 @@
+{
+  "task": "36.8A",
+  "checkedOn": "2026-12-01",
+  "status": "PASS — LOCAL ACCEPTANCE",
+  "published": false,
+  "commitPushDeployPerformed": false,
+  "newGuides": 15,
+  "enhancedExistingGuides": 2,
+  "heroes": 15,
+  "technicalIllustrations": 15,
+  "uniqueImageBytes": 50624,
+  "tools": [
+    "Mischfütterung nach vorgegebener Energie",
+    "Kalibrierung tatsächlich gewogener Portionen",
+    "Stromverbrauch und Kosten",
+    "Vorhandene Gesamtkostenlogik, 1/3/5 Jahre"
+  ],
+  "nativeDecisionTrees": 2,
+  "groups": {
+    "A": {
+      "status": "PASS",
+      "newPages": 4,
+      "reused": [
+        "/futtermenge-katze/"
+      ]
+    },
+    "B": {
+      "status": "PASS",
+      "newPages": 6,
+      "reused": [
+        "/welche-portionsgroesse-ist-richtig/"
+      ]
+    },
+    "C": {
+      "status": "PASS",
+      "newPages": 5
+    },
+    "D": {
+      "status": "PASS",
+      "enhancedExistingPages": 2,
+      "existingMarkdownChanges": 0
+    }
+  },
+  "tests": {
+    "passed": 136,
+    "failed": 0,
+    "scope": "Gezielte Inhalts-, Ratgeber-, Zubehör-, Kategorie-, Vergleichs- und Kostenregression; keine Behauptung einer vollständigen Repository-Testsuite."
+  },
+  "browser": {
+    "articleStates": 90,
+    "toolStates": 24,
+    "freshNoJavaScript": 4,
+    "screenshots": 109,
+    "visibleWindowsOpened": false
+  },
+  "protection": {
+    "existingPages": 336,
+    "existingMarkdownDocuments": 325,
+    "changedExistingMarkdownDocuments": 0,
+    "metadataAndSchemaDifferences": [],
+    "protectedIncomingLinksBefore": 398,
+    "protectedIncomingLinksAfter": 398,
+    "protectedLinkChanges": 0,
+    "existingSitemapURLsRemoved": 0,
+    "brokenNewInternalLinks": 0,
+    "fingerprintedImageRenamesWithSameSource": 16
+  },
+  "build": {
+    "pages": 351,
+    "privacy": "PASS"
+  },
+  "releaseDate": null,
+  "observationWindowsDays": [
+    14,
+    28,
+    56,
+    90
+  ],
+  "limits": [
+    "Noch nicht veröffentlicht; kein Live-Traffic-Erfolg behauptet.",
+    "Eigene schematische SVGs, keine Produktfotos oder behaupteten Gerätemessungen.",
+    "Quellen und modellbezogene Angaben sind Stand 01.12.2026; bestehende Commerce-Frischelogik bleibt maßgeblich."
+  ]
+}

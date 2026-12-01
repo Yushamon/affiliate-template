@@ -1,0 +1,153 @@
+{
+  "protectedMetadata": {
+    "winnerURLs": 49,
+    "experimentURLs": 20,
+    "uniqueURLs": 66,
+    "changes": []
+  },
+  "experiment": {
+    "before": 398,
+    "after": 398,
+    "changes": []
+  },
+  "robotsUnchanged": true,
+  "newURLs": {
+    "total": 81,
+    "indexable": 78,
+    "missingRoutes": [],
+    "orphans": [],
+    "intentionalDeferred": [
+      "https://pfotentechnik.de/produkt/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952/",
+      "https://pfotentechnik.de/produkt/petkit-petkit-crystal-litter-set/",
+      "https://pfotentechnik.de/produkt/petlibro-polar-stainless-steel-food-bowl-2/"
+    ],
+    "unexpectedMissingSitemap": []
+  },
+  "commerce": {
+    "comparisonOfferPriceChecks": 71,
+    "priceIssues": [],
+    "duplicateOffersWithinProduct": [],
+    "scope": "Rendered numeric offer compared with same merchant URL in product HTML; placement-specific Awin clickref ignored, destination/variant and affiliate IDs retained. Feeder primary price checked against product offer. Existing source data only; no external merchant request."
+  },
+  "sourceChanges": [
+    {
+      "file": "src/styles/pfotentechnik-home-hero.css",
+      "before": "b3f0935d4babacdc55bb7a8e19b880af31ceeb1808365b400c9a083df4e11b4a",
+      "after": "f0c05e33dda363fe298dc5828d85744ae29a43b05fe0f96c3b30263b34395909"
+    },
+    {
+      "file": "src/components/advisor/DecisionJourney.astro",
+      "before": "ee40b18b6752958455eaca05a6d6f220be3c0178b0537b128f10ec75cf5d98e8",
+      "after": "f6f32fb1c53958ca08bb95d11cf5975c09b81940729b973684412bb0625d468b"
+    },
+    {
+      "file": "src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md",
+      "before": "15f251e63dfa1d453705c92f337c47e1cf1f6f294c427751c0ddebcd06789e1b",
+      "after": "c92621eff50dbfa1f8d8beb6cc9927b2d40f52e896a67dc6cc56996d430aec18"
+    },
+    {
+      "file": "src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md",
+      "before": "f8c573fbbf2ba183a7d566451fb61ce5e933234c0ea2993820e9ad3c0caf0b83",
+      "after": "939e82b03b241f9b788631c423721d2fd1488675bcefa71c9894f4edef5ca5e2"
+    },
+    {
+      "file": "src/content/products/philips-paw0010-wasserfilter.md",
+      "before": "0abf38bc8d557d31e09981c5130715ba75b63ebe8000c9efb8524898f3bad7ee",
+      "after": "1603eb65c8644783d4b395d36bd30abc3f256818fe0a17f812f65b2030f0624e"
+    },
+    {
+      "file": "src/content/products/furbo-360-katzenkamera.md",
+      "before": "de0b34185e70f85c2a45031739a3ed1a40adeac1a6fc3381268181d56ab4a8f0",
+      "after": "8a89f0c66afb6335913c441f59f34bf68a9102ee759f6dd967c0056df88d4199"
+    },
+    {
+      "file": "src/content/products/petkit-petkit-crystal-litter-set.md",
+      "before": "a63cb538f7e1a729a7bf9aadce50bab4bf6334cbff89b2a56bfd0e988f6d7992",
+      "after": "7347489e3b9dc6e9f1a89d6bb9fb3102d492bfd9e18f810101bdd2e13eefa8da"
+    },
+    {
+      "file": "src/content/pages/katzenklappe-in-metalltuer-einbauen.md",
+      "before": "d04eb6c5e8f02dc13b7f7ebeff2531d24b5d861af56893b12d1f2c89bbbdd107",
+      "after": "54eec4cfaf495370f00295e8049c74a69c7c9f68a98d8e7a3e372c8dd8ef4fa5"
+    },
+    {
+      "file": "src/content/pages/automatische-katzentoilette-laufende-kosten.md",
+      "before": "a830d0fd67a4e52eda02b473a9ee3f61d78292f2674df60edbcc50c900af6129",
+      "after": "885ed22ecf34fe2dd051a768feb985bbb301c2fe1bf4651c0da2aad8b55cd314"
+    },
+    {
+      "file": "src/content/pages/gps-tracker-im-ausland.md",
+      "before": "3e2b1a33da629bacb5b7fdbff77970401502ef17151e196d61269961a57ec4b7",
+      "after": "23fb69b6017a2303430bd6a6a1b2159c74e95bf926fb2679f82863a593b58295"
+    },
+    {
+      "file": "src/content/pages/futterautomat-gibt-kein-futter-aus.md",
+      "before": "50207e1e77a38ff7373d0423714a97a54ac23a0e216472f04e6a1d233ae46849",
+      "after": "645e857c555f6391f02c44754c9a90957a189dd4bc73b90708cac134b58f5752"
+    },
+    {
+      "file": "src/content/pages/futterautomat-und-sommerzeit.md",
+      "before": "d44eada6ada77e391c56750dfd0bf8232167734ec4c1239646aff1301a42457c",
+      "after": "f18cbafe30431b2ee1df0a4685e196bed39cf8e32587454dc8f1c478c6ee99a9"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md",
+      "before": "3f9bcac95b58727ff8d4d59ac2d3046f0a649c6292b151485975e7a311929e56",
+      "after": "0779132c7075a03e0e734cb3d9974121a192434d3e5e193b40e4392e019f8ec0"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-verliert-wasser.md",
+      "before": "c654d1ca2ca045769e06fbd2eb86c3320df855c92c28e08ac758974e7640eec6",
+      "after": "cd456b665bb3dc932405524d9c9fa33955eecd5c001df6341800256a3035f37e"
+    },
+    {
+      "file": "src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md",
+      "before": "07dfc6ab3f7b0e93db8f9624cb2d293c1f9a3375229c7eb0c761ab95b974f788",
+      "after": "7e82720e301495c82962dd51b64c2adb7b06c565513def1bb9fb8f5a8b4f17d1"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-stromverbrauch.md",
+      "before": "b9b954073a61688f2012332a24360823335cdad38e3cda7fd5e8971a3202eec4",
+      "after": "2f87d9ce4af61b68b8e8d9bf3cc6754297c9fb42a2faf6d8efbca547d5deed5c"
+    },
+    {
+      "file": "src/content/pages/katzenklappe-erkennt-chip-nicht.md",
+      "before": "005f74a94f0bf4467c3af80329f505000222e18ce7b77d9b30f79a60ab2c9ef0",
+      "after": "7ac20efd97b34c67db27fe8a6f90d262b2417c26d4b4d53f1c798d7b73fff670"
+    },
+    {
+      "file": "src/content/pages/gps-tracker-akku-schnell-leer.md",
+      "before": "f352c84e537aee112a03156a3be1f6e6d8711c36f830b5795862d1b1645c3aac",
+      "after": "ed8a9cecd89c85bbd9d2eff2aafac2b09f62607d3b81708f156d8f9f6d098591"
+    },
+    {
+      "file": "src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md",
+      "before": "e574e3809e17c04e3ba998a96659fefeefa3e3eae81358135d8d88e84f133c40",
+      "after": "dd9abcc54e863872796b9045ab2a14c0c079937cfd7915ea35ff6dfb11cfd855"
+    },
+    {
+      "file": "src/content/pages/katzenklappe-in-glas-einbauen.md",
+      "before": "ed7f741d8729026f1b6e6f2780055dfad3b581003306e8e4c959bca1d13859a2",
+      "after": "7975a59c9dd9e95ea95cd4176a9df98ce22608c346046492dbe700f5a5d8bb50"
+    },
+    {
+      "file": "src/content/pages/gps-tracker-richtig-laden.md",
+      "before": "d5ecf4e91cb2d11506cace14e8b03094c4eeb8caf9a269e39f162e6e87ed3f3b",
+      "after": "bafcb4a0ec96791fd9051a0219b2902f87d815d79a53f5f2a821a24805ffb60e"
+    },
+    {
+      "file": "src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md",
+      "before": "01344fd1c3765e219cbd5689d14cb5b21b42ad4275971be7bd46e79762f4f8d4",
+      "after": "9748a2a3cae80aaf6d7b411794e49055ddad27680c95eac00f8a27f620cfd743"
+    }
+  ],
+  "sharedChanges": [
+    {
+      "file": "../../packages/affiliate-core/src/components/home/HomePage.astro",
+      "before": "5f326c577973f072d48a8f704efd8f1f64207f09692c51b20940dd26b5fe8b33",
+      "after": "717644e51e846d776ec344aefba3337a6b4ad04b3edfbd87a8306045ba5d7681",
+      "scope": "Baseline immediately before the concrete accessibility fix; outside initial app-only snapshot."
+    }
+  ],
+  "pass": true
+}

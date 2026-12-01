@@ -1,0 +1,43 @@
+{
+  "pass": true,
+  "baseline": "reports/accessory-finder-36.7/release-files.json",
+  "note": "Additional source hashes from immediately preceding 36.7 acceptance; covers listed modules only. Task introduces no commerce/auth edits.",
+  "files": [
+    {
+      "file": "packages/affiliate-core/src/affiliate/networks.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/CategoryDetails.astro",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/schema/accessory.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/content/schema/product.ts",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/accessories.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/accessoryCompatibility.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/domain/market/buildCategoryProduct.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+      "unchanged": true
+    }
+  ]
+}

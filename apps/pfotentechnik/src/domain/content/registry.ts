@@ -281,13 +281,21 @@ export const getPages = (): Promise<PageEntry[]> =>
     : getCollection("pages");
 
 const loadPublicProducts = async (): Promise<ProductEntry[]> =>
-  (await getCollection("products", ({ data }) => isPublishedProduct(data)))
+  (await getCollection("products", ({ data }) => isPublishedProduct(data) && !data.accessory))
     .map(entry => ({...entry, data:publicCommerceProduct(preserveExperimentCommerceLinks(entry.data))}));
 
 export const getProducts = (): Promise<ProductEntry[]> =>
   import.meta.env.PROD
     ? (productsPromise ??= loadPublicProducts())
     : loadPublicProducts();
+
+// Same file-based collection; accessories do not enter main-device alternatives or experiments.
+let accessoriesPromise:Promise<ProductEntry[]>|undefined;
+const loadAccessories = async (): Promise<ProductEntry[]> =>
+  (await getCollection("products", ({data})=>isPublishedProduct(data)&&!!data.accessory))
+    .map(entry=>({...entry,data:publicCommerceProduct(entry.data)}));
+export const getAccessoryProducts = ():Promise<ProductEntry[]> => import.meta.env.PROD?(accessoriesPromise??=loadAccessories()):loadAccessories();
+export const getCatalogProducts = async (): Promise<ProductEntry[]> => [...await getProducts(),...await getAccessoryProducts()];
 
 export const getManufacturers = (): Promise<ManufacturerEntry[]> =>
   import.meta.env.PROD

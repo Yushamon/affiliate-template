@@ -58,7 +58,7 @@ export async function refreshOfficialOffer(offer, {fetchResource = fetchPublicRe
   if (offer.commerceDataProvider !== 'shopify-product') throw new Error('Automatische Preisquelle nicht konfiguriert; redaktionelle Pflege möglich.');
   const url = new URL(destination);
   if (url.searchParams.get('variant') !== offer.variantId) throw new Error('Ziel-URL und Preisquelle müssen dieselbe Varianten-ID verwenden.');
-  if (url.hostname !== 'de.petlibro.com' || !/^\/products\/[^/]+$/.test(url.pathname)) throw new Error('Nicht unterstützte offizielle Produktdatenquelle.');
+  if (!['de.petlibro.com','www.petkit-eu.com','closerpets.de','eu.oneisall.com'].includes(url.hostname) || !/^\/products\/[^/]+$/.test(url.pathname)) throw new Error('Nicht unterstützte offizielle Produktdatenquelle.');
   const fetchJson = async href => {
     const result = await fetchResource(href, {label:'Commerce-Quelle', accept:'application/json,text/javascript', maxBytes:1_000_000, timeoutMs:15000, maxRedirects:2});
     if (new URL(result.resolvedUrl).hostname !== url.hostname || !/json|javascript/i.test(result.contentType)) throw new Error('Produktdatenquelle hat ein unerwartetes Ziel oder Format.');
@@ -68,7 +68,7 @@ export async function refreshOfficialOffer(offer, {fetchResource = fetchPublicRe
   const result = extractShopifyVariant(product, offer, cart.currency);
   const checkedAt = new Date().toISOString();
   return {...offer, price: confirmedPrice({current:result.current, currency:result.currency, status:'unknown',
-    source:{id:'petlibro-official',label:'PETLIBRO',type:'merchant',url:destination}}, checkedAt),
+    source:{id:program.merchant+'-official',label:program.label,type:'merchant',url:destination}}, checkedAt),
     availability:result.availability, availabilityUpdated:checkedAt, priceState:'available', lastAttemptAt:checkedAt, error:undefined};
 }
 

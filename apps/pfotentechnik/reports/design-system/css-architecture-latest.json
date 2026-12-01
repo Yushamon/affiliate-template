@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-23T12:10:56.724Z",
+  "generatedAt": "2026-12-01T07:18:28.105Z",
   "status": "ok",
   "safety": {
     "ruleLevelDeletionEnabled": false,
     "note": "Automatisch gelöscht werden ausschließlich leere bzw. reine Kommentar-CSS-Dateien."
   },
   "totals": {
-    "records": 91,
-    "cssFiles": 43,
-    "astroStyleFiles": 48,
-    "bytes": 723876,
-    "rules": 7812,
-    "important": 1209,
-    "actualImportantDeclarations": 1209,
-    "duplicateSelectors": 1548,
-    "duplicateDeclarationBlocks": 956,
-    "importEdges": 73,
+    "records": 105,
+    "cssFiles": 49,
+    "astroStyleFiles": 56,
+    "bytes": 816155,
+    "rules": 8707,
+    "important": 1233,
+    "actualImportantDeclarations": 1233,
+    "duplicateSelectors": 1713,
+    "duplicateDeclarationBlocks": 1035,
+    "importEdges": 81,
     "brokenImports": 0,
     "unimportedCssFiles": 0,
     "emptyCssFiles": 0,
@@ -173,6 +173,23 @@
       "maxSelectorDepth": 14
     },
     {
+      "file": "apps/pfotentechnik/src/components/market/premium-market.css",
+      "kind": "css",
+      "category": "component",
+      "owner": "component-owner-unresolved",
+      "bytes": 29765,
+      "meaningfulBytes": 29238,
+      "contentHash": "8b4202cda63268b7b7bcdfcccae21eefe36dc70926f41e69828c0c64acde973d",
+      "normalizedHash": "159a4e13b02bc9de5b12dddf0661d8859c0411f59ff3a028a41779a90646b840",
+      "importedBy": [
+        "apps/pfotentechnik/src/components/market/MarketComparison.astro"
+      ],
+      "imports": [],
+      "rules": 298,
+      "important": 7,
+      "maxSelectorDepth": 5
+    },
+    {
       "file": "packages/affiliate-core/src/components/product/AlternativeRecommendationCard.astro",
       "kind": "astro-style",
       "category": "product",
@@ -195,13 +212,66 @@
       "contentHash": "633364a5604b273fdfa4e89f774a78744265fbb5030c42a1d887fa8c6b5e5248",
       "normalizedHash": "0718bbe312e1edbf098276f382526a0632335ccdab4c07210eef4eba5aa188ca",
       "importedBy": [
-        "apps/pfotentechnik/src/pages/admin/seo/products/[slug]/preview.astro",
-        "apps/pfotentechnik/src/pages/produkt/[product].astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/products/[slug]/preview.astro",
+        "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro"
       ],
       "imports": [],
       "rules": 136,
       "important": 5,
       "maxSelectorDepth": 9
+    },
+    {
+      "file": "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css",
+      "kind": "css",
+      "category": "global",
+      "owner": "design-system",
+      "bytes": 4453,
+      "meaningfulBytes": 4244,
+      "contentHash": "b3f0935d4babacdc55bb7a8e19b880af31ceeb1808365b400c9a083df4e11b4a",
+      "normalizedHash": "9a5eb091bf17dd0066c5851218ad73cc535cdc5b8f1c948d215f51d7d21ca9c2",
+      "importedBy": [
+        "apps/pfotentechnik/src/pages/index.astro"
+      ],
+      "imports": [],
+      "rules": 33,
+      "important": 5,
+      "maxSelectorDepth": 3
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/accessories/accessories.css",
+      "kind": "css",
+      "category": "component",
+      "owner": "component-owner-unresolved",
+      "bytes": 6851,
+      "meaningfulBytes": 6847,
+      "contentHash": "5ff7dea5cf10ddff45cfd95151e5c351af10b13d96f4c08581f090a90e937465",
+      "normalizedHash": "a2d94881732b5a9859802e2ea1b5e439067df82f4c39119285e5ebb0c839a27e",
+      "importedBy": [
+        "apps/pfotentechnik/src/components/accessories/AccessoryProductPage.astro",
+        "apps/pfotentechnik/src/components/accessories/DeviceAccessories.astro",
+        "apps/pfotentechnik/src/pages/zubehoer.astro"
+      ],
+      "imports": [],
+      "rules": 97,
+      "important": 3,
+      "maxSelectorDepth": 3
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/gps-premium.css",
+      "kind": "css",
+      "category": "component",
+      "owner": "component-owner-unresolved",
+      "bytes": 21770,
+      "meaningfulBytes": 21485,
+      "contentHash": "927e2859b271587a7f0bf4ecf11a494660378198c0c9435a75dca946a5e3f2de",
+      "normalizedHash": "a9de04adeb80455dc782c9163c0275daac990b8458b020b976656a21f8ea5bd8",
+      "importedBy": [
+        "apps/pfotentechnik/src/components/market/MarketComparison.astro"
+      ],
+      "imports": [],
+      "rules": 179,
+      "important": 2,
+      "maxSelectorDepth": 4
     },
     {
       "file": "apps/pfotentechnik/src/styles/pfotentechnik.css",
@@ -221,9 +291,9 @@
       "maxSelectorDepth": 7
     },
     {
-      "file": "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
       "kind": "astro-style",
-      "category": "admin",
+      "category": "component-inline",
       "owner": "admin-seo-copilot",
       "bytes": 9096,
       "meaningfulBytes": 8313,
@@ -260,9 +330,35 @@
       "maxSelectorDepth": 4
     },
     {
-      "file": "apps/pfotentechnik/src/pages/admin/seo/media.astro",
+      "file": "apps/pfotentechnik/src/components/editorial/EditorialTool.astro",
       "kind": "astro-style",
-      "category": "admin",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 1513,
+      "meaningfulBytes": 1510,
+      "importedBy": [],
+      "imports": [],
+      "rules": 18,
+      "important": 2,
+      "maxSelectorDepth": 2
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 107,
+      "meaningfulBytes": 107,
+      "importedBy": [],
+      "imports": [],
+      "rules": 3,
+      "important": 2,
+      "maxSelectorDepth": 2
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
       "owner": "admin-seo-copilot",
       "bytes": 7477,
       "meaningfulBytes": 7091,
@@ -284,6 +380,49 @@
       "rules": 43,
       "important": 1,
       "maxSelectorDepth": 5
+    },
+    {
+      "file": "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+      "kind": "css",
+      "category": "global",
+      "owner": "navigation",
+      "bytes": 3004,
+      "meaningfulBytes": 2772,
+      "contentHash": "378fe2c5341b616ec10624a87d3f3090b61e0392cfbe84a7df08f4515150563f",
+      "normalizedHash": "b31a1bb21e7b50121b56bae3f3901a5655c2994a03f9eaa50a1055f83ec20e58",
+      "importedBy": [
+        "apps/pfotentechnik/src/layouts/ProjectLayout.astro"
+      ],
+      "imports": [],
+      "rules": 28,
+      "important": 1,
+      "maxSelectorDepth": 2
+    },
+    {
+      "file": "packages/affiliate-core/src/components/comparison/ComparisonExplorer.astro",
+      "kind": "astro-style",
+      "category": "comparison",
+      "owner": "comparison-platform",
+      "bytes": 203,
+      "meaningfulBytes": 201,
+      "importedBy": [],
+      "imports": [],
+      "rules": 6,
+      "important": 1,
+      "maxSelectorDepth": 2
+    },
+    {
+      "file": "apps/pfotentechnik/src/pages/zubehoer.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 49,
+      "meaningfulBytes": 49,
+      "importedBy": [],
+      "imports": [],
+      "rules": 1,
+      "important": 1,
+      "maxSelectorDepth": 1
     },
     {
       "file": "packages/affiliate-core/src/styles/premium-page.css",
@@ -398,17 +537,47 @@
       "maxSelectorDepth": 10
     },
     {
+      "file": "apps/pfotentechnik/src/components/market/feeder-card.css",
+      "kind": "css",
+      "category": "component",
+      "owner": "component-owner-unresolved",
+      "bytes": 13384,
+      "meaningfulBytes": 13380,
+      "contentHash": "ddebc028f2e4aec2ac39322a4dad7625d006556837087bf9ba7e98cecb525d05",
+      "normalizedHash": "854eb32d4bb2c457e03694f64bfe237aeeb0f9b8d43ae05e8d11c470b8b27196",
+      "importedBy": [
+        "apps/pfotentechnik/src/components/market/MarketProductCard.astro"
+      ],
+      "imports": [],
+      "rules": 116,
+      "important": 0,
+      "maxSelectorDepth": 4
+    },
+    {
       "file": "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
       "kind": "astro-style",
       "category": "comparison",
       "owner": "comparison-platform",
-      "bytes": 12357,
-      "meaningfulBytes": 12186,
+      "bytes": 12488,
+      "meaningfulBytes": 12314,
       "importedBy": [],
       "imports": [],
-      "rules": 167,
+      "rules": 169,
       "important": 0,
       "maxSelectorDepth": 8
+    },
+    {
+      "file": "packages/affiliate-core/src/components/Header.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "navigation",
+      "bytes": 10469,
+      "meaningfulBytes": 8948,
+      "importedBy": [],
+      "imports": [],
+      "rules": 63,
+      "important": 0,
+      "maxSelectorDepth": 6
     },
     {
       "file": "apps/pfotentechnik/src/styles/pfotentechnik-visual-density.css",
@@ -426,19 +595,6 @@
       "rules": 130,
       "important": 0,
       "maxSelectorDepth": 8
-    },
-    {
-      "file": "packages/affiliate-core/src/components/Header.astro",
-      "kind": "astro-style",
-      "category": "component-inline",
-      "owner": "navigation",
-      "bytes": 10141,
-      "meaningfulBytes": 8624,
-      "importedBy": [],
-      "imports": [],
-      "rules": 61,
-      "important": 0,
-      "maxSelectorDepth": 6
     },
     {
       "file": "packages/affiliate-core/src/styles/misc.css",
@@ -502,6 +658,32 @@
       "maxSelectorDepth": 8
     },
     {
+      "file": "packages/affiliate-core/src/components/EditorialScore.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 7571,
+      "meaningfulBytes": 6777,
+      "importedBy": [],
+      "imports": [],
+      "rules": 57,
+      "important": 0,
+      "maxSelectorDepth": 4
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 6896,
+      "meaningfulBytes": 6645,
+      "importedBy": [],
+      "imports": [],
+      "rules": 72,
+      "important": 0,
+      "maxSelectorDepth": 8
+    },
+    {
       "file": "packages/affiliate-core/src/styles/home.css",
       "kind": "css",
       "category": "global",
@@ -546,9 +728,9 @@
       "maxSelectorDepth": 4
     },
     {
-      "file": "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro",
+      "file": "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro",
       "kind": "astro-style",
-      "category": "admin",
+      "category": "component-inline",
       "owner": "admin-seo-copilot",
       "bytes": 6085,
       "meaningfulBytes": 5803,
@@ -572,19 +754,6 @@
       "maxSelectorDepth": 3
     },
     {
-      "file": "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
-      "kind": "astro-style",
-      "category": "component-inline",
-      "owner": "component-owner-unresolved",
-      "bytes": 5568,
-      "meaningfulBytes": 5432,
-      "importedBy": [],
-      "imports": [],
-      "rules": 61,
-      "important": 0,
-      "maxSelectorDepth": 8
-    },
-    {
       "file": "apps/pfotentechnik/src/styles/foundation/foundation-33.css",
       "kind": "css",
       "category": "global",
@@ -601,19 +770,6 @@
       "rules": 59,
       "important": 0,
       "maxSelectorDepth": 2
-    },
-    {
-      "file": "packages/affiliate-core/src/components/EditorialScore.astro",
-      "kind": "astro-style",
-      "category": "component-inline",
-      "owner": "component-owner-unresolved",
-      "bytes": 5096,
-      "meaningfulBytes": 4421,
-      "importedBy": [],
-      "imports": [],
-      "rules": 40,
-      "important": 0,
-      "maxSelectorDepth": 4
     },
     {
       "file": "apps/pfotentechnik/src/components/product-experience-2/ProductVerdict2.astro",
@@ -853,7 +1009,7 @@
       "maxSelectorDepth": 7
     },
     {
-      "file": "apps/pfotentechnik/src/pages/produkt/[product].astro",
+      "file": "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro",
       "kind": "astro-style",
       "category": "component-inline",
       "owner": "component-owner-unresolved",
@@ -881,6 +1037,19 @@
       "rules": 75,
       "important": 0,
       "maxSelectorDepth": 5
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/MarketFilters.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 2750,
+      "meaningfulBytes": 2748,
+      "importedBy": [],
+      "imports": [],
+      "rules": 29,
+      "important": 0,
+      "maxSelectorDepth": 3
     },
     {
       "file": "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro",
@@ -1021,6 +1190,19 @@
       "rules": 18,
       "important": 0,
       "maxSelectorDepth": 4
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 1711,
+      "meaningfulBytes": 1697,
+      "importedBy": [],
+      "imports": [],
+      "rules": 26,
+      "important": 0,
+      "maxSelectorDepth": 2
     },
     {
       "file": "apps/pfotentechnik/src/components/product-experience-2/ProductDecisionFacts2.astro",
@@ -1170,6 +1352,19 @@
       "maxSelectorDepth": 2
     },
     {
+      "file": "apps/pfotentechnik/src/components/market/QuickFilters.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 1326,
+      "meaningfulBytes": 1324,
+      "importedBy": [],
+      "imports": [],
+      "rules": 15,
+      "important": 0,
+      "maxSelectorDepth": 2
+    },
+    {
       "file": "apps/pfotentechnik/src/components/AdvisorCta.astro",
       "kind": "astro-style",
       "category": "component-inline",
@@ -1227,7 +1422,7 @@
       "maxSelectorDepth": 4
     },
     {
-      "file": "apps/pfotentechnik/src/pages/foundation.astro",
+      "file": "apps/pfotentechnik/src/pages/_foundation.astro",
       "kind": "astro-style",
       "category": "component-inline",
       "owner": "component-owner-unresolved",
@@ -1238,6 +1433,19 @@
       "rules": 15,
       "important": 0,
       "maxSelectorDepth": 4
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/admin/IndexationMonitoring.astro",
+      "kind": "astro-style",
+      "category": "admin",
+      "owner": "admin-seo-copilot",
+      "bytes": 1131,
+      "meaningfulBytes": 1105,
+      "importedBy": [],
+      "imports": [],
+      "rules": 14,
+      "important": 0,
+      "maxSelectorDepth": 2
     },
     {
       "file": "packages/affiliate-core/src/styles/theme.css",
@@ -1698,9 +1906,39 @@
   ],
   "importEdges": [
     {
+      "importer": "apps/pfotentechnik/src/components/accessories/AccessoryProductPage.astro",
+      "raw": "./accessories.css",
+      "target": "apps/pfotentechnik/src/components/accessories/accessories.css",
+      "exists": true
+    },
+    {
+      "importer": "apps/pfotentechnik/src/components/accessories/DeviceAccessories.astro",
+      "raw": "./accessories.css",
+      "target": "apps/pfotentechnik/src/components/accessories/accessories.css",
+      "exists": true
+    },
+    {
       "importer": "apps/pfotentechnik/src/components/gift-guide/GiftGuide.astro",
       "raw": "../../styles/components/gift-guide.css",
       "target": "apps/pfotentechnik/src/styles/components/gift-guide.css",
+      "exists": true
+    },
+    {
+      "importer": "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+      "raw": "./premium-market.css",
+      "target": "apps/pfotentechnik/src/components/market/premium-market.css",
+      "exists": true
+    },
+    {
+      "importer": "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+      "raw": "./gps-premium.css",
+      "target": "apps/pfotentechnik/src/components/market/gps-premium.css",
+      "exists": true
+    },
+    {
+      "importer": "apps/pfotentechnik/src/components/market/MarketProductCard.astro",
+      "raw": "./feeder-card.css",
+      "target": "apps/pfotentechnik/src/components/market/feeder-card.css",
       "exists": true
     },
     {
@@ -1758,21 +1996,39 @@
       "exists": true
     },
     {
+      "importer": "apps/pfotentechnik/src/layouts/ProjectLayout.astro",
+      "raw": "../styles/pfotentechnik-navigation.css",
+      "target": "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+      "exists": true
+    },
+    {
       "importer": "apps/pfotentechnik/src/layouts/SeoAdminLayout.astro",
       "raw": "../styles/seo-admin.css",
       "target": "apps/pfotentechnik/src/styles/seo-admin.css",
       "exists": true
     },
     {
-      "importer": "apps/pfotentechnik/src/pages/admin/seo/products/[slug]/preview.astro",
+      "importer": "apps/pfotentechnik/src/pages/_admin/seo/products/[slug]/preview.astro",
       "raw": "../../../../../styles/pfotentechnik-product-mobile-premium.css",
       "target": "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
       "exists": true
     },
     {
-      "importer": "apps/pfotentechnik/src/pages/produkt/[product].astro",
+      "importer": "apps/pfotentechnik/src/pages/index.astro",
+      "raw": "../styles/pfotentechnik-home-hero.css",
+      "target": "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css",
+      "exists": true
+    },
+    {
+      "importer": "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro",
       "raw": "../../styles/pfotentechnik-product-mobile-premium.css",
       "target": "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
+      "exists": true
+    },
+    {
+      "importer": "apps/pfotentechnik/src/pages/zubehoer.astro",
+      "raw": "../components/accessories/accessories.css",
+      "target": "apps/pfotentechnik/src/components/accessories/accessories.css",
       "exists": true
     },
     {
@@ -2197,6 +2453,28 @@
       "important": 0
     },
     {
+      "selector": "select",
+      "occurrences": 18,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
+        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
+        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro",
+        "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro",
+        "apps/pfotentechnik/src/components/market/MarketFilters.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system",
+        "admin-seo-copilot"
+      ],
+      "important": 3
+    },
+    {
       "selector": "h2",
       "occurrences": 17,
       "files": [
@@ -2328,6 +2606,30 @@
       "important": 7
     },
     {
+      "selector": "button",
+      "occurrences": 15,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/foundation/foundation-33.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
+        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
+        "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro",
+        "apps/pfotentechnik/src/components/market/MarketFilters.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system",
+        "admin-seo-copilot"
+      ],
+      "important": 2
+    },
+    {
       "selector": ".comparison-card",
       "occurrences": 14,
       "files": [
@@ -2375,23 +2677,6 @@
       "important": 19
     },
     {
-      "selector": "select",
-      "occurrences": 13,
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
-        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
-        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro"
-      ],
-      "owners": [
-        "design-system",
-        "admin-seo-copilot"
-      ],
-      "important": 3
-    },
-    {
       "selector": ".product-summary",
       "occurrences": 12,
       "files": [
@@ -2414,6 +2699,18 @@
         "design-system"
       ],
       "important": 8
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__features",
+      "occurrences": 11,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
     },
     {
       "selector": ".premium-v3--pfotentechnik .premium-v3-product-media",
@@ -2527,6 +2824,50 @@
         "design-system"
       ],
       "important": 4
+    },
+    {
+      "selector": "input",
+      "occurrences": 10,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
+        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
+        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system",
+        "admin-seo-copilot"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card",
+      "occurrences": 10,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__image",
+      "occurrences": 10,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
     },
     {
       "selector": ".pt-value-card",
@@ -2679,21 +3020,16 @@
       "important": 3
     },
     {
-      "selector": "button",
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__offer",
       "occurrences": 9,
       "files": [
-        "apps/pfotentechnik/src/styles/foundation/foundation-33.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
-        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
       ],
       "owners": [
-        "design-system",
-        "admin-seo-copilot"
+        "component-owner-unresolved"
       ],
-      "important": 2
+      "important": 0
     },
     {
       "selector": ".pt-category-card",
@@ -2841,19 +3177,26 @@
       "important": 3
     },
     {
-      "selector": "input",
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__buy",
       "occurrences": 8,
       "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
-        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
-        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro"
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
       ],
       "owners": [
-        "design-system",
-        "admin-seo-copilot"
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__footer",
+      "occurrences": 8,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
       ],
       "important": 0
     },
@@ -2942,6 +3285,40 @@
       "important": 2
     },
     {
+      "selector": "summary):focus-visible",
+      "occurrences": 7,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
+        "apps/pfotentechnik/src/components/market/MarketFilters.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system"
+      ],
+      "important": 0
+    },
+    {
+      "selector": "td)",
+      "occurrences": 7,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-foundation-contracts.css",
+        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system",
+        "comparison-platform"
+      ],
+      "important": 0
+    },
+    {
       "selector": ".result-card",
       "occurrences": 7,
       "files": [
@@ -3008,6 +3385,23 @@
       ],
       "owners": [
         "design-system"
+      ],
+      "important": 0
+    },
+    {
+      "selector": "textarea",
+      "occurrences": 7,
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
+        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
+        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro",
+        "apps/pfotentechnik/src/components/editorial/EditorialTool.astro"
+      ],
+      "owners": [
+        "design-system",
+        "admin-seo-copilot",
+        "component-owner-unresolved"
       ],
       "important": 0
     },
@@ -3309,6 +3703,89 @@
       "important": 1
     },
     {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__limit",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__price",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__price-note",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__ad",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__why",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__features dd",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market",
+      "occurrences": 6,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
       "selector": "ol)",
       "occurrences": 6,
       "files": [
@@ -3371,21 +3848,6 @@
       ],
       "owners": [
         "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": "textarea",
-      "occurrences": 6,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
-        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
-        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro"
-      ],
-      "owners": [
-        "design-system",
-        "admin-seo-copilot"
       ],
       "important": 0
     },
@@ -3739,6 +4201,20 @@
       "important": 3
     },
     {
+      "selector": "textarea)",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/components/editorial/EditorialTool.astro"
+      ],
+      "owners": [
+        "design-system",
+        "component-owner-unresolved"
+      ],
+      "important": 3
+    },
+    {
       "selector": ".recommendation-card__manufacturer",
       "occurrences": 5,
       "files": [
@@ -3761,6 +4237,34 @@
         "design-system"
       ],
       "important": 3
+    },
+    {
+      "selector": "summary",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+        "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system",
+        "navigation"
+      ],
+      "important": 1
+    },
+    {
+      "selector": ".market__layout",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/components/market/MarketComparison.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 1
     },
     {
       "selector": "h3)",
@@ -3787,6 +4291,65 @@
         "design-system"
       ],
       "important": 1
+    },
+    {
+      "selector": ".comparison-lab__toolbar",
+      "occurrences": 5,
+      "files": [
+        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
+        "packages/affiliate-core/src/components/comparison/ComparisonExplorer.astro"
+      ],
+      "owners": [
+        "comparison-platform"
+      ],
+      "important": 1
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card h2",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__running",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__profile",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__price--unconfirmed",
+      "occurrences": 5,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
     },
     {
       "selector": ".pg29__mobile",
@@ -3868,20 +4431,6 @@
       ],
       "owners": [
         "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": "td)",
-      "occurrences": 5,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-foundation-contracts.css",
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "design-system",
-        "comparison-platform"
       ],
       "important": 0
     },
@@ -3982,7 +4531,7 @@
       "selector": ".ops-toolbar",
       "occurrences": 5,
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ],
       "owners": [
         "admin-seo-copilot"
@@ -3993,7 +4542,7 @@
       "selector": ".ops-table article",
       "occurrences": 5,
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ],
       "owners": [
         "admin-seo-copilot"
@@ -4507,18 +5056,6 @@
       "important": 3
     },
     {
-      "selector": "textarea)",
-      "occurrences": 4,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 3
-    },
-    {
       "selector": ".home3-card-content h3",
       "occurrences": 4,
       "files": [
@@ -4774,6 +5311,18 @@
       "important": 1
     },
     {
+      "selector": ".comparison-lab__picker",
+      "occurrences": 4,
+      "files": [
+        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
+        "packages/affiliate-core/src/components/comparison/ComparisonExplorer.astro"
+      ],
+      "owners": [
+        "comparison-platform"
+      ],
+      "important": 1
+    },
+    {
       "selector": ".premium-v3--pfotentechnik .premium-v3-checks .premium-v3-list",
       "occurrences": 4,
       "files": [
@@ -4783,6 +5332,99 @@
         "editorial-content"
       ],
       "important": 1
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__identity",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__merchant",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__why>summary",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__features dt",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__offer:has(.market-card__price:empty)",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market__controls",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market .market__toolbar",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__decision h2",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
     },
     {
       "selector": ".pg29",
@@ -5197,6 +5839,19 @@
       "important": 0
     },
     {
+      "selector": ":focus-visible",
+      "occurrences": 4,
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+        "apps/pfotentechnik/src/styles/seo-admin-foundation.css"
+      ],
+      "owners": [
+        "navigation",
+        "design-system"
+      ],
+      "important": 0
+    },
+    {
       "selector": ":where(body)",
       "occurrences": 4,
       "files": [
@@ -5239,17 +5894,6 @@
       ],
       "owners": [
         "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-lab__toolbar",
-      "occurrences": 4,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
       ],
       "important": 0
     },
@@ -5469,7 +6113,7 @@
       "selector": ".ops-tabs",
       "occurrences": 4,
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ],
       "owners": [
         "admin-seo-copilot"
@@ -5480,7 +6124,7 @@
       "selector": ".ops-actions",
       "occurrences": 4,
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ],
       "owners": [
         "admin-seo-copilot"
@@ -5491,7 +6135,7 @@
       "selector": ".ta-hero",
       "occurrences": 4,
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
       ],
       "owners": [
         "admin-seo-copilot"
@@ -6237,6 +6881,18 @@
       "important": 2
     },
     {
+      "selector": ".market__sidebar",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/components/market/MarketComparison.astro"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 1
+    },
+    {
       "selector": "p",
       "occurrences": 3,
       "files": [
@@ -6539,6 +7195,328 @@
       "important": 1
     },
     {
+      "selector": ".accessory-platform",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".accessory-selector",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": "button)",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system"
+      ],
+      "important": 0
+    },
+    {
+      "selector": "select)",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".accessory-platform .market-card__buy",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".accessory-selected img",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".accessory-tools",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".accessory-card",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".accessory-tools .accessory-conditional",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__image img",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__footer>button",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__score",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__missing",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-kind=\"feeder\"] .market-card__offer:has(.market-card__price:empty) .market-card__buy",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-layout=compact] .market-card",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-layout=compact] .market-card__features",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market[data-market-layout=compact] .gps-cost-breakdown>div",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market__eyebrow",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market__toolbar",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market__count span",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market__sort",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market__sort select",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": "from",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system"
+      ],
+      "important": 0
+    },
+    {
+      "selector": "to",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css"
+      ],
+      "owners": [
+        "component-owner-unresolved",
+        "design-system"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market-sort>summary>span:first-child",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market .market__header h1",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market .market__layout",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
+      "selector": ".market .market__summary",
+      "occurrences": 3,
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ],
+      "owners": [
+        "component-owner-unresolved"
+      ],
+      "important": 0
+    },
+    {
       "selector": ".pg29-lightbox__viewport",
       "occurrences": 3,
       "files": [
@@ -6557,20 +7535,6 @@
       ],
       "owners": [
         "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": "summary):focus-visible",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/components/category/CategoryExperience.astro"
-      ],
-      "owners": [
-        "design-system",
-        "component-owner-unresolved"
       ],
       "important": 0
     },
@@ -7327,11 +8291,10 @@
       "important": 0
     },
     {
-      "selector": ":where(img",
+      "selector": ".pt-home[data-home-full-bleed] .pt-home__hero",
       "occurrences": 3,
       "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css"
+        "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css"
       ],
       "owners": [
         "design-system"
@@ -7339,10 +8302,10 @@
       "important": 0
     },
     {
-      "selector": ".pt-control",
+      "selector": ".pt-home[data-home-full-bleed] .pt-home__hero-content",
       "occurrences": 3,
       "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css"
+        "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css"
       ],
       "owners": [
         "design-system"
@@ -7350,24 +8313,10 @@
       "important": 0
     },
     {
-      "selector": ".pt-eyebrow",
+      "selector": ".pt-home[data-home-full-bleed] .pt-home__hero h1",
       "occurrences": 3,
       "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik.css",
-        "apps/pfotentechnik/src/pages/wissen.astro"
-      ],
-      "owners": [
-        "design-system",
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": "[data-product-page] [data-product-experience=\"2.0\"] .px2-gallery__stage",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css"
+        "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css"
       ],
       "owners": [
         "design-system"
@@ -7375,36 +8324,10 @@
       "important": 0
     },
     {
-      "selector": ".details > aside",
+      "selector": ".pt-home[data-home-full-bleed] .pt-home__hero-copy",
       "occurrences": 3,
       "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro"
-      ],
-      "owners": [
-        "design-system",
-        "product-experience"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".details > details",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro"
-      ],
-      "owners": [
-        "design-system",
-        "product-experience"
-      ],
-      "important": 0
-    },
-    {
-      "selector": "[data-product-page] [data-product-experience=\"2.0\"] .alternatives article",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css"
+        "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css"
       ],
       "owners": [
         "design-system"
@@ -7412,10 +8335,10 @@
       "important": 0
     },
     {
-      "selector": ":where(.pt-surface)",
+      "selector": ".pt-home[data-home-full-bleed] .pt-home__hero-signals",
       "occurrences": 3,
       "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-visual-density.css"
+        "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css"
       ],
       "owners": [
         "design-system"
@@ -7423,627 +8346,10 @@
       "important": 0
     },
     {
-      "selector": ".comparison-price-signal",
+      "selector": ".pt-home[data-home-full-bleed] .pt-home__hero-media img",
       "occurrences": 3,
       "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-visual-density.css",
-        "packages/affiliate-core/src/components/comparison/ComparisonPriceSignal.astro"
-      ],
-      "owners": [
-        "design-system",
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".scenario-card",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-visual-density.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css",
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "design-system",
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-hero",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-section",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-category-grid",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-product-grid",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-values",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-money-cta p",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".seo-section-header",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
-        "apps/pfotentechnik/src/styles/seo-admin-responsive.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".seo-page-header",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
-        "apps/pfotentechnik/src/styles/seo-admin-responsive.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".seo-grid[data-columns=\"3\"]",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/seo-admin-panels.css",
-        "apps/pfotentechnik/src/styles/seo-admin-responsive.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".seo-grid[data-columns=\"4\"]",
-      "occurrences": 3,
-      "files": [
-        "apps/pfotentechnik/src/styles/seo-admin-panels.css",
-        "apps/pfotentechnik/src/styles/seo-admin-responsive.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-cover-filter",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-editorial-recommendation__body",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-alternatives__list",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-lab__picker",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-pick-card",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-lab__filter-button",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-lab__sticky-products",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-lab__row",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-lab__criterion",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-sticky-bar__identity span",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-sticky-bar__identity strong",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-sticky-bar__primary",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-cover-filters__grid",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".comparison-cover-filters__actions",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css"
-      ],
-      "owners": [
-        "comparison-platform"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__hero-shade",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__hero h1",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__section-intro h2",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__section-intro",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__decision",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__method",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__technology",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__guide-list h3",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__guide-list p",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__guide-list small",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".pt-home__trust",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/components/home/home.css"
-      ],
-      "owners": [
-        "component-owner-unresolved"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".article-hero",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/article.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".article p",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/article.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".ranking-criteria-grid",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/article.css",
-        "packages/affiliate-core/src/styles/product.css"
-      ],
-      "owners": [
-        "design-system",
-        "product-experience"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".toc a",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/article.css",
-        "packages/affiliate-core/src/styles/misc.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".article .premium-v3-image-compact",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/article.css",
-        "packages/affiliate-core/src/styles/premium-page.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".calculator-shell",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/calculator.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".calculator-card",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/calculator.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".calculator-result-card",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/calculator.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-premium-hero",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-feature-grid-v2",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-article-grid-v2",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-manufacturer-grid-v2",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-highlight",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-trust",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".home-trust-grid",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/home.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".toc ol",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/misc.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".hub-guide",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/misc.css"
-      ],
-      "owners": [
-        "design-system"
-      ],
-      "important": 0
-    },
-    {
-      "selector": ".hub-decision-grid",
-      "occurrences": 3,
-      "files": [
-        "packages/affiliate-core/src/styles/misc.css"
+        "apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css"
       ],
       "owners": [
         "design-system"
@@ -8200,8 +8506,8 @@
         "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
         "apps/pfotentechnik/src/components/manufacturer/ManufacturerExperience.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductHero2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
         "apps/pfotentechnik/src/pages/hersteller/index.astro",
         "apps/pfotentechnik/src/pages/vergleiche/index.astro",
         "apps/pfotentechnik/src/pages/wissen.astro",
@@ -8294,13 +8600,89 @@
         "apps/pfotentechnik/src/components/product-experience-2/PriceBox2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductCategoryFitAssistant.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductExperience2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
         "packages/affiliate-core/src/components/EditorialScore.astro",
         "packages/affiliate-core/src/components/Header.astro",
         "packages/affiliate-core/src/components/ImageLightbox.astro",
         "packages/affiliate-core/src/components/TableOfContents.astro",
         "packages/affiliate-core/src/components/product/ProductReview.astro",
         "packages/affiliate-core/src/renderer/PremiumRenderer.astro"
+      ]
+    },
+    {
+      "fingerprint": "display:none",
+      "occurrences": 58,
+      "selectors": [
+        ".accessory-context .accessory-card:nth-of-type(n+4)",
+        ".accessory-platform[data-device-confirmed=true] .accessory-selector",
+        ".market[data-market-kind=\"feeder\"] .market-card[hidden]",
+        ".market[data-market-kind=\"feeder\"] .market-card__footer>button[hidden]",
+        ".market[data-market-kind=\"feeder\"] .market-card__why>summary::-webkit-details-marker",
+        ".market[data-market-kind=\"feeder\"] .market-card__editorial",
+        ".market[data-market-kind=\"feeder\"] .market-card__merchant:empty",
+        ".market[data-market-kind=\"feeder\"] .market-card__price:empty",
+        ".market[data-market-kind=\"feeder\"] .market-card__price-note:empty",
+        ".market[data-market-kind=\"feeder\"] .market-card__running[hidden]",
+        ".market[data-market-layout=compact] .market-quick::-webkit-scrollbar",
+        ".market[data-market-layout=compact] .gps-options>summary::-webkit-details-marker",
+        ".market[data-market-layout=compact] details[data-enhanced]:not([open])",
+        ".market[data-market-layout=compact] .market-card__footer:has(button):not(:has(button:not([hidden])))",
+        ".market[data-market-layout=compact][data-market-mode=small] .market__sidebar",
+        ".market[data-market-layout=compact][data-market-mode=single] .market__sidebar",
+        ".market[data-market-layout=compact] .market__sidebar",
+        ".market[data-market-layout=compact] .market__count span",
+        ".market[data-market-layout=compact] .market__method-link",
+        ".market[data-market-layout=compact] .market-sort summary>span:first-child",
+        ".market__active:empty",
+        ".market [data-compare-status]:empty",
+        ".market-compare [data-filter-open]",
+        ".market-compare [data-filter-drawer]",
+        ".market-compare [data-filter-backdrop]",
+        ".market-compare .comparison-lab__picker",
+        ".market-compare [data-selection-reset]",
+        ".market__sidebar",
+        ".market-sort>summary::-webkit-details-marker",
+        ".market__eyebrow",
+        ".market-sort>summary>span:first-child",
+        ".market .market__eyebrow",
+        ".market .market-quick::-webkit-scrollbar",
+        ".gift-card__details summary::-webkit-details-marker",
+        ".gift-editorial-intro__image",
+        ".gift-principles span:last-child",
+        ".gift-finder__intro h2 br",
+        ".gift-finder__time",
+        ".gift-guide:not([data-enhanced]) [data-compare-toggle]",
+        ".gift-card:not(.gift-card--lead) .gift-card__service",
+        ".gift-card__details-service",
+        ".gift-guide:not([data-enhanced]) .gift-need-controls",
+        ".gift-card:not(.gift-card--lead):not(.gift-card--possible) .gift-card__fit",
+        ".gift-card:not(.gift-card--lead) .gift-card__details-service",
+        ":global(.pt-page--production-comparison > .comparison-content--production-depth > summary::-webkit-details-marker)",
+        ".rc33 details:not([open]) :global(.comparison-lab)",
+        ".rc33__technical-details>summary::-webkit-details-marker",
+        ".rc33__explorer>summary::-webkit-details-marker",
+        ".market-quick .market-quick__more",
+        ".market-quick:not(:has(button:not([hidden])))",
+        ".evidence__sources summary::-webkit-details-marker",
+        ".ta-cluster summary::-webkit-details-marker",
+        ".pt-score[data-score-identity=\"pfotentechnik\"] .pt-score__track",
+        ".pt-score .pt-score__copy[hidden]",
+        ".pt-score--mark .pt-score__identity-suffix",
+        ".pt-score[data-score-identity][hidden]",
+        "[data-navigation-design=\"compact\"].site-header-v2 .nav-toggle-button"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+        "apps/pfotentechnik/src/components/market/QuickFilters.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro",
+        "packages/affiliate-core/src/components/EditorialScore.astro",
+        "packages/affiliate-core/src/components/Header.astro"
       ]
     },
     {
@@ -8364,7 +8746,7 @@
         "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductHero2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductVerdict2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
         "packages/affiliate-core/src/components/Header.astro",
         "packages/affiliate-core/src/renderer/PremiumRenderer.astro"
       ]
@@ -8607,6 +8989,53 @@
       ]
     },
     {
+      "fingerprint": "grid-template-columns:1fr",
+      "occurrences": 32,
+      "selectors": [
+        ".accessory-costs",
+        ".market[data-market-layout=compact][data-market-mode=small] .market__layout",
+        ".market[data-market-layout=compact][data-market-mode=single] .market__layout",
+        ".market[data-market-layout=compact] .market__layout",
+        ".market__layout:has(.market__sidebar[hidden])",
+        ".gift-possible .gift-card__decision",
+        ".gift-results__grid",
+        ".gift-possible .gift-results__grid",
+        ".trust-box-grid",
+        ".ranking-grid",
+        ".growth-visual__content li",
+        ".growth-card",
+        ".provider-grid",
+        ".status-grid",
+        ".work-package-filters",
+        ".rc33__stage",
+        ".rc33__fast>div",
+        ".rc33__split",
+        ".rc33__final>div",
+        ".rc33__alternatives article",
+        ".rc33__compromises",
+        ".rc33__alternatives>div",
+        ".pt-editorial-tool__fields",
+        ".alternatives__grid",
+        ".ta-opportunities",
+        ".ta-grid"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "packages/affiliate-core/src/styles/article.css",
+        "packages/affiliate-core/src/styles/product.css",
+        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
+        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
+        "apps/pfotentechnik/src/components/admin/SeoWorkPackages.astro",
+        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+        "apps/pfotentechnik/src/components/editorial/EditorialTool.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductAlternatives2.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
+      ]
+    },
+    {
       "fingerprint": "color: var(--pt-theme-text-soft)",
       "occurrences": 32,
       "selectors": [
@@ -8733,7 +9162,7 @@
         "packages/affiliate-core/src/styles/product.css",
         "packages/affiliate-core/src/styles/ui.css",
         "apps/pfotentechnik/src/pages/kaufberatung.astro",
-        "apps/pfotentechnik/src/pages/produkt/[product].astro",
+        "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro",
         "packages/affiliate-core/src/components/product/ProductReview.astro",
         "packages/affiliate-core/src/renderer/PremiumRenderer.astro"
       ]
@@ -8820,7 +9249,7 @@
         "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
         "apps/pfotentechnik/src/styles/pfotentechnik-ui-system.css",
         "apps/pfotentechnik/src/components/advisor/DecisionJourney.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
         "apps/pfotentechnik/src/pages/hersteller/index.astro",
         "packages/affiliate-core/src/renderer/PremiumRenderer.astro"
       ]
@@ -8855,43 +9284,6 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css"
-      ]
-    },
-    {
-      "fingerprint": "grid-template-columns:1fr",
-      "occurrences": 26,
-      "selectors": [
-        ".gift-possible .gift-card__decision",
-        ".gift-results__grid",
-        ".gift-possible .gift-results__grid",
-        ".trust-box-grid",
-        ".ranking-grid",
-        ".growth-visual__content li",
-        ".growth-card",
-        ".provider-grid",
-        ".status-grid",
-        ".work-package-filters",
-        ".rc33__stage",
-        ".rc33__fast>div",
-        ".rc33__split",
-        ".rc33__final>div",
-        ".rc33__alternatives article",
-        ".rc33__compromises",
-        ".rc33__alternatives>div",
-        ".alternatives__grid",
-        ".ta-opportunities",
-        ".ta-grid"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "packages/affiliate-core/src/styles/article.css",
-        "packages/affiliate-core/src/styles/product.css",
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/components/admin/SeoWorkPackages.astro",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductAlternatives2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
       ]
     },
     {
@@ -8984,6 +9376,43 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css"
+      ]
+    },
+    {
+      "fingerprint": "margin:0",
+      "occurrences": 22,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__limit",
+        ".market[data-market-layout=compact] .gps-cost p",
+        ".market[data-market-layout=compact] .category-details dl",
+        ".market .market__header",
+        ".market .market__summary .market__count",
+        ".gift-guide :is(h1",
+        "h2",
+        "h3",
+        "h4",
+        "p",
+        "figure",
+        "ul",
+        "ol)",
+        ".gift-faq .faq-section",
+        ".growth-head p",
+        ".cluster-progress p",
+        ".growth-brief__content p",
+        ".growth-brief__content ul",
+        ".growth-visual__content p",
+        ".rc33 dd",
+        ".evidence__note",
+        ".evidence__method"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
+        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro"
       ]
     },
     {
@@ -9114,7 +9543,7 @@
         "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
         "apps/pfotentechnik/src/components/manufacturer/ManufacturerExperience.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro",
-        "apps/pfotentechnik/src/pages/produkt/[product].astro",
+        "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro",
         "packages/affiliate-core/src/components/product/ProductReview.astro"
       ]
     },
@@ -9243,35 +9672,6 @@
       ]
     },
     {
-      "fingerprint": "display:none",
-      "occurrences": 18,
-      "selectors": [
-        ".gift-card__details summary::-webkit-details-marker",
-        ".gift-editorial-intro__image",
-        ".gift-principles span:last-child",
-        ".gift-finder__intro h2 br",
-        ".gift-finder__time",
-        ".gift-guide:not([data-enhanced]) [data-compare-toggle]",
-        ".gift-card:not(.gift-card--lead) .gift-card__service",
-        ".gift-card__details-service",
-        ".gift-guide:not([data-enhanced]) .gift-need-controls",
-        ".gift-card:not(.gift-card--lead):not(.gift-card--possible) .gift-card__fit",
-        ".gift-card:not(.gift-card--lead) .gift-card__details-service",
-        ":global(.pt-page--production-comparison > .comparison-content--production-depth > summary::-webkit-details-marker)",
-        ".rc33 details:not([open]) :global(.comparison-lab)",
-        ".rc33__technical-details>summary::-webkit-details-marker",
-        ".rc33__explorer>summary::-webkit-details-marker",
-        ".evidence__sources summary::-webkit-details-marker",
-        ".ta-cluster summary::-webkit-details-marker"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
-      ]
-    },
-    {
       "fingerprint": "border-radius: var(--pt-polish-radius-card) !important;box-shadow: var(--pt-polish-shadow)",
       "occurrences": 18,
       "selectors": [
@@ -9325,6 +9725,42 @@
         "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
         "apps/pfotentechnik/src/styles/pfotentechnik-foundation-contracts.css",
         "apps/pfotentechnik/src/styles/pfotentechnik-ui-system.css"
+      ]
+    },
+    {
+      "fingerprint": "width: 100%",
+      "occurrences": 18,
+      "selectors": [
+        ".premium-v3--pfotentechnik",
+        ".money-page-intent-actions a",
+        "[data-product-experience=\"2.0\"] .px2-price__cta",
+        ".pt-advisor-cta a",
+        ".pt-health-bridge > a",
+        ".ui-callout a",
+        ".comparison-cover-filters__apply",
+        ".product-ranking-cta",
+        ".product-review-v3",
+        ".product-box-premium .product-box-button",
+        ".indexation-monitoring progress",
+        ".advisor-actions > *",
+        ".result-actions > *",
+        ".pt-category-hub__primary-comparison-action",
+        ".px2-hero--reference33 .px2-hero__scoreline :global(.pt-score)",
+        ".ops-summary button",
+        ".pt-score--ring",
+        ".pt-score--ring-compact"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-ui-system.css",
+        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
+        "packages/affiliate-core/src/styles/product.css",
+        "apps/pfotentechnik/src/components/admin/IndexationMonitoring.astro",
+        "apps/pfotentechnik/src/components/advisor/PetAdvisor.astro",
+        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductHero2.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
+        "packages/affiliate-core/src/components/EditorialScore.astro"
       ]
     },
     {
@@ -9410,35 +9846,6 @@
       ]
     },
     {
-      "fingerprint": "margin:0",
-      "occurrences": 17,
-      "selectors": [
-        ".gift-guide :is(h1",
-        "h2",
-        "h3",
-        "h4",
-        "p",
-        "figure",
-        "ul",
-        "ol)",
-        ".gift-faq .faq-section",
-        ".growth-head p",
-        ".cluster-progress p",
-        ".growth-brief__content p",
-        ".growth-brief__content ul",
-        ".growth-visual__content p",
-        ".rc33 dd",
-        ".evidence__note",
-        ".evidence__method"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro"
-      ]
-    },
-    {
       "fingerprint": "background: #111d2f!important",
       "occurrences": 17,
       "selectors": [
@@ -9488,40 +9895,6 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css"
-      ]
-    },
-    {
-      "fingerprint": "width: 100%",
-      "occurrences": 17,
-      "selectors": [
-        ".premium-v3--pfotentechnik",
-        ".money-page-intent-actions a",
-        "[data-product-experience=\"2.0\"] .px2-price__cta",
-        ".pt-advisor-cta a",
-        ".pt-health-bridge > a",
-        ".ui-callout a",
-        ".comparison-cover-filters__apply",
-        ".product-ranking-cta",
-        ".product-review-v3",
-        ".product-box-premium .product-box-button",
-        ".advisor-actions > *",
-        ".result-actions > *",
-        ".pt-category-hub__primary-comparison-action",
-        ".px2-hero--reference33 .px2-hero__scoreline :global(.pt-score)",
-        ".ops-summary button",
-        ".pt-score--ring",
-        ".pt-score--ring-compact"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-ui-system.css",
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
-        "packages/affiliate-core/src/styles/product.css",
-        "apps/pfotentechnik/src/components/advisor/PetAdvisor.astro",
-        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductHero2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
-        "packages/affiliate-core/src/components/EditorialScore.astro"
       ]
     },
     {
@@ -9602,6 +9975,37 @@
         "packages/affiliate-core/src/styles/premium-page.css",
         "packages/affiliate-core/src/styles/product.css",
         "apps/pfotentechnik/src/pages/vergleiche/index.astro"
+      ]
+    },
+    {
+      "fingerprint": "display:none!important",
+      "occurrences": 16,
+      "selectors": [
+        ".accessory-platform [hidden]",
+        ".market[data-market-layout=compact] [hidden]",
+        ".market[data-market-layout=compact] .market__filter-open[hidden]",
+        ".market [hidden]",
+        ".market-compare .comparison-lab__intro",
+        ".market .market__filter-open",
+        ".gift-guide [hidden]",
+        ".market [data-interactive]",
+        ".market__sidebar",
+        "[data-finder-interactive]",
+        "[data-comparison-reference] :is(.comparison-lab__intro",
+        ".comparison-lab__picker",
+        ".comparison-lab__toolbar",
+        ".comparison-lab__filter-drawer",
+        "[data-filter-open]",
+        "[data-filter-backdrop])"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/market/MarketComparison.astro",
+        "apps/pfotentechnik/src/pages/zubehoer.astro",
+        "packages/affiliate-core/src/components/comparison/ComparisonExplorer.astro"
       ]
     },
     {
@@ -9912,6 +10316,26 @@
       ]
     },
     {
+      "fingerprint": "outline-offset:3px;outline:3px solid var(--mk-focus)",
+      "occurrences": 13,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card :is(a",
+        "button",
+        "summary):focus-visible",
+        ".market :is(a",
+        "input",
+        "select",
+        ".market-filters :is(input",
+        ".market-quick button:focus-visible"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/components/market/MarketFilters.astro",
+        "apps/pfotentechnik/src/components/market/QuickFilters.astro"
+      ]
+    },
+    {
       "fingerprint": "color: #f7fafc !important",
       "occurrences": 13,
       "selectors": [
@@ -10040,8 +10464,32 @@
         "apps/pfotentechnik/src/styles/seo-admin-controls.css",
         "apps/pfotentechnik/src/styles/seo-admin-foundation.css",
         "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
+      ]
+    },
+    {
+      "fingerprint": "grid-column:1/-1",
+      "occurrences": 12,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__price-note",
+        ".market[data-market-kind=\"feeder\"] .market-card__ad",
+        ".market[data-market-layout=compact] .market-card__battery-context",
+        ".gift-card:not(.gift-card--lead) :is(.gift-card__topline",
+        "h3",
+        ".gift-card__fit",
+        ".gift-card__verification",
+        ".gift-card__decision",
+        ".gift-card__details",
+        ".gift-card__rating",
+        ".gift-card__secondary)",
+        ".rc33__difference .rc33__ab article>span"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
       ]
     },
     {
@@ -10251,7 +10699,7 @@
         "apps/pfotentechnik/src/components/product-experience-2/ProductHero2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductPurchaseMistakes2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductVerdict2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
       ]
     },
     {
@@ -10438,6 +10886,30 @@
       ]
     },
     {
+      "fingerprint": "max-width: 100%",
+      "occurrences": 11,
+      "selectors": [
+        ".article:has(.premium-v3--pfotentechnik) > :not(.premium-v3)",
+        ":where(img",
+        "svg",
+        "video)",
+        ":where(input",
+        "select",
+        "textarea",
+        "button)",
+        "img",
+        ".indexation-monitoring input",
+        ".indexation-monitoring select"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
+        "packages/affiliate-core/src/styles/base.css",
+        "apps/pfotentechnik/src/components/admin/IndexationMonitoring.astro"
+      ]
+    },
+    {
       "fingerprint": "padding: .9rem .95rem",
       "occurrences": 11,
       "selectors": [
@@ -10522,6 +10994,22 @@
         "packages/affiliate-core/src/styles/premium-page.css",
         "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
         "apps/pfotentechnik/src/pages/vergleiche/index.astro"
+      ]
+    },
+    {
+      "fingerprint": "background:var(--pt-color-surface-soft);color:var(--pt-color-text)",
+      "occurrences": 11,
+      "selectors": [
+        ".site-header-v2[data-navigation-design=compact] .main-nav-v2__desktop-link:is(:hover",
+        ":focus-visible",
+        ".is-current)",
+        ".site-header-v2[data-navigation-design=compact] .main-nav-v2__mobile-link--emphasis",
+        ".site-header-v2[data-navigation-design=compact] .main-nav-v2__mobile-link--emphasis:is(:hover",
+        ".site-header-v2[data-navigation-design=compact] :is(.main-nav-v2__mobile-link",
+        ".main-nav-v2__desktop-item):is(:hover"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css"
       ]
     },
     {
@@ -10724,6 +11212,26 @@
       ]
     },
     {
+      "fingerprint": "outline-offset:3px;outline:3px solid var(--pt-color-brand-500)",
+      "occurrences": 9,
+      "selectors": [
+        ".accessory-platform :is(a",
+        "button",
+        "input",
+        "select",
+        "summary):focus-visible",
+        ".gift-choice:has(input:focus-visible)",
+        ".pt-editorial-tool :is(input",
+        "textarea",
+        "button):focus-visible"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/editorial/EditorialTool.astro"
+      ]
+    },
+    {
       "fingerprint": "font: inherit",
       "occurrences": 9,
       "selectors": [
@@ -10782,25 +11290,6 @@
       ]
     },
     {
-      "fingerprint": "grid-column:1/-1",
-      "occurrences": 9,
-      "selectors": [
-        ".gift-card:not(.gift-card--lead) :is(.gift-card__topline",
-        "h3",
-        ".gift-card__fit",
-        ".gift-card__verification",
-        ".gift-card__decision",
-        ".gift-card__details",
-        ".gift-card__rating",
-        ".gift-card__secondary)",
-        ".rc33__difference .rc33__ab article>span"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
-      ]
-    },
-    {
       "fingerprint": "color: var(--pt-theme-accent)!important",
       "occurrences": 9,
       "selectors": [
@@ -10853,27 +11342,6 @@
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
         "packages/affiliate-core/src/styles/article.css"
-      ]
-    },
-    {
-      "fingerprint": "max-width: 100%",
-      "occurrences": 9,
-      "selectors": [
-        ".article:has(.premium-v3--pfotentechnik) > :not(.premium-v3)",
-        ":where(img",
-        "svg",
-        "video)",
-        ":where(input",
-        "select",
-        "textarea",
-        "button)",
-        "img"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-design-system.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
-        "packages/affiliate-core/src/styles/base.css"
       ]
     },
     {
@@ -11086,6 +11554,69 @@
       ],
       "files": [
         "packages/affiliate-core/src/styles/premium-page.css"
+      ]
+    },
+    {
+      "fingerprint": "display:block",
+      "occurrences": 8,
+      "selectors": [
+        ".accessory-costs strong",
+        ".market[data-market-kind=\"feeder\"] .market-card__running span",
+        ".market[data-market-layout=compact] .gps-cost__primary:has([data-numeric=false])",
+        ".market .market__layout",
+        ".gift-card:not(.gift-card--lead) .gift-card__details-service",
+        ".gift-card:not(.gift-card--lead):not(.gift-card--possible) .gift-card__fit",
+        ".gift-card__details-service:not([hidden])",
+        ".gift-card:not(.gift-card--lead) .gift-card__details-service:not([hidden])"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css"
+      ]
+    },
+    {
+      "fingerprint": "min-width:0",
+      "occurrences": 8,
+      "selectors": [
+        ".accessory-tools label",
+        ".market[data-market-kind=\"feeder\"] .market-card__features>div",
+        ".market[data-market-layout=compact] .market-card__decision",
+        ".market[data-market-layout=compact] .market-card__features>div",
+        ".market[data-market-layout=compact] .category-details__content>*",
+        ".market__results",
+        ".growth-card__body",
+        ".evidence__header > div"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro"
+      ]
+    },
+    {
+      "fingerprint": "width:100%",
+      "occurrences": 8,
+      "selectors": [
+        ".market-dialog__footer>.market-button",
+        ".market__controls",
+        ".market__sort select",
+        ".gift-answer-chips",
+        ".gift-compare-actions button",
+        ".growth-copy-actions>*",
+        ".growth-actions>*",
+        ".action-row button"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
+        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro"
       ]
     },
     {
@@ -11582,7 +12113,7 @@
       "files": [
         "apps/pfotentechnik/src/styles/seo-admin-controls.css",
         "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -11849,6 +12380,27 @@
       ]
     },
     {
+      "fingerprint": "object-fit: contain",
+      "occurrences": 7,
+      "selectors": [
+        ".pt-media img",
+        ".comparison-editorial-recommendation__media img",
+        ".comparison-alternative__media img",
+        ".pt-home__technology-media img",
+        ".pt-category-hub__product-media :global(img)",
+        ".pt-guide--illustrated .pt-guide__hero-media :global(img)",
+        ".pt-manufacturer__hero-media :global(img)"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-foundation-contracts.css",
+        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
+        "packages/affiliate-core/src/components/home/home.css",
+        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
+        "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+        "apps/pfotentechnik/src/components/manufacturer/ManufacturerExperience.astro"
+      ]
+    },
+    {
       "fingerprint": "border-top: 0",
       "occurrences": 7,
       "selectors": [
@@ -11948,8 +12500,8 @@
       "files": [
         "apps/pfotentechnik/src/styles/seo-admin-controls.css",
         "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -12075,6 +12627,21 @@
       ],
       "files": [
         "apps/pfotentechnik/src/components/product-experience-2/ProductExperience2.astro"
+      ]
+    },
+    {
+      "fingerprint": "background:#18212a;box-shadow:inset 0 0 0 1px #303b43",
+      "occurrences": 6,
+      "selectors": [
+        ":root[data-theme=dark] .market .market-quick button",
+        ":root[data-theme=dark] .market .market-filters select",
+        ":root[data-theme=dark] .market .market-filters__segments span",
+        ":root:not([data-theme=light]) .market .market-quick button",
+        ":root:not([data-theme=light]) .market .market-filters select",
+        ":root:not([data-theme=light]) .market .market-filters__segments span"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
       ]
     },
     {
@@ -12440,25 +13007,6 @@
       ]
     },
     {
-      "fingerprint": "object-fit: contain",
-      "occurrences": 6,
-      "selectors": [
-        ".pt-media img",
-        ".comparison-editorial-recommendation__media img",
-        ".comparison-alternative__media img",
-        ".pt-home__technology-media img",
-        ".pt-category-hub__product-media :global(img)",
-        ".pt-manufacturer__hero-media :global(img)"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-foundation-contracts.css",
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
-        "packages/affiliate-core/src/components/home/home.css",
-        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
-        "apps/pfotentechnik/src/components/manufacturer/ManufacturerExperience.astro"
-      ]
-    },
-    {
       "fingerprint": "transform: rotate(180deg)",
       "occurrences": 6,
       "selectors": [
@@ -12490,6 +13038,26 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css"
+      ]
+    },
+    {
+      "fingerprint": "font-size: 1rem",
+      "occurrences": 6,
+      "selectors": [
+        ":where(body)",
+        "[data-product-page] [data-product-experience=\"2.0\"] .px2-price__comparison",
+        ".comparison-cover-filters__summary strong",
+        ".pt-category-hub__product-decision > p strong",
+        ".pt-guide--illustrated .pt-guide__toc :global(.pt-toc__title strong)",
+        ".px2-offer__heading > strong"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
+        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
+        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
+        "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/PriceBox2.astro"
       ]
     },
     {
@@ -12573,7 +13141,7 @@
         "packages/affiliate-core/src/components/comparison/comparison-experience.css",
         "apps/pfotentechnik/src/components/EditorialTransparency.astro",
         "apps/pfotentechnik/src/components/manufacturer/ManufacturerExperience.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -12652,6 +13220,98 @@
       ]
     },
     {
+      "fingerprint": "flex:none",
+      "occurrences": 5,
+      "selectors": [
+        ".accessory-selected img",
+        ".accessory-conditional input",
+        ".gift-guide svg",
+        ".site-header-v2[data-navigation-design=compact] .brand-lockup",
+        ".market-quick[data-many] button"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+        "apps/pfotentechnik/src/components/market/QuickFilters.astro"
+      ]
+    },
+    {
+      "fingerprint": "font-size:.7rem",
+      "occurrences": 5,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__merchant",
+        ".market[data-market-kind=\"feeder\"] .market-card__score strong",
+        ".market[data-market-kind=\"feeder\"] .market-card__features",
+        ".market__active button",
+        ".market[data-market-kind=\"feeder\"] .market-card__features dd"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ]
+    },
+    {
+      "fingerprint": "display:contents",
+      "occurrences": 5,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__body",
+        ".market[data-market-kind=\"feeder\"] .market-card__name",
+        ".market[data-market-kind=\"feeder\"] .market-card__meta",
+        ".market[data-market-layout=compact] .market-card__body",
+        ".market[data-market-kind=feeder] .market-card__purchase"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css"
+      ]
+    },
+    {
+      "fingerprint": "padding:1rem",
+      "occurrences": 5,
+      "selectors": [
+        ".market-dialog__header",
+        ".market-dialog__body",
+        ".ta-opportunities article",
+        ".ta-section",
+        ".ta-hero"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
+      ]
+    },
+    {
+      "fingerprint": "margin:.2rem 0",
+      "occurrences": 5,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__features",
+        ".ta-hero h1",
+        ".ta-section h2",
+        ".ta-cluster h3",
+        ".ta-opportunities h3"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
+      ]
+    },
+    {
+      "fingerprint": "color:inherit",
+      "occurrences": 5,
+      "selectors": [
+        "body:has(.market--premium) aside.editorial-transparency .editorial-transparency__heading>span",
+        ".gift-guide :is(h1",
+        "h2",
+        "h3",
+        "h4)"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css"
+      ]
+    },
+    {
       "fingerprint": "touch-action:manipulation",
       "occurrences": 5,
       "selectors": [
@@ -12693,22 +13353,6 @@
         "apps/pfotentechnik/src/styles/components/gift-guide.css",
         "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro"
-      ]
-    },
-    {
-      "fingerprint": "width:100%",
-      "occurrences": 5,
-      "selectors": [
-        ".gift-answer-chips",
-        ".gift-compare-actions button",
-        ".growth-copy-actions>*",
-        ".growth-actions>*",
-        ".action-row button"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro"
       ]
     },
     {
@@ -12911,24 +13555,6 @@
       ]
     },
     {
-      "fingerprint": "font-size: 1rem",
-      "occurrences": 5,
-      "selectors": [
-        ":where(body)",
-        "[data-product-page] [data-product-experience=\"2.0\"] .px2-price__comparison",
-        ".comparison-cover-filters__summary strong",
-        ".pt-category-hub__product-decision > p strong",
-        ".px2-offer__heading > strong"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/pfotentechnik-primitives.css",
-        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
-        "packages/affiliate-core/src/components/comparison/comparison-experience.css",
-        "apps/pfotentechnik/src/components/category/CategoryExperience.astro",
-        "apps/pfotentechnik/src/components/product-experience-2/PriceBox2.astro"
-      ]
-    },
-    {
       "fingerprint": "margin-inline: calc(-1 * var(--pt-page-gutter));width: calc(100% + (2 * var(--pt-page-gutter)))",
       "occurrences": 5,
       "selectors": [
@@ -13025,7 +13651,7 @@
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik.css",
         "apps/pfotentechnik/src/styles/seo-admin-panels.css",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
       ]
     },
     {
@@ -13087,7 +13713,7 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/seo-admin-panels.css",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
       ]
     },
     {
@@ -13224,6 +13850,20 @@
       ]
     },
     {
+      "fingerprint": "outline-offset:3px;outline:2px solid var(--pt-theme-accent)",
+      "occurrences": 5,
+      "selectors": [
+        ".ownership :is(input",
+        "select",
+        "button",
+        "summary",
+        "a):focus-visible"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro"
+      ]
+    },
+    {
       "fingerprint": "gap: .5rem;grid-template-columns: 1fr",
       "occurrences": 5,
       "selectors": [
@@ -13250,7 +13890,7 @@
       "files": [
         "apps/pfotentechnik/src/components/product-experience-2/ProductCategoryFitAssistant.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -13264,7 +13904,7 @@
         ".media-candidate-controls select"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
       ]
     },
     {
@@ -13278,7 +13918,7 @@
         ".ops-editor textarea"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -13292,7 +13932,7 @@
         ".ta-opportunities article"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
       ]
     },
     {
@@ -13306,7 +13946,7 @@
         ".ta-muted"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
       ]
     },
     {
@@ -13320,7 +13960,7 @@
         ".premium-v3--pfotentechnik .premium-v3-checks h2"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro",
         "packages/affiliate-core/src/renderer/PremiumRenderer.astro"
       ]
     },
@@ -13395,16 +14035,131 @@
       ]
     },
     {
-      "fingerprint": "color:inherit",
+      "fingerprint": "background:var(--pt-color-brand-500);color:#08251c",
       "occurrences": 4,
       "selectors": [
-        ".gift-guide :is(h1",
-        "h2",
-        "h3",
-        "h4)"
+        ".accessory-platform button",
+        ".accessory-platform .market-card__buy",
+        "html[data-theme=dark] .accessory-platform button",
+        "html[data-theme=dark] .accessory-platform .market-card__buy"
       ],
       "files": [
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ]
+    },
+    {
+      "fingerprint": "color:var(--mk-action-ink)",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__explanation a",
+        ".market[data-market-layout=compact] .gps-tariff-choice a",
+        ".market[data-market-layout=compact] .market-card__explanation a",
+        ".market a"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ]
+    },
+    {
+      "fingerprint": "margin-top:0",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__offer:has(.market-card__price:empty) .market-card__buy",
+        ".gift-editorial h2:first-child",
+        ".gift-card__price"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
         "apps/pfotentechnik/src/styles/components/gift-guide.css"
+      ]
+    },
+    {
+      "fingerprint": "text-decoration:underline;text-underline-offset:3px",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card h2 a:hover",
+        ".alternatives a:hover",
+        ".evidence__source-content a:hover",
+        ".pt-score[data-score-identity=\"pfotentechnik\"] .pt-score__identity:hover"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductAlternatives2.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro",
+        "packages/affiliate-core/src/components/EditorialScore.astro"
+      ]
+    },
+    {
+      "fingerprint": "white-space:nowrap",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-layout=compact] .gps-cost__total[data-numeric=true]",
+        ".gift-card__rating strong",
+        ".rc33__alternative-meta>strong",
+        ".rc33__product-meta>strong"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
+      ]
+    },
+    {
+      "fingerprint": "text-decoration:underline",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-layout=compact] .gps-tariff-toggle[aria-expanded=true]",
+        ".gift-text-link:hover",
+        ".gift-card h3 a:hover",
+        ".rc33__preserved-product-link:hover"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
+      ]
+    },
+    {
+      "fingerprint": "outline-offset:3px;outline:3px solid var(--mk-focus);scroll-margin-top:100px",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-layout=compact] .market-card :is(a",
+        "button",
+        "summary",
+        "select):focus-visible"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css"
+      ]
+    },
+    {
+      "fingerprint": "grid-template-columns:repeat(2,minmax(0,1fr))",
+      "occurrences": 4,
+      "selectors": [
+        ".market[data-market-layout=compact] .market-card__features",
+        ".ta-opportunities",
+        ".ta-metrics",
+        ".ta-kpis"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
+      ]
+    },
+    {
+      "fingerprint": "background:#203d31;box-shadow:inset 0 0 0 1.5px #8adcb0",
+      "occurrences": 4,
+      "selectors": [
+        ":root[data-theme=dark] .market .market-quick button[aria-pressed=true]",
+        ":root[data-theme=dark] .market .market-filters__segments input:checked+span",
+        ":root:not([data-theme=light]) .market .market-quick button[aria-pressed=true]",
+        ":root:not([data-theme=light]) .market .market-filters__segments input:checked+span"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
       ]
     },
     {
@@ -13418,6 +14173,20 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/components/gift-guide.css"
+      ]
+    },
+    {
+      "fingerprint": "font-weight:400",
+      "occurrences": 4,
+      "selectors": [
+        ".gift-finder__intro h2 em",
+        ".gift-editorial-intro h2 em",
+        ".gift-editorial-tools h2 em",
+        ".pt-editorial-tool small"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/editorial/EditorialTool.astro"
       ]
     },
     {
@@ -13447,19 +14216,6 @@
         "apps/pfotentechnik/src/components/product-experience-2/ProductAlternatives2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductCommunityInsights2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductDecisionFacts2.astro"
-      ]
-    },
-    {
-      "fingerprint": "display:block",
-      "occurrences": 4,
-      "selectors": [
-        ".gift-card:not(.gift-card--lead) .gift-card__details-service",
-        ".gift-card:not(.gift-card--lead):not(.gift-card--possible) .gift-card__fit",
-        ".gift-card__details-service:not([hidden])",
-        ".gift-card:not(.gift-card--lead) .gift-card__details-service:not([hidden])"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css"
       ]
     },
     {
@@ -13814,6 +14570,20 @@
       ]
     },
     {
+      "fingerprint": "outline-offset:3px;outline:3px solid var(--pt-color-brand-600)",
+      "occurrences": 4,
+      "selectors": [
+        ".site-header-v2[data-navigation-design=compact] :is(a",
+        "summary",
+        "button):focus-visible",
+        ".pt-score[data-score-identity=\"pfotentechnik\"] .pt-score__identity:focus-visible"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-navigation.css",
+        "packages/affiliate-core/src/components/EditorialScore.astro"
+      ]
+    },
+    {
       "fingerprint": "font-size: inherit",
       "occurrences": 4,
       "selectors": [
@@ -13850,6 +14620,21 @@
       ],
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css"
+      ]
+    },
+    {
+      "fingerprint": "margin-inline: 0",
+      "occurrences": 4,
+      "selectors": [
+        "[data-product-page] [data-product-experience=\"2.0\"] .decision",
+        ".pt-guide--illustrated .pt-guide__prose :global(figure:has(img[src*=\"evergreen-36.8a\"]))",
+        ".product-summary-card-v4 .product-highlights-v4",
+        ".product-summary-card-v4 .product-facts-v4"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
+        "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+        "packages/affiliate-core/src/components/product/ProductReview.astro"
       ]
     },
     {
@@ -14474,8 +15259,8 @@
       ],
       "files": [
         "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro",
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro",
         "packages/affiliate-core/src/components/Footer.astro"
       ]
     },
@@ -14491,7 +15276,7 @@
       "files": [
         "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
         "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
       ]
     },
     {
@@ -14611,7 +15396,7 @@
         ".ops-editor button"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -14624,20 +15409,125 @@
         ".ops-chip[data-state=\"removed\"]"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
-      "fingerprint": "margin:.2rem 0",
-      "occurrences": 4,
+      "fingerprint": "color:inherit;font:inherit;min-height:44px;min-width:0",
+      "occurrences": 3,
       "selectors": [
-        ".ta-hero h1",
-        ".ta-section h2",
-        ".ta-cluster h3",
-        ".ta-opportunities h3"
+        ".accessory-platform :is(input",
+        "select",
+        "button)"
       ],
       "files": [
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
+        "apps/pfotentechnik/src/components/accessories/accessories.css"
+      ]
+    },
+    {
+      "fingerprint": "background:var(--mk-selected);border-color:var(--mk-action);color:var(--mk-action-ink)",
+      "occurrences": 3,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__footer>button[aria-pressed=true]",
+        ".market-filters__segments input:checked+span",
+        ".market-quick button[aria-pressed=true]"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/MarketFilters.astro",
+        "apps/pfotentechnik/src/components/market/QuickFilters.astro"
+      ]
+    },
+    {
+      "fingerprint": "font-size:.85rem",
+      "occurrences": 3,
+      "selectors": [
+        ".market[data-market-kind=\"feeder\"] .market-card__price--unconfirmed",
+        ".market__empty p",
+        ".market .market-filters legend"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/feeder-card.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ]
+    },
+    {
+      "fingerprint": "margin-bottom:6px",
+      "occurrences": 3,
+      "selectors": [
+        ".market[data-market-layout=compact] .market__header h1",
+        ".market[data-market-layout=compact] .market__header",
+        ".market .market__summary"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ]
+    },
+    {
+      "fingerprint": "display:inline-flex",
+      "occurrences": 3,
+      "selectors": [
+        ".market[data-market-layout=compact][data-market-mode=small] .market__filter-open:not([hidden])",
+        ".market[data-market-layout=compact] .market__filter-open:not([hidden])",
+        ".market-quick .market-quick__more"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/QuickFilters.astro"
+      ]
+    },
+    {
+      "fingerprint": "font-size:.73rem",
+      "occurrences": 3,
+      "selectors": [
+        ".market[data-market-layout=compact] .market-card__profile",
+        ".market__trust",
+        ".market[data-market-kind=\"feeder\"] .market-card__buy"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css"
+      ]
+    },
+    {
+      "fingerprint": "font-size:.8rem",
+      "occurrences": 3,
+      "selectors": [
+        ".market[data-market-layout=compact] .gps-cost__tariff",
+        ".market__method>div",
+        "code"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/gps-premium.css",
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
+      ]
+    },
+    {
+      "fingerprint": "content:'−'",
+      "occurrences": 3,
+      "selectors": [
+        ".market__method[open]>summary::after",
+        ".gift-possible[open] summary:after",
+        ".market-filters details[open]>summary::after"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css",
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/market/MarketFilters.astro"
+      ]
+    },
+    {
+      "fingerprint": "font-size:.78rem",
+      "occurrences": 3,
+      "selectors": [
+        ".market__filter-open",
+        ".market-tray strong",
+        ".market[data-market-kind=\"feeder\"] .market-card__price--unconfirmed"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/components/market/premium-market.css"
       ]
     },
     {
@@ -14655,24 +15545,25 @@
       ]
     },
     {
+      "fingerprint": "cursor:pointer",
+      "occurrences": 3,
+      "selectors": [
+        ".gift-guide button",
+        ".ownership button",
+        ".ownership summary"
+      ],
+      "files": [
+        "apps/pfotentechnik/src/styles/components/gift-guide.css",
+        "apps/pfotentechnik/src/components/advisor/OwnershipCostCalculator.astro"
+      ]
+    },
+    {
       "fingerprint": "font-family:Georgia,'Times New Roman',serif;font-size:clamp(29px,3.3vw,47px);font-weight:500;letter-spacing:-.035em;line-height:1.1",
       "occurrences": 3,
       "selectors": [
         ".gift-finder__intro h2",
         ".gift-section-heading h2",
         ".gift-editorial-intro h2"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css"
-      ]
-    },
-    {
-      "fingerprint": "font-weight:400",
-      "occurrences": 3,
-      "selectors": [
-        ".gift-finder__intro h2 em",
-        ".gift-editorial-intro h2 em",
-        ".gift-editorial-tools h2 em"
       ],
       "files": [
         "apps/pfotentechnik/src/styles/components/gift-guide.css"
@@ -14749,7 +15640,7 @@
       "files": [
         "apps/pfotentechnik/src/styles/components/gift-guide.css",
         "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro"
       ]
     },
     {
@@ -14776,19 +15667,6 @@
         "apps/pfotentechnik/src/styles/components/gift-guide.css",
         "apps/pfotentechnik/src/components/product-experience-2/ProductCommunityInsights2.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductDecisionFacts2.astro"
-      ]
-    },
-    {
-      "fingerprint": "white-space:nowrap",
-      "occurrences": 3,
-      "selectors": [
-        ".gift-card__rating strong",
-        ".rc33__alternative-meta>strong",
-        ".rc33__product-meta>strong"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/styles/components/gift-guide.css",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
       ]
     },
     {
@@ -14862,7 +15740,7 @@
       "files": [
         "apps/pfotentechnik/src/styles/foundation/foundation-33.css",
         "packages/affiliate-core/src/components/comparison/comparison-experience.css",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/media.astro"
       ]
     },
     {
@@ -15434,16 +16312,17 @@
       ]
     },
     {
-      "fingerprint": "margin-inline: 0",
+      "fingerprint": "gap: 8px",
       "occurrences": 3,
       "selectors": [
-        "[data-product-page] [data-product-experience=\"2.0\"] .decision",
-        ".product-summary-card-v4 .product-highlights-v4",
-        ".product-summary-card-v4 .product-facts-v4"
+        "[data-product-page] [data-product-experience=\"2.0\"] .px2-hero__fit-grid",
+        ".pt-guide--illustrated .pt-guide__toc :global(.pt-toc__title)",
+        ".px2-offer__main"
       ],
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css",
-        "packages/affiliate-core/src/components/product/ProductReview.astro"
+        "apps/pfotentechnik/src/components/guide/GuideExperience.astro",
+        "apps/pfotentechnik/src/components/product-experience-2/PriceBox2.astro"
       ]
     },
     {
@@ -15485,7 +16364,7 @@
       "files": [
         "apps/pfotentechnik/src/styles/pfotentechnik-responsive-resilience.css",
         "apps/pfotentechnik/src/styles/pfotentechnik-visual-density.css",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
+        "apps/pfotentechnik/src/pages/_admin/seo/prices.astro"
       ]
     },
     {
@@ -16113,396 +16992,6 @@
       "files": [
         "packages/affiliate-core/src/styles/misc.css",
         "apps/pfotentechnik/src/components/EditorialEvidence.astro"
-      ]
-    },
-    {
-      "fingerprint": "display: grid;gap: 10px;list-style: none;margin: 0;padding: 0",
-      "occurrences": 3,
-      "selectors": [
-        ".hub-checklist ul",
-        ".product-review-card-v3 ul",
-        ".details ul"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/misc.css",
-        "packages/affiliate-core/src/styles/product.css",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductDetails2.astro"
-      ]
-    },
-    {
-      "fingerprint": "margin-inline: auto;min-width: 0;width: min(calc(100% - 2 * var(--pt-page-gutter)), var(--pt-content-width))",
-      "occurrences": 3,
-      "selectors": [
-        ".pt-page > *",
-        ".pt-page__content",
-        ".pt-page [data-page-content]"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/page-layout-engine.css"
-      ]
-    },
-    {
-      "fingerprint": "background: transparent;border-left: 1px solid rgba(20, 32, 26, 0.08);border-radius: 0;border: 0;box-shadow: none;padding: 8px 22px;text-align: center",
-      "occurrences": 3,
-      "selectors": [
-        ".article .premium-render-block-answer .premium-render-card",
-        ".article .premium-v2-answer .premium-v2-card",
-        ".article .premium-v3-grid-answer .premium-v3-card"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/premium-page.css"
-      ]
-    },
-    {
-      "fingerprint": "border-left: 0;padding-left: 0;padding-right: 26px;text-align: left",
-      "occurrences": 3,
-      "selectors": [
-        ".article .premium-render-block-answer .premium-render-card:first-child",
-        ".article .premium-v2-answer .premium-v2-card:first-child",
-        ".article .premium-v3-grid-answer .premium-v3-card:first-child"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/premium-page.css"
-      ]
-    },
-    {
-      "fingerprint": "border-left: 0;border-top: 1px solid rgba(20, 32, 26, 0.08);padding: 18px 0 0;text-align: left",
-      "occurrences": 3,
-      "selectors": [
-        ".article .premium-render-block-answer .premium-render-card",
-        ".article .premium-v2-answer .premium-v2-card",
-        ".article .premium-v3-grid-answer .premium-v3-card"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/premium-page.css"
-      ]
-    },
-    {
-      "fingerprint": "border-top: 0;padding-right: 0;padding-top: 0",
-      "occurrences": 3,
-      "selectors": [
-        ".article .premium-render-block-answer .premium-render-card:first-child",
-        ".article .premium-v2-answer .premium-v2-card:first-child",
-        ".article .premium-v3-grid-answer .premium-v3-card:first-child"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/premium-page.css"
-      ]
-    },
-    {
-      "fingerprint": "grid-column: auto",
-      "occurrences": 3,
-      "selectors": [
-        ".article .premium-block-answer .premium-block-card:first-child",
-        ".ops-tabs",
-        ".ops-toolbar label"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/premium-page.css",
-        "apps/pfotentechnik/src/pages/admin/seo/prices.astro"
-      ]
-    },
-    {
-      "fingerprint": "max-width: 720px",
-      "occurrences": 3,
-      "selectors": [
-        ".article .premium-v3-image-compact",
-        ".pt-advisor-cta div",
-        ".pt-decision .question-help"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/premium-page.css",
-        "apps/pfotentechnik/src/components/AdvisorCta.astro",
-        "apps/pfotentechnik/src/components/advisor/DecisionJourney.astro"
-      ]
-    },
-    {
-      "fingerprint": "display: grid;gap: 12px",
-      "occurrences": 3,
-      "selectors": [
-        ".comparison-decision-options",
-        ".ui-accordion",
-        ".media-intake form"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/product.css",
-        "packages/affiliate-core/src/styles/ui.css",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
-      ]
-    },
-    {
-      "fingerprint": "background: #64748b;box-shadow: none;color: #ffffff;cursor: not-allowed",
-      "occurrences": 3,
-      "selectors": [
-        ".product-ranking-cta[aria-disabled=\"true\"]",
-        ".product-box-button[aria-disabled=\"true\"]",
-        ".product-review-affiliate-cta[aria-disabled=\"true\"]"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/product.css"
-      ]
-    },
-    {
-      "fingerprint": "background: var(--surface);border-radius: 22px;border: 1px solid var(--border);box-shadow: 0 12px 36px rgba(20, 32, 26, 0.05);color: inherit;display: block;padding: 26px;text-decoration: none",
-      "occurrences": 3,
-      "selectors": [
-        ".ui-card",
-        ".ui-comparison-card",
-        ".ui-metric-card"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/ui.css"
-      ]
-    },
-    {
-      "fingerprint": "align-items: center;border-radius: var(--pt-radius-pill);display: inline-flex;font-weight: 900;justify-content: center;padding: 13px 20px;text-decoration: none",
-      "occurrences": 3,
-      "selectors": [
-        ".ui-button",
-        ".ui-callout a",
-        ".ui-comparison-card a"
-      ],
-      "files": [
-        "packages/affiliate-core/src/styles/ui.css"
-      ]
-    },
-    {
-      "fingerprint": "align-items: flex-start;flex-direction: column",
-      "occurrences": 3,
-      "selectors": [
-        ".pt-advisor-cta",
-        ".result-meta",
-        ".alternative-recommendation-footer"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/AdvisorCta.astro",
-        "apps/pfotentechnik/src/components/advisor/PetAdvisor.astro",
-        "packages/affiliate-core/src/components/product/AlternativeRecommendationCard.astro"
-      ]
-    },
-    {
-      "fingerprint": "font-size: 1.12rem",
-      "occurrences": 3,
-      "selectors": [
-        ".pt-next-steps__score strong",
-        ".pt-next-steps__stat strong",
-        ".pt-guide__next nav strong"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/DecisionNextSteps.astro",
-        "apps/pfotentechnik/src/components/guide/GuideExperience.astro"
-      ]
-    },
-    {
-      "fingerprint": "color: var(--next-accent)",
-      "occurrences": 3,
-      "selectors": [
-        ".pt-next-steps[data-feature=\"recommendation-cards-2.0\"] :is( .pt-next-steps__eyebrow",
-        ".pt-next-steps__label",
-        ".pt-next-steps__cta )"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/DecisionNextSteps.astro"
-      ]
-    },
-    {
-      "fingerprint": "--color-border: #304137;--color-primary: #72d889;--color-surface-subtle: #142119;--color-surface: #101b16;--color-text-muted: #b5c4ba;--color-text: #eef7f0",
-      "occurrences": 3,
-      "selectors": [
-        ":global(html[data-theme=\"dark\"]) .editorial-transparency",
-        ":global(html.dark) .editorial-transparency",
-        ":global(body[data-theme=\"dark\"]) .editorial-transparency"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/EditorialTransparency.astro"
-      ]
-    },
-    {
-      "fingerprint": "background:var(--pt-color-surface);border-radius:6px;border:1px solid var(--pt-color-border);box-sizing:border-box;color:var(--pt-color-text);padding:.7rem;width:100%",
-      "occurrences": 3,
-      "selectors": [
-        "textarea",
-        "input",
-        "select"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/ProductEditorialEditor.astro"
-      ]
-    },
-    {
-      "fingerprint": "color:var(--growth-text-muted)",
-      "occurrences": 3,
-      "selectors": [
-        ".growth-meta span",
-        ".growth-meta small",
-        ".cluster-progress small"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro"
-      ]
-    },
-    {
-      "fingerprint": "display:grid;gap:.75rem",
-      "occurrences": 3,
-      "selectors": [
-        ".growth-list",
-        ".ta-clusters",
-        ".ta-opportunities"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
-      ]
-    },
-    {
-      "fingerprint": "cursor:pointer;font-weight:850",
-      "occurrences": 3,
-      "selectors": [
-        ".growth-brief summary",
-        ".growth-visual summary",
-        ".work-package-snoozed summary"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/components/admin/SeoWorkPackages.astro"
-      ]
-    },
-    {
-      "fingerprint": "display:grid",
-      "occurrences": 3,
-      "selectors": [
-        ".growth-head",
-        ".cluster-progress>header",
-        ".work-packages-heading"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/components/admin/SeoWorkPackages.astro"
-      ]
-    },
-    {
-      "fingerprint": "text-align:left",
-      "occurrences": 3,
-      "selectors": [
-        ".growth-meta",
-        ".rc33__verdict",
-        ".evidence__header p"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/ResearchWorkbench.astro",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro"
-      ]
-    },
-    {
-      "fingerprint": "align-items: center;display: flex;gap: 14px;justify-content: space-between",
-      "occurrences": 3,
-      "selectors": [
-        ".integration-heading",
-        ".provider-title",
-        ".provider-title > div"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro"
-      ]
-    },
-    {
-      "fingerprint": "color: var(--seo-muted);line-height: 1.55;margin: 0",
-      "occurrences": 3,
-      "selectors": [
-        ".integration-heading p",
-        ".provider-card p",
-        ".media-intake p"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/media.astro"
-      ]
-    },
-    {
-      "fingerprint": "align-items:flex-start;flex-direction:column",
-      "occurrences": 3,
-      "selectors": [
-        ".integration-heading",
-        ".rc33__product-meta",
-        ".ta-section-head"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/SearchIntegrations.astro",
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
-        "apps/pfotentechnik/src/pages/admin/seo/topical-authority.astro"
-      ]
-    },
-    {
-      "fingerprint": "background:var(--seo-surface);border-radius:999px;border:1px solid var(--seo-border);color:var(--seo-text);cursor:pointer;font-weight:800;min-height:40px;padding:8px 12px",
-      "occurrences": 3,
-      "selectors": [
-        ".work-package-actions button",
-        ".work-package-actions select",
-        ".work-package-export"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/admin/SeoWorkPackages.astro"
-      ]
-    },
-    {
-      "fingerprint": "outline-offset: 3px;outline: 2px solid var(--pt-theme-accent)",
-      "occurrences": 3,
-      "selectors": [
-        ".pt-decision :is(button",
-        "a",
-        "input):focus-visible"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/advisor/DecisionJourney.astro"
-      ]
-    },
-    {
-      "fingerprint": "scroll-behavior: auto !important;transition: none !important",
-      "occurrences": 3,
-      "selectors": [
-        "*",
-        "*::before",
-        "*::after"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/advisor/PetAdvisor.astro"
-      ]
-    },
-    {
-      "fingerprint": "color:var(--rc-muted);line-height:1.55",
-      "occurrences": 3,
-      "selectors": [
-        ".rc33 p",
-        ".rc33 li",
-        ".rc33 dd"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
-      ]
-    },
-    {
-      "fingerprint": "color:var(--rc-accent);font-weight:800",
-      "occurrences": 3,
-      "selectors": [
-        ".rc33__product a",
-        ".rc33__final a",
-        ".rc33__alternatives a"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
-      ]
-    },
-    {
-      "fingerprint": "border-top:2px solid var(--rc-accent);padding:1.25rem 0",
-      "occurrences": 3,
-      "selectors": [
-        ".rc33__fast article",
-        ".rc33__split article",
-        ".rc33__final article"
-      ],
-      "files": [
-        "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro"
       ]
     }
   ],

@@ -1,0 +1,49 @@
+{
+  "note": "Lokale einzelne mobile Lighthouse-Labormessungen, keine Felddaten oder Traffic-Prognose.",
+  "measurements": [
+    {
+      "stage": "before",
+      "route": "/futtermenge-katze/",
+      "version": "13.6.0",
+      "performance": 1,
+      "accessibility": 1,
+      "LCP": 1361.0632,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/futtermenge-katze/",
+      "version": "13.6.0",
+      "performance": 1,
+      "accessibility": 1,
+      "LCP": 1359.0682,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/katzenklappe-in-glas-einbauen/",
+      "version": "13.6.0",
+      "performance": 1,
+      "accessibility": 1,
+      "LCP": 1208.8993,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/katzentrinkbrunnen-stromverbrauch/",
+      "version": "13.6.0",
+      "performance": 1,
+      "accessibility": 1,
+      "LCP": 1208.2958,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    }
+  ]
+}

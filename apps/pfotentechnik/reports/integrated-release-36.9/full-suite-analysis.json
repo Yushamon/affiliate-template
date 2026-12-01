@@ -1,0 +1,457 @@
+{
+  "command": "npm run test --workspaces --if-present",
+  "completeRuns": 1,
+  "totals": {
+    "tests": 1465,
+    "passed": 1418,
+    "failed": 47,
+    "pfotentechnik": {
+      "tests": 1439,
+      "passed": 1392,
+      "failed": 47
+    },
+    "affiliateCore": {
+      "tests": 26,
+      "passed": 26,
+      "failed": 0
+    }
+  },
+  "previous17Overlap": 17,
+  "newFailureNamesVersusPreviousReport": 30,
+  "classificationCounts": {
+    "SUPERSEDED PRICE-DISPLAY CONTRACT": 7,
+    "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT": 17,
+    "COMMERCE FIXTURE/POLICY DRIFT": 9,
+    "ROUTING CONTRACT DRIFT": 6,
+    "AUTHORIZED CATALOG EXPANSION": 1,
+    "PUBLIC REGRESSION FIXED": 1,
+    "LEGACY COMPARISON-SELECTION CONTRACT": 1,
+    "SAVED HTTP BASELINE COVERAGE DRIFT": 1,
+    "ACCESSORY SCOPE/SCHEMA CONTRACT DRIFT": 4
+  },
+  "cases": [
+    {
+      "test": "Amazon CTA remains visible with unknown availability",
+      "file": "test/amazon-cta-hotfix.test.mjs",
+      "line": 13,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Amazon CTA remains visible with unverified availability",
+      "file": "test/amazon-cta-hotfix.test.mjs",
+      "line": 13,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Amazon CTA remains visible with available availability",
+      "file": "test/amazon-cta-hotfix.test.mjs",
+      "line": 13,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Amazon CTA remains visible with out-of-stock availability",
+      "file": "test/amazon-cta-hotfix.test.mjs",
+      "line": 13,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Amazon CTA remains visible with discontinued availability",
+      "file": "test/amazon-cta-hotfix.test.mjs",
+      "line": 13,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "ungetestete Produkte erzeugen keine falschen Bewertungs-Signale",
+      "file": "test/cat-flaps-core-cluster-26.0.0.test.mjs",
+      "line": 34,
+      "classification": "ROUTING CONTRACT DRIFT",
+      "evidence": "Test sucht bisherigen Code direkt in [product].astro. Dieser delegiert seit 36.7 an _DevicePage.astro; dort sind Berechnung, Review-Guard, NextSteps, Foundation und Styles weiter vorhanden. Neue gerenderte Prüfung ergänzt die strukturelle Einordnung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "all built product pages retain exact merchant URLs, metadata hooks and safe public price states",
+      "file": "test/compact-product-purchase.test.mjs",
+      "line": 148,
+      "classification": "ACCESSORY SCOPE/SCHEMA CONTRACT DRIFT",
+      "evidence": "Ältere All-Product-Checks setzen Geräte-Hero, Score oder zwingendes Foto für sämtliche Produktdateien voraus. Seit 36.7 sind 65 Zubehörartikel bewusst eigene Produktseiten ohne künstlichen Score und teilweise ohne Foto. Die neue Einzelprüfung bewertet alle 65 statt den Guard zu entfernen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "all built heroes keep complete product names, source-backed chips and the secondary comparison link",
+      "file": "test/compact-product-purchase.test.mjs",
+      "line": 173,
+      "classification": "ACCESSORY SCOPE/SCHEMA CONTRACT DRIFT",
+      "evidence": "Ältere All-Product-Checks setzen Geräte-Hero, Score oder zwingendes Foto für sämtliche Produktdateien voraus. Seit 36.7 sind 65 Zubehörartikel bewusst eigene Produktseiten ohne künstlichen Score und teilweise ohne Foto. Die neue Einzelprüfung bewertet alle 65 statt den Guard zu entfernen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+      "file": "test/decision-consequences-35.9.test.mjs",
+      "line": 21,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+      "file": "test/decision-consequences-35.9.test.mjs",
+      "line": 131,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+      "file": "test/decision-consequences-35.9.test.mjs",
+      "line": 135,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben",
+      "file": "test/decision-facts-rendered-35.7.test.mjs",
+      "line": 55,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "current experiences expose a contextual next-step journey",
+      "file": "test/decision-journey.test.mjs",
+      "line": 24,
+      "classification": "ROUTING CONTRACT DRIFT",
+      "evidence": "Test sucht bisherigen Code direkt in [product].astro. Dieser delegiert seit 36.7 an _DevicePage.astro; dort sind Berechnung, Review-Guard, NextSteps, Foundation und Styles weiter vorhanden. Neue gerenderte Prüfung ergänzt die strukturelle Einordnung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "production public HTML has no known editorial leakage or publication artifacts",
+      "file": "test/editorial-leakage-35.3.test.mjs",
+      "line": 47,
+      "classification": "PUBLIC REGRESSION FIXED",
+      "evidence": "Veralteter Platzhalter-Alttext bei tatsächlichem Furbo-Produktfoto; am 36.9-Stand korrigiert, gezielter Test wird erneut ausgeführt.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "redaktionelle Ratings und Scores werden durch den Patch nicht entfernt",
+      "file": "test/external-evidence-methodology-normalization-33.8.26.test.mjs",
+      "line": 61,
+      "classification": "ACCESSORY SCOPE/SCHEMA CONTRACT DRIFT",
+      "evidence": "Ältere All-Product-Checks setzen Geräte-Hero, Score oder zwingendes Foto für sämtliche Produktdateien voraus. Seit 36.7 sind 65 Zubehörartikel bewusst eigene Produktseiten ohne künstlichen Score und teilweise ohne Foto. Die neue Einzelprüfung bewertet alle 65 statt den Guard zu entfernen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "all 110 product sources remain byte-identical, including original decisionFacts",
+      "file": "test/gift-guide-37.0.test.mjs",
+      "line": 23,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+      "file": "test/gift-guide-37.1.test.mjs",
+      "line": 15,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Amazon prices remain suppressed and ambiguous cross-model ASINs are quarantined",
+      "file": "test/growth-36.2.test.mjs",
+      "line": 50,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Legacy Amazon mapping is not independently verified for new public cards",
+      "file": "test/growth-36.2.test.mjs",
+      "line": 60,
+      "classification": "SUPERSEDED PRICE-DISPLAY CONTRACT",
+      "evidence": "Älterer Test verlangt pauschale Unterdrückung vorhandener Amazonpreise beziehungsweise Verzicht auf Legacy-Abbildung. 37.4.2 und aktueller Auftrag verlangen den Erhalt der datierten Preisfunktion. Aktuelle gezielte Commerce-Tests und gerenderte Kaufübergänge separat prüfen; keine pauschale Preisentfernung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+      "file": "test/indexation-improvements-36.1.test.mjs",
+      "line": 35,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "36.1: alle Canonicals behalten Robots/Sitemap, Status und serverseitigen Hauptinhalt",
+      "file": "test/indexation-improvements-36.1.test.mjs",
+      "line": 51,
+      "classification": "SAVED HTTP BASELINE COVERAGE DRIFT",
+      "evidence": "Alter Test erwartet genau eine nicht gemessene öffentliche URL. Die neuen Seiten haben noch keine neue externe HTTP-/Google-Messung, die in 36.9 ausdrücklich nicht gestartet wird. Lokale Canonicals, Sitemap, SSR und Links vollständig separat geprüft.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+      "file": "test/indexation-improvements-36.1.test.mjs",
+      "line": 79,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "runtime cleanup is static and the release gate contains one performance phase",
+      "file": "test/performance-audit.test.mjs",
+      "line": 98,
+      "classification": "ROUTING CONTRACT DRIFT",
+      "evidence": "Test sucht bisherigen Code direkt in [product].astro. Dieser delegiert seit 36.7 an _DevicePage.astro; dort sind Berechnung, Review-Guard, NextSteps, Foundation und Styles weiter vorhanden. Neue gerenderte Prüfung ergänzt die strukturelle Einordnung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "retailer stock https://schema.org/InStock persists independently of price",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 44,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "retailer stock https://schema.org/OutOfStock persists independently of price",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 44,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "retailer stock https://schema.org/Discontinued persists independently of price",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 44,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "retailer stock undefined persists independently of price",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 44,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "retailer stock NotAStockValue persists independently of price",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 44,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "neutral Amazon link remains usable when PETLIBRO is unresolved or fetch fails",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 62,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "USD price and US InStock never confirm Germany or appear in domestic comparison prices",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 69,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "successful price-only response preserves a prior manual stock confirmation and its date",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 83,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "foreign shop InStock with an EUR price cannot establish German availability",
+      "file": "test/price-availability-integrity.test.mjs",
+      "line": 120,
+      "classification": "COMMERCE FIXTURE/POLICY DRIFT",
+      "evidence": "Ältere Fixture leitet einen Amazon-Zielabruf auf shop.example.de um; heutiger Amazon-Host-/ASIN-Guard lehnt das korrekt ab. Der neutrale-Link-Fall erwartet zusätzlich die inzwischen geänderte Preisunterdrückung. Keine Schutzregel gelockert.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+      "file": "test/product-evidence-release-35.6.1.test.mjs",
+      "line": 22,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.6.1: historical apply refuses to overwrite newer evidence before any write",
+      "file": "test/product-evidence-release-35.6.1.test.mjs",
+      "line": 50,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+      "file": "test/product-freshness-36.0.test.mjs",
+      "line": 35,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+      "file": "test/product-freshness-36.0.test.mjs",
+      "line": 42,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+      "file": "test/product-freshness-36.0.test.mjs",
+      "line": 100,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.8.1: keine neuen Produkte, alle 437 gesperrten Originalhinweise bytegetreu erhalten",
+      "file": "test/product-integration-35.8.1.test.mjs",
+      "line": 31,
+      "classification": "AUTHORIZED CATALOG EXPANSION",
+      "evidence": "Historische 35.8.1-Anforderung gegen neue Produktdateien kollidiert mit den ausdrücklich beauftragten 65 Zubehörartikeln. Geräteidentitäten und geschützte Experimentzugänge werden unabhängig geprüft.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+      "file": "test/product-integration-rendered-35.8.test.mjs",
+      "line": 12,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+      "file": "test/product-integration-rendered-35.8.test.mjs",
+      "line": 26,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+      "file": "test/product-integration-rendered-35.8.test.mjs",
+      "line": 49,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Historische Reports schützen Quellhashes und damalige Preise. Der spätere Commerce-Commit c259d18 sowie weitere lokale Preisprüfungen ändern genau diese Quellen. Report-Neuberechnung kann den eingefrorenen Referenzstand nicht reproduzieren.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Route und Modell verwenden die zentrale Score-Berechnung",
+      "file": "test/product-rating-calculation-28.2.0.test.mjs",
+      "line": 89,
+      "classification": "ROUTING CONTRACT DRIFT",
+      "evidence": "Test sucht bisherigen Code direkt in [product].astro. Dieser delegiert seit 36.7 an _DevicePage.astro; dort sind Berechnung, Review-Guard, NextSteps, Foundation und Styles weiter vorhanden. Neue gerenderte Prüfung ergänzt die strukturelle Einordnung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "product route gates Review through the tested policy and renderer exposes its basis",
+      "file": "test/product-review-indexing.test.mjs",
+      "line": 46,
+      "classification": "ROUTING CONTRACT DRIFT",
+      "evidence": "Test sucht bisherigen Code direkt in [product].astro. Dieser delegiert seit 36.7 an _DevicePage.astro; dort sind Berechnung, Review-Guard, NextSteps, Foundation und Styles weiter vorhanden. Neue gerenderte Prüfung ergänzt die strukturelle Einordnung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "34.4 loads one final production Foundation contract",
+      "file": "test/production-cleanup-34.4.test.mjs",
+      "line": 23,
+      "classification": "ROUTING CONTRACT DRIFT",
+      "evidence": "Test sucht bisherigen Code direkt in [product].astro. Dieser delegiert seit 36.7 an _DevicePage.astro; dort sind Berechnung, Review-Guard, NextSteps, Foundation und Styles weiter vorhanden. Neue gerenderte Prüfung ergänzt die strukturelle Einordnung.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory",
+      "file": "test/release-gate-37.4.test.mjs",
+      "line": 50,
+      "classification": "PREVIOUSLY DOCUMENTED HISTORICAL CONFLICT",
+      "evidence": "Byte-/Feldschutz gegen historischen Produktstand inklusive Preis-/Offer-Metadaten kollidiert mit späteren Commerce-Revisionen. Der 35.6.1-Guard erlaubt nur fünf konkret belegte redaktionelle Revisionen, keine nachträglichen Preisänderungen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "Produktschema wird dynamisch erkannt und besitzt Pflichtfelder",
+      "file": "test/seo-copilot.test.mjs",
+      "line": 157,
+      "classification": "ACCESSORY SCOPE/SCHEMA CONTRACT DRIFT",
+      "evidence": "Ältere All-Product-Checks setzen Geräte-Hero, Score oder zwingendes Foto für sämtliche Produktdateien voraus. Seit 36.7 sind 65 Zubehörartikel bewusst eigene Produktseiten ohne künstlichen Score und teilweise ohne Foto. Die neue Einzelprüfung bewertet alle 65 statt den Guard zu entfernen.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    },
+    {
+      "test": "gebaute Vergleiche zeigen neue Produkte samt aktuellen Preisen ohne Duplikate",
+      "file": "test/three-fountains-price-refresh.test.mjs",
+      "line": 65,
+      "classification": "LEGACY COMPARISON-SELECTION CONTRACT",
+      "evidence": "Alter Check erwartet jedes Vergleichsmitglied in der voreingestellten Sticky-Auswahl. Heute existieren interaktive Auswahl und erhaltener redaktioneller Bereich; Brook-Glass bleibt im HTML und Produktbestand. Keine gezielte Änderung an der Vergleichsmitgliedschaft in 36.9.",
+      "atStart": "FAIL",
+      "historicalEvidenceChanged": false
+    }
+  ]
+}

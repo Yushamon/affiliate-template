@@ -1,0 +1,152 @@
+ M reports/gps-platform-36.5/protection.json
+ M src/components/guide/GuideExperience.astro
+ M src/components/market/MarketComparison.astro
+ M src/components/market/MarketFilters.astro
+ M src/components/market/MarketProductCard.astro
+ M src/components/market/feeder-card.css
+ M src/components/market/gps-premium.css
+ M src/components/market/marketClient.ts
+ M src/components/market/premium-market.css
+ M src/config/affiliate-programs.mjs
+ M src/content.config.ts
+ M src/content/schema/base.ts
+ M src/content/schema/consumables.mjs
+ M src/content/schema/product.ts
+ M src/domain/content/registry.ts
+ M src/domain/content/related.ts
+ M src/domain/guideExperience/model.ts
+ M src/lib/price-intelligence/commerce-refresh.mjs
+ M src/lib/price-intelligence/service.mjs
+ M src/pages/[slug].astro
+ M src/pages/produkt/[product].astro
+ M src/pages/vergleiche/[comparison].astro
+ M test/gps-layout-fixtures-36.5.2.browser.mjs
+ M ../../packages/affiliate-core/src/affiliate/networks.mjs
+?? public/images/editorial/evergreen-36.8a/
+?? reports/accessory-finder-36.7/
+?? reports/accessory-images-36.7a/
+?? reports/category-expansion-36.6/
+?? reports/evergreen-36.8a/
+?? research/accessory-finder-36.7/
+?? research/accessory-images-36.7a/
+?? research/evergreen-36.8a/
+?? scripts/accessory-finder-36.7/
+?? scripts/accessory-images-36.7a/
+?? scripts/category-expansion-36.6/
+?? scripts/evergreen-36.8a/
+?? src/assets/images/editorial/evergreen-36.8a/
+?? src/assets/images/products/catit-pixi-trinkbrunnenfilter/
+?? src/assets/images/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack/
+?? src/assets/images/products/closerpets-elite-wandverkleidung-308w/
+?? src/assets/images/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339/
+?? src/assets/images/products/closerpets-replacement-pump-pet-fountain-354/
+?? src/assets/images/products/petkit-petkit-filter-unit-3-0-5-pcs/
+?? src/assets/images/products/petkit-petkit-filter-unit-rect/
+?? src/assets/images/products/petlibro-dockstream-2-smart-fountain-replacement-filter/
+?? src/assets/images/products/petlibro-luma-ersatz-aktivkohlefilter/
+?? src/assets/images/products/petlibro-pet-food-desiccant-bag/
+?? src/assets/images/products/surefeed-edelstahlschalen/
+?? src/assets/images/products/sureflap-katzenklappen-montageadapter/
+?? src/assets/images/products/sureflap-rfid-halsbandanhaenger/
+?? src/assets/images/products/surepetcare-hub/
+?? src/assets/images/products/tractive-dog-6-gummiklammern/
+?? src/components/accessories/
+?? src/components/editorial/
+?? src/components/market/CategoryDetails.astro
+?? src/content/pages/automatische-katzentoilette-laufende-kosten.md
+?? src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md
+?? src/content/pages/futterautomat-gibt-kein-futter-aus.md
+?? src/content/pages/futterautomat-und-sommerzeit.md
+?? src/content/pages/gps-tracker-akku-schnell-leer.md
+?? src/content/pages/gps-tracker-im-ausland.md
+?? src/content/pages/gps-tracker-richtig-laden.md
+?? src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md
+?? src/content/pages/katzenklappe-erkennt-chip-nicht.md
+?? src/content/pages/katzenklappe-in-glas-einbauen.md
+?? src/content/pages/katzenklappe-in-metalltuer-einbauen.md
+?? src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md
+?? src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md
+?? src/content/pages/katzentrinkbrunnen-stromverbrauch.md
+?? src/content/pages/katzentrinkbrunnen-verliert-wasser.md
+?? src/content/products/catit-pixi-trinkbrunnenfilter.md
+?? src/content/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack.md
+?? src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md
+?? src/content/products/closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943.md
+?? src/content/products/closerpets-electronic-id-disc-310.md
+?? src/content/products/closerpets-elite-wandverkleidung-308w.md
+?? src/content/products/closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946.md
+?? src/content/products/closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954.md
+?? src/content/products/closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947.md
+?? src/content/products/closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944.md
+?? src/content/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339.md
+?? src/content/products/closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder.md
+?? src/content/products/closerpets-replacement-ice-pack-c300-pet-feeder.md
+?? src/content/products/closerpets-replacement-ice-pack-c500-pet-feeder.md
+?? src/content/products/closerpets-replacement-power-supply-pet-fountain-948e.md
+?? src/content/products/closerpets-replacement-pump-pet-fountain-354.md
+?? src/content/products/oneisall-8pcs-carbon-filters-for-dog-water-fountain.md
+?? src/content/products/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement.md
+?? src/content/products/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement.md
+?? src/content/products/oneisall-oneisall-7l-dog-water-fountain-pump-replacement.md
+?? src/content/products/petkit-fountain-cube-c.md
+?? src/content/products/petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro.md
+?? src/content/products/petkit-pet-odor-eliminator-n50-2-0.md
+?? src/content/products/petkit-petkit-crystal-litter-set.md
+?? src/content/products/petkit-petkit-filter-unit-3-0-5-pcs.md
+?? src/content/products/petkit-petkit-filter-unit-rect.md
+?? src/content/products/petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs.md
+?? src/content/products/petlibro-capsule-dog-fountain-replacement-filter.md
+?? src/content/products/petlibro-dockstream-2-smart-fountain-replacement-filter.md
+?? src/content/products/petlibro-glacier-replacement-filter.md
+?? src/content/products/petlibro-granary-2-trockenmittelbeutel.md
+?? src/content/products/petlibro-granary-slow-feeder-bowl.md
+?? src/content/products/petlibro-luma-abfallbehalter-einlagen.md
+?? src/content/products/petlibro-luma-bodenplatte-fur-teppichboden.md
+?? src/content/products/petlibro-luma-ersatz-aktivkohlefilter.md
+?? src/content/products/petlibro-luma-ersatz-katzenstreumatte.md
+?? src/content/products/petlibro-luma-streu-auffangmatte.md
+?? src/content/products/petlibro-pet-food-desiccant-bag.md
+?? src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md
+?? src/content/products/petlibro-rfid-collar-tag.md
+?? src/content/products/philips-paw0010-wasserfilter.md
+?? src/content/products/slofe3d-surefeed-cover-bar.md
+?? src/content/products/slofe3d-surefeed-napfadapter.md
+?? src/content/products/surefeed-connect-halbschalen.md
+?? src/content/products/surefeed-edelstahlschalen.md
+?? src/content/products/surefeed-matte.md
+?? src/content/products/surefeed-schalen.md
+?? src/content/products/surefeed-split-schalen.md
+?? src/content/products/sureflap-ersatz-kunststoffklappe.md
+?? src/content/products/sureflap-katzenklappen-montageadapter.md
+?? src/content/products/sureflap-katzenklappen-tunnel.md
+?? src/content/products/sureflap-rfid-halsbandanhaenger.md
+?? src/content/products/surepetcare-hub.md
+?? src/content/products/tractive-cat-6-mini-ladekabel.md
+?? src/content/products/tractive-cat-6-mini-rogz-halsband.md
+?? src/content/products/tractive-dog-6-gummiklammern.md
+?? src/content/products/tractive-dog-6-textilklammern.md
+?? src/content/products/tractive-dog-6-usb-c-ladekabel.md
+?? src/content/products/tractive-dog-6-xl-gummiklammern.md
+?? src/content/products/weenect-xs-cats-silikonhuellen.md
+?? src/content/products/weenect-xs-dogs-silikonhuellen.md
+?? src/content/products/weenect-xs-ladekabel.md
+?? src/content/products/weenect-xt-klettverschluesse.md
+?? src/content/products/weenect-xt-ladekabel.md
+?? src/content/products/weenect-xt-silikonhuellen.md
+?? src/content/schema/accessory.mjs
+?? src/domain/accessories.mjs
+?? src/domain/accessoryCompatibility.mjs
+?? src/domain/editorialTools.mjs
+?? src/domain/market/buildCategoryProduct.mjs
+?? src/domain/market/categoryDecision.mjs
+?? src/pages/produkt/_DevicePage.astro
+?? src/pages/zubehoer.astro
+?? test/accessory-finder-36.7.browser.mjs
+?? test/accessory-finder-36.7.test.mjs
+?? test/accessory-images-36.7a.browser.mjs
+?? test/category-decision-36.6.test.mjs
+?? test/category-expansion-36.6.browser.mjs
+?? test/category-fixtures-36.6.browser.mjs
+?? test/category-interactions-36.6.browser.mjs
+?? test/editorial-evergreen-36.8a.browser.mjs
+?? test/editorial-evergreen-36.8a.test.mjs

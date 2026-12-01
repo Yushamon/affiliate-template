@@ -103,6 +103,8 @@ const validateManufacturer = (input) => {
 const legacyPriceTarget = data => data.affiliate?.url || data.price?.affiliateUrl || httpsDestination(data.productUrl);
 
 export function commerceRefreshEligible(data){
+ // A catalog accessory without an automatic source keeps its reviewed manual offers intact.
+ if(data.accessory&&data.offers?.length&&data.offers.every(offer=>offer.commerceDataProvider==='manual'))return false;
  if(data.offers?.length)return true;
  if(!allowsAutomaticPriceCheck(data))return false;
  return Boolean(legacyPriceTarget(data));
@@ -196,6 +198,7 @@ export async function checkProductPrice(slugInput, {find = findDocument, checkLe
       tasks.push({id:'legacy',provider:'structured-html',run:()=>checkLegacy(document)});
     }
     for (const offer of document.data.offers ?? []) {
+      if(document.data.accessory&&offer.commerceDataProvider==='manual')continue;
       tasks.push({id:offer.id,provider:offer.commerceDataProvider,run:async()=>{
         try {
           const next = await refresh(offer);
@@ -246,7 +249,10 @@ export async function checkAllProductPrices({ limit = Number.MAX_SAFE_INTEGER, i
   };
 }
 
-const commerceRefreshJob = createCommerceRefreshJob({listDocuments: listPriceDocuments, check: checkProductPrice});
+export async function listCommerceRefreshDocuments({listDocuments=listPriceDocuments}={}){
+ return (await listDocuments()).filter(document=>!document.data.accessory||commerceRefreshEligible(document.data));
+}
+const commerceRefreshJob = createCommerceRefreshJob({listDocuments: listCommerceRefreshDocuments, check: checkProductPrice});
 export const startCommerceRefresh = () => commerceRefreshJob.start();
 export const getCommerceRefresh = () => commerceRefreshJob.get();
 

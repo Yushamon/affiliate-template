@@ -1,0 +1,3121 @@
+{
+  "scope": "Existing local published routes and local traffic snapshots only; no new API request or editorial audit.",
+  "trafficSources": {
+    "bing": {
+      "startDate": "2026-08-30",
+      "endDate": "2026-11-28",
+      "dataUpdatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceType": "csv-export"
+    },
+    "gsc": {
+      "startDate": "2026-11-23",
+      "endDate": "2026-11-29",
+      "dataUpdatedAt": null,
+      "sourceType": "stored GSC snapshot"
+    }
+  },
+  "categories": [
+    {
+      "key": "futterautomaten",
+      "publishedProducts": 38,
+      "publishedWithScore": 38,
+      "withCurrentEurOffer": 24,
+      "withMerchant": 30,
+      "withSubscriptionDocumentation": 2,
+      "withConsumables": 0,
+      "comparisonUrls": [
+        "/vergleiche/beste-futterautomaten-fuer-berufstaetige/",
+        "/vergleiche/beste-futterautomaten-fuer-hunde/",
+        "/vergleiche/beste-futterautomaten-fuer-katzen/",
+        "/vergleiche/beste-futterautomaten-fuer-kleine-hunde/",
+        "/vergleiche/beste-futterautomaten-fuer-mehrtierhaushalte/",
+        "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+        "/vergleiche/beste-futterautomaten-fuer-seniorenkatzen/",
+        "/vergleiche/beste-futterautomaten-fuer-welpen/",
+        "/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+        "/vergleiche/beste-futterautomaten-mit-akku/",
+        "/vergleiche/beste-futterautomaten-mit-edelstahl-napf/",
+        "/vergleiche/beste-futterautomaten-mit-kamera/",
+        "/vergleiche/beste-futterautomaten-ohne-wlan/",
+        "/vergleiche/beste-futterautomaten-unter-100-euro/",
+        "/vergleiche/futterautomat-fuer-grosse-hunde/",
+        "/vergleiche/futterautomat-gegen-schlingen/",
+        "/vergleiche/futterautomat-mit-app/"
+      ],
+      "integratedUrls": [],
+      "guideUrls": [],
+      "technicalFields": [
+        "Futterart",
+        "Kapazität",
+        "Krokettengröße",
+        "Portionierung",
+        "Stromversorgung",
+        "Geeignet für",
+        "Funk",
+        "Notstrom",
+        "Maße",
+        "App-Steuerung",
+        "Kamera",
+        "Napf",
+        "Reinigung",
+        "WLAN",
+        "Gewicht",
+        "Mahlzeiten",
+        "Timer",
+        "App",
+        "Kühlung",
+        "Batterielaufzeit",
+        "Material",
+        "Garantie",
+        "Produkttyp",
+        "Modellnummer",
+        "Zeitplanung",
+        "App-Funktionen",
+        "Bedienung",
+        "Benachrichtigungen",
+        "Batterie-Backup",
+        "Sicherheitsmechanismus",
+        "Tiererkennung",
+        "Akku",
+        "Abo",
+        "Speicher",
+        "Batterie",
+        "Napfmaterial",
+        "Modellbasis",
+        "Portionen je Mahlzeit",
+        "Portionsgröße",
+        "Programmierung",
+        "Manuelle Ausgabe",
+        "Deckel",
+        "Futterschale",
+        "Bruttogewicht",
+        "Kapazität Futterbehälter",
+        "Wassertank",
+        "Dosiergenauigkeit",
+        "Wasser-Futter-Verhältnis",
+        "App-Steuerung / WLAN",
+        "Backup-Akku",
+        "Materialien",
+        "Lieferumfang",
+        "Modell",
+        "Futterkapazität",
+        "Wasserkapazität",
+        "Wassertechnik",
+        "Displaysperre",
+        "Näpfe",
+        "Trockenmittelfach",
+        "Spülmaschine",
+        "Napfanzahl",
+        "Zugangskontrolle",
+        "Besonderheit",
+        "Waage",
+        "Krokettengröße Trockenfutter",
+        "Krokettengröße gefriergetrocknet",
+        "Gewicht des Vorrats",
+        "Herstellerreichweite des Vorrats",
+        "Nominelle Maximalmenge je Mahlzeit",
+        "Zeitpläne",
+        "Fernfütterung",
+        "App-Meldungen",
+        "Fütterungsprotokoll",
+        "Sprachsteuerung",
+        "Bluetooth",
+        "Offline-Betrieb",
+        "Offline-Protokolle",
+        "Frischhaltesystem",
+        "Schutz vor Futterzugriff",
+        "Netzbetrieb",
+        "Abweichende ältere Stromangabe",
+        "Backup-Laufzeit",
+        "Abmessungen",
+        "Gesamtkapazität",
+        "Vorratskammern",
+        "Ausgabe",
+        "Mahlzeiten pro Tag",
+        "Nominelle Portionsspanne",
+        "Portionsmessung",
+        "Restfutterkontrolle",
+        "Vorher-Nachher-Bilder",
+        "Nachtaufnahme",
+        "Livebild",
+        "Fresshistorie",
+        "Zwei-Wege-Audio",
+        "Futteransage",
+        "Kameraabschaltung",
+        "Video-Replay",
+        "Kostenloser Videozeitraum",
+        "Deckelsicherung",
+        "Portionen",
+        "Audio",
+        "Offline-Verhalten",
+        "Batteriemodus",
+        "Volumen je Portion",
+        "Maximale nominelle Mahlzeit",
+        "Portionsgewicht",
+        "App-Nutzer",
+        "Warnungen",
+        "5-GHz-WLAN",
+        "Mikrofon und Lautsprecher",
+        "Auslasssensor",
+        "Niedrigfuttersensor",
+        "Akkulaufzeit",
+        "Ladezeit",
+        "Akkutausch",
+        "Trockenmittelwechsel",
+        "Geeignete Tiere",
+        "Maximale Waagenlast",
+        "Videofunktionen",
+        "Fressprotokoll",
+        "Fütterungsmodi",
+        "Backup",
+        "Stellfläche",
+        "Betriebssysteme",
+        "Napfoption",
+        "Herstellerangabe zur Kühlung",
+        "Manuelle Öffnung",
+        "Portionseinheit",
+        "Maximale Portionszahl",
+        "Vakuumversiegelung",
+        "Futterstandserkennung",
+        "Netzteil",
+        "Zeitsteuerung",
+        "Nicht geeignet für",
+        "App-Verbindung",
+        "Hub und Bundle",
+        "App-Auswertung",
+        "Zugang",
+        "Automatische Futterausgabe",
+        "Napfmaße",
+        "Öffnung",
+        "Sprachaufnahme",
+        "Wiegenapf"
+      ],
+      "editorialInsights": [
+        {
+          "slug": "aqara-smart-pet-feeder-c1",
+          "bestFor": [
+            "Aqara-Smart-Home",
+            "Katzen und kleine Hunde",
+            "Lokale Zeitpläne",
+            "Batterie-Backup"
+          ],
+          "attention": [
+            "Aqara Zigbee Hub erforderlich",
+            "Keine Kamera",
+            "Portionsgramm müssen selbst kalibriert werden",
+            "Nur Trockenfutter"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "cat-mate-c200",
+          "bestFor": [
+            "eine oder zwei Katzen",
+            "kleine Hunde",
+            "Nass- und Trockenfutter",
+            "zwei Mahlzeiten innerhalb von 48 Stunden"
+          ],
+          "attention": [
+            "analoge Timer öffnen nicht minutengenau",
+            "keine aktive Kühlung",
+            "keine App oder Fernkontrolle",
+            "für komplexe Zeitpläne ungeeignet"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "cat-mate-c300",
+          "bestFor": [
+            "eine bis zwei Katzen",
+            "kleine Hunde",
+            "Nass- und Trockenfutter",
+            "lokale Digitaltimer-Steuerung"
+          ],
+          "attention": [
+            "nur zwei spätere Mahlzeiten programmierbar; ein Fach ist sofort verfügbar",
+            "Kühlakku bietet keine aktive Kühlung",
+            "Hersteller nennt auf verschiedenen Seiten 170 beziehungsweise 330 g pro Fach",
+            "keine App oder Fernkontrolle"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "cat-mate-c500",
+          "bestFor": [
+            "eine bis zwei Katzen",
+            "kleine Hunde",
+            "Nass-, Trocken- oder Mischfutter",
+            "lokale Zeitsteuerung ohne App"
+          ],
+          "attention": [
+            "nur vier spätere Öffnungszeiten programmierbar; ein Fach ist sofort verfügbar",
+            "Kühlakkus sind keine aktive Kühlung",
+            "Temperatur hängt von Raumklima und Vorbereitung ab",
+            "keine individuelle Tiererkennung"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "catit-pixi-smart-6-meal-feeder",
+          "bestFor": [
+            "Katzen mit mehreren kleinen Mahlzeiten",
+            "Nassfutter, Trockenfutter und Snacks",
+            "bis zu sechs vorbereitete Fächer",
+            "App-Steuerung plus lokale Bedienung"
+          ],
+          "attention": [
+            "Kühlakkus bieten keine aktive Kühlung",
+            "Fach 1 ist nach dem Befüllen sofort zugänglich",
+            "kein Wochenplan und keine individuelle Tiererkennung",
+            "Manipulationsschutz funktioniert nicht bei jeder Katze gleich gut",
+            "App und Fernzugriff benötigen 2,4-GHz-WLAN"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "catit-pixi-vision-smart-feeder",
+          "bestFor": [
+            "Katzen",
+            "Kamerakontrolle",
+            "Lokale Videoaufzeichnung",
+            "Kleine Trockenfutterportionen"
+          ],
+          "attention": [
+            "Nur Trockenfutter bis 9 mm",
+            "microSD separat",
+            "Kamera ersetzt keine Zugangskontrolle",
+            "Relativ kleiner 2,9-Liter-Vorrat"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "honeyguardian-a305d",
+          "bestFor": [
+            "katze",
+            "hund",
+            "mehrere-tiere",
+            "urlaub",
+            "portionierung",
+            "trockenfutter",
+            "ohne-wlan",
+            "batteriebetrieb",
+            "preisleistung"
+          ],
+          "attention": [
+            "Nur für Trockenfutter geeignet",
+            "Keine individuelle Zugangskontrolle",
+            "Beide Tiere erhalten dieselbe Portionsmenge"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "honeyguardian-a68",
+          "bestFor": [
+            "katze",
+            "hund",
+            "app",
+            "urlaub",
+            "portionierung",
+            "trockenfutter"
+          ],
+          "attention": [
+            "Nur Trockenfutter",
+            "Keine Kamera",
+            "Benachrichtigungen abhängig von der App"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "honeyguardian-smart-pet-feeder-s305d",
+          "bestFor": [
+            "Katzen",
+            "kleine Hunde",
+            "preisbewusste App-Nutzer",
+            "Trockenfütterung mit mehreren Zeitfenstern"
+          ],
+          "attention": [
+            "nur Trockenfutter",
+            "Modellvarianten im Handel genau prüfen",
+            "weniger etabliertes App-Ökosystem",
+            "keine Kamera oder Tiererkennung"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "imipaw-3l-automatic-cat-feeder",
+          "bestFor": [
+            "Katzen und kleine Hunde mit Trockenfutter",
+            "bis zu sechs kleine Mahlzeiten pro Tag",
+            "lokale Zeitplanung ohne App und WLAN",
+            "preisbewusste Haushalte mit Bedarf an Batterie-Backup"
+          ],
+          "attention": [
+            "nur für Trockenfutter vorgesehen",
+            "keine App, Fernkontrolle oder Füllstandsmeldung",
+            "Portionsgewicht hängt stark von Form und Dichte des Futters ab",
+            "drei D-Batterien sind nicht enthalten",
+            "unter der Bezeichnung IMIPAW 3L werden mehrere Varianten verkauft"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "neakasa-riko",
+          "bestFor": [
+            "Katzenhalter, die geeignetes gefriergetrocknetes Alleinfutter regelmäßig rehydrieren",
+            "Viele kleine zeitgesteuerte Mahlzeiten",
+            "Haushalte, die den Wasseranteil der Mahlzeit automatisch einstellen möchten"
+          ],
+          "attention": [
+            "Kein Dosen-, Beutel-, Roh- oder bereits feuchtes Futter einfüllen",
+            "Primär für gefriergetrocknetes Futter optimiert",
+            "Ohne individuelle Zugangserkennung keine sichere Zuordnung der Portion zu einer Katze",
+            "Reste angefeuchteter Mahlzeiten müssen zeitnah entfernt werden"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "oneisall-2-in-1-feeder-water",
+          "bestFor": [
+            "eine Katze mit Trockenfutter",
+            "kompakte Futter- und Wasserstation an einem Standort",
+            "bis zu sechs zeitgesteuerte Mahlzeiten täglich",
+            "lokale Bedienung ohne App oder WLAN"
+          ],
+          "attention": [
+            "Wasser wird nur per Schwerkraft nachgefüllt und nicht gefiltert oder umgewälzt",
+            "Futter und Wasser stehen räumlich direkt nebeneinander",
+            "Herstellerseite und Anleitung widersprechen sich bei der Spülmaschineneignung",
+            "vier AA-Batterien dienen nur als Backup",
+            "neues Modell mit wenig belastbarer Langzeiterfahrung"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "oneisall-5l-automatic-cat-feeder",
+          "bestFor": [
+            "zwei friedlich fressende Katzen",
+            "ähnlicher Futter- und Mengenbedarf",
+            "Trockenfütterung mit gemeinsamem Zeitplan",
+            "preisbewusste Mehrkatzenhaushalte"
+          ],
+          "attention": [
+            "keine individuelle Zugangskontrolle",
+            "nur Trockenfutter",
+            "Varianten mit und ohne App genau unterscheiden",
+            "Doppelschale verhindert keinen Futterneid"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "pawbby-smart-pet-feeder",
+          "bestFor": [
+            "katze",
+            "hund",
+            "app",
+            "urlaub",
+            "portionierung",
+            "trockenfutter",
+            "preisleistung"
+          ],
+          "attention": [
+            "Varianten und regionale App-Kompatibilität prüfen",
+            "Nur Trockenfutter",
+            "Verfügbarkeit in Deutschland schwankt"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "pawsync-smart-pet-feeder",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "Abgewogene Trockenfutterportionen",
+            "Fressprotokolle",
+            "Langsame Futterausgabe"
+          ],
+          "attention": [
+            "US-Modell und Deutschland-Verfügbarkeit prüfen",
+            "Nur Trockenfutter",
+            "Waage benötigt harten ebenen Boden",
+            "App- und Cloud-Abhängigkeit"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-fresh-element-infinity",
+          "bestFor": [
+            "katze",
+            "hund",
+            "app",
+            "urlaub",
+            "portionierung",
+            "trockenfutter",
+            "premium"
+          ],
+          "attention": [
+            "Nur für Trockenfutter geeignet",
+            "Keine Kamera",
+            "Größer und schwerer als kompakte 3-Liter-Modelle"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-fresh-element-solo",
+          "bestFor": [
+            "eine Katze",
+            "kleine Hunde",
+            "kompakte Stellflächen",
+            "mehrere kleine Trockenfuttermahlzeiten mit App-Steuerung"
+          ],
+          "attention": [
+            "nur drei Liter Vorrat",
+            "nur 2,4-GHz-WLAN",
+            "höchstens fünf Portionseinheiten beziehungsweise nominell etwa 50 g je Mahlzeit",
+            "Portionsgewicht schwankt mit Form, Dichte und Füllstand des Futters",
+            "keine Kamera, Waage oder individuelle Tiererkennung",
+            "fünf AAA-Batterien sind nicht enthalten und dienen nur als Backup"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-yumshare-dual-hopper",
+          "bestFor": [
+            "Katzenhaushalte mit zwei Trockenfuttersorten",
+            "Mehrkatzenhaushalte mit Wunsch nach individueller Fresshistorie",
+            "Nutzer von 2,4- oder 5-GHz-WLAN",
+            "Haushalte mit Bedarf an Kamera, Zwei-Wege-Audio und Restfuttererkennung"
+          ],
+          "attention": [
+            "zwei Kammern führen in denselben Napf und trennen Tiere nicht physisch",
+            "nur für Trockenfutter und passende gefriergetrocknete Stücke",
+            "AI-Tiererkennung und Restfutteranalyse sind keine medizinisch exakten Messungen",
+            "Video-Replay und Cloudarchiv erfordern je nach Funktion PETKIT Care+",
+            "großes Gehäuse mit 2,5 kg Leergewicht",
+            "vier D-Batterien sind nicht enthalten und dienen nur als Notstromversorgung"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-yumshare-solo-2",
+          "bestFor": [
+            "Katzen und kleine Hunde mit Trockenfutter",
+            "Haushalte mit echtem Bedarf an Livebild und Zwei-Wege-Audio",
+            "bis zu zehn geplante Mahlzeiten pro Tag",
+            "Nutzer mit 2,4- oder 5-GHz-WLAN"
+          ],
+          "attention": [
+            "nur für Trockenfutter und geeignete gefriergetrocknete Stücke",
+            "Kamera, Fernzugriff und AI-Funktionen benötigen Netzwerk und App",
+            "Video-Wiedergabe und erweiterte Cloudfunktionen können ein Abo erfordern",
+            "AI-Erkennung ist kein sicherer Nachweis der aufgenommenen Futtermenge",
+            "für strikt getrennte Rationen ersetzt das System keinen Mikrochip-Futterautomaten mit physischer Zugangskontrolle",
+            "für das Backup werden laut aktueller PETKIT-Produktseite fünf AAA-Alkaline-Batterien benötigt",
+            "Kamera ist im Batteriebetrieb laut Hersteller deaktiviert"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-air-automatic-feeder",
+          "bestFor": [
+            "katze",
+            "hund",
+            "urlaub",
+            "portionierung",
+            "trockenfutter",
+            "ohne-wlan",
+            "batteriebetrieb",
+            "preisleistung"
+          ],
+          "attention": [
+            "Nur für Trockenfutter geeignet",
+            "Keine Fernsteuerung oder Fütterungsprotokolle",
+            "Kleinerer Vorrat als beim Granary"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-air-wifi-feeder",
+          "bestFor": [
+            "eine Katze",
+            "kleine Hunde",
+            "kabellose Aufstellung ohne dauerhafte Steckdose",
+            "bis zu zehn kleine Trockenfuttermahlzeiten pro Tag"
+          ],
+          "attention": [
+            "nur zwei Liter Vorrat",
+            "nur 2,4-GHz-WLAN",
+            "keine Kamera, Sprachausgabe oder Tiererkennung",
+            "fest verbauter und nicht austauschbarer Akku",
+            "kein dedizierter Sensor direkt im Futterauslass",
+            "Portionen sind Volumenwerte und keine gewogenen Grammangaben"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-granary-2-vision",
+          "bestFor": [
+            "eine Katze mit Trockenfutter und genauem Fressprotokoll",
+            "Gewichtsmanagement mit dokumentierter Futteraufnahme als Alltagshilfe",
+            "Nutzer, die Kamera, Napfwaage und App gemeinsam verwenden möchten",
+            "Haushalte mit hartem, ebenem Stellplatz und stabiler WLAN-Verbindung"
+          ],
+          "attention": [
+            "offiziell für Katzen und Trockenfutter vorgesehen",
+            "keine Futterklau-Sperre; diese Funktion gehört zum Granary 2 X",
+            "Aufnahme, Wiedergabe und Teile der KI-Funktionen können ein kostenpflichtiges Abo erfordern",
+            "nicht für Teppich geeignet, weil die Waage einen harten ebenen Boden benötigt",
+            "deutsche Verfügbarkeit zum Prüfzeitpunkt nicht bestätigt"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petlibro-granary-camera-feeder",
+          "bestFor": [
+            "Katzen und kleine bis mittelgroße Hunde",
+            "Haushalte mit Wunsch nach Livebild und Fütterungsprotokoll",
+            "Trockenfütterung mit bis zu zehn Mahlzeiten täglich",
+            "Nutzer, die Zwei-Wege-Audio sinnvoll einsetzen"
+          ],
+          "attention": [
+            "Nur Trockenfutter",
+            "Cloud-Aufzeichnung kann ein kostenpflichtiges Abonnement erfordern",
+            "Kamera ersetzt keine direkte Kontrolle des Tiers",
+            "Doppelschalenvariante bietet keine individuelle Zugangskontrolle"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-granary-dual-feeder",
+          "bestFor": [
+            "Zwei Katzen mit ähnlichem Futterbedarf",
+            "Kleine Hunde",
+            "Trockenfütterung mit gemeinsamer Zeitplanung",
+            "Haushalte mit 2,4- oder 5-GHz-WLAN"
+          ],
+          "attention": [
+            "Keine individuelle Tiererkennung",
+            "Futterverteilung kann trotz Teiler leicht unterschiedlich ausfallen",
+            "Nur Trockenfutter",
+            "Doppelschale löst keinen Futterneid"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-granary-wifi-feeder",
+          "bestFor": [
+            "Katzen",
+            "kleine bis mittelgroße Hunde",
+            "Trockenfütterung mit bis zu zehn Mahlzeiten täglich",
+            "Haushalte mit 2,4- oder 5-GHz-WLAN"
+          ],
+          "attention": [
+            "nur für Trockenfutter",
+            "keine individuelle Tiererkennung",
+            "20 ml beziehungsweise etwa 10 g pro Portion sind futterabhängige Richtwerte",
+            "Doppelschale teilt eine Ausgabe und verhindert keinen Futterklau"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-one-rfid-smart-feeder",
+          "bestFor": [
+            "katze",
+            "mehrere-tiere",
+            "app",
+            "portionierung",
+            "trockenfutter",
+            "premium",
+            "chip-erkennung",
+            "batteriebetrieb"
+          ],
+          "attention": [
+            "Nur für Trockenfutter geeignet",
+            "Verwendet RFID-Halsbandanhänger statt implantiertem Mikrochip",
+            "Je Automat erhält nur ein Tier exklusiven Zugang"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-polar-wet-food-feeder",
+          "bestFor": [
+            "Katzen und kleine Hunde mit Nassfutter",
+            "bis zu drei vorbereitete Mahlzeiten",
+            "aktive Kühlung ohne Kühlakkus",
+            "Haushalte mit 2,4-GHz-WLAN und App-Steuerung"
+          ],
+          "attention": [
+            "nur drei Mahlzeiten",
+            "aktive Kühlung benötigt Netzstrom",
+            "Batterie-Backup schützt laut Hersteller den Zeitplan bis zu 12 Stunden; fortgesetzte Kühlung ist dabei nicht belegt",
+            "keine physische Taste für eine spontane manuelle Fütterung",
+            "nicht für Rohfleisch empfohlen",
+            "72 Stunden sind eine Herstellerangabe unter definierten Bedingungen, keine pauschale Haltbarkeitsgarantie"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-space-smart-feeder",
+          "bestFor": [
+            "Katzen mit mehreren kleinen Trockenfuttermahlzeiten",
+            "Kleine Hunde mit kontrollierter Trockenfütterung",
+            "Haushalte mit erhöhtem Anspruch an die Frischhaltung",
+            "Nutzer, die Fütterungszeiten per App verwalten möchten"
+          ],
+          "attention": [
+            "Nur für Trockenfutter mit 2 bis 18 Millimeter großen Kroketten",
+            "Eine Portion entspricht ungefähr 20 Millilitern und ist nicht grammgenau",
+            "Die Vakuumpumpe arbeitet im Batteriemodus nicht",
+            "Keine Kamera und keine individuelle Tiererkennung",
+            "Produktverfügbarkeit und Ersatzteilversorgung vor dem Kauf prüfen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petsafe-freshfeed-refrigerated-feeder",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "Nass- und Frischfutter",
+            "Sechs vorbereitete Mahlzeiten",
+            "Aktive Kühlung"
+          ],
+          "attention": [
+            "Hoher Anschaffungspreis",
+            "Benötigt dauerhaft Netzstrom",
+            "US-Verfügbarkeit besser als EU-Verfügbarkeit",
+            "Sehr neues Modell mit begrenzter Langzeiterfahrung"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petsafe-healthy-pet-simply-feed",
+          "bestFor": [
+            "Offline-Betrieb",
+            "Katzen und kleine bis mittelgroße Hunde",
+            "Große Kroketten",
+            "Slow Feed",
+            "Großer Vorrat"
+          ],
+          "attention": [
+            "Programmierung wenig intuitiv",
+            "Netzadapter teilweise separat",
+            "Einzelne Tiere greifen in den Auslass",
+            "Keine App oder Kamera"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petsafe-smart-feed-2",
+          "bestFor": [
+            "Katzen und kleine bis mittelgroße Hunde",
+            "Große Portionen",
+            "Großer Vorrat",
+            "Slow Feed",
+            "App-Steuerung"
+          ],
+          "attention": [
+            "Nur 2,4-GHz-WLAN",
+            "Großes Gehäuse",
+            "App-Verbindungsprobleme werden vereinzelt berichtet",
+            "Nicht ausdrücklich für große Hunde freigegeben"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "surefeed-microchip-pet-feeder-connect",
+          "bestFor": [
+            "katze",
+            "mehrere-tiere",
+            "app",
+            "portionierung",
+            "nassfutter",
+            "trockenfutter",
+            "premium",
+            "chip-erkennung",
+            "batteriebetrieb"
+          ],
+          "attention": [
+            "Sure Petcare Hub für App-Verbindung und Fressprotokolle erforderlich",
+            "Einzelgerät und Bundle sind getrennte Kaufvarianten",
+            "Keine zeitgesteuerte Vorratsausgabe",
+            "Preis und Lieferbarkeit aktuell prüfen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "surefeed-microchip-pet-feeder",
+          "bestFor": [
+            "Mehrkatzenhaushalte mit Futterklau",
+            "unterschiedliche Diäten oder Medikamente",
+            "Nass- und Trockenfutter",
+            "Nutzung ohne WLAN und Cloud"
+          ],
+          "attention": [
+            "keine automatische Mahlzeitenplanung",
+            "keine App-Auswertung in der Standardversion",
+            "für jedes getrennt zu fütternde Tier meist ein eigener Napf nötig",
+            "Gewöhnung kann mehrere Tage dauern"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "wopet-cube-air-ca10",
+          "bestFor": [
+            "katze",
+            "hund",
+            "app",
+            "urlaub",
+            "portionierung",
+            "trockenfutter",
+            "gegen-schlingen",
+            "batteriebetrieb",
+            "preisleistung"
+          ],
+          "attention": [
+            "Nur für Trockenfutter geeignet",
+            "Batterien dienen nur als Notstromversorgung",
+            "Keine Kamera integriert"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "wopet-heritage-view-camera-feeder",
+          "bestFor": [
+            "katze",
+            "hund",
+            "kamera",
+            "app",
+            "urlaub",
+            "portionierung",
+            "trockenfutter"
+          ],
+          "attention": [
+            "Nur Trockenfutter",
+            "Datenschutz und App-Abhängigkeit beachten",
+            "Regionale Verfügbarkeit schwankt"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "wopet-patrol-f07-pro",
+          "bestFor": [
+            "Katzen",
+            "kleine bis mittelgroße Hunde",
+            "bis zu 15 Mahlzeiten täglich",
+            "Haushalte mit hohem Trockenfutterbedarf"
+          ],
+          "attention": [
+            "nur 2,4-GHz-WLAN",
+            "nur Trockenfutter",
+            "App und WLAN funktionieren nicht im reinen Batteriebetrieb",
+            "Hersteller nennt widersprüchlich 2 bis 15 beziehungsweise 5 bis 15 mm Krokettengröße"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "wopet-pioneer-f01-plus",
+          "bestFor": [
+            "katze",
+            "hund",
+            "urlaub",
+            "portionierung",
+            "trockenfutter",
+            "ohne-wlan",
+            "batteriebetrieb"
+          ],
+          "attention": [
+            "Nur für Trockenfutter geeignet",
+            "Keine Fernsteuerung per App",
+            "Benötigt deutlich mehr Stellfläche als kompakte Modelle"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "xiaomi-smart-pet-food-feeder-2",
+          "bestFor": [
+            "Katzen",
+            "kleine bis mittelgroße Hunde bis 40 cm Schulterhöhe",
+            "Xiaomi-Home-Haushalte",
+            "Nutzer, die verbleibendes Futter im Napf überwachen möchten"
+          ],
+          "attention": [
+            "nur 2,4-GHz-WLAN",
+            "nur Trockenfutter und gemischte Freeze-dried-Anteile",
+            "reines gefriergetrocknetes Futter wird nicht empfohlen",
+            "Wiegenapf ersetzt keine kontrollierte Rationsmessung"
+          ],
+          "assessment": "editorial-review"
+        }
+      ],
+      "localTraffic": {
+        "bing": {
+          "pages": [
+            {
+              "page": "/produkt/petkit-fresh-element-solo/",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr": 0,
+              "position": 8
+            },
+            {
+              "page": "/vergleiche/beste-futterautomaten-fuer-zwei-katzen/",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr": 0,
+              "position": 4.5
+            },
+            {
+              "page": "/vergleiche/beste-futterautomaten-fuer-hunde/",
+              "clicks": 0,
+              "impressions": 3,
+              "ctr": 0,
+              "position": 6
+            },
+            {
+              "page": "/produkt/petlibro-granary-2-vision/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 6.5
+            },
+            {
+              "page": "/vergleiche/beste-futterautomaten-mit-kamera/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 2
+            },
+            {
+              "page": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 7
+            },
+            {
+              "page": "/vergleiche/futterautomat-gegen-schlingen/",
+              "clicks": 1,
+              "impressions": 1,
+              "ctr": 100,
+              "position": 1
+            },
+            {
+              "page": "/produkt/petlibro-polar-wet-food-feeder/",
+              "clicks": 1,
+              "impressions": 1,
+              "ctr": 100,
+              "position": 5
+            },
+            {
+              "page": "/produkt/honeyguardian-a305d/",
+              "clicks": 1,
+              "impressions": 1,
+              "ctr": 100,
+              "position": 3
+            },
+            {
+              "page": "/vergleiche/futterautomat-fuer-grosse-hunde/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 8
+            },
+            {
+              "page": "/produkt/cat-mate-c500/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 6
+            },
+            {
+              "page": "/vergleiche/beste-futterautomaten-ohne-wlan/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 1
+            }
+          ],
+          "clicks": 3,
+          "impressions": 23,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        },
+        "gsc": {
+          "pages": [
+            {
+              "page": "/produkt/petlibro-polar-wet-food-feeder/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 2
+            },
+            {
+              "page": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 5
+            },
+            {
+              "page": "/vergleiche/futterautomat-mit-app/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 58
+            }
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        }
+      }
+    },
+    {
+      "key": "trinkbrunnen",
+      "publishedProducts": 27,
+      "publishedWithScore": 27,
+      "withCurrentEurOffer": 19,
+      "withMerchant": 22,
+      "withSubscriptionDocumentation": 2,
+      "withConsumables": 3,
+      "comparisonUrls": [
+        "/vergleiche/beste-trinkbrunnen-fuer-hunde/",
+        "/vergleiche/beste-trinkbrunnen-fuer-katzen/"
+      ],
+      "integratedUrls": [
+        "/vergleiche/beste-trinkbrunnen-fuer-hunde/",
+        "/vergleiche/beste-trinkbrunnen-fuer-katzen/"
+      ],
+      "guideUrls": [
+        "/biofilm-im-katzentrinkbrunnen/",
+        "/filter-im-katzentrinkbrunnen-wechseln/",
+        "/kalk-katzentrinkbrunnen-entfernen/",
+        "/katze-an-trinkbrunnen-gewoehnen/",
+        "/katze-trinkt-viel/",
+        "/katzentrinkbrunnen-dauerbetrieb-urlaub/",
+        "/katzentrinkbrunnen-laut-pumpe/",
+        "/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/",
+        "/katzentrinkbrunnen-ohne-filter/",
+        "/katzentrinkbrunnen-richtig-reinigen/",
+        "/pumpe-katzentrinkbrunnen-reinigen/",
+        "/trinkbrunnen-fuer-katzen-sinnvoll/",
+        "/trinkbrunnen-fuer-kitten-sicher/",
+        "/trinkbrunnen-fuer-mehrere-katzen/",
+        "/trinkbrunnen-hund/",
+        "/trinkbrunnen-seniorenkatzen/",
+        "/trinkbrunnen/",
+        "/wasserstelle-katze-richtiger-standort/",
+        "/wie-viel-wasser-braucht-eine-katze/",
+        "/wie-viele-wasserstellen-katze/"
+      ],
+      "technicalFields": [
+        "Modell",
+        "Kapazität",
+        "Material",
+        "Stromversorgung",
+        "Geeignet für",
+        "Filter",
+        "Reinigung",
+        "Lautstärke",
+        "Akku",
+        "App",
+        "Wasserfluss",
+        "Maße",
+        "Gewicht",
+        "ASIN",
+        "Ersatzfilter",
+        "Beleuchtung",
+        "UV",
+        "Produkttyp",
+        "Trinkzonen",
+        "Pumpe",
+        "Wasserstandsanzeige",
+        "Filter im Lieferumfang",
+        "Kompatible Ersatzfilter",
+        "Filterwechsel",
+        "Wasserwechsel",
+        "Pumpenreinigung",
+        "Pumpengarantie",
+        "Trinkhöhe",
+        "Trinkhöhen",
+        "UVC",
+        "Abmessungen",
+        "Farbe",
+        "Modellvarianten",
+        "Gesamtkapazität",
+        "Wassertank",
+        "Trinkschale",
+        "Akkulaufzeit",
+        "Nennspannung",
+        "Nennleistung",
+        "Betriebsmodi",
+        "Sensortyp",
+        "Sensorbereich",
+        "Sensorbetrieb",
+        "Zeitbetrieb",
+        "Dauerbetrieb",
+        "Wasserstand",
+        "Überlaufschutz",
+        "Filterung",
+        "Filtermaterial",
+        "Filtervorbereitung",
+        "Filtererinnerung",
+        "Filtertimer zurücksetzen",
+        "Spülmaschine",
+        "Steuermodul",
+        "Trinkmengenmessung",
+        "Lieferumfang",
+        "Herstellermodell",
+        "SKU",
+        "Ladeanschluss",
+        "Ladespezifikation",
+        "Sensorreichweite",
+        "Intervallbetrieb",
+        "Filterbestandteile",
+        "Warnanzeigen",
+        "UV-Desinfektion",
+        "Garantie",
+        "Betrieb",
+        "Modus",
+        "Laufzeit",
+        "Aktuelle Produktkennung",
+        "Abweichende ältere Modellangabe",
+        "Niedrigwasserwarnung",
+        "Kabellänge",
+        "Aktuelle Produktmaße",
+        "Abweichende Anleitungsmaße",
+        "Leergewicht",
+        "Gewicht vollständig gefüllt",
+        "Nutzbare Kapazität",
+        "Maximales Behältervolumen",
+        "Materialien",
+        "Wasserbehälter",
+        "Trinkfläche",
+        "Pumpenmodell",
+        "UVC im Normalmodus",
+        "UVC im Smart-Modus",
+        "UVC im Nicht-stören-Modus",
+        "Normalmodus",
+        "Smart-Modus",
+        "Nicht-stören-Modus",
+        "Direkte Verbindung",
+        "Fernzugriff",
+        "App-Funktionen",
+        "Hauptfilter",
+        "Filteraufbau",
+        "Zusätzlicher Pumpenschutz",
+        "Trockenlaufschutz",
+        "Wassermangelanzeige",
+        "Wasserreserve bei Stromausfall",
+        "Verbindung",
+        "Frischwassertank",
+        "Abwassertank",
+        "Nachfüllschwelle",
+        "Wassersystem",
+        "Wasserzirkulation",
+        "Automatische Spülung",
+        "Lokale Bedienung",
+        "Klassischer Hauptfilter",
+        "Cube C",
+        "Cube-C-Wechsel",
+        "Kamera",
+        "Sichtfeld",
+        "Nachtsicht",
+        "Audio",
+        "Tiererkennung",
+        "Trinkauswertung",
+        "Warnungen",
+        "Kameraabschaltung",
+        "Überwachungszeiten",
+        "WLAN",
+        "Bluetooth",
+        "Cloud und Videoarchiv",
+        "Spülmaschinengeeignete Teile",
+        "Trinkschalenbreite",
+        "Notstromreserve",
+        "Ladezeit der Pumpenreserve",
+        "Akkukapazität",
+        "Ladezeit",
+        "Trinktracking",
+        "Antrieb",
+        "Tierzuordnung",
+        "Betriebssysteme",
+        "Annäherungssensor",
+        "Stromausfall",
+        "Anzahl Tiere",
+        "BPA-Freiheit",
+        "Modi",
+        "Wasserbeständigkeit"
+      ],
+      "editorialInsights": [
+        {
+          "slug": "brook-glass-pet-fountain",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "Haushalte mit Priorität auf Glas-Trinkflächen",
+            "Käufer mit geklärter Import- und Ersatzteilversorgung"
+          ],
+          "attention": [
+            "US-Preis ist kein deutscher Endpreis",
+            "Keine pauschale Aussage vollständig plastikfrei",
+            "Keine deutsche Lagerverfügbarkeit aus der ASIN ableiten"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "cat-mate-335-pet-fountain",
+          "bestFor": [
+            "eine oder mehrere Katzen",
+            "kleine Hunde",
+            "Tiere mit unterschiedlichen bevorzugten Trinkhöhen",
+            "Haushalte, die ein einfaches und reparierbares Modell suchen"
+          ],
+          "attention": [
+            "Kunststoff statt Edelstahl oder Keramik",
+            "mit rund 2 Litern nur begrenzte Wasserreserve",
+            "Pumpe und mehrteilige Ebenen müssen regelmäßig gereinigt werden",
+            "Lautstärke hängt stark von Wasserstand, Pumpensitz und Pflegezustand ab",
+            "dauerhafter Netzbetrieb ohne Akku"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "cat-mate-shell-fountain",
+          "bestFor": [
+            "eine bis zwei Katzen",
+            "kleine Hunde",
+            "Tiere mit unterschiedlichen bevorzugten Trinkhöhen",
+            "Haushalte ohne Bedarf an App oder Akku"
+          ],
+          "attention": [
+            "dauerhafter Netzbetrieb",
+            "Kunststoff statt Edelstahl",
+            "Filterwechsel laut Hersteller monatlich",
+            "Pumpe muss separat zerlegt und entkalkt werden"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "catit-pixi-smart-trinkbrunnen",
+          "bestFor": [
+            "App-Steuerung im Catit-PIXI-Ökosystem",
+            "Kompakte 2-Liter-Kapazität",
+            "UVC-Zyklen und Wartungserinnerungen"
+          ],
+          "attention": [
+            "Nur 2,4-GHz-WLAN",
+            "Filterwechsel laut Hersteller alle 30 Tage",
+            "Nur der Edelstahleinsatz ist ausdrücklich spülmaschinengeeignet"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "catit-pixi-standard-trinkbrunnen",
+          "bestFor": [
+            "Katzenhaushalte ohne App-Bedarf",
+            "Fester Stellplatz nahe einer Steckdose",
+            "Flache Trinkschale oder Wasserstrahl nach Vorliebe"
+          ],
+          "attention": [
+            "Kein Akku, WLAN oder UVC",
+            "Standard 43718 in Mintgrün nicht mit Smart oder Edelstahl 43720 verwechseln",
+            "Filterwechsel ersetzt keine Reinigung"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "feelneedy-fn-w18-8l-katzenbrunnen",
+          "bestFor": [
+            "Mehrkatzenhaushalte",
+            "kleine und mittelgroße Hunde",
+            "kabellose Platzierung ohne dauerhaftes Stromkabel",
+            "Haushalte mit hohem Wasserbedarf und Wunsch nach Edelstahl"
+          ],
+          "attention": [
+            "8 Liter setzen sich aus ungefähr 7 Litern Tank und 1 Liter Trinkschale zusammen",
+            "bis zu 60 Tage Akku gelten nur im Sensor- oder Zeitmodus",
+            "Dauerfluss funktioniert ausschließlich bei angeschlossenem Stromkabel",
+            "Filteranzeige ist ein fester 14-Tage-Timer und misst keine Verschmutzung",
+            "Steuer- und Pumpenmodul darf nicht eingetaucht oder in der Spülmaschine gereinigt werden",
+            "Lieferumfang kann je Angebotsvariante abweichen; Produkttitel nennt drei Filter, die allgemeine Anleitung nur einen"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "oneisall-2-2l-cordless-fountain",
+          "bestFor": [
+            "eine Katze",
+            "kleine Hunde",
+            "kabellose Platzierung",
+            "preisbewusste Haushalte"
+          ],
+          "attention": [
+            "Tank und Trinkfläche bestehen aus PP, nicht aus Edelstahl",
+            "Akkulaufzeit von 30 Tagen ist eine Herstellerangabe",
+            "keine App",
+            "Filterwechsel alle zwei bis vier Wochen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "oneisall-3-2l-cordless-fountain",
+          "bestFor": [
+            "ein bis zwei Katzen",
+            "kleine Hunde",
+            "kabellose Platzierung ohne Steckdose am Trinkplatz",
+            "Haushalte mit Wunsch nach Edelstahl-Trinkfläche und größerer Reserve"
+          ],
+          "attention": [
+            "nur die Trinkfläche besteht aus Edelstahl; der Tank besteht aus ABS",
+            "bis zu 30 Tage Akkulaufzeit sind ein Hersteller-Maximalwert",
+            "Dauerbetrieb verbraucht deutlich mehr Energie",
+            "Filterangaben reichen je nach Herstellerbereich von zwei bis vier Wochen",
+            "elektronisches Pumpen- und Steuermodul darf nicht eingetaucht werden"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "oneisall-3-5l-cordless-fountain",
+          "bestFor": [
+            "kabellose Aufstellung",
+            "ein bis zwei Katzen",
+            "Preis-Leistung"
+          ],
+          "attention": [
+            "Sensorbetrieb liefert nicht dauerhaft fließendes Wasser",
+            "Laufzeit abhängig vom Modus",
+            "keine App"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "oneisall-7l-dog-water-fountain",
+          "bestFor": [
+            "mittelgroße und große Hunde",
+            "Mehrhunde- und Mehrtierhaushalte",
+            "hoher täglicher Wasserbedarf",
+            "Haushalte mit Wunsch nach breiter Edelstahl-Trinkfläche"
+          ],
+          "attention": [
+            "kabelgebundener Betrieb ohne Akku",
+            "nicht vollständig aus Edelstahl; Tank und weitere Teile enthalten Kunststoff",
+            "gefüllt wiegt das System mehr als acht Kilogramm",
+            "Filterangaben des Herstellers reichen von 15 Tagen bis vier Wochen",
+            "Modell- und SKU-Bezeichnungen unterscheiden sich zwischen Produktseite, Support und älteren Anleitungen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-3-pro-uvc",
+          "bestFor": [
+            "eine Katze oder einen kleinen Hund",
+            "kleine Stellflächen",
+            "Haushalte mit Wunsch nach Edelstahl-Wasserbehälter",
+            "Nutzer, die Betriebsmodi und Erinnerungen per App einstellen möchten"
+          ],
+          "attention": [
+            "nur 1,6 Liter tatsächlich nutzbare Kapazität",
+            "dauerhafter USB-Netzbetrieb ohne Akku",
+            "direkte App-Verbindung nur über Bluetooth",
+            "keine Trinkmengenmessung oder Tiererkennung",
+            "UVC und Filter ersetzen keine regelmäßige mechanische Reinigung",
+            "keine Teile sind laut aktueller PETKIT-FAQ spülmaschinengeeignet"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-5-mini",
+          "bestFor": [
+            "eine Katze",
+            "sehr kleine Stellflächen",
+            "Haushalte ohne Bedarf an App oder Akku"
+          ],
+          "attention": [
+            "geringe Kapazität von 1 Liter",
+            "häufigere Füllstandskontrolle erforderlich",
+            "älteres Modell mit eingeschränkter aktueller Herstellerdokumentation"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-max-2-uvc",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "kabellose Aufstellung ohne dauerhaft sichtbares Kabel",
+            "Haushalte mit Wunsch nach App-Status und UVC-Pumpe",
+            "Nutzer, die spülmaschinengeeignete Teile bevorzugen"
+          ],
+          "attention": [
+            "Herstellerlaufzeit von bis zu 83 Tagen gilt nur unter definierten Bedingungen",
+            "Bluetooth-Anbindung ist keine eigenständige WLAN-Fernsteuerung",
+            "UVC und Filter ersetzen keine mechanische Reinigung",
+            "Filter und Verschleißteile verursachen Folgekosten"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-max-cordless",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "kabellose Aufstellung",
+            "Haushalte mit Wunsch nach Trinkprotokollen",
+            "Nutzer, die Bewegungssensor- und Intervallmodus kombinieren möchten"
+          ],
+          "attention": [
+            "Herstellerlaufzeit bis 83 Tage gilt nur unter definierten Bedingungen und ist kein typischer Alltagswert",
+            "Bluetooth statt eigenständiger WLAN-Verbindung",
+            "App zeigt den verbleibenden Wasserstand nicht direkt",
+            "einzelne Nutzer berichten von Setup-, Firmware- und Sensorproblemen",
+            "keine UVC-Sterilisation ab Werk",
+            "Filterwechsel alle zwei bis vier Wochen empfohlen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-solo-2-fountain",
+          "bestFor": [
+            "eine bis zwei Katzen",
+            "leiser Betrieb",
+            "einfache App-Hinweise"
+          ],
+          "attention": [
+            "kein Akkubetrieb",
+            "Bluetooth statt vollständiger Fernzugriff",
+            "nicht komplett spülmaschinengeeignet"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-solo-se",
+          "bestFor": [
+            "eine bis zwei Katzen",
+            "kleine Hunde",
+            "Nutzer ohne Bedarf an App oder Akku",
+            "ruhige Wohnbereiche"
+          ],
+          "attention": [
+            "nur kontinuierlicher Wasserfluss",
+            "dauerhafter USB-Netzbetrieb erforderlich",
+            "keine App-Verbindung",
+            "nicht spülmaschinengeeignet"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petkit-eversweet-ultra",
+          "bestFor": [
+            "Mehrkatzenhaushalte mit individueller Trinkauswertung",
+            "Katzen mit beobachtungsbedürftigem Trinkverhalten",
+            "Nutzer, die Frisch- und gebrauchtes Wasser getrennt halten möchten",
+            "Haushalte mit ausreichend Stellfläche und stabiler WLAN-Abdeckung"
+          ],
+          "attention": [
+            "große und schwere Bauform mit 3,5 kg Leergewicht",
+            "Netzbetrieb ohne Akku oder Batterie-Backup",
+            "AI-Erkennung und geschätzte Trinkmenge sind keine medizinischen Messwerte",
+            "Cloud-Videoarchive oder erweiterte Kamerafunktionen können PETKIT Care+ erfordern",
+            "automatische Spülung ersetzt keine wöchentliche Komplettreinigung",
+            "Cube C muss eingesetzt bleiben und verursacht bei regelmäßigem Austausch Folgekosten"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-capsule-dog-fountain",
+          "bestFor": [
+            "mittelgroße und große Hunde",
+            "Hunde ab etwa 27 cm Schulterhöhe",
+            "Mehrhundehaushalte",
+            "Haushalte mit hohem Wasserbedarf"
+          ],
+          "attention": [
+            "großer Platzbedarf",
+            "knapp acht Liter Wasser erhöhen das Tragegewicht deutlich",
+            "kabelgebundener Betrieb trotz Notstromreserve",
+            "Filterwechsel etwa alle zwei Wochen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-dockstream-2-smart-cordless",
+          "bestFor": [
+            "eine Katze mit Interesse an nachvollziehbaren Trinkdaten",
+            "kleine Hunde, sofern Höhe und 3-Liter-Volumen im Alltag ausreichen",
+            "Stellplätze ohne dauerhaft sichtbares Stromkabel",
+            "Nutzer, die Wasserstand-, Filter- und Reinigungserinnerungen tatsächlich verwenden"
+          ],
+          "attention": [
+            "keine RFID-Zuordnung und keine sichere Trennung mehrerer Tiere",
+            "bis zu 30 Tage Akku sind ein Hersteller-Bestwert für ein definiertes Nutzungsszenario",
+            "im Akkubetrieb ist der sensorgesteuerte Wasserfluss entscheidend für die Laufzeit",
+            "alle wasserführenden Teile müssen von Hand gereinigt werden",
+            "Trinkdaten können Veränderungen zeigen, stellen aber keine medizinische Diagnose dar"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petlibro-dockstream-2-smart",
+          "bestFor": [
+            "eine Katze mit festem Brunnenplatz in Steckdosennähe",
+            "kleine Hunde, sofern Trinkhöhe und 3-Liter-Volumen ausreichen",
+            "kontinuierlichen Wasserfluss ohne Akkuplanung",
+            "Nutzer, die Trinkmenge und Wartung in der App verfolgen möchten"
+          ],
+          "attention": [
+            "PLWF106 besitzt keinen Akku und keinen Annäherungssensor",
+            "nicht mit dem Dockstream 2 Smart Cordless PLWF116 verwechseln",
+            "keine RFID-Zuordnung für mehrere Tiere",
+            "Trinkdaten sind Verlaufshinweise und keine medizinische Messung",
+            "elektrische Basis und Kabel erhöhen den Aufwand bei Stellplatz und Reinigung"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petlibro-dockstream-cordless",
+          "bestFor": [
+            "eine bis zwei Katzen",
+            "kleine Hunde",
+            "kabellose Aufstellung",
+            "Nutzer ohne Bedarf an App oder Trinktracking"
+          ],
+          "attention": [
+            "erste Dockstream-Generation, nicht Dockstream 2",
+            "im Akkubetrieb nur sensoraktivierter Wasserfluss",
+            "keine App-Verbindung",
+            "nicht spülmaschinengeeignet"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-dockstream-rfid-smart",
+          "bestFor": [
+            "Mehrkatzenhaushalte",
+            "getrennte Trinkprotokolle für bis zu fünf Katzen",
+            "Nutzer, die Menge, Häufigkeit und Dauer pro Tier beobachten möchten",
+            "Katzen, die einen Sicherheits-Halsbandanhänger akzeptieren"
+          ],
+          "attention": [
+            "funktioniert nur mit PETLIBRO-RFID-Halsbandanhängern",
+            "liest keinen implantierten Mikrochip",
+            "RFID-Anhänger kann andere Mikrochip-Futterautomaten beeinflussen",
+            "nur 2,4-GHz-WLAN und kabelgebundener Betrieb",
+            "Einrichtung und zuverlässige Messung hängen zusätzlich von korrekter Aufstellung und Kalibrierung ab"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-glacier-ultrafiltration",
+          "bestFor": [
+            "Katzen mit empfindlichen Schnurrhaaren",
+            "Haushalte mit Wunsch nach Edelstahl 304",
+            "Nutzer, die Ultrafiltration priorisieren",
+            "Katzen und kleine Hunde"
+          ],
+          "attention": [
+            "kabelgebundener Betrieb",
+            "proprietäres Ultrafiltrationsmodul verursacht Folgekosten",
+            "Sensorbetrieb bedeutet keinen permanenten Wasserfluss",
+            "Filtertechnik ersetzt keine mechanische Reinigung"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petlibro-stainless-steel-fountain",
+          "bestFor": [
+            "Katzen",
+            "ein kleiner oder mittelgroßer Hund",
+            "Haushalte mit Wunsch nach Edelstahl 304",
+            "Nutzer ohne Bedarf an App oder kabelloser Aufstellung"
+          ],
+          "attention": [
+            "dauerhafter Netzbetrieb",
+            "Wasserauslauf besteht aus Polypropylen",
+            "Dauerfluss kann nur durch Ausstecken beendet werden",
+            "Filterwechsel laut Hersteller etwa alle zwei Wochen"
+          ],
+          "assessment": "editorial-review"
+        },
+        {
+          "slug": "petsafe-streamside-trinkbrunnen",
+          "bestFor": [
+            "Keramik als Materialalternative",
+            "Katzen und kleine Hunde",
+            "Offene Schale mit Zugang von allen Seiten"
+          ],
+          "attention": [
+            "1,8 Liter erfordern in Mehrtierhaushalten häufigere Kontrolle",
+            "Pumpe wird separat von Hand gereinigt",
+            "Aktivkohle- und Schaumfilter verursachen Folgekosten"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "philips-pet-series-paw3210-02",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "Bewegungsgesteuerter Wasserlauf ohne WLAN",
+            "Kompakter Stellplatz mit Netzanschluss"
+          ],
+          "attention": [
+            "Sensor ist keine individuelle Trinkmengenerfassung",
+            "BPA-Freiheit nicht als bestätigt behandeln",
+            "Spülmaschinenhinweis im Support beachten"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "xiaomi-smart-pet-fountain-2",
+          "bestFor": [
+            "Katzen und kleine Hunde",
+            "bestehende Xiaomi-Home-Haushalte",
+            "kabellose Platzierung",
+            "Nutzer, die zwischen Sensor-, Intervall- und Dauerbetrieb wechseln möchten"
+          ],
+          "attention": [
+            "bis zu 100 Tage Akkulaufzeit nur im Hersteller-Testmodus",
+            "2,4-GHz-WLAN erforderlich",
+            "Filter laut Xiaomi monatlich wechseln",
+            "nicht für große Hunde ausgelegt"
+          ],
+          "assessment": "editorial-review"
+        }
+      ],
+      "localTraffic": {
+        "bing": {
+          "pages": [
+            {
+              "page": "/katze-trinkt-viel/",
+              "clicks": 2,
+              "impressions": 109,
+              "ctr": 1.83,
+              "position": 6.1
+            },
+            {
+              "page": "/katzentrinkbrunnen-richtig-reinigen/",
+              "clicks": 4,
+              "impressions": 55,
+              "ctr": 7.27,
+              "position": 4.2
+            },
+            {
+              "page": "/filter-im-katzentrinkbrunnen-wechseln/",
+              "clicks": 6,
+              "impressions": 36,
+              "ctr": 16.67,
+              "position": 3.9
+            },
+            {
+              "page": "/wie-viel-wasser-braucht-eine-katze/",
+              "clicks": 0,
+              "impressions": 29,
+              "ctr": 0,
+              "position": 6.4
+            },
+            {
+              "page": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+              "clicks": 0,
+              "impressions": 20,
+              "ctr": 0,
+              "position": 4.5
+            },
+            {
+              "page": "/kalk-katzentrinkbrunnen-entfernen/",
+              "clicks": 1,
+              "impressions": 13,
+              "ctr": 7.69,
+              "position": 3.3
+            },
+            {
+              "page": "/vergleiche/beste-trinkbrunnen-fuer-hunde/",
+              "clicks": 0,
+              "impressions": 10,
+              "ctr": 0,
+              "position": 5.6
+            },
+            {
+              "page": "/produkt/petlibro-dockstream-2-smart/",
+              "clicks": 1,
+              "impressions": 7,
+              "ctr": 14.29,
+              "position": 4.1
+            },
+            {
+              "page": "/produkt/petkit-eversweet-ultra/",
+              "clicks": 0,
+              "impressions": 7,
+              "ctr": 0,
+              "position": 4
+            },
+            {
+              "page": "/trinkbrunnen-hund/",
+              "clicks": 1,
+              "impressions": 6,
+              "ctr": 16.67,
+              "position": 6.2
+            },
+            {
+              "page": "/katzentrinkbrunnen-material-edelstahl-keramik-kunststoff/",
+              "clicks": 0,
+              "impressions": 6,
+              "ctr": 0,
+              "position": 2.8
+            },
+            {
+              "page": "/produkt/petlibro-stainless-steel-fountain/",
+              "clicks": 0,
+              "impressions": 6,
+              "ctr": 0,
+              "position": 5.3
+            },
+            {
+              "page": "/pumpe-katzentrinkbrunnen-reinigen/",
+              "clicks": 0,
+              "impressions": 5,
+              "ctr": 0,
+              "position": 5
+            },
+            {
+              "page": "/trinkbrunnen-fuer-mehrere-katzen/",
+              "clicks": 2,
+              "impressions": 3,
+              "ctr": 66.67,
+              "position": 1
+            },
+            {
+              "page": "/trinkbrunnen-fuer-katzen-sinnvoll/",
+              "clicks": 0,
+              "impressions": 3,
+              "ctr": 0,
+              "position": 1.3
+            },
+            {
+              "page": "/trinkbrunnen/",
+              "clicks": 1,
+              "impressions": 2,
+              "ctr": 50,
+              "position": 3
+            },
+            {
+              "page": "/biofilm-im-katzentrinkbrunnen/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 2
+            },
+            {
+              "page": "/produkt/petkit-eversweet-3-pro-uvc/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 2
+            },
+            {
+              "page": "/produkt/petkit-eversweet-max-cordless/",
+              "clicks": 1,
+              "impressions": 1,
+              "ctr": 100,
+              "position": 1
+            },
+            {
+              "page": "/katzentrinkbrunnen-dauerbetrieb-urlaub/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 5
+            },
+            {
+              "page": "/produkt/petsafe-streamside-trinkbrunnen/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 3
+            },
+            {
+              "page": "/katze-an-trinkbrunnen-gewoehnen/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 8
+            }
+          ],
+          "clicks": 19,
+          "impressions": 325,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        },
+        "gsc": {
+          "pages": [],
+          "clicks": 0,
+          "impressions": 0,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        }
+      }
+    },
+    {
+      "key": "katzenklappen",
+      "publishedProducts": 10,
+      "publishedWithScore": 10,
+      "withCurrentEurOffer": 9,
+      "withMerchant": 10,
+      "withSubscriptionDocumentation": 1,
+      "withConsumables": 0,
+      "comparisonUrls": [
+        "/vergleiche/beste-mikrochip-katzenklappen/",
+        "/vergleiche/katzenklappen-mit-app-und-beuteerkennung/"
+      ],
+      "integratedUrls": [
+        "/vergleiche/beste-mikrochip-katzenklappen/",
+        "/vergleiche/katzenklappen-mit-app-und-beuteerkennung/"
+      ],
+      "guideUrls": [
+        "/katze-an-katzenklappe-gewoehnen/",
+        "/katzenklappe-einbauen/",
+        "/katzenklappe-fuer-mehrere-katzen/",
+        "/katzenklappe-zugluft-und-waermedaemmung/",
+        "/katzenklappen/"
+      ],
+      "technicalFields": [
+        "Zugang",
+        "Kapazität",
+        "Richtungsrechte",
+        "App",
+        "Stromversorgung",
+        "Durchgang",
+        "Außenmaß",
+        "Ausschnitt",
+        "Einbau",
+        "Modell",
+        "Produkttyp",
+        "Beuteerkennung",
+        "Beutearten",
+        "Nachtsicht",
+        "Startphase",
+        "Neue Tür-/Wandöffnung",
+        "Bestehende Rechtecköffnung",
+        "Glasausschnitt",
+        "Einbautiefe",
+        "Notstrom",
+        "WLAN",
+        "Offline",
+        "Geeignet für",
+        "Strom",
+        "Ausfallverhalten",
+        "Türmontage",
+        "Wandöffnung",
+        "Inbetriebnahme",
+        "Chipformat",
+        "Speicher",
+        "Verschluss",
+        "Produkt",
+        "Klappenöffnung",
+        "Rahmen",
+        "Maximale Schulterbreite",
+        "Mikrochip-Kompatibilität",
+        "Nachtmodus",
+        "Signal",
+        "Montage",
+        "Einbaumaterialien",
+        "Produktart",
+        "Erkennung",
+        "Öffnung",
+        "Anschlag",
+        "Dämmung",
+        "Tür-/Wandausschnitt",
+        "Tunneltiefe",
+        "Batterielaufzeit",
+        "App und Hub",
+        "Zugangssteuerung",
+        "Hub",
+        "Hub-Sicherheitsupdates",
+        "Außenrahmen",
+        "RFID-Halsbandanhänger",
+        "Garantie",
+        "Abmessungen",
+        "Gewicht",
+        "Kamera",
+        "Kompatibilität",
+        "Direkte Montage",
+        "PetSafe-Montage",
+        "Bluetooth",
+        "Außeneinsatz",
+        "Öffnungszeit",
+        "Lieferumfang"
+      ],
+      "editorialInsights": [
+        {
+          "slug": "cat-mate-elite-355w",
+          "bestFor": [
+            "Selektiver Eintritt für bis zu neun Katzen",
+            "Gemeinsamer Zeitplan ohne App oder Hub",
+            "Lokale LCD- und 4-Wege-Bedienung"
+          ],
+          "attention": [
+            "Timer gilt für alle Katzen, nicht individuell",
+            "Nur selektiver Eintritt; individuelle Ausgangsrechte sind nicht dokumentiert",
+            "Chip, Ausschnitt und Einbaumaterial vor Montage prüfen"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "flappie",
+          "bestFor": [
+            "Freigängerkatzen, die regelmäßig Mäuse, Vögel oder andere Beute mitbringen",
+            "Haushalte, die lokale Beuteerkennung auch bei WLAN-Ausfall priorisieren",
+            "Einbauorte mit passender Öffnung, Innensteckdose und 2,4-GHz-WLAN für App und Updates"
+          ],
+          "attention": [
+            "Cat ID ist nicht allgemein aktiv; fremde Katzen werden derzeit nicht identitätsbasiert ausgesperrt",
+            "Zeit- und Richtungsregeln gelten aktuell für alle Katzen gemeinsam",
+            "Bei Stromausfall bleiben Klappe und Zugang frei; KI, Kamera und Verriegelung fallen aus",
+            "In den ersten vier Tagen erkennt und speichert das System, blockiert Beute aber noch nicht",
+            "WPA3 ist in zwei aktuellen Supportartikeln widersprüchlich dokumentiert"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "onlycat-mikrochip-katzenklappe",
+          "bestFor": [
+            "Wiederkehrender Beuteeintrag",
+            "App-Steuerung und Videoereignisse",
+            "Individuelle Richtungsregeln"
+          ],
+          "attention": [
+            "USB-C-Netzstrom am Einbauort",
+            "WLAN für Einrichtung und App",
+            "Abo-Version benötigt laufendes Abo"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petsafe-mikrochip-katzenklappe",
+          "bestFor": [
+            "Selektiver Eingang",
+            "Bis zu 40 Katzen",
+            "Lokaler Batteriebetrieb"
+          ],
+          "attention": [
+            "Vorher Chipformat prüfen",
+            "Metall, Glas, Wand und Ziegel benötigen Adapter beziehungsweise Funktionstest",
+            "Keine App"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petsafe-petporte-smart-flap",
+          "bestFor": [
+            "Größere oder kräftigere Katzen mit passender Schulterbreite",
+            "Lokaler Mikrochip-Zugang ohne WLAN, App oder Hub",
+            "Haushalte mit dauerhaft verfügbarem Netzanschluss am Einbauort",
+            "Bis zu 25 eingelernte Katzen",
+            "Nachtmodus ohne Cloud-Abhängigkeit"
+          ],
+          "attention": [
+            "Netzanschluss und sicherer Kabelweg am Einbauort erforderlich",
+            "Unterstützt nicht alle Mikrochip-Nummernformate",
+            "Chips mit 10 Ziffern, Buchstaben sowie bestimmte 977- und 98514-Nummern sind laut PetSafe nicht kompatibel",
+            "Metalltüren vor dem endgültigen Ausschnitt auf RFID-Funktion testen",
+            "Keine individuellen Ausgangsrechte je Tier",
+            "Keine App, Fernsteuerung oder Aktivitätsprotokolle",
+            "Keine integrierte Beuteerkennung"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petwalk-medium-tiertuer",
+          "bestFor": [
+            "Energetisch anspruchsvolle Außenbauteile",
+            "Motorisierte Öffnung",
+            "Katzen und kleine Hunde"
+          ],
+          "attention": [
+            "Planungs- und Einbauprojekt statt einfacher Klappentausch",
+            "Netzstrom erforderlich",
+            "Hohe System- und Investitionsklasse"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "sureflap-dualscan-mikrochip-katzenklappe",
+          "bestFor": [
+            "Mehrkatzenhaushalte mit unterschiedlichen Ausgangsrechten",
+            "Lokaler Betrieb ohne WLAN, App oder Hub",
+            "Bis zu 32 gespeicherte Tiere oder Mikrochipnummern"
+          ],
+          "attention": [
+            "Durchgang von 142 × 120 mm vor dem Kauf prüfen",
+            "Vier AA-Batterien sind erforderlich und nicht enthalten",
+            "Keine App, Fernsteuerung oder Aktivitätsprotokolle",
+            "Zum Prüfzeitpunkt nicht vorrätig"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "sureflap-mikrochip-katzenklappe-connect",
+          "bestFor": [
+            "Mehrkatzenhaushalte mit individuellen Ein- und Ausgangsrechten",
+            "App-Benachrichtigungen und Aktivitätsprotokolle",
+            "Fernverriegelung und zeitgesteuerte Sperren",
+            "Haushalte mit vorhandenem Sure Petcare Hub oder passendem Bundle"
+          ],
+          "attention": [
+            "App-Funktionen benötigen den Sure Petcare Hub",
+            "Gerät, Hub und Bundle vor dem Kauf eindeutig unterscheiden",
+            "Durchgang von 142 × 120 mm vor dem Kauf prüfen",
+            "Vier AA-Batterien sind erforderlich",
+            "Cloud- und Netzwerkfunktionen ergänzen, ersetzen aber nicht die lokale Klappenfunktion",
+            "Sure Petcare dokumentiert Sicherheitsupdates fuer den benoetigten Hub fuer zwei Jahre ab Kaufdatum des Hubs; daraus folgt keine Aussage zur Produktlebensdauer oder spaeteren Dienstverfuegbarkeit",
+            "Sure Petcare dokumentiert Sicherheitsupdates für den benötigten Hub für zwei Jahre ab Kaufdatum des Hubs; daraus folgt keine Aussage zur Produktlebensdauer oder späteren Dienstverfügbarkeit"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "sureflap-mikrochip-katzenklappe",
+          "bestFor": [
+            "Fremde Katzen und Wildtiere aussperren",
+            "Lokaler Betrieb ohne WLAN, App oder Hub",
+            "Haushalte, in denen alle eigenen Katzen hinausdürfen",
+            "Bis zu 32 gespeicherte Tiere oder Chipnummern"
+          ],
+          "attention": [
+            "Der Mikrochip steuert nur den Eintritt",
+            "Alle eigenen Tiere dürfen grundsätzlich hinaus",
+            "Für individuelle Ausgangsrechte ist DualScan erforderlich",
+            "Durchgang, Ausschnitt und Außenrahmen sind unterschiedliche Maße",
+            "Für Glas und Wand kann zusätzliches Montagezubehör nötig sein",
+            "Batterien sind nicht enthalten"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "zeromouse-2-0",
+          "bestFor": [
+            "Freigängerkatzen, die wiederholt Mäuse, Vögel oder andere Beute ins Haus bringen",
+            "bereits vorhandene Mikrochip-Katzenklappen mit geeignetem Tunnel",
+            "Einbauorte mit stabiler WLAN-Verbindung und erreichbarer Steckdose",
+            "Nutzer, die App-Ereignisse kontrollieren und Fehlentscheidungen zurückmelden möchten"
+          ],
+          "attention": [
+            "nicht mit PetSafe PetPorte kompatibel",
+            "Klappen mit festem Dach oder ungeeigneter Tunnelgeometrie können ausgeschlossen sein",
+            "USB-C-Netzteil und geeignetes Kabel sind laut Produktseite nicht enthalten",
+            "bei Strom- oder WLAN-Ausfall entfällt die Beuteblockierung",
+            "über 99 Prozent Erkennungsgenauigkeit ist eine Herstellerangabe, keine Garantie"
+          ],
+          "assessment": "data-review"
+        }
+      ],
+      "localTraffic": {
+        "bing": {
+          "pages": [
+            {
+              "page": "/katzenklappe-einbauen/",
+              "clicks": 6,
+              "impressions": 272,
+              "ctr": 2.21,
+              "position": 5.4
+            },
+            {
+              "page": "/produkt/onlycat-mikrochip-katzenklappe/",
+              "clicks": 1,
+              "impressions": 20,
+              "ctr": 5,
+              "position": 5.5
+            },
+            {
+              "page": "/produkt/zeromouse-2-0/",
+              "clicks": 3,
+              "impressions": 9,
+              "ctr": 33.33,
+              "position": 21
+            },
+            {
+              "page": "/produkt/flappie/",
+              "clicks": 1,
+              "impressions": 6,
+              "ctr": 16.67,
+              "position": 4.8
+            },
+            {
+              "page": "/katzenklappe-zugluft-und-waermedaemmung/",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr": 0,
+              "position": 5.3
+            },
+            {
+              "page": "/produkt/petsafe-mikrochip-katzenklappe/",
+              "clicks": 2,
+              "impressions": 3,
+              "ctr": 66.67,
+              "position": 7
+            },
+            {
+              "page": "/produkt/petsafe-petporte-smart-flap/",
+              "clicks": 2,
+              "impressions": 3,
+              "ctr": 66.67,
+              "position": 3
+            },
+            {
+              "page": "/katzenklappe-fuer-mehrere-katzen/",
+              "clicks": 0,
+              "impressions": 3,
+              "ctr": 0,
+              "position": 2
+            },
+            {
+              "page": "/vergleiche/katzenklappen-mit-app-und-beuteerkennung/",
+              "clicks": 1,
+              "impressions": 2,
+              "ctr": 50,
+              "position": 1
+            },
+            {
+              "page": "/produkt/sureflap-mikrochip-katzenklappe-connect/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 4.5
+            },
+            {
+              "page": "/produkt/sureflap-mikrochip-katzenklappe/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 3
+            },
+            {
+              "page": "/katze-an-katzenklappe-gewoehnen/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 8
+            }
+          ],
+          "clicks": 16,
+          "impressions": 326,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        },
+        "gsc": {
+          "pages": [],
+          "clicks": 0,
+          "impressions": 0,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        }
+      }
+    },
+    {
+      "key": "automatische-katzentoiletten",
+      "publishedProducts": 11,
+      "publishedWithScore": 11,
+      "withCurrentEurOffer": 6,
+      "withMerchant": 10,
+      "withSubscriptionDocumentation": 2,
+      "withConsumables": 0,
+      "comparisonUrls": [
+        "/vergleiche/beste-automatische-katzentoiletten/"
+      ],
+      "integratedUrls": [
+        "/vergleiche/beste-automatische-katzentoiletten/"
+      ],
+      "guideUrls": [
+        "/automatische-katzentoiletten/"
+      ],
+      "technicalFields": [
+        "Produkt",
+        "Dokumentierte Modellnummer",
+        "Weitere Handelsvariante",
+        "EAN",
+        "Systemtyp",
+        "Innenraum",
+        "Abfallbehälter",
+        "Katzengewicht",
+        "Mindestalter",
+        "Einstiegshöhe",
+        "Eingangsdurchmesser",
+        "Abmessungen",
+        "Produktgewicht",
+        "Material",
+        "Konnektivität",
+        "App",
+        "App-Daten",
+        "Fernreinigung",
+        "Reinigungsverzögerung",
+        "Nachtmodus",
+        "Radar-Sensitivität",
+        "Geruchskontrolle",
+        "Sicherheit",
+        "Automatischer Stopp",
+        "Wiederaufnahme",
+        "Katzenstreu",
+        "Nutzung ohne Entleerung",
+        "Stromversorgung",
+        "Wasserfestigkeit",
+        "Lieferumfang",
+        "Herstellerangabe im deutschen Handel",
+        "EU-verantwortliche Person",
+        "Gewicht",
+        "Eingang",
+        "Mehrkatzenbetrieb",
+        "Streu",
+        "Beutel",
+        "Aktivkohlefilter",
+        "Kamera",
+        "Folgekosten",
+        "Aktuelle Modellbezeichnung",
+        "Einstieg",
+        "Streukapazität",
+        "Eigengewicht",
+        "Sensorik",
+        "Abdichtung",
+        "Siebgrenze",
+        "Offline",
+        "Geräusch",
+        "Modell",
+        "Kapazität",
+        "WLAN",
+        "Maße",
+        "Katzenprofil",
+        "Reinigungssystem",
+        "Verbrauchsmaterial",
+        "App/WLAN",
+        "Care+",
+        "Nenneingang",
+        "Zylinder",
+        "Abfallfach",
+        "Strom",
+        "Trommelraum",
+        "Mehrkatzen-Erkennung",
+        "Offline-Verhalten",
+        "Garantie",
+        "Kitten-/Schutzgrenze",
+        "Geruch",
+        "Kamera/Speicher",
+        "Modellbezeichnung",
+        "Bauform",
+        "Wartung",
+        "Deutschland/EU"
+      ],
+      "editorialInsights": [
+        {
+          "slug": "devoko-90l-automatisches-katzenklo",
+          "bestFor": [
+            "Mehrkatzenhaushalte mit Bedarf an großem Innenraum",
+            "Katzen von etwa 1,5 bis 10 kg laut öffentlich dokumentierten Produktangaben",
+            "Katzen, für die ein rund 23 cm hoher Einstieg besser passt als höhere Open-Top-Systeme",
+            "Haushalte, die automatische Reinigung und App-Monitoring kombinieren möchten",
+            "Preisbewusste Käufer, die auf ein weniger etabliertes Hersteller- und Service-Ökosystem eingehen können",
+            "Nutzer, die Gewicht und Toilettenfrequenz in einer App beobachten möchten"
+          ],
+          "attention": [
+            "Öffentliche Angaben zur Zahl der Sensoren und Sicherheitsstufen widersprechen sich",
+            "Außenmaße und Produktgewicht variieren je nach Quelle und möglicher Modellvariante",
+            "Garantieangaben sind nicht einheitlich dokumentiert",
+            "App funktioniert laut Anleitung nur mit 2,4-GHz-WLAN",
+            "90 Liter beschreiben den Innenraum, nicht das Fassungsvermögen des Abfallbehälters",
+            "Der Abfallbehälter fasst 8,5 Liter",
+            "Bis zu 10 Tage ohne Entleerung ist eine Hersteller-/Verkäuferangabe für eine Katze, kein garantierter Wert",
+            "Für automatische Katzentoiletten sollte die reale Sicherheitsfunktion nach Aufbau und Firmware geprüft werden",
+            "Nicht wasserdicht; Elektronik darf nicht eingetaucht werden"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "litter-robot-4",
+          "bestFor": [
+            "Geschlossene Whisker-Referenzplattform ohne Dualkamera",
+            "Bis zu vier Katzen laut Hersteller",
+            "Katzen ab 1,36 kg im Automatikmodus"
+          ],
+          "attention": [
+            "30,5 cm vom Boden zum Eingang; optionale Stufe senkt nur den letzten Höhenunterschied",
+            "Ebener fester Stand ist für Gewichtsdaten wichtig",
+            "Beutel, Filter, Streu und optionales Zubehör verursachen Folgekosten"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "litter-robot-5-pro",
+          "bestFor": [
+            "Katzen zwischen rund 1,36 und 13,6 kg laut Hersteller",
+            "bis zu fünf Katzen",
+            "Haushalte mit Platz für ein geschlossenes Trommelsystem"
+          ],
+          "attention": [
+            "Kameraerkennung einzelner Katzen benötigt laut Hersteller Whisker+",
+            "Mindestgewicht und Stellfläche vor Kauf prüfen",
+            "App-Trends sind keine Diagnose"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "neakasa-m1-lite",
+          "bestFor": [
+            "Katzen von 1 bis 15 kg laut Hersteller",
+            "Katzen, die offene Systeme besser akzeptieren",
+            "Haushalte mit kompatibler klumpender Streu"
+          ],
+          "attention": [
+            "Unter 1 kg nur Kitten-Modus ohne Automatik",
+            "35,2 cm Einstiegshöhe",
+            "Keine Holzpellets oder nicht klumpende Streu",
+            "Sensorzahl ist in offiziellen Darstellungen nicht vollständig konsistent"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "neakasa-m1-plus",
+          "bestFor": [
+            "offene Bauform",
+            "Katzen von etwa 1 bis 15 kg laut Hersteller",
+            "große Katzen mit genügend Platz zum Drehen"
+          ],
+          "attention": [
+            "Einstieg liegt laut Hersteller etwa 35,2 cm hoch",
+            "unter 1 kg nur Kitten-Modus ohne Automatik",
+            "nur schnell klumpende, siebfähige Streu verwenden"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "petkit-puramax-2",
+          "bestFor": [
+            "Katzen von 1,5 bis 10 kg und laut Hersteller ab sechs Monaten",
+            "Niedriger 20-cm-Einstieg ohne Kamerafunktion",
+            "Vergleich zwischen PuraMax- und PUROBOT-Linie"
+          ],
+          "attention": [
+            "Nur klumpende, siebfähige Streu innerhalb der dokumentierten Partikelgrenzen",
+            "Beutel und Geruchszubehör verursachen Folgekosten",
+            "App- und Gewichtstrends sind keine Diagnose"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petkit-purobot-crystal-duo",
+          "bestFor": [
+            "Große, ältere oder kurzbeinige Katzen, die eine offene Bauform bevorzugen",
+            "Haushalte, die Kamera- und Toilettentrends bewusst nutzen",
+            "Nutzer, die das proprietäre Crystal-Litter-System akzeptieren"
+          ],
+          "attention": [
+            "Mindestens 6 Monate und über 1,5 kg",
+            "Nur PETKIT Crystal Litter Set mit Einwegschale",
+            "Video-Vollwiedergabe und weitere Privilegien benötigen Care+",
+            "Monitoring ist keine Diagnose"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petkit-purobot-max-3",
+          "bestFor": [
+            "Für Katzen von 1,5 bis 10 kg, wenn niedriger Einstieg und eine Kombination aus elektronischer und mechanischer Sicherheitsarchitektur wichtiger sind als eine Kamera."
+          ],
+          "attention": [
+            "Nur für 1,5 bis 10 kg und laut Hersteller ab 6 Monaten",
+            "Geschlossene Bauform muss akzeptiert werden",
+            "N50/N60-Geruchszubehör verursacht Folgekosten",
+            "Monitoringdaten sind keine Diagnose"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petkit-purobot-max-pro-2",
+          "bestFor": [
+            "Katzen von 1,5 bis 10 kg",
+            "Mehrkatzenhaushalte mit gewuenschter Gesichts- und Gewichtszuordnung",
+            "Nutzer, die Kamera und Cloudspeicherung bewusst konfigurieren"
+          ],
+          "attention": [
+            "unter 1,5 kg beziehungsweise bei Kitten Automatik und Zeitreinigung im Kitten Protection Mode deaktivieren",
+            "Kameradaten werden laut Hersteller verschluesselt in der Cloud gespeichert",
+            "Nutzungs-, Gewichts- und pH-Trends sind keine Diagnose; pH-Funktion benoetigt das passende PETKIT-Zubehoer"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "petlibro-luma-smart-litter-box",
+          "bestFor": [
+            "erwachsene Katzen von 1 bis 10 kg",
+            "Mehrkatzenprofile für bis zu 10 Katzen",
+            "Haushalte mit hartem ebenem Stellplatz und bewusst gewählter Kamera-Cloud"
+          ],
+          "attention": [
+            "unter 6 Monaten, unter 1 kg sowie bei trächtigen oder säugenden Katzen automatische Reinigung ausschalten",
+            "34 cm Einstieg kann trotz mitgelieferter Stufe für eingeschränkte Katzen ungeeignet sein",
+            "Videoaufzeichnung ist Cloud-only; AI-Analyse und Aufzeichnung benötigen einen passenden Tarif"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petsnowy-snow-plus",
+          "bestFor": [
+            "Für Haushalte, die eine geschlossene Kabine und Streu-Rückhaltung priorisieren, sofern die Katze enge Systeme akzeptiert und Versand sowie Verbrauchsmaterialien verfügbar sind."
+          ],
+          "attention": [
+            "Akzeptanz der geschlossenen Kabine ist individuell",
+            "Proprietäre Liner und Deodorizer erzeugen Folgekosten",
+            "Geruchs-Prozentwerte sind nicht unabhängig verifiziert",
+            "EU-/Deutschland-Verfügbarkeit bleibt offen"
+          ],
+          "assessment": "data-review"
+        }
+      ],
+      "localTraffic": {
+        "bing": {
+          "pages": [
+            {
+              "page": "/produkt/petlibro-luma-smart-litter-box/",
+              "clicks": 0,
+              "impressions": 8,
+              "ctr": 0,
+              "position": 6.8
+            },
+            {
+              "page": "/produkt/devoko-90l-automatisches-katzenklo/",
+              "clicks": 0,
+              "impressions": 8,
+              "ctr": 0,
+              "position": 5.4
+            },
+            {
+              "page": "/produkt/petsnowy-snow-plus/",
+              "clicks": 2,
+              "impressions": 5,
+              "ctr": 40,
+              "position": 5
+            },
+            {
+              "page": "/vergleiche/beste-automatische-katzentoiletten/",
+              "clicks": 1,
+              "impressions": 4,
+              "ctr": 25,
+              "position": 5
+            },
+            {
+              "page": "/produkt/litter-robot-5-pro/",
+              "clicks": 1,
+              "impressions": 3,
+              "ctr": 33.33,
+              "position": 4
+            },
+            {
+              "page": "/produkt/neakasa-m1-plus/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 8.5
+            },
+            {
+              "page": "/produkt/petkit-puramax-2/",
+              "clicks": 1,
+              "impressions": 1,
+              "ctr": 100,
+              "position": 2
+            },
+            {
+              "page": "/produkt/neakasa-m1-lite/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 4
+            },
+            {
+              "page": "/automatische-katzentoiletten/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 4
+            }
+          ],
+          "clicks": 5,
+          "impressions": 33,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        },
+        "gsc": {
+          "pages": [],
+          "clicks": 0,
+          "impressions": 0,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        }
+      }
+    },
+    {
+      "key": "haustierkameras",
+      "publishedProducts": 8,
+      "publishedWithScore": 8,
+      "withCurrentEurOffer": 6,
+      "withMerchant": 8,
+      "withSubscriptionDocumentation": 7,
+      "withConsumables": 0,
+      "comparisonUrls": [
+        "/vergleiche/beste-haustierkameras/"
+      ],
+      "integratedUrls": [
+        "/vergleiche/beste-haustierkameras/"
+      ],
+      "guideUrls": [
+        "/haustierkameras/"
+      ],
+      "technicalFields": [
+        "Produktklasse",
+        "Video",
+        "Navigation",
+        "Einsatzgrenze",
+        "Sichtfeld",
+        "Interaktion",
+        "Aufzeichnung",
+        "Akku",
+        "Sicht",
+        "Abo",
+        "Tracking",
+        "Katzenfunktionen",
+        "Lieferumfang EU",
+        "Garantie",
+        "Abdeckung",
+        "Nachtmodus",
+        "Versorgung",
+        "Speicherung",
+        "Mehrtiererkennung",
+        "Einsatz",
+        "Smart Home",
+        "Kamera",
+        "Schwenken/Neigen",
+        "Erkennung",
+        "Nachtsicht",
+        "Audio",
+        "Lokale Speicherung",
+        "Cloud",
+        "Pflichtabo",
+        "Kostenlose App",
+        "Abmessungen",
+        "Gewicht",
+        "Kabel",
+        "Datenschutz",
+        "Auflösung",
+        "Zoom",
+        "WLAN",
+        "Stromversorgung"
+      ],
+      "editorialInsights": [
+        {
+          "slug": "enabot-ebo-air-2",
+          "bestFor": [
+            "mehrere verbundene Räume auf einer Ebene",
+            "aktive Fernsteuerung",
+            "Haushalte ohne hohe Schwellen und offene Treppen"
+          ],
+          "attention": [
+            "Treppen, Kabel und Schwellen vorab prüfen",
+            "mobiler Blickpunkt ersetzt keine feste Bereichsabdeckung",
+            "Hersteller-KI nicht als validierte Verhaltensanalyse verstehen"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "enabot-rola-mini",
+          "bestFor": [
+            "aktive Fernfahrt auf einer geeigneten Ebene",
+            "mehrere verbundene Innenbereiche",
+            "Nutzer mit bewusst freigegebenen Kameraräumen"
+          ],
+          "attention": [
+            "regionale Lieferbarkeit vor Kauf bestätigen",
+            "Speicher- und optionale Dienstfunktionen sind nicht belastbar belegt",
+            "Docking, autonome Navigation und Hinderniserkennung werden nicht behauptet"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "furbo-360-hundekamera",
+          "bestFor": [
+            "Hunde und ein überblickbarer Innenraum",
+            "Ferninteraktion mit Ton und Leckerli",
+            "Nutzer mit geprüfter Nanny-Tarifwahl"
+          ],
+          "attention": [
+            "Leckerliausgabe ersetzt keine Betreuung",
+            "intelligente Hinweise sind tarifabhängig",
+            "nicht jeder Hund reagiert ruhig auf Stimme oder Wurfgeräusch"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "furbo-360-katzenkamera",
+          "bestFor": [
+            "Katzen in einem offenen Hauptraum",
+            "Bewusste Ferninteraktion mit Leckerli und Feder",
+            "Haushalte, die Nanny-Kosten vorab trennen"
+          ],
+          "attention": [
+            "Kitty Diary und Videoverlauf benötigen Furbo Nanny",
+            "Meowing Alert ist ein Geräuschsignal, keine Befindlichkeitsdiagnose",
+            "Mehrere Katzen werden nicht zuverlässig individuell identifiziert",
+            "Spielzeug und Wurfgeräusch nur unter Beobachtung einführen"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "furbo-mini-360",
+          "bestFor": [
+            "stationäre Beobachtung mit aktiver Leckerli-Interaktion",
+            "ein definierter Innenbereich",
+            "Nutzer mit vorab geprüftem Dienstumfang"
+          ],
+          "attention": [
+            "Leckerliausgabe ersetzt keine Betreuung",
+            "optionale Dienste und Abos vor dem Kauf aktuell prüfen",
+            "keine lokale Speicherung aus den Quellen ableiten"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "petlibro-scout-smart-camera",
+          "bestFor": [
+            "fester Innenbereich",
+            "bis zu fünf unterscheidbare Hunde oder Katzen",
+            "Nutzer mit bewusst gewähltem Cloud-Abo"
+          ],
+          "attention": [
+            "keine SD-Karte; Videoaufzeichnung nur ueber den Cloud-Dienst",
+            "KI- und Cloudfunktionen benoetigen laut Hersteller einen passenden Tarif",
+            "nur fuer Innenraeume; Alexa und Google Home werden derzeit nicht unterstuetzt"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "pettec-cam-360",
+          "bestFor": [
+            "Lokale Videoaufzeichnung auf microSD",
+            "Grundfunktionen ohne monatliches Pflichtabo",
+            "Fester Innenbereich mit Schwenk-/Neigeabdeckung"
+          ],
+          "attention": [
+            "Optionaler Cloud Event Video Service bleibt verfügbar",
+            "Ohne Pflichtabo bedeutet nicht ohne Cloud-Funktionen",
+            "Herstellerangaben zu DSGVO und deutschen Servern sind keine eigene Rechtsprüfung",
+            "microSD-Karte und Speicherdauer vor Kauf prüfen"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "reolink-e1-zoom",
+          "bestFor": [
+            "Lokale microSD-, NVR-, Home-Hub- oder FTP/NAS-Speicherung",
+            "Fester Innenbereich mit Tiererkennung",
+            "3-fach optischer Zoom und 4K-Auflösung"
+          ],
+          "attention": [
+            "Keine pet-spezifische Leckerli- oder Gesundheitsfunktion",
+            "Cloud kann regional optional angeboten werden; nicht pauschal cloudfrei",
+            "Privatsphäre hängt von Konto, Fernzugriff, Mikrofon, Updates und Konfiguration ab"
+          ],
+          "assessment": "data-review"
+        }
+      ],
+      "localTraffic": {
+        "bing": {
+          "pages": [
+            {
+              "page": "/produkt/petlibro-scout-smart-camera/",
+              "clicks": 0,
+              "impressions": 5,
+              "ctr": 0,
+              "position": 7.6
+            },
+            {
+              "page": "/produkt/pettec-cam-360/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 6
+            }
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        },
+        "gsc": {
+          "pages": [],
+          "clicks": 0,
+          "impressions": 0,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        }
+      }
+    },
+    {
+      "key": "gps-tracker",
+      "publishedProducts": 14,
+      "publishedWithScore": 14,
+      "withCurrentEurOffer": 10,
+      "withMerchant": 12,
+      "withSubscriptionDocumentation": 14,
+      "withConsumables": 0,
+      "comparisonUrls": [
+        "/vergleiche/beste-gps-tracker-fuer-hunde/",
+        "/vergleiche/beste-gps-tracker-fuer-katzen/",
+        "/vergleiche/gps-tracker-mit-langer-akkulaufzeit/",
+        "/vergleiche/gps-tracker-ohne-abo/",
+        "/vergleiche/kleine-gps-tracker-fuer-katzen/"
+      ],
+      "integratedUrls": [],
+      "guideUrls": [
+        "/datenschutz-bei-gps-trackern/",
+        "/gps-oder-bluetooth/",
+        "/gps-tracker-richtig-befestigen/",
+        "/gps-tracker/",
+        "/hund-entlaufen-gps-sinnvoll/",
+        "/katze-entlaufen-gps-sinnvoll/",
+        "/reichweite-von-gps-trackern/",
+        "/warum-brauchen-gps-tracker-ein-abo/",
+        "/wie-funktionieren-gps-tracker/",
+        "/wie-genau-sind-gps-tracker/"
+      ],
+      "technicalFields": [
+        "Abmessungen",
+        "Gewicht",
+        "Herstellerempfehlung",
+        "Akku",
+        "Kamera",
+        "Nachtsicht",
+        "Ortung",
+        "Funk",
+        "Speicher",
+        "Übertragung",
+        "Reichweite",
+        "Abo",
+        "Geeignet für",
+        "Befestigung",
+        "App",
+        "WLAN",
+        "Bluetooth",
+        "Material",
+        "Temperaturschutz",
+        "Wasserschutz",
+        "Produkttyp",
+        "Deutsche Ausführung",
+        "Aktualisierungsraten",
+        "Dynamische Aktualisierung",
+        "Benötigtes Zusatzgerät",
+        "Smartphone-App",
+        "ANT",
+        "Akkutyp",
+        "Akkulaufzeit",
+        "Optionale Akkulaufzeit",
+        "Bakenlicht",
+        "Trainingsfunktion",
+        "Betriebstemperatur",
+        "Ladetemperatur",
+        "Gerätemaße",
+        "Gerätegewicht",
+        "Halsbandbreite",
+        "Reinigung",
+        "Kapazität",
+        "Stromversorgung",
+        "Modell",
+        "Schutzklasse",
+        "Abo-Kosten",
+        "Mobilfunk",
+        "Abdeckung",
+        "GPS-Genauigkeit",
+        "Enthaltener Service",
+        "Enthaltener Gesamtzeitraum",
+        "Kosten danach",
+        "Lite-Tarif",
+        "Premium-Tarif",
+        "Webportal",
+        "Live-Tracking",
+        "Geozaun",
+        "Rückrufsignal",
+        "Aktivität",
+        "Standortfreigabe",
+        "Akkulaufzeit Energiesparmodus",
+        "Akkulaufzeit gemischte Nutzung",
+        "Akkulaufzeit kontinuierliches Tracking",
+        "Abmessungen ohne Halterung",
+        "Abmessungen mit Halterung",
+        "Geeignet für Hunde",
+        "Geeignet für Katzen",
+        "Zusätzliches Licht",
+        "Laden",
+        "Akkutechnik und Austausch",
+        "Akkukapazität",
+        "Zusatzfunktionen",
+        "Live-Ortung",
+        "Gesundheitstrends",
+        "Gehäuse",
+        "Netze in Deutschland",
+        "Abo-Modelle",
+        "App-Kompatibilität",
+        "Mindestgewicht des Tieres",
+        "Signale",
+        "Mehrnutzer",
+        "Internationale Abdeckung",
+        "Herstellerangabe zur Abdeckung",
+        "Standard-Superlive",
+        "Premium-Superlive",
+        "Kompatibilität",
+        "Ladezeit",
+        "Erforderlicher Ladeeingang",
+        "Halsbandumfang"
+      ],
+      "editorialInsights": [
+        {
+          "slug": "enabot-rola-pettracker",
+          "bestFor": [
+            "Hunde ab 4 kg, wenn Live-Bild und Zwei-Wege-Audio konkret benötigt werden",
+            "Große Katzen nur nach strenger Komfort- und Sicherheitsprüfung",
+            "Nutzer, die GPS/LBS und Bildpositionierung kombinieren wollen"
+          ],
+          "attention": [
+            "70 g Gerätegewicht",
+            "Herstellerempfehlung ab 4 kg",
+            "480p und 89,8° Sichtfeld",
+            "Keine Nachtsicht dokumentiert",
+            "Kameranutzung kann die Akkulaufzeit verkürzen",
+            "Keine IP-Schutzklasse dokumentiert",
+            "Kamera wird bei hoher Temperatur stufenweise deaktiviert"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "garmin-alpha-t-20",
+          "bestFor": [
+            "Jagd-, Such- und Arbeitshunde",
+            "Ortung in Gebieten mit schwachem oder fehlendem Mobilfunk",
+            "Nutzer eines kompatiblen Garmin-Alpha-Handgeräts",
+            "mehrtägige Einsätze mit austauschbarem Akku"
+          ],
+          "attention": [
+            "kompatibles Alpha-Handgerät ist zwingend erforderlich",
+            "14,48 km sind ein Hersteller-Maximalwert unter günstigen Funkbedingungen",
+            "in Deutschland gelten besondere Frequenz- und Nutzungsvorgaben",
+            "für Katzen und gewöhnliche Spaziergangsortung zu groß und zu teuer",
+            "kein eigenständig per Smartphone nutzbarer Mobilfunktracker"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "garmin-alpha-tt-25",
+          "bestFor": [
+            "erfahrene Jagd- und Arbeitshundeführer",
+            "VHF-Ortung ohne Mobilfunk",
+            "bestehende Garmin-Alpha-Systeme",
+            "bewusst benötigte Trainingsfunktionen"
+          ],
+          "attention": [
+            "separates kompatibles Alpha-Handgerät erforderlich",
+            "Trainingsfunktionen verlangen Fachkenntnis und rechtskonforme, tierschutzgerechte Nutzung",
+            "nicht für Katzen oder kleine Hunde",
+            "hohe Systemanschaffung"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "invoxia-biotracker-2026",
+          "bestFor": [
+            "Gesundheits- und Aktivitätstrends zusätzlich zur Ortung",
+            "Hunde mit passender Halsbandbefestigung",
+            "LTE-M-Abdeckung und bewusst gewählter Max-GPS-Tarif"
+          ],
+          "attention": [
+            "Fernortung und 1-Sekunden-Live-Tracking sind tarifabhängig",
+            "Vitalwerttrends sind keine Diagnose und ersetzen keine Tierarztpraxis",
+            "Netzabdeckung und Akkulaufzeit sind nutzungsabhängig"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "mova-suretrack-pro",
+          "bestFor": [
+            "Sprachkontakt und Standortabfrage bei vorhandenem Mobilfunkempfang",
+            "Tiere mit passender Halsbandbefestigung"
+          ],
+          "attention": [
+            "Netzempfang und aktiver Tarif erforderlich",
+            "Hersteller-Maximallaufzeit ist kein Dauerwert",
+            "Gesundheitstrends liefern keine Diagnose",
+            "Fremdtests melden ausgebliebene Geofence-Warnungen"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "paj-pet-finder-4g-mini",
+          "bestFor": [
+            "Hunde ab 3 kg",
+            "Ortung in mehr als 40 europäischen Ländern",
+            "Nutzer mit Wunsch nach langer enthaltener Servicephase",
+            "Geozaun, Live-Tracking und Standortfreigabe"
+          ],
+          "attention": [
+            "nach 3 Monaten Premium folgen 24 Monate mit dem eingeschränkteren Lite-Tarif",
+            "nach insgesamt 27 Monaten ist für weitere Ortung ein kostenpflichtiger Tarif nötig",
+            "bei kontinuierlichem Tracking nennt PAJ nur etwa 1 bis 2 Tage Akkulaufzeit",
+            "IP67 schützt nicht wie IP68 vor längerem oder tieferem Untertauchen",
+            "für Katzen nennt PAJ an anderer Stelle mindestens ungefähr 4 kg; Sicherheitsverschluss und Passform müssen separat geprüft werden"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "pawfit-3",
+          "bestFor": [
+            "Hunde über 3,5 kg laut Hersteller",
+            "Audio-ID und Pawfit Voice",
+            "Entfernungs-, Temperatur- und Sicherheitszonen-Warnungen"
+          ],
+          "attention": [
+            "eSIM-Abonnement erforderlich",
+            "Bis zu acht Tage sind eine nutzungsabhängige Herstellerangabe",
+            "Vollständige Länderabdeckung und Mobilfunkstandard regional prüfen"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "prothelis-area-pets",
+          "bestFor": [
+            "Zeitplanbare Sicherheitsbereiche",
+            "Variable Ortungsintervalle von 10 Sekunden bis 24 Stunden",
+            "Deutsches Hersteller- und Tarifmodell"
+          ],
+          "attention": [
+            "GSM/GPRS/EDGE ist ein älteres Mobilfunkprofil; regionale Netzunterstützung und Laufzeitperspektive prüfen",
+            "Integrierte SIM erfordert Servicepaket",
+            "Bis-zu-Angaben zu Akku und Genauigkeit sind keine Garantie"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "satellai-collar-go",
+          "bestFor": [
+            "Ausbruchwarnungen und Standortverlauf",
+            "Tiere mit passender Halsbandbefestigung"
+          ],
+          "attention": [
+            "Netzempfang und aktiver Tarif erforderlich",
+            "Hersteller-Maximallaufzeit ist kein Dauerwert",
+            "Gesundheitstrends liefern keine Diagnose"
+          ],
+          "assessment": "data-review"
+        },
+        {
+          "slug": "tractive-cat-6-mini",
+          "bestFor": [
+            "Freigängerkatzen von 3 bis 8 kg",
+            "integrierte Halsbandlösung",
+            "Live-Ortung und virtuelle Zäune",
+            "Aktivitäts-, Schlaf- und Gesundheitstrends"
+          ],
+          "attention": [
+            "32 g beziehen sich auf Tracker und Halsband zusammen",
+            "geeignet für Halsumfänge von 19 bis 22,9 cm",
+            "ein aktives Abo ist für die Mobilfunkübertragung erforderlich",
+            "der Sicherheitsverschluss kann sich bei Zug öffnen; dadurch kann der Tracker verloren gehen"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "tractive-dog-6-xl",
+          "bestFor": [
+            "Hunde ab 20 kg",
+            "Lange Touren und große Ladeabstände",
+            "Schnelle Live-Ortung über Mobilfunk",
+            "Breite Halsbänder bis etwa 4 cm",
+            "Aktivitäts-, Schlaf- und Gesundheits-Trends"
+          ],
+          "attention": [
+            "Rund 70 g und das größere Gehäuse sind für kleine Hunde ungeeignet",
+            "Für jeden Tracker ist ein eigenes Abo erforderlich",
+            "Bis zu sechs Wochen gelten nur mit Energiesparzonen und günstiger Nutzung",
+            "Ohne Mobilfunkabdeckung ist keine reguläre Fernortung möglich",
+            "Gesundheitstrends ersetzen keine tierärztliche Diagnose"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "tractive-dog-6",
+          "bestFor": [
+            "Hunde ab 4 kg",
+            "Schnelle Live-Ortung über Mobilfunk",
+            "Kleine bis mittelgroße Hunde",
+            "Familien mit gemeinsamer Ortung im Premium-Abo",
+            "Aktivitäts-, Schlaf- und Gesundheits-Trends"
+          ],
+          "attention": [
+            "Für jeden Tracker ist ein eigenes Abo erforderlich",
+            "Die maximale Akkulaufzeit setzt Energiesparzonen und moderate Nutzung voraus",
+            "GPS- und Mobilfunkempfang bleiben Voraussetzung",
+            "Familienfreigabe und weltweite Abdeckung gehören zum Premium-Abo",
+            "Gesundheitsdaten zeigen Trends und ersetzen keine Diagnose"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "weenect-xs",
+          "bestFor": [
+            "Katzen ab 3 kg",
+            "kleine Hunde ab 3 kg",
+            "möglichst geringes Gerätegewicht",
+            "Ortung ohne feste Distanzgrenze innerhalb unterstützter Mobilfunknetze",
+            "Rückruftraining mit Ton und Vibration",
+            "mehrere Nutzer in einem gemeinsamen Konto"
+          ],
+          "attention": [
+            "für die Mobilfunkübertragung ist ein kostenpflichtiges Abo erforderlich",
+            "Weenect nennt aktuell 14 € monatlich, 90 € jährlich, 120 € für zwei Jahre oder 250 € für fünf Jahre",
+            "bis zu sieben Tage gelten nur bei Nutzung von WLAN-Energiesparzonen",
+            "bei durchgehender Ortung nennt Weenect etwa zwei Tage Akkulaufzeit",
+            "Superlive ist im Standardumfang zeitlich begrenzt; längere Sitzungen gehören zum Premium-Paket",
+            "jeder Tracker benötigt ein eigenes Abonnement",
+            "für Katzen ist eine passende Anti-Strangulationslösung besonders wichtig",
+            "Lieferumfang und eventuell enthaltene Abo-Laufzeit des Amazon-Angebots vor dem Kauf prüfen"
+          ],
+          "assessment": "manufacturer-data"
+        },
+        {
+          "slug": "weenect-xt",
+          "bestFor": [
+            "mittelgroße und große Hunde",
+            "Wandern, Wald und längere Outdoor-Einsätze",
+            "möglichst lange Akkureserve",
+            "hohe Sichtbarkeit bei Dunkelheit",
+            "Befestigung am Halsband oder Geschirr",
+            "sekundengenaue Live-Suche im Verlustfall"
+          ],
+          "attention": [
+            "54,2 g und 82 mm Gehäuselänge sind deutlich größer als beim Weenect XS",
+            "für die Mobilfunkübertragung ist ein kostenpflichtiges Abo erforderlich",
+            "bis zu drei Wochen setzen eine korrekt eingerichtete Energiesparzone voraus",
+            "bei kontinuierlichem Tracking nennt Weenect ungefähr eine Woche",
+            "schwache Mobilfunkabdeckung kann Aktualisierung und Akkulaufzeit verschlechtern",
+            "die beworbene 99-%-Abdeckung ist eine Herstellerangabe und keine lokale Empfangsgarantie",
+            "jedes aktive Gerät benötigt ein eigenes Abonnement",
+            "Lieferumfang und eventuell enthaltene Abo-Laufzeit des Amazon-Angebots vor dem Kauf prüfen"
+          ],
+          "assessment": "manufacturer-data"
+        }
+      ],
+      "localTraffic": {
+        "bing": {
+          "pages": [
+            {
+              "page": "/produkt/tractive-dog-6/",
+              "clicks": 5,
+              "impressions": 21,
+              "ctr": 23.81,
+              "position": 2.9
+            },
+            {
+              "page": "/produkt/paj-pet-finder-4g-mini/",
+              "clicks": 4,
+              "impressions": 10,
+              "ctr": 40,
+              "position": 3.2
+            },
+            {
+              "page": "/produkt/tractive-cat-6-mini/",
+              "clicks": 1,
+              "impressions": 9,
+              "ctr": 11.11,
+              "position": 5.4
+            },
+            {
+              "page": "/produkt/invoxia-biotracker-2026/",
+              "clicks": 3,
+              "impressions": 7,
+              "ctr": 42.86,
+              "position": 3.6
+            },
+            {
+              "page": "/gps-tracker-richtig-befestigen/",
+              "clicks": 2,
+              "impressions": 6,
+              "ctr": 33.33,
+              "position": 2.5
+            },
+            {
+              "page": "/produkt/weenect-xs/",
+              "clicks": 0,
+              "impressions": 6,
+              "ctr": 0,
+              "position": 3
+            },
+            {
+              "page": "/wie-funktionieren-gps-tracker/",
+              "clicks": 2,
+              "impressions": 5,
+              "ctr": 40,
+              "position": 4.6
+            },
+            {
+              "page": "/produkt/tractive-dog-6-xl/",
+              "clicks": 0,
+              "impressions": 5,
+              "ctr": 0,
+              "position": 3.8
+            },
+            {
+              "page": "/vergleiche/gps-tracker-ohne-abo/",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr": 0,
+              "position": 4.5
+            },
+            {
+              "page": "/warum-brauchen-gps-tracker-ein-abo/",
+              "clicks": 0,
+              "impressions": 3,
+              "ctr": 0,
+              "position": 4.3
+            },
+            {
+              "page": "/katze-entlaufen-gps-sinnvoll/",
+              "clicks": 0,
+              "impressions": 3,
+              "ctr": 0,
+              "position": 5.3
+            },
+            {
+              "page": "/gps-tracker/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 4
+            },
+            {
+              "page": "/produkt/garmin-alpha-tt-25/",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 5
+            },
+            {
+              "page": "/vergleiche/beste-gps-tracker-fuer-hunde/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 5
+            },
+            {
+              "page": "/hund-entlaufen-gps-sinnvoll/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 3
+            },
+            {
+              "page": "/produkt/weenect-xt/",
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 4
+            }
+          ],
+          "clicks": 17,
+          "impressions": 86,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        },
+        "gsc": {
+          "pages": [],
+          "clicks": 0,
+          "impressions": 0,
+          "note": "Only matching rows in this stored export; absent rows are not proof of zero traffic."
+        }
+      }
+    }
+  ]
+}

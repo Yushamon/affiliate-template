@@ -1,0 +1,140 @@
+{
+  "task": "36.6",
+  "userDate": "2026-11-30",
+  "implementationReady": "PASS",
+  "localBrowserVerified": "PASS",
+  "publication": "NOT_DEPLOYED",
+  "groups": [
+    {
+      "kind": "fountain",
+      "label": "Trinkbrunnen",
+      "implementationReady": "PASS",
+      "localBrowserVerified": "PASS",
+      "urls": [
+        "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+        "/vergleiche/beste-trinkbrunnen-fuer-hunde/"
+      ],
+      "uniqueProducts": 15,
+      "currentEurPrices": 13,
+      "merchantLinks": 13,
+      "confirmedFullOwnershipCosts": "UNAVAILABLE_WITH_CURRENT_DOCUMENTATION",
+      "userCostScenario": "PASS"
+    },
+    {
+      "kind": "litter",
+      "label": "Automatische Katzentoiletten",
+      "implementationReady": "PASS",
+      "localBrowserVerified": "PASS",
+      "urls": [
+        "/vergleiche/beste-automatische-katzentoiletten/"
+      ],
+      "uniqueProducts": 10,
+      "currentEurPrices": 5,
+      "merchantLinks": 9,
+      "confirmedFullOwnershipCosts": "UNAVAILABLE_WITH_CURRENT_DOCUMENTATION",
+      "userCostScenario": "PASS"
+    },
+    {
+      "kind": "flap",
+      "label": "Elektronische Katzenklappen und vorhandenes Nachrüstmodul",
+      "implementationReady": "PASS",
+      "localBrowserVerified": "PASS",
+      "urls": [
+        "/vergleiche/beste-mikrochip-katzenklappen/",
+        "/vergleiche/katzenklappen-mit-app-und-beuteerkennung/"
+      ],
+      "uniqueProducts": 10,
+      "currentEurPrices": 9,
+      "merchantLinks": 10,
+      "confirmedFullOwnershipCosts": "UNAVAILABLE_WITH_CURRENT_DOCUMENTATION",
+      "userCostScenario": "PASS"
+    },
+    {
+      "kind": "camera",
+      "label": "Haustierkameras",
+      "implementationReady": "PASS",
+      "localBrowserVerified": "PASS",
+      "urls": [
+        "/vergleiche/beste-haustierkameras/"
+      ],
+      "uniqueProducts": 6,
+      "currentEurPrices": 4,
+      "merchantLinks": 6,
+      "confirmedFullOwnershipCosts": "UNAVAILABLE_WITH_CURRENT_DOCUMENTATION",
+      "userCostScenario": "PASS"
+    }
+  ],
+  "uniqueProducts": 41,
+  "currentEurPrices": 31,
+  "withMerchantLink": 38,
+  "confirmedFullOwnershipTotals": 0,
+  "tests": {
+    "relevantTests": 123,
+    "failures": 0,
+    "responsiveViews": 36,
+    "isolatedFixtures": 24,
+    "detailNavigationAndFreshNoJsRoutes": 6,
+    "gpsRegressionViews": 18,
+    "feederProductRegressionPages": 12,
+    "screenshots": 72
+  },
+  "build": {
+    "pages": 270,
+    "privacyFiles": 6244,
+    "privacyTextFiles": 322,
+    "privacyViolations": 0
+  },
+  "protection": {
+    "protectedExperimentLinksBefore": 398,
+    "protectedExperimentLinksAfter": 398,
+    "metadataAndSchemaDifferences": 0,
+    "contentDocumentChanges": 0,
+    "brokenNewInternalLinks": 0,
+    "businessModulesUnchanged": 8
+  },
+  "localService": {
+    "url": "http://127.0.0.1:4321/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+    "status": 200
+  },
+  "limitations": [
+    {
+      "priority": 1,
+      "category": "litter",
+      "gap": "Unlabelled dimension triples and missing installation clearances",
+      "blocks": "A reliable catalog-wide width/depth/height filter; personal outer-dimension check only where axes are explicit."
+    },
+    {
+      "priority": 1,
+      "category": "all",
+      "gap": "Incomplete mandatory consumable/accessory inventories and fresh exact EUR pack prices",
+      "blocks": "Confirmed full TCO, objective low-running-cost filtering and full-cost sorting."
+    },
+    {
+      "priority": 1,
+      "category": "flap",
+      "gap": "Exact hub/adapter/tunnel identities, applicable mounting materials and bundle inclusions",
+      "blocks": "Confirmed all-in installation price and an automatic installation guarantee."
+    },
+    {
+      "priority": 2,
+      "category": "fountain",
+      "gap": "Explicit drinking-surface material, pump accessibility and part-specific dishwasher permissions for some models",
+      "blocks": "Unknown properties cannot meet hard requirements."
+    },
+    {
+      "priority": 2,
+      "category": "camera",
+      "gap": "Model-specific operation during internet outages and storage/feature conditions",
+      "blocks": "No inference of offline operation or free recordings from local storage alone."
+    },
+    {
+      "priority": 2,
+      "category": "all",
+      "gap": "Some useful criteria only have one positively documented model",
+      "blocks": "Minimum-two rule intentionally hides the restrictive filter; wishes can still differentiate."
+    }
+  ],
+  "commits": false,
+  "pushes": false,
+  "deployments": false
+}

@@ -1,0 +1,16 @@
+{
+  "baseline": "Existing 36.5.1 business-module hashes",
+  "unchanged": [
+    "src/domain/market/gpsCosts.mjs",
+    "src/domain/market/buildGpsMarketProduct.mjs",
+    "src/domain/market/smartMatch.mjs",
+    "src/domain/market/filterRelevance.mjs",
+    "src/domain/subscriptionCosts.ts",
+    "src/domain/commerceOffers.mjs"
+  ],
+  "intentionalChanges": [
+    "src/lib/price-intelligence/commerce-refresh.mjs",
+    "src/lib/price-intelligence/service.mjs"
+  ],
+  "unexpectedChanges": []
+}

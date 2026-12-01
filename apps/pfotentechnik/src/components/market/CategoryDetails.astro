@@ -1,0 +1,29 @@
+---
+const {product:p}=Astro.props;
+const money=v=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(v);
+---
+<details class="category-details" id={`category-${p.slug}`} data-card-disclosure-panel>
+ <summary>Voraussetzungen & Kosten</summary>
+ <div class="category-details__content">
+  <div><h3>Vor dem Kauf beachten</h3>{p.restriction.map(text=><p>{text}</p>)}
+  <dl>{[...p.features,...p.factRows].filter((f,index,all)=>f.value&&all.findIndex(v=>v.label===f.label)===index).map(f=><div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+  {p.kind==='litter'&&<div class="category-space" data-interactive><h3>Deine verfügbare Stellfläche</h3><div>{[['width','Breite'],['depth','Tiefe'],['height','Höhe']].map(([key,label])=><label>{label} in cm<input type="number" min="1" max="1000" step="0.1" inputmode="decimal" data-space-axis={key}/></label>)}</div><p data-space-result role="status">Außenmaße sind keine Passgarantie. Zusätzlichen Platz für Einstieg, Reinigung und Wartung einplanen.</p></div>}
+  </div>
+  <div><h3>Laufende Kosten & Zubehör</h3>
+   {p.subscription?.freeFunctions?.length>0&&<p><strong>Ohne Zusatzabo:</strong> {p.subscription.freeFunctions.join(' · ')}</p>}
+   {p.subscription?.paidFunctions?.length>0&&<p><strong>Bezahldienste:</strong> {p.subscription.paidFunctions.join(' · ')}</p>}
+   {p.subscription?.plans?.length>0&&<details><summary>Dokumentierte Diensttarife</summary><p>Tarifrecherche: {new Date(p.subscription.researchedAt).toLocaleDateString('de-DE')}. Dienstpreis und Verlängerungsbedingungen vor Abschluss prüfen.</p><ul>{p.subscription.plans.map(plan=><li>{plan.name}: {new Intl.NumberFormat('de-DE',{style:'currency',currency:plan.currency}).format(plan.price)} · {plan.commitmentMonths} Monate Mindestlaufzeit · {plan.billingMode==='upfront'?'Vorauszahlung':'wiederkehrende Zahlung'}{plan.notes?' · '+plan.notes:''}</li>)}</ul></details>}
+   {p.consumables.map(c=><p><strong>{c.name}</strong>{c.interval?` · Wechsel alle ${c.interval.minDays}–${c.interval.maxDays} Tage laut vorhandener Dokumentation`:''}{c.cost?` · Verbrauchsanteilig ${money(c.cost.low)}–${money(c.cost.high)} pro Jahr, Modellrechnung mit konstantem Preis (Stand ${new Date(c.cost.checkedAt).toLocaleDateString('de-DE')}); ohne Versand`:''}{c.required===true?' · erforderlich':c.required===false?' · optional':''}</p>)}
+   {(p.catalogCosts??[]).length>0&&<details><summary>Nachkaufkosten aus dem Zubehörkatalog</summary><p>Teilkosten bei konstanten Preisen, ohne vorhandenen Vorrat und ohne Versand; keine vollständige Gesamtkostensumme.</p>{p.catalogCosts.map(row=><div><a href={`/produkt/${row.slug}/`}>{row.title} · {row.variant}</a>{row.quotes.map(q=><p>{q.years} {q.years===1?'Jahr':'Jahre'}: Verbrauchsanteil {money(q.consumption.low)}–{money(q.consumption.high)} · {q.payments.packsLow}–{q.payments.packsHigh} ganze Packungen · Kaufzahlungen {money(q.payments.low)}–{money(q.payments.high)}</p>)}</div>)}</details>}
+   <p>{p.kind==='flap'?'Klappe, gegebenenfalls Hub, Adapter und Tunnel getrennt kalkulieren. Der Gerätepreis umfasst zusätzlich benötigte Teile nur, wenn das konkrete Händlerangebot sie ausdrücklich einschließt.':p.kind==='camera'?'Lokale Speicherkarte, Cloud-Dienste und optionale Abonnements getrennt betrachten.':p.kind==='litter'?'Streu, Beutel, Filter und Geruchsprodukte können je nach Modell erforderlich oder optional sein. Handelsübliche Alternativen nur innerhalb der dokumentierten Kompatibilität nutzen.':'Filter, Pumpe und Strom gehören zur laufenden Pflege. Ein fehlender Filterpreis bedeutet keine kostenlosen Filter.'}</p>
+   <details class="category-calculator" data-interactive><summary>Eigene Kostenannahmen rechnen</summary>
+    <p>Unverbindliche Modellrechnung mit der bestehenden Gesamtkostenlogik. Leere Felder bleiben unbekannt. 0 nur eintragen, wenn für deinen Fall tatsächlich keine Kosten entstehen. Eigene Annahmen verändern weder Händlerpreise noch Sortierung.</p>
+    <div class="category-calculator__fields">
+    <label>Zeitraum<select data-category-cost="years"><option value="1">1 Jahr</option><option value="3" selected>3 Jahre</option><option value="5">5 Jahre</option></select></label>
+    {[["purchase","Gerätepreis in €",p.purchase],["extras","Notwendige Einmalkomponenten in €",null],["filters","Filter / Verbrauchsmaterial pro Jahr in €",null],["batteries","Batterien pro Jahr in €",null],["parts","Regelmäßige Ersatzteile pro Jahr in €",null],["serviceAnnual","Gewählter digitaler Dienst pro Jahr in €",null],["watts","Mittlere Leistungsaufnahme in W",null],["hoursPerDay","Betriebsstunden pro Tag",null],["electricityRate","Strompreis pro kWh in €",null]].map(([key,label,value])=><label>{label}<input type="number" min="0" max={key==='hoursPerDay'?24:100000} step="any" inputmode="decimal" value={value??undefined} data-category-cost={key}/></label>)}
+    </div><p data-category-cost-result role="status">Trage deine Annahmen ein. Ohne vollständige Angaben entsteht nur eine Teilsumme.</p>
+   </details>
+   <p>Die Produktquellen und dokumentierten Ersatzteile findest du im <a href={p.href}>vollständigen Produktcheck</a>. Zubehör wird nur bei belegter Modellzuordnung berücksichtigt.</p>
+  </div>
+ </div>
+</details>

@@ -48,6 +48,7 @@ export const baseContentSchema = z.object({
 
   author: authorSchema.optional(),
 
+  publicationPending: z.boolean().optional(),
   publishedAt: z.string().optional(),
   updatedAt: z.string().optional(),
 
@@ -81,6 +82,7 @@ export const baseContentSchema = z.object({
 
   related: z
     .object({
+      automatic: z.boolean().optional(),
       tags: z
         .array(z.string())
         .default([]),

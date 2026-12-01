@@ -21,7 +21,7 @@ hub: { sections: ["produkte", "haustierkameras"] }
 tags: ["haustierkamera", "katze", "furbo", "leckerlies", "auto-tracking"]
 images:
   hero: { src: "../../assets/images/products/furbo-360-katzenkamera/hero.webp", alt: "Furbo 360° Katzenkamera mit Feder-Spielzeug, Leckerliausgabe und App-Ansicht" }
-  thumbnail: { src: "../../assets/images/products/furbo-360-katzenkamera/thumbnail.webp", alt: "Temporärer Platzhalter für die kompakte Ansicht der Furbo 360° Katzenkamera" }
+  thumbnail: { src: "../../assets/images/products/furbo-360-katzenkamera/thumbnail.webp", alt: "Furbo 360° Katzenkamera mit Spielangel und Livebild auf einem Smartphone" }
   comparison: { src: "../../assets/images/products/furbo-360-katzenkamera/comparison.webp", alt: "Furbo 360° Katzenkamera mit Feder-Spielzeug und App-Ansicht" }
   gallery:
     - { src: "../../assets/images/products/furbo-360-katzenkamera/gallery-1.webp", alt: "Herstellerdarstellung der Furbo-App mit 360°-Ansicht, Farbnachtsicht und Digitalzoom" }

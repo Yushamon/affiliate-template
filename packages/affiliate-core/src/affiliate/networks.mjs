@@ -10,6 +10,7 @@ export function httpsDestination(value, hosts = []) {
 export function buildNetworkLink(program, destination, context = {}) {
   const url = httpsDestination(destination, program?.hosts ?? []);
   if (!url || !program?.enabled) return null;
+  if(program.network==='none'&&program.hosts?.length)return url;
   const reference = [context.product, context.placement, context.pageType]
     .map(value => String(value ?? '').replace(/[^a-zA-Z0-9_-]/g, '-')).join('_').slice(0, 250);
   if (program.network === 'awin' && /^\d+$/.test(program.merchantId) && /^\d+$/.test(program.publisherId)) {

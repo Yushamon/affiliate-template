@@ -1,0 +1,20 @@
+---
+import OptimizedImage from '@affiliate-core/components/OptimizedImage.astro';
+import MarketMerchantOffer from '../market/MarketMerchantOffer.astro';
+import {accessoryOffers,accessoryTypeLabels,confirmedCompatibility} from '../../domain/accessories.mjs';
+const {product:p,devices=[],detailView=false}=Astro.props;
+const cardImage=p.images?.thumbnail??p.images?.hero;
+const offers=accessoryOffers(p),primary=offers.find(o=>o.current!=null)??offers[0];
+const marketOffers=offers.map(o=>({id:o.id,label:o.label,href:o.affiliateUrl,rel:o.rel,target:o.target,amazon:!!o.amazonLink,affiliate:o.commissionEligible,price:o.current}));
+const mp={...p,href:`/produkt/${p.slug}/`,purchase:primary?.current??null,priceCheckedAt:primary?.price.checkedAt,offers:marketOffers};
+const money=v=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(v);
+const packLabelHasQuantity=/\d+\s*(?:Stück|pcs|Filter|Beutel|Schalen?|Anhänger)|\d+er[- ]?Pack|\bein(?:e[nr]?)? (?:Ladekabel|Halsband|Hub|Ersatzklappe)/i.test(primary?.variant.label??'');
+const relations=p.accessory.relations.filter(r=>confirmedCompatibility.has(r.status));
+---
+<article class:list={['accessory-card',!p.images?.hero&&'accessory-card--text']} data-accessory-card data-slug={p.slug} data-accessory-type={p.accessory.type} data-original={String(p.accessory.original)} data-relations={JSON.stringify(p.accessory.relations.map(r=>({device:r.device,status:r.status,conditions:r.conditions})))}>
+ {cardImage&&<a href={`/produkt/${p.slug}/`} class="accessory-card__image"><OptimizedImage src={cardImage.src} alt={cardImage.alt} width={280} height={230} widths={[140,280]} sizes="140px" fit="contain" loading="lazy"/></a>}
+ <div><p class="accessory-card__eyebrow">{p.manufacturer.name} · {p.accessory.original?'Originalzubehör':'Kompatible Alternative'}</p>{!detailView&&<><h2><a href={`/produkt/${p.slug}/`}>{p.title}</a></h2><p>{p.description}</p></>}<p class="accessory-card__kind">{accessoryTypeLabels[p.accessory.type]}{p.mpn?' · '+p.mpn:''}</p><p class="accessory-card__models"><strong>Passend für:</strong> {relations.map(r=>devices.find(d=>d.slug===r.device)?.title??r.device).join(' · ')||'Nur unter den ausgewiesenen Bedingungen'}</p>{p.accessory.relations.some(r=>r.status==='conditional')&&<p class="accessory-card__condition">{p.accessory.relations.filter(r=>r.status==='conditional').map(r=>r.conditions).join(' · ')}</p>}<p class="accessory-card__condition" data-selected-condition hidden></p></div>
+ <div class="accessory-card__offer">{primary?.current!=null&&<p class="accessory-card__price">{money(primary.current)}</p>}{primary&&<p>{primary.variant.label}{primary.variant.quantity!=null&&!packLabelHasQuantity?` · ${primary.variant.quantity} ${p.accessory.unit==='piece'?'Stück':p.accessory.unit==='liter'?'Liter':'kg'}`:''}{primary.current!=null&&primary.variant.quantity!=null&&<> · {money(primary.current/primary.variant.quantity)} / {p.accessory.unit==='piece'?'Stück':p.accessory.unit==='liter'?'l':'kg'}</>}</p>}
+ {(!detailView||primary)?<MarketMerchantOffer product={mp} primary={marketOffers.find(o=>o.id===primary?.id)} gps={true}/>:<a class="accessory-card__details" href="#zubehoer-quellen">Herstellerquellen ansehen →</a>}<a class="accessory-card__details" href={detailView?'#zubehoer-angebote':`/produkt/${p.slug}/`}>Packungen & Kompatibilität →</a>
+ </div>
+</article>

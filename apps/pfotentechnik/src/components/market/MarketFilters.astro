@@ -1,8 +1,10 @@
 ---
+import {categoryConfig,categoryCriteria,categoryOptions} from '../../domain/market/categoryDecision.mjs';
 import {gpsOptions,gpsCriteria} from '../../domain/market/gpsCosts.mjs';
 import {feederOptions,filterAvailability,preferenceUseful} from '../../domain/market/filterRelevance.mjs';
 const {id='market-filters',products,kind='feeder'}=Astro.props;
-const options=kind==='gps'?gpsOptions(products):feederOptions(products),available=filterAvailability(products,{}, {},options).options;
+const category=categoryConfig[kind],criteria=categoryCriteria(kind);
+const options=category?categoryOptions(products):kind==='gps'?gpsOptions(products):feederOptions(products),available=filterAvailability(products,{}, {},options).options;
 const visible=(key,value)=>available.some(o=>o.key===key&&o.value===value&&o.visible);
 const any=(key)=>available.some(o=>o.key===key&&o.visible);
 const count=(key,value)=>available.find(o=>o.key===key&&o.value===value)?.count;
@@ -10,7 +12,11 @@ const groups=[{title:'Futterzugang',rows:[['separation','Futter individuell tren
 const money=(v)=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(Number(v));
 ---
 <form id={id} class="market-filters" data-market-form>
-  {kind==='gps'? <>
+  {category?<>
+  <fieldset class="market-filters__group" data-filter-group hidden={!criteria.some(c=>any(c.key))}><legend>Deine Anforderungen</legend>{criteria.map(c=><label class="market-filters__check" data-filter-control={c.key} data-option-key={c.key} data-option-value="yes" hidden={!visible(c.key,'yes')}><input type="checkbox" name={c.key} value="yes"/><span>{c.label}</span><small data-option-count>{count(c.key,'yes')}</small></label>)}</fieldset>
+  <fieldset class="market-filters__group" data-filter-group hidden={!['minPrice','budget','capacity'].some(any)}><legend>Preis & Größe</legend>{[['minPrice','Gerätepreis ab'],['budget','Gerätepreis bis'],...(kind==='fountain'?[['capacity','Mindestens Liter']]:[])].map(([key,label])=><label class="market-filters__number" data-filter-control={key} hidden={!any(key)}>{label}<select name={key}><option value="">Keine Grenze</option>{options.filter(o=>o.key===key).map(o=><option value={o.value} data-option-key={key} data-option-value={o.value} hidden={!visible(key,o.value)}>{key==='capacity'?o.value+' l':money(o.value)} · {count(key,o.value)} Geräte</option>)}</select></label>)}</fieldset>
+  <details class="market-filters__advanced" data-preference-group hidden={!criteria.some(c=>preferenceUseful(products,{},c.key))}><summary>Was wäre dir außerdem wichtig?</summary><p>Wünsche beeinflussen die Eignungssortierung, ohne Geräte auszuschließen.</p>{criteria.map(c=><label class="market-filters__check" data-preference={c.key} hidden={!preferenceUseful(products,{},c.key)}><input type="checkbox" name={`prefer_${c.key}`} value="yes"/><span>{c.label}</span></label>)}</details>
+  </>:kind==='gps'? <>
   <fieldset class="market-filters__group" data-filter-group hidden={!gpsCriteria.some(c=>any(c.key))}><legend>Tier & Ortung</legend>{gpsCriteria.map(c=><label class="market-filters__check" data-filter-control={c.key} data-option-key={c.key} data-option-value="yes" hidden={!visible(c.key,'yes')}><input type="checkbox" name={c.key} value="yes"/><span>{c.key==='smallDog'?'Kleine Hunde':c.key==='largeDog'?'Große Hunde':c.key==='cat'?'Auch für Katzen':c.label}</span><small data-option-count>{count(c.key,'yes')}</small></label>)}</fieldset>
   <fieldset class="market-filters__group" data-filter-group hidden={!['weight','minPrice','budget','totalBudget','initialBudget'].some(any)}><legend>Gewicht & Kosten</legend>{[['weight','Gerätegewicht bis g'],['minPrice','Gerätepreis ab'],['budget','Gerätepreis bis'],['totalBudget','Gerät + Pflichtdienst bis'],['initialBudget','Anfängliche Zahlung bis']].map(([key,label])=><label class="market-filters__number" data-filter-control={key} hidden={!any(key)}>{label}<select name={key}><option value="">Keine Grenze</option>{options.filter(o=>o.key===key).map(o=><option value={o.value} hidden={!visible(o.key,o.value)} data-option-key={key} data-option-value={o.value}>{key==='weight'?o.value+' g':money(o.value)} · {count(key,o.value)} Geräte</option>)}</select></label>)}</fieldset>
   <div data-preference-group hidden></div>

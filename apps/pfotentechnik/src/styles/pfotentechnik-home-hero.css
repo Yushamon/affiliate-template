@@ -38,3 +38,7 @@ main.container.container--home:has([data-home-full-bleed]){width:100%;max-width:
  .pt-home[data-home-full-bleed] .pt-home__hero-signals{margin-top:.75rem;gap:.25rem .65rem;font-size:.65rem;line-height:1.4;font-weight:500;color:#d0dfd8}
  .pt-home[data-home-full-bleed] .pt-home__hero-signals li::before{width:3px;height:3px;flex:none;opacity:.8}
 }
+
+/* The mint closing CTA needs dark text in both themes. */
+.pt-home[data-home-full-bleed] .pt-home__closing .pt-home__button--primary{--pt-color-action-bg:#8adcb0;--pt-color-action-bg-hover:#a3e7c2;--pt-color-action-text:#0b281b;background:#8adcb0;color:#0b281b;-webkit-text-fill-color:#0b281b}
+.pt-home[data-home-full-bleed] .pt-home__closing>.pt-home__eyebrow--inverse{color:#c6e4d3}

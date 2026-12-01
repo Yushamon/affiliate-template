@@ -1,0 +1,670 @@
+{
+  "task": "36.7",
+  "notADeployment": true,
+  "notes": "Scope manifest only. Existing unrelated working-tree changes retained. Private research cache, credentials, runtime status and build output excluded. No new product image assets.",
+  "files": [
+    {
+      "path": "packages/affiliate-core/src/affiliate/networks.mjs",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 1697,
+      "sha256": "e7c97732260463a32203b412f2cf39cff7565bb0ecb9f7ee8b3911cf9fc9a9a3"
+    },
+    {
+      "path": "apps/pfotentechnik/research/accessory-finder-36.7/additional-product-build.json",
+      "scope": "36.7 source/research/test",
+      "bytes": 4912,
+      "sha256": "eea14e9b0778a8d34fe715c981cc278ec32ecad6bfc93a7530b201ce6f4ef470"
+    },
+    {
+      "path": "apps/pfotentechnik/research/accessory-finder-36.7/amazon-identity-evidence.json",
+      "scope": "36.7 source/research/test",
+      "bytes": 7109,
+      "sha256": "61e92c7a497a71e79737c26b1381ef423aa90b63041a6342ae8d9ad2de4e2b8e"
+    },
+    {
+      "path": "apps/pfotentechnik/research/accessory-finder-36.7/image-candidates.json",
+      "scope": "36.7 source/research/test",
+      "bytes": 38065,
+      "sha256": "e5e5d2ca17156ed956946f7fe1d1275f96d5b97d16761b3e952f48e9eced8f04"
+    },
+    {
+      "path": "apps/pfotentechnik/research/accessory-finder-36.7/product-build.json",
+      "scope": "36.7 source/research/test",
+      "bytes": 13725,
+      "sha256": "5bc9e19cbfd8cab4518b6515db2e2335be406a27fd263979755b5a8401566ca9"
+    },
+    {
+      "path": "apps/pfotentechnik/research/accessory-finder-36.7/research-decisions.json",
+      "scope": "36.7 source/research/test",
+      "bytes": 5753,
+      "sha256": "08aa4c54d9e48eae6aa6f0b2d79ddf4b7252366c58575566f97dcea9ad8dd3fa"
+    },
+    {
+      "path": "apps/pfotentechnik/research/accessory-finder-36.7/surepetcare-source-items.json",
+      "scope": "36.7 source/research/test",
+      "bytes": 12844,
+      "sha256": "35570001ec9f23eee8d75cbe6f5138b944bd8eb68057fb7fdcf02b4a11f4a158"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/amazon-evidence.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 1719,
+      "sha256": "c85801120fef22cc44f15b3761d49596efb7ae455afdedff1f87b9fad608ac73"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/build-additional-products.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 19735,
+      "sha256": "c5541ee0cd21b0bf533c002fafd0baf1df791b1d20245838dc0473ca756f3135"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/build-products.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 7980,
+      "sha256": "a59eb17d9b8be0fff0e82782e743926b7006057743fbfc1e3664b6f047742c5f"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/commerce-smoke.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 1632,
+      "sha256": "5fdf160c72adf61a0f988cfa180d33dc2fd884e50ba4aaace7be3d3176dfcb70"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/complete-report.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 7846,
+      "sha256": "c5419e0e14b01bef947681c75477fcb707366387efca6d158500b7a8c088fc08"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/curation.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 12040,
+      "sha256": "950b4d2ca4a1c272846c96be4ea801adf861f66e6facf2bb4ef65bd6c1ba05f5"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/fetch-curated.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 398,
+      "sha256": "e204032a5e7a24ff0a79fae57ccdd4c92c202c14ccbf52560389e3e1316b6547"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/fetch-sources.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 985,
+      "sha256": "a9c68e04e7be54e9d2c41358c26f5c5755d6e972617afa269ddb3a217963ddd7"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/inspect-sources.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 915,
+      "sha256": "f5b2d47e09f519db9522362c28c02e9f59407a8681470e391ad9cdc76dbc89da"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/inspect-surepetcare.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 1226,
+      "sha256": "4b7102a596f7a546d9870cbf63d31c48547ef89815ba96bfad5f1a558ff8bec5"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/lighthouse.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 2983,
+      "sha256": "2df70f6a555fcd7febfd3d37121acbcc8957b9cbacb4e2fca8ca6a1cc2da5112"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/local-smoke.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 714,
+      "sha256": "0bfda6fe2c23d705060f979a0ff0f4713652ff405c5866dd77d00bce73fbfca9"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/protection.py",
+      "scope": "36.7 source/research/test",
+      "bytes": 6643,
+      "sha256": "2ac760198351d42be3bab22bc90fbf8684d01f13ef7e5448cb95e8393e70832a"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/run-regressions.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 991,
+      "sha256": "c8ee7110dfa3692872999f06a41e87dca3f21acf474f3b7136fd0e787c42647d"
+    },
+    {
+      "path": "apps/pfotentechnik/scripts/accessory-finder-36.7/summarize.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 2140,
+      "sha256": "e51b1e7294cc7cfd7ea59adddb45b515ef260fa15acf9b41132cc943f8223e7b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/accessories/AccessoryCard.astro",
+      "scope": "36.7 source/research/test",
+      "bytes": 3344,
+      "sha256": "88e9e03cf2e48c0959cfda8c0c2837020e3077df0eb945623a08a385cdfab8ef"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/accessories/AccessoryProductPage.astro",
+      "scope": "36.7 source/research/test",
+      "bytes": 5130,
+      "sha256": "f3a9c196d25d01f7bf4f9a6d93daae73164b550e3dd19ae7ab376b5da9af4122"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/accessories/DeviceAccessories.astro",
+      "scope": "36.7 source/research/test",
+      "bytes": 1956,
+      "sha256": "fbe9be609cc338622f6faafc3ec138fea1f5794433e7980c6e77e351b1796e54"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/accessories/accessories.css",
+      "scope": "36.7 source/research/test",
+      "bytes": 6851,
+      "sha256": "5ff7dea5cf10ddff45cfd95151e5c351af10b13d96f4c08581f090a90e937465"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/accessories/finderClient.ts",
+      "scope": "36.7 source/research/test",
+      "bytes": 5840,
+      "sha256": "9e2c8261667e4cc615913c96db67b7384ec74894885a7a1de4313300ca35b0c2"
+    },
+    {
+      "path": "apps/pfotentechnik/src/components/market/CategoryDetails.astro",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 5281,
+      "sha256": "3cadb4af883d5338dabc1bc2cfad0470d43047d2cc8e2ddc7fe6253f48ac2385"
+    },
+    {
+      "path": "apps/pfotentechnik/src/config/affiliate-programs.mjs",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 1196,
+      "sha256": "c110aa95a211f5affe012bd723ce6c7429773e5b19346084c96b7a186f839628"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content.config.ts",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 812,
+      "sha256": "6ea035323ebdedb6181a0666fa4c9b7a46d24b130db90d5196b0d7909218fc38"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/catit-pixi-trinkbrunnenfilter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6975,
+      "sha256": "e39d47de26de3ff9f56fe9329b0f02a1a664d9a82d21bddd1b9d4ad6cf29048e"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6916,
+      "sha256": "97cf3c65cf1b7a38a9c905c41d907ca926e43be39a01b92b4071cfd236e086d6"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6255,
+      "sha256": "15f251e63dfa1d453705c92f337c47e1cf1f6f294c427751c0ddebcd06789e1b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5544,
+      "sha256": "404d66552a077a607a52b788189326fca3c3738740ee53f39b4f2f290c1f4ec9"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-electronic-id-disc-310.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6115,
+      "sha256": "2c5a10691e390f5229a5a892c9a83ea9825ec022b9cf13f157d833a8ab57b8be"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-elite-wandverkleidung-308w.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6472,
+      "sha256": "68be77e476dd42809f3261ae719132cf1bcd964a7cacd991ca120b1fd43d1852"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5545,
+      "sha256": "acb37eba2f04ec7d82a4ae21a8b03c014758e7366d08b7d68e4fcaba5c971317"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5940,
+      "sha256": "478055e99270d25def0c10913a2e4d675ee280905091413404c42b3eda76ce00"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6117,
+      "sha256": "cc6a90e8da38c2fea97b15a63dbd32a9a9280b4335f78b27a562ceaa90f7c29a"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5824,
+      "sha256": "57edd29a66fc7437bbc05c38456fd218b049d2329b58d16c992b5c4786c320c9"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 8838,
+      "sha256": "96325fdc4b8daea5932a7047f6c9a5f7ca8a9524d9bf967138f96a34d6ffb871"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6005,
+      "sha256": "6b98384a35c4fe65ebd556cae0801c8489dc3ebca876a58be9e4341b28b08b9a"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c300-pet-feeder.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5610,
+      "sha256": "8117baca26db779e7565bf5a7c3117917b5e2821f7e827d6bc99f90ff605121f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c500-pet-feeder.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5570,
+      "sha256": "79085a667f5afd94cebab7a82aa82fe9981b97ce7e350a7a2effd688c5b9a484"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-power-supply-pet-fountain-948e.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6729,
+      "sha256": "97e31fc9eaabe2c444009e1b750c5147cc4db0cea4bd871d9c41faba681fb1ac"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/closerpets-replacement-pump-pet-fountain-354.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6651,
+      "sha256": "9f3f45be13394d5aa0956a9b182755119d73a973f9e9514fcc7a0960715a6574"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/oneisall-8pcs-carbon-filters-for-dog-water-fountain.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 10708,
+      "sha256": "3fefefac08f44029790b2570615a31b92111050211e12b53a4d4bbd5931f41c2"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6727,
+      "sha256": "43d73b4477708e158832283fd6e527ed0b325ff92552ac35934b46ee87355d5e"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 15759,
+      "sha256": "2dfbc04cad2712a22407a17b4bd3472d93f098b6266db3e040f4b1abd0731c34"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/oneisall-oneisall-7l-dog-water-fountain-pump-replacement.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6500,
+      "sha256": "951b6f77acc1a6b8a4578a554cf0a74e9ab18042d87496f45c85f8a1a9979fd7"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-fountain-cube-c.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 7739,
+      "sha256": "ac5a8b7de1de11196f70c133238f36a8e61074d69ccc1e7ffc98f1946a8b6653"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 8675,
+      "sha256": "d52a4a757d1ae2f408f8f9f762e4a31eca801c0ba6ce46143b2659ffbe299127"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-pet-odor-eliminator-n50-2-0.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 8737,
+      "sha256": "66902697889862976191a3cb33bd9dd37f11d29e62d4ff24e574fec34dcfb617"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-petkit-crystal-litter-set.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6242,
+      "sha256": "a63cb538f7e1a729a7bf9aadce50bab4bf6334cbff89b2a56bfd0e988f6d7992"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-3-0-5-pcs.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 10553,
+      "sha256": "8f1843c1c18da10413bc230b40745ef6464fabcb54e651b6526ee50f585949ff"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-rect.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 9875,
+      "sha256": "097e0dbd969789aaf4d002d5469c827da14dfe4818c1a31135e2bb6cb84d5812"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6598,
+      "sha256": "b350a29265333b249735046410974d031e399204a5fc0c12098b9a72971cf58d"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain-replacement-filter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 9469,
+      "sha256": "1958772eaa64d19ca84f200552955c188842e8e06c06aab0e9e76b74370d4073"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-fountain-replacement-filter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 10496,
+      "sha256": "df6c9278175627bd86263b17c3fd8a80fec06f60f1fb9388fee488392440371d"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-glacier-replacement-filter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 8830,
+      "sha256": "b1a9d520cf1ca98dc1fe7b46227494be1ff5b0a30d06e8b963157b5ea68f8ddf"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-granary-2-trockenmittelbeutel.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 8419,
+      "sha256": "eeb161fb18f0c7f8c7eaa61b28ba18f710272404952905317b78bfee1fec10d8"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-granary-slow-feeder-bowl.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6324,
+      "sha256": "dccb249b61c1e667480c427c8b708ef060c909ffd5ef14c70058a19653e02792"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-luma-abfallbehalter-einlagen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 7691,
+      "sha256": "345937c92c4a07fd272cd7c700b7e6e4fab7c97e69087e88d9a40b4179744b3f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-luma-bodenplatte-fur-teppichboden.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5975,
+      "sha256": "32d7b139e6111d8edef59a2b278635aa0656595e8b065556c06be76d49839b7a"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-aktivkohlefilter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6578,
+      "sha256": "2a7ca76afdd717db5a48ac3147e7586f0f846c35a9079405868c4bb0221db1b1"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-katzenstreumatte.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6002,
+      "sha256": "c9e26d8597a4a2cf2eb4524e384132dd0031d7969b942896c2686c45ea7410a2"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-luma-streu-auffangmatte.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5805,
+      "sha256": "a8da9c61a895b3cec50b4f6f6169710f3b628c4f5c4981f54f827e97317a4c76"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-pet-food-desiccant-bag.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 9684,
+      "sha256": "ece3710f6818a02945995b00f2601d993256c6ac78b5716315c3e5bebade1702"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5977,
+      "sha256": "f8c573fbbf2ba183a7d566451fb61ce5e933234c0ea2993820e9ad3c0caf0b83"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/petlibro-rfid-collar-tag.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5520,
+      "sha256": "7dde4ea908da2fe99b46d2cce45edf8ee38d253277e4124544d255793843c55e"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/philips-paw0010-wasserfilter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5902,
+      "sha256": "0abf38bc8d557d31e09981c5130715ba75b63ebe8000c9efb8524898f3bad7ee"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/slofe3d-surefeed-cover-bar.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5885,
+      "sha256": "310a5e07869745594d7e71bae983bfc34d1307f7c685acf52ed2dafe8fcf2ea4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/slofe3d-surefeed-napfadapter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 11177,
+      "sha256": "68f18fd17b5fb79f2e68d067c5f03f00b9c5c05c50688e655b6de3a98e6ede7e"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/surefeed-connect-halbschalen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 17395,
+      "sha256": "b5ce7d29edb87f80742462d8b46eda8856156cca832550cd00942ed060fa5a82"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/surefeed-edelstahlschalen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5843,
+      "sha256": "d458c268fbfe4481c0994b1eafaff38537514ea59d8cb4a114f9f008d86d3765"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/surefeed-matte.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 10040,
+      "sha256": "8bc134b9e8cdeeb61c855a5095557346e6b0a9e78c74bf5cb4c956ec17aff687"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/surefeed-schalen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 9942,
+      "sha256": "6f900306d2ffc9eeb2ef9109bd438b2b42c9288a9e9df7e0e8eaf73ddf84e280"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/surefeed-split-schalen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 10558,
+      "sha256": "8220ab246bb3843ccd1b3e3c9cc04545312978434847cffc57bde5d0afd11def"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/sureflap-ersatz-kunststoffklappe.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6307,
+      "sha256": "bfaf651d58ffdc67fe24572f8fa4bf2c024b3e292215c842994e7e4a83af0988"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/sureflap-katzenklappen-montageadapter.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 10133,
+      "sha256": "91ae7ab76b1ad206fd0b26b5d7258ff15943dc884b55fddbfedd654a5a229b1b"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/sureflap-katzenklappen-tunnel.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 13224,
+      "sha256": "f7264e73ae907de21ea6e805300f8942eae6aa40889c7b4839c5d0558ea2fa97"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/sureflap-rfid-halsbandanhaenger.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5729,
+      "sha256": "6b8702ce1ec2cb7743a1f70b8fe9fa6fd1fa1f2d2b7fc011b8b2a8dc851beea9"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/surepetcare-hub.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 6372,
+      "sha256": "943475c0e4b1eed7e607b002566b7a53a459217062f77983bbc5656451a29476"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/tractive-cat-6-mini-ladekabel.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 4927,
+      "sha256": "d1e587453360ce4a3b18b87cf1dcf95081040922be07902f5eeed6e283f42865"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/tractive-cat-6-mini-rogz-halsband.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5354,
+      "sha256": "2861cf4de8976ea3335a1775a9ef2d8d14e38fa458a1742fa3f8641d00ff9af1"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/tractive-dog-6-gummiklammern.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5862,
+      "sha256": "5ee6dbbc8723c524c629aa7ab72037265dbb7c84fe1f2c38fdf3756a44f7b890"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/tractive-dog-6-textilklammern.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5409,
+      "sha256": "4c615ce8826af27c4f855040f12a54642ca70380df20b4017c581e59f4ee17eb"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/tractive-dog-6-usb-c-ladekabel.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5657,
+      "sha256": "b280f1cff2fc481fe567a65011d80740fab34134f14f5d827997281d396ee0ea"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/tractive-dog-6-xl-gummiklammern.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5111,
+      "sha256": "217523992bcd83271b540bb67856e6ad035b93fb85417a1d3afb316ceeba5d14"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/weenect-xs-cats-silikonhuellen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5242,
+      "sha256": "fbac9f992a4c86825d1633095bd2cbed8eeb9e7a4d4bdb6e2d2252729be9c37f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/weenect-xs-dogs-silikonhuellen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5444,
+      "sha256": "a68dff2b8e412dae8a7932f8aa8b3f22bf5d79cf960ff520dd4bb43ca6ead497"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/weenect-xs-ladekabel.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5391,
+      "sha256": "c4f5f43149e06a19f7eba8076d31ab902877c78e7145431385c057e02066247f"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/weenect-xt-klettverschluesse.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5342,
+      "sha256": "5e61a83706ce8b1c85c6374279fe769a2ed34547d0f9281034cf69a5347f8fab"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/weenect-xt-ladekabel.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5126,
+      "sha256": "61e3c2b9024598774ecacf3bf2f372f131e8fc63dbded0a0bfcef203feece445"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/products/weenect-xt-silikonhuellen.md",
+      "scope": "36.7 source/research/test",
+      "bytes": 5063,
+      "sha256": "e1798b751c958d47a60192a3f4188d30c415003449ff7864e6aca9aad093dc67"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/schema/accessory.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 1555,
+      "sha256": "47fa15ce49896e9ce6ca5260db7b61e8590926c120e1034dda51b5d57a3e5384"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/schema/consumables.mjs",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 6352,
+      "sha256": "e7609ec3c994c6ab0f0d47cd3764e46335a020467221e691fab507966369366c"
+    },
+    {
+      "path": "apps/pfotentechnik/src/content/schema/product.ts",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 31914,
+      "sha256": "d13ac8feae3c1a9593ac3435818f4d0048a674259ee31324638cc7e0088d8f67"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/accessories.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 6288,
+      "sha256": "c8137ecb50d1b7000fd4b074963322f363b45a90ae0d128a6d4d86d81be208f4"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/accessoryCompatibility.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 1916,
+      "sha256": "185723e426dd2f7b33dd6ceb62689f824817f3adc337fa5a4e099e146e9c2fd1"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/content/registry.ts",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 11693,
+      "sha256": "c67700e1c14d89f05ca5b4c234fa576cca7c555c2100a8c38aa0d02d677bce82"
+    },
+    {
+      "path": "apps/pfotentechnik/src/domain/market/buildCategoryProduct.mjs",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 10774,
+      "sha256": "52b4edd726f8af52ca4ec7d0f173f4c78b6261ed427363c5d1d5c94523035283"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/price-intelligence/commerce-refresh.mjs",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 6466,
+      "sha256": "0a2102ef02cf623798d5ace99831a6161522f97eb825a11cf8f751d58bdb90cc"
+    },
+    {
+      "path": "apps/pfotentechnik/src/lib/price-intelligence/service.mjs",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 28314,
+      "sha256": "869ff9d890a03be8db1009f824e02906f0702fea2a87d84afed3b6fed070145a"
+    },
+    {
+      "path": "apps/pfotentechnik/src/pages/produkt/[product].astro",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 531,
+      "sha256": "991ab0f2e31612a0cb9532f44f9e2287434e322a3b87a15ae0eeb7135bf8ede1"
+    },
+    {
+      "path": "apps/pfotentechnik/src/pages/produkt/_DevicePage.astro",
+      "scope": "36.7 source/research/test",
+      "bytes": 15743,
+      "sha256": "abcc33a9d1aa1794af20a5ba3499900ffbfe28395992fd4672cb6a8f32d9c70c"
+    },
+    {
+      "path": "apps/pfotentechnik/src/pages/vergleiche/[comparison].astro",
+      "scope": "Shared source: review accessory-specific edits alongside existing 36.6 changes",
+      "bytes": 10736,
+      "sha256": "fc648ec1c93adee032ecda383eca638d2b43a7d42cf42174fa2da75be2bd95f2"
+    },
+    {
+      "path": "apps/pfotentechnik/src/pages/zubehoer.astro",
+      "scope": "36.7 source/research/test",
+      "bytes": 5691,
+      "sha256": "a7c4d0e3ffd359e76525f0ecde94b12b2b9ac775d8167e54eed5acfe6eb7faaa"
+    },
+    {
+      "path": "apps/pfotentechnik/test/accessory-finder-36.7.browser.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 13984,
+      "sha256": "3eb3dcaa36a0262912d27f0c239310d6adf06c8631c02690189761fee9d50152"
+    },
+    {
+      "path": "apps/pfotentechnik/test/accessory-finder-36.7.test.mjs",
+      "scope": "36.7 source/research/test",
+      "bytes": 10022,
+      "sha256": "30f9bcaa139f6e631d35d2af7929e3f171b7c77e384f391890889601b860c991"
+    }
+  ],
+  "evidenceDirectories": [
+    "reports/accessory-finder-36.7"
+  ]
+}

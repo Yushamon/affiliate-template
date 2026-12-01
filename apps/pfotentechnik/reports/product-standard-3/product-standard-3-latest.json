@@ -1,15 +1,15 @@
 {
   "version": "25.3.6",
-  "generatedAt": "2026-11-23T12:11:00.421Z",
+  "generatedAt": "2026-12-01T07:18:31.947Z",
   "summary": {
-    "products": 110,
+    "products": 175,
     "blocked": 0,
-    "needsWork": 17,
+    "needsWork": 82,
     "good": 3,
     "strong": 90,
     "errors": 0,
-    "warnings": 69,
-    "info": 185
+    "warnings": 264,
+    "info": 250
   },
   "products": [
     {
@@ -448,6 +448,694 @@
       ]
     },
     {
+      "slug": "catit-pixi-trinkbrunnenfilter",
+      "file": "apps/pfotentechnik/src/content/products/catit-pixi-trinkbrunnenfilter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-3-stage-filter-cartridges-pet-fountain-4-pack",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-electronic-id-disc-310",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-electronic-id-disc-310.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-elite-wandverkleidung-308w",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-elite-wandverkleidung-308w.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-ice-pack-c300-pet-feeder",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c300-pet-feeder.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-ice-pack-c500-pet-feeder",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c500-pet-feeder.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-power-supply-pet-fountain-948e",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-power-supply-pet-fountain-948e.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "closerpets-replacement-pump-pet-fountain-354",
+      "file": "apps/pfotentechnik/src/content/products/closerpets-replacement-pump-pet-fountain-354.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
       "slug": "enabot-rola-mini",
       "file": "apps/pfotentechnik/src/content/products/enabot-rola-mini.md",
       "category": "{ key:",
@@ -620,6 +1308,178 @@
       ]
     },
     {
+      "slug": "oneisall-8pcs-carbon-filters-for-dog-water-fountain",
+      "file": "apps/pfotentechnik/src/content/products/oneisall-8pcs-carbon-filters-for-dog-water-fountain.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement",
+      "file": "apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement",
+      "file": "apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "oneisall-oneisall-7l-dog-water-fountain-pump-replacement",
+      "file": "apps/pfotentechnik/src/content/products/oneisall-oneisall-7l-dog-water-fountain-pump-replacement.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
       "slug": "pawfit-3",
       "file": "apps/pfotentechnik/src/content/products/pawfit-3.md",
       "category": "{ key:",
@@ -663,6 +1523,694 @@
       ]
     },
     {
+      "slug": "petkit-fountain-cube-c",
+      "file": "apps/pfotentechnik/src/content/products/petkit-fountain-cube-c.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro",
+      "file": "apps/pfotentechnik/src/content/products/petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petkit-pet-odor-eliminator-n50-2-0",
+      "file": "apps/pfotentechnik/src/content/products/petkit-pet-odor-eliminator-n50-2-0.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petkit-petkit-crystal-litter-set",
+      "file": "apps/pfotentechnik/src/content/products/petkit-petkit-crystal-litter-set.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petkit-petkit-filter-unit-3-0-5-pcs",
+      "file": "apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-3-0-5-pcs.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petkit-petkit-filter-unit-rect",
+      "file": "apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-rect.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs",
+      "file": "apps/pfotentechnik/src/content/products/petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-capsule-dog-fountain-replacement-filter",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain-replacement-filter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-fountain-replacement-filter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-glacier-replacement-filter",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-glacier-replacement-filter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-granary-2-trockenmittelbeutel",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-granary-2-trockenmittelbeutel.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-granary-slow-feeder-bowl",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-granary-slow-feeder-bowl.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-luma-abfallbehalter-einlagen",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-abfallbehalter-einlagen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-luma-bodenplatte-fur-teppichboden",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-bodenplatte-fur-teppichboden.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-luma-ersatz-aktivkohlefilter",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-aktivkohlefilter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-luma-ersatz-katzenstreumatte",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-katzenstreumatte.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
       "slug": "petlibro-luma-smart-litter-box",
       "file": "apps/pfotentechnik/src/content/products/petlibro-luma-smart-litter-box.md",
       "category": "{ key:",
@@ -683,6 +2231,221 @@
           "severity": "warning",
           "code": "SPECS_THIN",
           "message": "Nur 0 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-luma-streu-auffangmatte",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-luma-streu-auffangmatte.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-pet-food-desiccant-bag",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-pet-food-desiccant-bag.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-polar-stainless-steel-food-bowl-2",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "petlibro-rfid-collar-tag",
+      "file": "apps/pfotentechnik/src/content/products/petlibro-rfid-collar-tag.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 2,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 2 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "philips-paw0010-wasserfilter",
+      "file": "apps/pfotentechnik/src/content/products/philips-paw0010-wasserfilter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
           "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
         },
         {
@@ -769,6 +2532,1038 @@
           "severity": "warning",
           "code": "SPECS_THIN",
           "message": "Nur 0 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "slofe3d-surefeed-cover-bar",
+      "file": "apps/pfotentechnik/src/content/products/slofe3d-surefeed-cover-bar.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "slofe3d-surefeed-napfadapter",
+      "file": "apps/pfotentechnik/src/content/products/slofe3d-surefeed-napfadapter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "surefeed-connect-halbschalen",
+      "file": "apps/pfotentechnik/src/content/products/surefeed-connect-halbschalen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "surefeed-edelstahlschalen",
+      "file": "apps/pfotentechnik/src/content/products/surefeed-edelstahlschalen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "surefeed-matte",
+      "file": "apps/pfotentechnik/src/content/products/surefeed-matte.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "surefeed-schalen",
+      "file": "apps/pfotentechnik/src/content/products/surefeed-schalen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "surefeed-split-schalen",
+      "file": "apps/pfotentechnik/src/content/products/surefeed-split-schalen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "sureflap-ersatz-kunststoffklappe",
+      "file": "apps/pfotentechnik/src/content/products/sureflap-ersatz-kunststoffklappe.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "sureflap-katzenklappen-montageadapter",
+      "file": "apps/pfotentechnik/src/content/products/sureflap-katzenklappen-montageadapter.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "sureflap-katzenklappen-tunnel",
+      "file": "apps/pfotentechnik/src/content/products/sureflap-katzenklappen-tunnel.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "sureflap-rfid-halsbandanhaenger",
+      "file": "apps/pfotentechnik/src/content/products/sureflap-rfid-halsbandanhaenger.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "surepetcare-hub",
+      "file": "apps/pfotentechnik/src/content/products/surepetcare-hub.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "tractive-cat-6-mini-ladekabel",
+      "file": "apps/pfotentechnik/src/content/products/tractive-cat-6-mini-ladekabel.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "tractive-cat-6-mini-rogz-halsband",
+      "file": "apps/pfotentechnik/src/content/products/tractive-cat-6-mini-rogz-halsband.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "tractive-dog-6-gummiklammern",
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-gummiklammern.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "tractive-dog-6-textilklammern",
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-textilklammern.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "tractive-dog-6-usb-c-ladekabel",
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-usb-c-ladekabel.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "tractive-dog-6-xl-gummiklammern",
+      "file": "apps/pfotentechnik/src/content/products/tractive-dog-6-xl-gummiklammern.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "weenect-xs-cats-silikonhuellen",
+      "file": "apps/pfotentechnik/src/content/products/weenect-xs-cats-silikonhuellen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "weenect-xs-dogs-silikonhuellen",
+      "file": "apps/pfotentechnik/src/content/products/weenect-xs-dogs-silikonhuellen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "weenect-xs-ladekabel",
+      "file": "apps/pfotentechnik/src/content/products/weenect-xs-ladekabel.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "weenect-xt-klettverschluesse",
+      "file": "apps/pfotentechnik/src/content/products/weenect-xt-klettverschluesse.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "weenect-xt-ladekabel",
+      "file": "apps/pfotentechnik/src/content/products/weenect-xt-ladekabel.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
+          "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
+        },
+        {
+          "severity": "warning",
+          "code": "STRENGTHS_THIN",
+          "message": "Nur 0 Stärken hinterlegt.",
+          "recommendation": "Mindestens zwei belastbare Stärken ergänzen."
+        },
+        {
+          "severity": "warning",
+          "code": "WEAKNESSES_MISSING",
+          "message": "Keine klare Schwäche hinterlegt.",
+          "recommendation": "Mindestens eine reale Einschränkung ergänzen."
+        },
+        {
+          "severity": "info",
+          "code": "COMMUNITY_EMPTY",
+          "message": "Noch keine strukturierten Community-Muster hinterlegt.",
+          "recommendation": "Nur bei belastbarer Mehrquellen-Auswertung ergänzen."
+        }
+      ]
+    },
+    {
+      "slug": "weenect-xt-silikonhuellen",
+      "file": "apps/pfotentechnik/src/content/products/weenect-xt-silikonhuellen.md",
+      "category": "key: zubehoer",
+      "score": 70,
+      "status": "needs-work",
+      "metrics": {
+        "specs": 1,
+        "strengths": 0,
+        "weaknesses": 0,
+        "faq": 0,
+        "evidenceCount": 2,
+        "communityInsights": 0,
+        "decisionFacts": 0,
+        "purchaseMistakes": 0
+      },
+      "findings": [
+        {
+          "severity": "warning",
+          "code": "SPECS_THIN",
+          "message": "Nur 1 technische Daten hinterlegt.",
           "recommendation": "Mindestens vier kaufrelevante Spezifikationen pflegen."
         },
         {

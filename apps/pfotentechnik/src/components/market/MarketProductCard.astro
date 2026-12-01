@@ -1,5 +1,6 @@
 ---
 import './feeder-card.css';
+import CategoryDetails from './CategoryDetails.astro';
 import MarketMerchantOffer from './MarketMerchantOffer.astro';
 import GpsCostSummary from './GpsCostSummary.astro';
 import GpsTariffs from './GpsTariffs.astro';
@@ -7,47 +8,50 @@ import {premiumGpsFeatures} from '../../domain/market/gpsPresentation.mjs';
 import ProductScore from '@affiliate-core/components/ProductScore.astro';
 import OptimizedImage from '@affiliate-core/components/OptimizedImage.astro';
 import {feederFeatureRows,feederProfile,primaryMarketOffer,visibleMarketService,marketModelName,marketCaution} from '../../domain/market/presentation.mjs';
-const {product:p}=Astro.props;
-const gps=p.kind==='gps';
+const {product:p,priority=p.editorialOrder===0}=Astro.props;
+const gps=p.kind==='gps',category=['fountain','litter','flap','camera'].includes(p.kind),compact=gps||category;
 const gpsFeatures=gps?premiumGpsFeatures(p):null;
-const primary=primaryMarketOffer(p),features=gps?gpsFeatures.rows:feederFeatureRows(p);
+const primary=primaryMarketOffer(p),features=category?p.features:gps?gpsFeatures.rows:feederFeatureRows(p);
 const publicSources=(p.sources??[]).filter(s=>!new URL(s).pathname.endsWith('.js'));
-const service=gps?null:visibleMarketService(p),caution=gps?p.caution:marketCaution(p);
+const service=compact?null:visibleMarketService(p),caution=compact?p.caution:marketCaution(p);
 const money=(v:number)=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(v);
 const date=(v:string)=>new Date(v).toLocaleDateString('de-DE');
 ---
 <article class="market-card" data-market-card data-product-kind={p.kind} data-slug={p.slug} aria-labelledby={`model-${p.slug}`}>
   <a class="market-card__image" href={p.href} data-market-details aria-label={`${p.title}: Produktdetails öffnen`}>
-    {p.image?<OptimizedImage src={p.image.src} alt={p.image.alt??p.title} width={360} height={320} widths={[135,210,360]} sizes="(max-width: 767px) 122px, (max-width: 1199px) 135px, 210px" priority={p.editorialOrder===0} fit="contain" loading={p.editorialOrder===0?'eager':'lazy'} />:<div class="market-card__missing">Produktbild<br/>nicht verfügbar</div>}
+    {p.image?<OptimizedImage src={p.image.src} alt={p.image.alt??p.title} width={360} height={320} widths={[135,210,360]} sizes="(max-width: 767px) 122px, (max-width: 1199px) 135px, 210px" priority={priority} fit="contain" loading={priority?'eager':'lazy'} />:<div class="market-card__missing">Produktbild<br/>nicht verfügbar</div>}
   </a>
   <div class="market-card__body">
   <div class="market-card__decision">
     <div class="market-card__identity"><span>{p.manufacturer??'Produkt im Datencheck'}</span></div>
     <div class="market-card__name">
     <h2 id={`model-${p.slug}`}><a href={p.href} data-market-details aria-label={`${p.title}: Produktdetails öffnen`}>{marketModelName(p)}</a></h2>
-    {gps&&p.score!=null&&<ProductScore value={p.score} scale={100} variant="mark" linkMethodology/>}
+    {compact&&p.score!=null&&<ProductScore value={p.score} scale={100} variant="mark" linkMethodology/>}
     </div>
-    <p class="market-card__profile">{gps?p.speciesLabel:feederProfile(p)}</p>
+    <p class="market-card__profile">{category?p.profile:gps?p.speciesLabel:feederProfile(p)}</p>
     <p class="market-card__fit" data-fit-summary hidden></p>
   </div>
-  <dl class="market-card__features">{features.map(f=><div data-known={String(f.known)}><dt>{f.label}</dt><dd aria-label={f.known?undefined:`${f.label}: nicht bestätigt`}>{f.known?f.value:'—'}</dd></div>)}{!gps&&p.score!=null&&<div class="market-card__rating"><dt class="market-card__sr">Redaktionelle Bewertung</dt><dd><ProductScore value={p.score} scale={100} variant="mark" linkMethodology/></dd></div>}{gps&&gpsFeatures.condition&&<div class="market-card__battery-context"><dt>Herstellerbedingung</dt><dd>{gpsFeatures.condition}</dd></div>}</dl>
+  <dl class="market-card__features">{features.map(f=><div data-known={String(f.known)}><dt>{f.label}</dt><dd aria-label={f.known?undefined:`${f.label}: nicht bestätigt`}>{f.known?(category&&f.label!=='Katzengewicht'&&f.value.length>80?f.value.slice(0,77)+'…':f.value):'—'}</dd></div>)}{!compact&&p.score!=null&&<div class="market-card__rating"><dt class="market-card__sr">Redaktionelle Bewertung</dt><dd><ProductScore value={p.score} scale={100} variant="mark" linkMethodology/></dd></div>}{gps&&gpsFeatures.condition&&<div class="market-card__battery-context"><dt>Herstellerbedingung</dt><dd>{gpsFeatures.condition}</dd></div>}</dl>
   <p class="market-card__limit" hidden={!caution}><span>Beachten</span> {caution}</p>
   </div>
   <div class="market-card__offer">
-    {gps&&<p class="market-card__price-caption">Gerätepreis{primary?` · ${primary.label}`:""}</p>}
-    <p class:list={["market-card__price",p.purchase==null&&"market-card__price--unconfirmed"]}>{p.purchase!=null?money(p.purchase):p.historicalPrice!=null?money(p.historicalPrice):gps?"Beim Händler prüfen":primary?"Preis direkt beim Händler":""}</p>
-    {!gps&&<p class="market-card__merchant">{primary?`bei ${primary.label}`:''}</p>}
-    {!gps&&<p class="market-card__running" hidden={!service}>{service}</p>}
+    {compact&&<p class="market-card__price-caption">Gerätepreis{primary?` · ${primary.label}`:""}</p>}
+    <p class:list={["market-card__price",p.purchase==null&&"market-card__price--unconfirmed"]}>{p.purchase!=null?money(p.purchase):p.historicalPrice!=null?money(p.historicalPrice):compact?"Beim Händler prüfen":primary?"Preis direkt beim Händler":""}</p>
+    {!compact&&<p class="market-card__merchant">{primary?`bei ${primary.label}`:''}</p>}
+    {!compact&&<p class="market-card__running" hidden={!service}>{service}</p>}
     {gps&&<><GpsCostSummary product={p}/><button type="button" class="gps-tariff-toggle" data-card-disclosure={`tariffs-${p.slug}`} aria-controls={`tariffs-${p.slug}`} aria-expanded="false" hidden>Tarif & Kosten <span aria-hidden="true">⌄</span></button></>}
-    {!gps&&<MarketMerchantOffer product={p} primary={primary}/>}
+    {category&&<button type="button" class="gps-tariff-toggle" data-card-disclosure={`category-${p.slug}`} aria-controls={`category-${p.slug}`} aria-expanded="false" hidden>Voraussetzungen & Kosten <span aria-hidden="true">⌄</span></button>}
+    {!compact&&<MarketMerchantOffer product={p} primary={primary}/>}
 
   </div>
-  {gps&&<><GpsTariffs product={p}/><MarketMerchantOffer product={p} primary={primary} gps={true}/></>}
-  <div class="market-card__footer">{gps&&<button type="button" class="gps-reason-toggle" data-card-disclosure={`reasons-${p.slug}`} aria-controls={`reasons-${p.slug}`} aria-expanded="false" hidden>Warum dieses Gerät? <span aria-hidden="true">⌄</span></button>}<button type="button" data-market-compare={p.slug} aria-pressed="false" hidden><span aria-hidden="true">+</span> Vergleichen</button></div>
-  <details class="market-card__why" id={`reasons-${p.slug}`} data-card-disclosure-panel={gps?true:undefined} data-market-why>
+  {category&&<CategoryDetails product={p}/>}
+  {gps&&<GpsTariffs product={p}/>}
+  {compact&&<MarketMerchantOffer product={p} primary={primary} gps={true}/>}
+  <div class="market-card__footer">{compact&&<button type="button" class="gps-reason-toggle" data-card-disclosure={`reasons-${p.slug}`} aria-controls={`reasons-${p.slug}`} aria-expanded="false" hidden>Warum dieses Gerät? <span aria-hidden="true">⌄</span></button>}<button type="button" data-market-compare={p.slug} aria-pressed="false" hidden><span aria-hidden="true">+</span> Vergleichen</button></div>
+  <details class="market-card__why" id={`reasons-${p.slug}`} data-card-disclosure-panel={compact?true:undefined} data-market-why>
     <summary><span>Warum dieses Gerät?</span></summary>
     <div class="market-card__explanation"><p>{p.reason}</p>{p.score!=null&&<p>Redaktioneller Score: <strong>{p.score}/100</strong>. Die persönliche Eignung wird unabhängig davon anhand deiner Anforderungen eingeordnet.</p>}<div data-fit-checks></div><h3>Was das im Alltag bedeutet</h3><dl>{p.decisionFacts.map(f=><div><dt>{f.label}: {f.value}</dt><dd>{f.consequence}</dd></div>)}</dl>
-    {gps?<><h3>Ortung und Laufzeit einordnen</h3><p>{p.technology}. {p.batteryLabel} · {p.batteryCondition}. Herstellerangaben sind keine von uns gemessenen Alltagslaufzeiten.</p><p>Befestigung: {p.attachment??'vor Kauf prüfen'} · Abmessungen: {p.dimensions??'nicht dokumentiert'} · Laden: {p.charging??'nicht dokumentiert'}.</p><p>{p.technology.includes('VHF')?'VHF benötigt ein kompatibles Handgerät und funktioniert innerhalb der tatsächlichen Funkreichweite. Ein fehlendes Abo macht dieses System nicht zum gleichwertigen Smartphone-Tracker.':'Fernortung benötigt passende Mobilfunk- und Satellitenabdeckung. WLAN und Bluetooth sind je nach Modell zusätzliche Funktionen, keine Garantie für flächendeckende Ortung.'}</p><p>Tarifleistungen gelten nur für das gewählte Angebot. Familienfreigabe, Ausland und zusätzliche Live-Funktionen nicht aus dem Gerätenamen ableiten.</p></>:<>    <h3>Kosten vor dem Kauf prüfen</h3><p>{service?p.serviceLabel:"Ob zusätzliche Dienste Kosten verursachen, können wir für diese Variante nicht bestätigen. Prüfe die Anbieterbedingungen."} Für einen Kostenvergleich über mehrere Jahre berücksichtige auch Strom, Batterien und benötigtes Verbrauchsmaterial.</p><p>Portionssteuerung: {p.facts.portion}.</p>{p.minimum12!=null&&<p>{money(p.minimum12)} belegte Mindestkosten für ein Jahr, nur Gerät und verpflichtender digitaler Dienst; keine vollständigen Gesamtkosten.</p>}
+    {category?<p>Die technischen Bedingungen und Kosten stehen in der Detailansicht „Voraussetzungen & Kosten“. Die vollständige redaktionelle Einordnung findest du im Produktcheck.</p>:gps?<><h3>Ortung und Laufzeit einordnen</h3><p>{p.technology}. {p.batteryLabel} · {p.batteryCondition}. Herstellerangaben sind keine von uns gemessenen Alltagslaufzeiten.</p><p>Befestigung: {p.attachment??'vor Kauf prüfen'} · Abmessungen: {p.dimensions??'nicht dokumentiert'} · Laden: {p.charging??'nicht dokumentiert'}.</p><p>{p.technology.includes('VHF')?'VHF benötigt ein kompatibles Handgerät und funktioniert innerhalb der tatsächlichen Funkreichweite. Ein fehlendes Abo macht dieses System nicht zum gleichwertigen Smartphone-Tracker.':'Fernortung benötigt passende Mobilfunk- und Satellitenabdeckung. WLAN und Bluetooth sind je nach Modell zusätzliche Funktionen, keine Garantie für flächendeckende Ortung.'}</p><p>Tarifleistungen gelten nur für das gewählte Angebot. Familienfreigabe, Ausland und zusätzliche Live-Funktionen nicht aus dem Gerätenamen ableiten.</p></>:<>    <h3>Kosten vor dem Kauf prüfen</h3><p>{service?p.serviceLabel:"Ob zusätzliche Dienste Kosten verursachen, können wir für diese Variante nicht bestätigen. Prüfe die Anbieterbedingungen."} Für einen Kostenvergleich über mehrere Jahre berücksichtige auch Strom, Batterien und benötigtes Verbrauchsmaterial.</p><p>Portionssteuerung: {p.facts.portion}.</p>{p.minimum12!=null&&<p>{money(p.minimum12)} belegte Mindestkosten für ein Jahr, nur Gerät und verpflichtender digitaler Dienst; keine vollständigen Gesamtkosten.</p>}
     </>}
     {p.offers.filter(o=>o!==primary).map(o=><p><a href={o.href} rel={o.rel} target={o.target} data-market-merchant>{o.cta}</a>{o.price!=null&&<span> · {money(o.price)} (Stand {date(o.checkedAt)})</span>}</p>)}
     {publicSources.length>0&&<><h3>Vorhandene Quellen</h3><ul>{publicSources.map((s:string)=><li><a href={s} target="_blank" rel="noopener noreferrer">{new URL(s).hostname}: Herstellerinformation</a></li>)}</ul></>}

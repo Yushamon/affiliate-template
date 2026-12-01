@@ -1,8 +1,8 @@
 {
   "version": "24.1.2",
-  "generatedAt": "2026-11-23T12:10:58.870Z",
+  "generatedAt": "2026-12-01T07:18:29.467Z",
   "mode": "source-only",
-  "sourceFilesScanned": 130,
+  "sourceFilesScanned": 147,
   "distAvailable": true,
   "distFilesScanned": 0,
   "rawDistFindings": 0,
@@ -15,13 +15,22 @@
       "severity": "info",
       "code": "IMAGE_ALT_EMPTY_DECORATIVE",
       "message": "Leerer Alt-Text. Das Bild wird als dekorativ oder redundant behandelt."
+    },
+    {
+      "scope": "source",
+      "file": "apps/pfotentechnik/src/pages/zubehoer.astro",
+      "line": 17,
+      "tag": "<img alt=\"\" width=\"90\" height=\"80\" data-device-image/>",
+      "severity": "info",
+      "code": "IMAGE_ALT_EMPTY_DECORATIVE",
+      "message": "Leerer Alt-Text. Das Bild wird als dekorativ oder redundant behandelt."
     }
   ],
   "summary": {
-    "total": 1,
+    "total": 2,
     "errors": 0,
-    "info": 1,
-    "source": 1,
+    "info": 2,
+    "source": 2,
     "distRaw": 0,
     "distUnique": 0,
     "missing": 0

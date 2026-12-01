@@ -1,0 +1,36 @@
+{
+  "scope": "36.7 — real product research; no new API authorization, indexing requests, commit, push or deployment",
+  "imageRights": [
+    {"source":"https://www.catit.com/imprint/","result":"Published copyright restriction; no permission for commercial reuse of accessory photographs established."},
+    {"source":"https://de.petlibro.com/","result":"Existing AWIN program is configured. Public store photos and a public affiliate-program description do not establish an applicable right to download these accessory assets. No approved DE product-feed image grant was found locally."},
+    {"source":"https://tractive.com/en/pr/press","result":"Retrieved official publisher asset library. Available images are logos, trackers, app screens and pets; no matching accessory photographs for the researched clips, cables or collars were identified."},
+    {"source":"https://www.petkit-eu.com/","result":"Official accessory images identified; no applicable image reuse permission verified."},
+    {"source":"https://www.surepetcare.com/de-de/zubehoer","result":"Images mapped to exact official SKUs; public accessibility is not treated as image reuse permission."},
+    {"source":"https://eu.oneisall.com/","result":"Product images identified in official catalog; no applicable reuse grant established."},
+    {"source":"https://www.weenect.com/de/de/zubehor/","result":"Accessory photos on official collection; no applicable reuse grant established."},
+    {"source":"https://slofe3d.de/collections/pet-supplies","result":"Third-party maker's product photos identified; no applicable reuse grant established."},
+    {"source":"Amazon.de and existing Creators API configuration","result":"Concrete ASIN pages researched through ordinary public retrieval. No image download license inferred; known AssociateNotEligible access status preserved, no new API probe or CAPTCHA bypass."}
+  ],
+  "rejectedOrUnresolvedMappings": [
+    {"identity":"PETLIBRO Granary 2 desiccant","decision":"Draft Granary 2 main-device relation removed from public catalog; published Granary 2 Vision retained. Manufacturer says two pouches per 14-day change, but exact units inside the offered packages remain unconfirmed; no recurring cost quote."},
+    {"identity":"PETKIT RECT / P4171","decision":"Current official scope explicitly names Eversweet MAX Cordless. MAX 2 UVC relation omitted pending an exact current manufacturer confirmation."},
+    {"identity":"PETKIT N60 / Max Pro 2","decision":"Source names Purobot Max Pro and Ultra; these names do not prove compatibility with the published Max Pro 2. Not published as a confirmed accessory for that model."},
+    {"identity":"SureFlap Connect tunnel","decision":"Regional official catalogs disagree: German page includes cat-flap tunnels in Connect section while descriptive text omits Connect; US catalog presents different tunnel relationships. No confirmed Connect tunnel relation published."},
+    {"identity":"Amazon B004Q5PK8W","decision":"Product title suggests SureFlap adapter, but detailed manufacturer/model fields name SEGULA/351923. No exact original-accessory offer mapping published."},
+    {"identity":"Amazon B0BK923TZY","decision":"Title suggests PETKIT filter 3.0, but detailed model W5-Lv is not established as the exact P4161 variant. Kept out of confirmed original SKU mapping."},
+    {"identity":"Amazon B005NGT2GO","decision":"Brown SureFlap adapter is a plausible candidate; exact current official SKU/GTIN match not established strongly enough for publication."},
+    {"identity":"Oneisall 2-l accessories","decision":"Official 2-l accessory products found. Existing published devices include 2.2-l and 3.2-l models; capacity/name similarity is insufficient, so no relation inferred."},
+    {"identity":"PETLIBRO Luma waste liners","decision":"Official source shows 2/12 packages and a 20-piece specification without sufficiently unambiguous per-offer correspondence. Pack counts are not converted into individual liners; no unit cost or recurring amount invented."},
+    {"identity":"Cat Mate monthly filter replacement","decision":"Monthly wording is not converted into an asserted fixed 30-day manufacturer interval."}
+  ],
+  "coverageLimits": {
+    "fountains":"16 identities: exact shapes/generations and electrical mappings required. Unpublished 2-l devices, contradictory Max relations and unverified regional revisions excluded. Packs/colors consolidated.",
+    "feeders":"21 identities, including real original replacement bowls and two documented third-party accessory identities. No fictional tests or food-safety equivalence claims.",
+    "litterBoxes":"9 identities: Luma and documented PETKIT items. Purobot Ultra and Max Pro alone do not justify mapping to Max Pro 2; specialist litter is model-bound.",
+    "gps":"12 identities, exact DOG 6 / DOG 6 XL / CAT 6 Mini / XS / XT relations; XS Cats/Dogs accessories explicitly conditional where the existing XS main identity covers both.",
+    "catFlaps":"7 identities; serial-number conditions retained. Conflicting tunnel and unverified electrical/mechanical revisions excluded.",
+    "prices":"Fresh catalog snapshots use verified EUR store currency. 41 accessory products have an automatic existing commerce source. Manual-only manufacturer observations remain editable in the existing admin and are not sent through an unsupported automatic parser.",
+    "images":"0 new accessory photos published; source and rights investigation performed. Existing main-device photos remain available for model identification. No fake product photos or assumed licenses.",
+    "accounts":"Optional My Devices storage omitted; finder operates without account, tracking or new localStorage entries. Hash selection stays local to the URL."
+  }
+}

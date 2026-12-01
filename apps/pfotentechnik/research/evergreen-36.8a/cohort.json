@@ -1,0 +1,603 @@
+{
+  "name": "36.8A Evergreen",
+  "actualPublicReleaseDate": null,
+  "observationWindowsDays": [
+    14,
+    28,
+    56,
+    90
+  ],
+  "metricsSeparate": [
+    "bingImpressions",
+    "bingClicks",
+    "bingCtr",
+    "googleImpressions",
+    "googleClicks",
+    "googleIndexing",
+    "merchantClicks"
+  ],
+  "enhancedPages": [
+    {
+      "id": "E03",
+      "url": "/futtermenge-katze/",
+      "changeType": "expanded",
+      "change": "Lokaler Energieumrechner nach dem unveränderten Artikel, keine neue URL.",
+      "actualNewReleaseDate": null,
+      "existingDemand": {
+        "impressions": 1048,
+        "clicks": 36,
+        "source": "Bing PageTrafficReport 2026-11-30"
+      },
+      "queries": [
+        {
+          "Keyword": "mischfütterung katze tabelle",
+          "Impressions": "11",
+          "Clicks": "1",
+          "CTR": "9.09%",
+          "Avg. Position": "2.8181727272727275"
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "url": "/welche-portionsgroesse-ist-richtig/",
+      "changeType": "expanded",
+      "change": "Lokale Kalibrierungshilfe nach dem unveränderten Artikel, keine neue URL.",
+      "actualNewReleaseDate": null,
+      "queries": []
+    }
+  ],
+  "pages": [
+    {
+      "id": "E01",
+      "group": "A",
+      "slug": "katzentrinkbrunnen-pumpe-laeuft-nicht",
+      "file": "src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md",
+      "url": "/katzentrinkbrunnen-pumpe-laeuft-nicht/",
+      "intent": "Pumpe still, schwacher Durchfluss oder sporadischer Betrieb? Wasserweg, Stromversorgung und zugängliche Pumpenteile sicher unterscheiden.",
+      "cluster": "trinkbrunnen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "pump",
+        "flow",
+        "steel"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/pumpe-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/pumpe-schema.svg",
+      "words": 424,
+      "changeType": "new",
+      "editorialValue": "Stelle zuerst einen Wassernapf bereit. Prüfe, ob die Pumpe still ist oder nur kein Wasser fördert. Vor jedem Öffnen alle Stromquellen trennen. Wasserstand, korrekter Sitz und zugängliche Verstopfungen kommen vor einem Ersatzteilkauf.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "katzentrinkbrunnen trixie pumpe defekt",
+            "Impressions": "4",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "6"
+          },
+          {
+            "Keyword": "katzenbrunnen pumpe geht manchmal nicht",
+            "Impressions": "2",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "5.5"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/pumpe-katzentrinkbrunnen-reinigen/",
+        "/kalk-katzentrinkbrunnen-entfernen/",
+        "/biofilm-im-katzentrinkbrunnen/",
+        "/zubehoer/",
+        "/produkt/closerpets-replacement-pump-pet-fountain-354/",
+        "/produkt/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement/",
+        "/vergleiche/beste-trinkbrunnen-fuer-katzen/"
+      ]
+    },
+    {
+      "id": "E02",
+      "group": "A",
+      "slug": "katzenklappe-in-glas-einbauen",
+      "file": "src/content/pages/katzenklappe-in-glas-einbauen.md",
+      "url": "/katzenklappe-in-glas-einbauen/",
+      "intent": "So bereitest du den Einbau mit dem Glasfachbetrieb vor: Isolierglas, Sicherheitsglas, passende Modellmaße, Adapter und schriftliche Freigaben.",
+      "cluster": "katzenklappen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "catflap",
+        "petdoor",
+        "connect",
+        "doorManual"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/glas-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/glas-schema.svg",
+      "words": 460,
+      "changeType": "new",
+      "editorialValue": "Eine Katzenklappe in Isolier- oder Sicherheitsglas ist eine Planungsaufgabe für den Glasfachbetrieb. Klappe und Adapter vor der Scheibenbestellung festlegen. Durchgang, runder Glasausschnitt und Außenrahmen sind drei verschiedene Maße.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "katzenklappe in isolierglas einbauen",
+            "Impressions": "3",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "7.333333333333333"
+          },
+          {
+            "Keyword": "katzenklappe dreifachverglasung einbauen",
+            "Impressions": "2",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "7"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/katzenklappe-zugluft-und-waermedaemmung/",
+        "/katzenklappe-einbauen/",
+        "/vergleiche/beste-mikrochip-katzenklappen/",
+        "/zubehoer/"
+      ]
+    },
+    {
+      "id": "E04",
+      "group": "A",
+      "slug": "katzentrinkbrunnen-filter-richtig-einsetzen",
+      "file": "src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md",
+      "url": "/katzentrinkbrunnen-filter-richtig-einsetzen/",
+      "intent": "Hauptfilter und Pumpenvorfilter unterscheiden, neue Filter modellgerecht vorbereiten und typische Einbaufehler sicher erkennen.",
+      "cluster": "trinkbrunnen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "filters",
+        "catit"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/filter-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/filter-schema.svg",
+      "words": 390,
+      "changeType": "new",
+      "editorialValue": "Bestimme zuerst den Filtertyp und das genaue Brunnenmodell. Eine allgemeine Regel „schwarze Seite nach oben“ gibt es nicht. Vorbereitung, Einbaurichtung und Halterung müssen aus der passenden Anleitung stammen.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "trinkbrunnen cat wie gehört der filter rein",
+            "Impressions": "4",
+            "Clicks": "1",
+            "CTR": "25%",
+            "Avg. Position": "3"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/zubehoer/",
+        "/produkt/petkit-petkit-filter-unit-3-0-5-pcs/",
+        "/produkt/petkit-petkit-filter-unit-rect/",
+        "/katzentrinkbrunnen-pumpe-laeuft-nicht/",
+        "/filter-im-katzentrinkbrunnen-wechseln/",
+        "/katzentrinkbrunnen-richtig-reinigen/"
+      ]
+    },
+    {
+      "id": "E05",
+      "group": "A",
+      "slug": "katzentrinkbrunnen-stromverbrauch",
+      "file": "src/content/pages/katzentrinkbrunnen-stromverbrauch.md",
+      "url": "/katzentrinkbrunnen-stromverbrauch/",
+      "intent": "Watt, kWh und Stromkosten verständlich berechnen. Dauerbetrieb, Sensorbetrieb, Standby und Ladeverluste ohne erfundene Verbrauchsmessungen einordnen.",
+      "cluster": "trinkbrunnen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "energy"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/strom-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/strom-schema.svg",
+      "words": 392,
+      "changeType": "new",
+      "editorialValue": "Der Jahresverbrauch ergibt sich aus der tatsächlichen mittleren Leistungsaufnahme und der Laufzeit. Eine Netzteilangabe ist kein Messwert. Bei Sensor-, Intervall- und Akkubetrieb ist eine längere Energiemessung aussagekräftiger als ein kurzer Blick auf Watt.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "trinkbrunnen  für hunde stromverbrauch",
+            "Impressions": "2",
+            "Clicks": "1",
+            "CTR": "50%",
+            "Avg. Position": "3.5"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/zubehoer/",
+        "/vergleiche/beste-trinkbrunnen-fuer-katzen/"
+      ]
+    },
+    {
+      "id": "E06",
+      "group": "B",
+      "slug": "futterautomat-gibt-kein-futter-aus",
+      "file": "src/content/pages/futterautomat-gibt-kein-futter-aus.md",
+      "url": "/futterautomat-gibt-kein-futter-aus/",
+      "intent": "Display oder App aktiv, aber der Napf bleibt leer? Manuelle Ausgabe, Blockade, Krokettengröße und Zeitplan systematisch voneinander trennen.",
+      "cluster": "futterautomaten",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "feeder",
+        "schedule"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/ausgabe-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/ausgabe-schema.svg",
+      "words": 415,
+      "changeType": "new",
+      "editorialValue": "Versorge das Tier zunächst betreut. Eine funktionierende App beweist keine Futterausgabe. Ein kontrollierter manueller Test trennt Zeitplanfehler von Problemen an Futterweg oder Antrieb; zum Öffnen alle Stromquellen entfernen.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "besten katzenbrunnen der keine haare und essen verstopft",
+            "Impressions": "1",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "8"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/vergleiche/beste-futterautomaten-fuer-katzen/",
+        "/welche-portionsgroesse-ist-richtig/",
+        "/futterautomat-bei-stromausfall/"
+      ]
+    },
+    {
+      "id": "E08",
+      "group": "B",
+      "slug": "katzenklappe-in-metalltuer-einbauen",
+      "file": "src/content/pages/katzenklappe-in-metalltuer-einbauen.md",
+      "url": "/katzenklappe-in-metalltuer-einbauen/",
+      "intent": "Metalleinlagen können die Chip-Erkennung beeinflussen. So klärst du Türbauart, dokumentierte Adapter und Funktion vor einem irreversiblen Ausschnitt.",
+      "cluster": "katzenklappen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "doorManual",
+        "catflap",
+        "connect"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/metall-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/metall-schema.svg",
+      "words": 392,
+      "changeType": "new",
+      "editorialValue": "Eine Metalltür verlangt eine modellbezogene Freigabe und einen Lesetest am geplanten Ort. Adapter und zusätzliche Abstände unterscheiden sich. Sicherheits- und Brandschutztüren sind ohne Klärung mit Hersteller und Fachbetrieb kein Selbstbauprojekt.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "katzenklappe einbauen metalltüre",
+            "Impressions": "1",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "6"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/katzenklappe-einbauen/",
+        "/katzenklappe-erkennt-chip-nicht/",
+        "/vergleiche/beste-mikrochip-katzenklappen/",
+        "/zubehoer/"
+      ]
+    },
+    {
+      "id": "E09",
+      "group": "B",
+      "slug": "gps-tracker-akku-schnell-leer",
+      "file": "src/content/pages/gps-tracker-akku-schnell-leer.md",
+      "url": "/gps-tracker-akku-schnell-leer/",
+      "intent": "LIVE-Ortung, schwaches Mobilfunknetz, GPS-Suche und Ladung unterscheiden. Eine nachvollziehbare Diagnose ohne erfundene Akkulaufzeiten.",
+      "cluster": "gps-tracker",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "battery",
+        "powerZone",
+        "chargeDog",
+        "chargeCat"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/akku-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/akku-schema.svg",
+      "words": 403,
+      "changeType": "new",
+      "editorialValue": "Vergleiche zuerst ähnliche Nutzungstage: LIVE-Modus, Netz, Aufenthaltsort und Energiesparfunktionen beeinflussen den Verbrauch. Eine Hersteller-Maximallaufzeit ist kein Alltagssoll. Bleibt die Laufzeit unter vergleichbaren Bedingungen auffällig, Ladung und Hardware prüfen lassen.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "tractive dog 6 akkulaufzeit akku hält",
+            "Impressions": "2",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "5.5"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/wie-genau-sind-gps-tracker/",
+        "/reichweite-von-gps-trackern/",
+        "/gps-tracker-richtig-laden/",
+        "/vergleiche/beste-gps-tracker-fuer-hunde/",
+        "/produkt/tractive-dog-6/",
+        "/produkt/tractive-cat-6-mini/"
+      ]
+    },
+    {
+      "id": "E10",
+      "group": "B",
+      "slug": "katzentrinkbrunnen-verliert-wasser",
+      "file": "src/content/pages/katzentrinkbrunnen-verliert-wasser.md",
+      "url": "/katzentrinkbrunnen-verliert-wasser/",
+      "intent": "Wasserverlust sicher eingrenzen: Trinkmenge, Verdunstung, Überfüllung, falscher Sitz und undichte Stellen ohne pauschale Normalmengen unterscheiden.",
+      "cluster": "trinkbrunnen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "leak",
+        "flow",
+        "steel"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/wasser-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/wasser-schema.svg",
+      "words": 372,
+      "changeType": "new",
+      "editorialValue": "Ein sinkender Wasserstand beweist kein Leck. Prüfe Wasser außen am Gerät, Füllmarkierung und korrekten Zusammenbau. Bei möglichem Wassereintritt in elektrische Teile sofort den Betrieb unterbrechen. Einen normalen Wassernapf als Ersatz bereitstellen.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/katzentrinkbrunnen-filter-richtig-einsetzen/",
+        "/katzentrinkbrunnen-pumpe-laeuft-nicht/",
+        "/zubehoer/",
+        "/katze-trinkt-viel/"
+      ]
+    },
+    {
+      "id": "E11",
+      "group": "B",
+      "slug": "katzenklappe-erkennt-chip-nicht",
+      "file": "src/content/pages/katzenklappe-erkennt-chip-nicht.md",
+      "url": "/katzenklappe-erkennt-chip-nicht/",
+      "intent": "Mikrochip-Kompatibilität, Lernmodus, Batterien, Leseposition und Metallumgebung voneinander unterscheiden, bevor Einstellungen oder Hardware ersetzt werden.",
+      "cluster": "katzenklappen",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "chipManual",
+        "catflap",
+        "connect",
+        "doorManual"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/chip-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/chip-schema.svg",
+      "words": 396,
+      "changeType": "new",
+      "editorialValue": "Prüfe zuerst passende Chiptechnologie, Batterien und freien Klappenlauf. Danach Anlernen und Verhalten am Einbauort getrennt testen. Ein implantierter Mikrochip, ein herstellerspezifischer RFID-Tag und eine App-Zuordnung sind nicht automatisch dasselbe.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/katzenklappe-in-metalltuer-einbauen/",
+        "/vergleiche/beste-mikrochip-katzenklappen/",
+        "/katze-an-katzenklappe-gewoehnen/"
+      ]
+    },
+    {
+      "id": "E12",
+      "group": "B",
+      "slug": "automatische-katzentoilette-laufende-kosten",
+      "file": "src/content/pages/automatische-katzentoilette-laufende-kosten.md",
+      "url": "/automatische-katzentoilette-laufende-kosten/",
+      "intent": "Streu, Beutel, Geruchsfilter, Strom und optionale Dienste getrennt kalkulieren. Mit vorhandener Gesamtkostenlogik und belegten Zubehör-Teilkosten.",
+      "cluster": "automatische-katzentoiletten",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "litter",
+        "luma",
+        "energy"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/kosten-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/kosten-schema.svg",
+      "words": 431,
+      "changeType": "new",
+      "editorialValue": "Rechne Anschaffung und laufende Kosten getrennt. Streu, Beutel, Filter und Dienste sind modellabhängig; fehlende Werte bedeuten nicht null Euro. Verbrauchsanteile und tatsächlich nötige Packungskäufe können sich deutlich unterscheiden.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/zubehoer/",
+        "/vergleiche/beste-automatische-katzentoiletten/",
+        "/automatische-katzentoilette-ohne-spezialstreu/"
+      ]
+    },
+    {
+      "id": "E13",
+      "group": "C",
+      "slug": "gps-tracker-im-ausland",
+      "file": "src/content/pages/gps-tracker-im-ausland.md",
+      "url": "/gps-tracker-im-ausland/",
+      "intent": "Reise mit Haustier und Tracker vorbereiten: Länderfreigabe, Tarifgebiet, Mobilfunktechnik, Ladezubehör und kontrollierter Test am Zielort.",
+      "cluster": "gps-tracker",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "travel",
+        "battery"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/ausland-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/ausland-schema.svg",
+      "words": 368,
+      "changeType": "new",
+      "editorialValue": "Ob ein Tracker im Ausland arbeitet, hängt von Modell, Tarif und unterstütztem Mobilfunk am Ziel ab. Handyroaming oder ein sichtbarer GPS-Punkt beweisen das nicht. Prüfe vor Abfahrt das konkrete Land einschließlich Durchreise und Tarifbedingungen.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/warum-brauchen-gps-tracker-ein-abo/",
+        "/vergleiche/beste-gps-tracker-fuer-hunde/",
+        "/wie-genau-sind-gps-tracker/",
+        "/gps-tracker-akku-schnell-leer/"
+      ]
+    },
+    {
+      "id": "E14",
+      "group": "C",
+      "slug": "haustiergeraete-mit-24-ghz-wlan-verbinden",
+      "file": "src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md",
+      "url": "/haustiergeraete-mit-24-ghz-wlan-verbinden/",
+      "intent": "Modellfähigkeiten, Routerband, Smartphoneberechtigungen und Herstellerdienst unterscheiden. Sicher koppeln, ohne pauschal Router-Schutzfunktionen abzuschalten.",
+      "cluster": "haustiergeraete",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "wifi"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/wlan-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/wlan-schema.svg",
+      "words": 411,
+      "changeType": "new",
+      "editorialValue": "Prüfe zuerst die Funkbänder deines exakten Modells. Manche Geräte brauchen 2,4 GHz, andere unterstützen auch 5 GHz. Für die Kopplung sind außerdem die passende App, dokumentierte Berechtigungen und ein erreichbares Netzwerk nötig.",
+      "existingDemandHint": {
+        "queries": [
+          {
+            "Keyword": "petkit eversweet 3 pro uvc#TAB#1,6 l utilizabil (1,8 l e maximul de pe ambalaj)#TAB#pompă uvc fără fir#TAB#filtru 3.0 în 4 trepte (bumbac, cărbune activ, rășină) plus un burete de spumă la pompă. schimb recomandat la 4 săptămâni. consumabil; nu e specificat dacă buretele e lavabil.#TAB#doar la priză (usb, adaptorul nu e inclus)#TAB#rezervor inox 304, 195×195×148 mm, 1,28 kg#TAB#≤25 db, bluetooth, oprire automată la apă puțină#TAB#toate piesele se demontează, dar nu intră în mașina de spălat vase#TAB#389,99–481,69 lei, în stoc (vânzătorul black tech apare cu 469 lei)#TAB#black tech: 459 lei, epuizat/precomandă; altex: 382,49 lei, stoc la furnizor; hornbach: 507,39 lei#R##N#petkit eversweet max 2 uvc",
+            "Impressions": "2",
+            "Clicks": "0",
+            "CTR": "0%",
+            "Avg. Position": "2"
+          }
+        ],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/futterautomat-bei-stromausfall/",
+        "/haustierkameras/"
+      ]
+    },
+    {
+      "id": "E15",
+      "group": "C",
+      "slug": "futterautomat-und-sommerzeit",
+      "file": "src/content/pages/futterautomat-und-sommerzeit.md",
+      "url": "/futterautomat-und-sommerzeit/",
+      "intent": "Zeitumstellung ohne doppelte oder ausgelassene Fütterung planen. Manuelle Uhren, Zeitzone, App-Plan und tatsächliche Ausgabe unterscheiden.",
+      "cluster": "futterautomaten",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "schedule"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/sommerzeit-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/sommerzeit-schema.svg",
+      "words": 351,
+      "changeType": "new",
+      "editorialValue": "Verlasse dich nicht darauf, dass jeder Automat automatisch umstellt. Vergleiche Geräteuhr, Zeitzone und geplante Mahlzeiten. Prüfe anschließend die reale Ausgabe und verhindere, dass eine manuelle Zusatzportion eine bereits erfolgte Mahlzeit verdoppelt.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/welche-portionsgroesse-ist-richtig/",
+        "/futterautomat-bei-stromausfall/",
+        "/futterautomat-gibt-kein-futter-aus/",
+        "/fuetterungszeiten-nach-alter/"
+      ]
+    },
+    {
+      "id": "E16",
+      "group": "C",
+      "slug": "automatische-katzentoilette-ohne-spezialstreu",
+      "file": "src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md",
+      "url": "/automatische-katzentoilette-ohne-spezialstreu/",
+      "intent": "Handelsübliche Streu modellbezogen prüfen: Klumpverhalten, Körnung, Sieb und Befüllung. Pura Max 2 und Crystal Duo nicht gleichsetzen.",
+      "cluster": "automatische-katzentoiletten",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "litter",
+        "crystal"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/streu-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/streu-schema.svg",
+      "words": 378,
+      "changeType": "new",
+      "editorialValue": "Eine automatische Toilette braucht nicht automatisch eine exklusive Streumarke. Entscheidend sind das dokumentierte Material, Klumpverhalten, Körnung und das passende Sieb. Ein klumpendes Trommelsystem und ein spezielles Kristall-Schalensystem können völlig unterschiedliche Vorgaben haben.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/zubehoer/",
+        "/automatische-katzentoilette-laufende-kosten/",
+        "/vergleiche/beste-automatische-katzentoiletten/"
+      ]
+    },
+    {
+      "id": "E17",
+      "group": "C",
+      "slug": "gps-tracker-richtig-laden",
+      "file": "src/content/pages/gps-tracker-richtig-laden.md",
+      "url": "/gps-tracker-richtig-laden/",
+      "intent": "Passendes Ladezubehör und Gerätegeneration abgleichen, Ladestatus kontrollieren und auffällige Akkus sicher behandeln. Ohne pauschale Ladezeiten oder Lebensdauerzusagen.",
+      "cluster": "gps-tracker",
+      "actualPublishedAt": null,
+      "localReadyAt": "2026-12-01",
+      "sourceIds": [
+        "chargeDog",
+        "chargeCat",
+        "charging"
+      ],
+      "hero": "src/assets/images/editorial/evergreen-36.8a/laden-hero.svg",
+      "illustration": "src/assets/images/editorial/evergreen-36.8a/laden-schema.svg",
+      "words": 367,
+      "changeType": "new",
+      "editorialValue": "Verwende das für genau dein Modell vorgesehene Ladezubehör und bestätige den Ladevorgang an der dokumentierten Anzeige. Ein passender Stecker allein beweist keine Kompatibilität. Beschädigte, verformte oder auffällig warme Geräte nicht weiterladen.",
+      "existingDemandHint": {
+        "queries": [],
+        "pageAttribution": null,
+        "note": "Beobachtete Bing-Abfragen ohne Seitenzuordnung; leere Liste = kein ausgewählter konkreter Nachfragebeleg. Keine Prognose oder Suchvolumenschätzung."
+      },
+      "linkedRoutes": [
+        "/produkt/tractive-dog-6-usb-c-ladekabel/",
+        "/produkt/tractive-cat-6-mini-ladekabel/",
+        "/zubehoer/",
+        "/gps-tracker-akku-schnell-leer/",
+        "/gps-tracker-im-ausland/"
+      ]
+    }
+  ]
+}

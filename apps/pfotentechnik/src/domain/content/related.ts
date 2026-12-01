@@ -189,7 +189,7 @@ export const getRelatedContent = async ({
   const options = { currentSlug, tags, sections, type, title, description, exclude, explicitRelations, limit };
   const scoringContext = prepareScoringContext(options);
   const scored = content
-    .filter((entry) => !excluded.has(normalizeValue(entry.slug)))
+    .filter((entry) => !excluded.has(normalizeValue(entry.slug)) && entry.entry.data.related?.automatic !== false)
     .map((entry) => scoreRelatedEntry(entry, options, scoringContext))
     .filter((value): value is ScoredEntry => Boolean(value))
     .sort((a, b) =>

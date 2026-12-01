@@ -1,0 +1,516 @@
+{
+  "scope": "Vollständige redaktionelle Einzelprüfung aller 15 neuen Artikel; keine neue Gesamtprüfung bestehender Ratgeber.",
+  "pages": 15,
+  "status": "READY",
+  "browserEvidence": "editorial/browser/results.json",
+  "existingURLReuse": [
+    "/futtermenge-katze/",
+    "/welche-portionsgroesse-ist-richtig/"
+  ],
+  "existingURLReason": "E03 und E07 erweitern vorhandene erfolgreiche URLs mit Rechnern; keine zusätzlichen konkurrierenden Ratgeber-URLs.",
+  "reviews": [
+    {
+      "id": "E01",
+      "url": "/katzentrinkbrunnen-pumpe-laeuft-nicht/",
+      "file": "src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Pumpe still, schwacher Durchfluss oder sporadischer Betrieb? Wasserweg, Stromversorgung und zugängliche Pumpenteile sicher unterscheiden.",
+      "factualAndPracticalReview": "Stillstand, Motor ohne Förderung und Intervallbetrieb werden getrennt diagnostiziert. Ersatz kommt nach Wasserstand, Sitz und zugänglicher Verstopfung. Strom trennen und Ersatzwassernapf sind konkrete Sicherheitsmaßnahmen.",
+      "sources": {
+        "ids": [
+          "pump",
+          "flow",
+          "steel"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Diagnose statt Wiederholung der bestehenden Pumpenreinigung, Kalk- oder Biofilmseiten; alle drei gezielt weiterverlinkt.",
+      "illustration": "Pumpenteile vereinfacht, keine universelle Zerlegeanleitung.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/pumpe-katzentrinkbrunnen-reinigen/",
+          "/kalk-katzentrinkbrunnen-entfernen/",
+          "/biofilm-im-katzentrinkbrunnen/",
+          "/zubehoer/",
+          "/produkt/closerpets-replacement-pump-pet-fountain-354/",
+          "/produkt/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement/",
+          "/vergleiche/beste-trinkbrunnen-fuer-katzen/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E02",
+      "url": "/katzenklappe-in-glas-einbauen/",
+      "file": "src/content/pages/katzenklappe-in-glas-einbauen.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "So bereitest du den Einbau mit dem Glasfachbetrieb vor: Isolierglas, Sicherheitsglas, passende Modellmaße, Adapter und schriftliche Freigaben.",
+      "factualAndPracticalReview": "Glasfachbetrieb und Glasart stehen vor einem Kauf. Ausschnitt, Außenmaß und Einbauspiel sind getrennt. Klassische SureFlap-Maße werden nicht auf die größere Pet Door Connect übertragen; Handbuch 97 bleibt ausdrücklich modellbezogen.",
+      "sources": {
+        "ids": [
+          "catflap",
+          "petdoor",
+          "connect",
+          "doorManual"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Vertiefte Glas-/Fachbetriebsplanung statt zweitem allgemeinen Einbauartikel.",
+      "illustration": "Querschnitt mit Randverbund und Tunnel, ausdrücklich keine Schnittschablone.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/katzenklappe-zugluft-und-waermedaemmung/",
+          "/katzenklappe-einbauen/",
+          "/vergleiche/beste-mikrochip-katzenklappen/",
+          "/zubehoer/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E04",
+      "url": "/katzentrinkbrunnen-filter-richtig-einsetzen/",
+      "file": "src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Hauptfilter und Pumpenvorfilter unterscheiden, neue Filter modellgerecht vorbereiten und typische Einbaufehler sicher erkennen.",
+      "factualAndPracticalReview": "Haupt- und Vorfilter, Einbaulage und Sitz sind unterschieden. Das Seascape-Richtungsbeispiel bleibt auf dieses Modell begrenzt; kein allgemeingültiger Aktivkohle-Austauschturnus erfunden.",
+      "sources": {
+        "ids": [
+          "filters",
+          "catit"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Einsetzen und Prüfen statt Wiederholung des bestehenden Filterwechsel-/Intervallartikels.",
+      "illustration": "Zwei Filterorte mit unterschiedlichen Aufgaben, modellbezogener Bildtext.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/zubehoer/",
+          "/produkt/petkit-petkit-filter-unit-3-0-5-pcs/",
+          "/produkt/petkit-petkit-filter-unit-rect/",
+          "/katzentrinkbrunnen-pumpe-laeuft-nicht/",
+          "/filter-im-katzentrinkbrunnen-wechseln/",
+          "/katzentrinkbrunnen-richtig-reinigen/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E05",
+      "url": "/katzentrinkbrunnen-stromverbrauch/",
+      "file": "src/content/pages/katzentrinkbrunnen-stromverbrauch.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Watt, kWh und Stromkosten verständlich berechnen. Dauerbetrieb, Sensorbetrieb, Standby und Ladeverluste ohne erfundene Verbrauchsmessungen einordnen.",
+      "factualAndPracticalReview": "2 W × 24 h ergeben 0,048 kWh täglich und 17,52 kWh jährlich. Bei beispielhaften 0,35 €/kWh folgen 6,13 € jährlich. Netzteilmaximum und tatsächliche mittlere Leistung sind getrennt; Rechner nutzt eigene Messwerte.",
+      "sources": {
+        "ids": [
+          "energy"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Messung und Energie-Rechenweg statt allgemeinem Brunnenratgeber.",
+      "illustration": "Einheiten und Rechenweg statt behaupteter Messkurven.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/zubehoer/",
+          "/vergleiche/beste-trinkbrunnen-fuer-katzen/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E06",
+      "url": "/futterautomat-gibt-kein-futter-aus/",
+      "file": "src/content/pages/futterautomat-gibt-kein-futter-aus.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Display oder App aktiv, aber der Napf bleibt leer? Manuelle Ausgabe, Blockade, Krokettengröße und Zeitplan systematisch voneinander trennen.",
+      "factualAndPracticalReview": "Kontrollierte manuelle Ausgabe trennt Planfehler von blockiertem Futterweg. Futterbrücke und Rotor sind verschiedene Prüfpunkte. Ersatzfütterung sowie vollständiges Trennen der Versorgung verhindern einen riskanten Leerlauftest.",
+      "sources": {
+        "ids": [
+          "feeder",
+          "schedule"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Ausgabe-/Mechanikproblem statt Wiederholung der bestehenden Stromausfallseite.",
+      "illustration": "Futterbrücke schematisch ohne Behauptung identischer Mechanik aller Automaten.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/vergleiche/beste-futterautomaten-fuer-katzen/",
+          "/welche-portionsgroesse-ist-richtig/",
+          "/futterautomat-bei-stromausfall/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E08",
+      "url": "/katzenklappe-in-metalltuer-einbauen/",
+      "file": "src/content/pages/katzenklappe-in-metalltuer-einbauen.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Metalleinlagen können die Chip-Erkennung beeinflussen. So klärst du Türbauart, dokumentierte Adapter und Funktion vor einem irreversiblen Ausschnitt.",
+      "factualAndPracticalReview": "Metall, Lesefeld, Abstand und Adapter werden gemeinsam geplant. Der Wert 20–30 mm ist auf die dokumentierte große Pet Door Connect begrenzt. Keine pauschale Behauptung, ein Adapter löse jedes Funkproblem.",
+      "sources": {
+        "ids": [
+          "doorManual",
+          "catflap",
+          "connect"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Material- und Lesefeldplanung statt allgemeinem Einbauratgeber oder Glasartikel.",
+      "illustration": "Lesebereich und metallische Umgebung ohne angebliche Feldmessung.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/katzenklappe-einbauen/",
+          "/katzenklappe-erkennt-chip-nicht/",
+          "/vergleiche/beste-mikrochip-katzenklappen/",
+          "/zubehoer/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E09",
+      "url": "/gps-tracker-akku-schnell-leer/",
+      "file": "src/content/pages/gps-tracker-akku-schnell-leer.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "LIVE-Ortung, schwaches Mobilfunknetz, GPS-Suche und Ladung unterscheiden. Eine nachvollziehbare Diagnose ohne erfundene Akkulaufzeiten.",
+      "factualAndPracticalReview": "Mobilfunkempfang, Ortungsaktivität und tatsächliches Laden sind eigene Ursachen. Keine gemessenen Akkulaufzeiten oder festen universellen Ladezyklen behauptet. Gerätespezifische Hilfe folgt auf Diagnose.",
+      "sources": {
+        "ids": [
+          "battery",
+          "powerZone",
+          "chargeDog",
+          "chargeCat"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Fehlersuche statt zweitem Kaufvergleich für lange Akkulaufzeit.",
+      "illustration": "Einflussfaktoren ohne erfundene prozentuale Verbrauchsanteile.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/wie-genau-sind-gps-tracker/",
+          "/reichweite-von-gps-trackern/",
+          "/gps-tracker-richtig-laden/",
+          "/vergleiche/beste-gps-tracker-fuer-hunde/",
+          "/produkt/tractive-dog-6/",
+          "/produkt/tractive-cat-6-mini/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E10",
+      "url": "/katzentrinkbrunnen-verliert-wasser/",
+      "file": "src/content/pages/katzentrinkbrunnen-verliert-wasser.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Wasserverlust sicher eingrenzen: Trinkmenge, Verdunstung, Überfüllung, falscher Sitz und undichte Stellen ohne pauschale Normalmengen unterscheiden.",
+      "factualAndPracticalReview": "Trinken, Verdunstung, Verschütten und Leck werden getrennt. Ein gesunkener Pegel ist noch kein Leckbeweis. Elektrisch unsicheres Gerät wird außer Betrieb genommen; keine allgemeine tiermedizinische Trinkmengen-Norm.",
+      "sources": {
+        "ids": [
+          "leak",
+          "flow",
+          "steel"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Verlustdiagnose statt Reinigung oder Pumpenstillstand.",
+      "illustration": "Pegeländerung zeigt Beobachtung, keine voreilige Ursachenfestlegung.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/katzentrinkbrunnen-filter-richtig-einsetzen/",
+          "/katzentrinkbrunnen-pumpe-laeuft-nicht/",
+          "/zubehoer/",
+          "/katze-trinkt-viel/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E11",
+      "url": "/katzenklappe-erkennt-chip-nicht/",
+      "file": "src/content/pages/katzenklappe-erkennt-chip-nicht.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Mikrochip-Kompatibilität, Lernmodus, Batterien, Leseposition und Metallumgebung voneinander unterscheiden, bevor Einstellungen oder Hardware ersetzt werden.",
+      "factualAndPracticalReview": "Anlernen, Einbauumgebung und mechanisches Entriegeln werden separat geprüft. Originalhandbuch 112 ist modellgebunden; kein vorschneller Chip- oder Klappentausch.",
+      "sources": {
+        "ids": [
+          "chipManual",
+          "catflap",
+          "connect",
+          "doorManual"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Erkennungs-/Freigabeproblem statt Einbaumaßplanung.",
+      "illustration": "Drei konkrete Kontrollschritte statt dekorativer Wiederholung.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/katzenklappe-in-metalltuer-einbauen/",
+          "/vergleiche/beste-mikrochip-katzenklappen/",
+          "/katze-an-katzenklappe-gewoehnen/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E12",
+      "url": "/automatische-katzentoilette-laufende-kosten/",
+      "file": "src/content/pages/automatische-katzentoilette-laufende-kosten.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Streu, Beutel, Geruchsfilter, Strom und optionale Dienste getrennt kalkulieren. Mit vorhandener Gesamtkostenlogik und belegten Zubehör-Teilkosten.",
+      "factualAndPracticalReview": "Anschaffung, Verbrauchsmaterial, Strom und digitale Dienste getrennt. Packungskauf und rechnerischer Verbrauch sind nicht dasselbe. Luma-Beispiel nutzt die vorhandene Kostenengine mit 30–90-Tage-Spanne; Teilkosten bleiben ausdrücklich unvollständig.",
+      "sources": {
+        "ids": [
+          "litter",
+          "luma",
+          "energy"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Betriebskosten statt zweitem allgemeinen Toilettenvergleich.",
+      "illustration": "Kostenblöcke mit offen bleibenden Werten statt irreführender Gesamtsumme.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/zubehoer/",
+          "/vergleiche/beste-automatische-katzentoiletten/",
+          "/automatische-katzentoilette-ohne-spezialstreu/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E13",
+      "url": "/gps-tracker-im-ausland/",
+      "file": "src/content/pages/gps-tracker-im-ausland.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Reise mit Haustier und Tracker vorbereiten: Länderfreigabe, Tarifgebiet, Mobilfunktechnik, Ladezubehör und kontrollierter Test am Zielort.",
+      "factualAndPracticalReview": "Zielland, konkreter Tarif und Verbindung vor Ort werden getrennt. Basic-/Premium-Angaben sind an den belegten Vertragsstand gebunden; aktuelle Bedingungen müssen vor Reise geprüft werden. Keine weltweite Empfangsgarantie.",
+      "sources": {
+        "ids": [
+          "travel",
+          "battery"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Reiseplanung statt Akku-Fehlerdiagnose oder Tarif-Kaufvergleich.",
+      "illustration": "Prüfkette vor und nach Ankunft statt erfundener Abdeckungskarte.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/warum-brauchen-gps-tracker-ein-abo/",
+          "/vergleiche/beste-gps-tracker-fuer-hunde/",
+          "/wie-genau-sind-gps-tracker/",
+          "/gps-tracker-akku-schnell-leer/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E14",
+      "url": "/haustiergeraete-mit-24-ghz-wlan-verbinden/",
+      "file": "src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Modellfähigkeiten, Routerband, Smartphoneberechtigungen und Herstellerdienst unterscheiden. Sicher koppeln, ohne pauschal Router-Schutzfunktionen abzuschalten.",
+      "factualAndPracticalReview": "Routerverbindung und Erreichbarkeit des Herstellerdienstes sind unterschiedliche Ebenen. 2,4-/5-GHz-Fähigkeit bleibt gerätespezifisch; das AF203-Beispiel ist benannt. Keine Empfehlung für offene Netze.",
+      "sources": {
+        "ids": [
+          "wifi"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Verbindungsdiagnose statt pauschaler App- oder Kameravergleich.",
+      "illustration": "Gerät–Router und Router–Internet getrennt dargestellt.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/futterautomat-bei-stromausfall/",
+          "/haustierkameras/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E15",
+      "url": "/futterautomat-und-sommerzeit/",
+      "file": "src/content/pages/futterautomat-und-sommerzeit.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Zeitumstellung ohne doppelte oder ausgelassene Fütterung planen. Manuelle Uhren, Zeitzone, App-Plan und tatsächliche Ausgabe unterscheiden.",
+      "factualAndPracticalReview": "Geräteuhr, Zeitzone und tatsächliche Mahlzeit werden gemeinsam kontrolliert. PetSafe Six Meal dient als konkret begrenztes Modellbeispiel. Keine universelle Behauptung automatischer Sommerzeitumstellung.",
+      "sources": {
+        "ids": [
+          "schedule"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Zeitumstellung statt erneuter Portions- oder Futtermenge-Seite.",
+      "illustration": "Eine Stunde Verschiebung als zeitlicher Abstand, kein erfundener Messverlauf.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/welche-portionsgroesse-ist-richtig/",
+          "/futterautomat-bei-stromausfall/",
+          "/futterautomat-gibt-kein-futter-aus/",
+          "/fuetterungszeiten-nach-alter/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E16",
+      "url": "/automatische-katzentoilette-ohne-spezialstreu/",
+      "file": "src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Handelsübliche Streu modellbezogen prüfen: Klumpverhalten, Körnung, Sieb und Befüllung. Pura Max 2 und Crystal Duo nicht gleichsetzen.",
+      "factualAndPracticalReview": "Klumpende Streu und PETKIT Crystal-Duo-System sind getrennt. Pura Max 2 und das System mit Einwegschale werden nicht gleichgesetzt. Material, Körnung und Sieb passen nur modellbezogen zusammen; keine medizinischen Zusagen.",
+      "sources": {
+        "ids": [
+          "litter",
+          "crystal"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Verbrauchsmaterialwahl statt Betriebskosten- oder allgemeinem Toilettenvergleich.",
+      "illustration": "Siebfunktion erklärt Trennung statt universeller Streufreigabe.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/zubehoer/",
+          "/automatische-katzentoilette-laufende-kosten/",
+          "/vergleiche/beste-automatische-katzentoiletten/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    },
+    {
+      "id": "E17",
+      "url": "/gps-tracker-richtig-laden/",
+      "file": "src/content/pages/gps-tracker-richtig-laden.md",
+      "status": "READY",
+      "fullyRead": true,
+      "intent": "Passendes Ladezubehör und Gerätegeneration abgleichen, Ladestatus kontrollieren und auffällige Akkus sicher behandeln. Ohne pauschale Ladezeiten oder Lebensdauerzusagen.",
+      "factualAndPracticalReview": "DOG 6/DOG 6 XL LED-Leiste und CAT 6 Mini Magnetkontakte sind konkret erläutert. Herstellerangabe USB beziehungsweise 5-V-Netzteil bleibt modellbezogen. Kabelähnlichkeit belegt keine Kompatibilität, keine fiktiven Ladezyklen.",
+      "sources": {
+        "ids": [
+          "chargeDog",
+          "chargeCat",
+          "charging"
+        ],
+        "evidence": "Vorhandene lokale Primärquellenbelege und Artikelzitate aus 36.8A gegengeprüft; in 36.9 keine externe Quellenabfrage.",
+        "externalRevalidation": false
+      },
+      "cannibalizationBoundary": "Ladevorgang und Anschlusswahl statt zweiter Akkuverbrauchs-Diagnose.",
+      "illustration": "USB-C und Magnetkontakte unterscheidbar, keine behauptete Kreuzkompatibilität.",
+      "individuality": "Eigenständiger Ablauf und modellbezogene Beispiele; wiederholte Standard-Bildunterschriften durch individuelle Erklärungen ersetzt.",
+      "mobile": "Alle 15 Artikel im integrierten Browserlauf bei 1440, 390 und 320 px jeweils hell/dunkel; Bild und Diagramm geladen, kein horizontaler Überlauf.",
+      "navigation": {
+        "linkedRoutes": [
+          "/produkt/tractive-dog-6-usb-c-ladekabel/",
+          "/produkt/tractive-cat-6-mini-ladekabel/",
+          "/zubehoer/",
+          "/gps-tracker-akku-schnell-leer/",
+          "/gps-tracker-im-ausland/"
+        ],
+        "assessment": "Lösungsbezogene interne Ziele und passende Produkte statt Kaufzwang; sämtliche lokalen Ziele im finalen Build aufgelöst."
+      },
+      "honesty": "Redaktionelle Recherche, keine eigenen Produkttests oder erfundene Veröffentlichung behauptet.",
+      "publicationPending": true,
+      "limitations": "Aktuelle Herstellerbedingungen oder Änderungen nach dem gespeicherten Belegstand sind ohne externe Revalidierung nicht nachgewiesen."
+    }
+  ]
+}

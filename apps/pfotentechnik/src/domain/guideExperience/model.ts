@@ -128,7 +128,7 @@ export const buildGuideExperienceModel = ({
     assembled.category
   ].filter(Boolean).map((value) => text(value).toLocaleLowerCase("de")));
   const relatedGuides = pages
-    .filter((candidate) => candidate.data.slug !== page.data.slug && !categorySlugs.has(candidate.data.slug))
+    .filter((candidate) => candidate.data.slug !== page.data.slug && !categorySlugs.has(candidate.data.slug) && candidate.data.related?.automatic !== false && !page.data.related?.exclude?.includes(candidate.data.slug))
     .map((candidate) => {
       const candidateTokens = new Set([
         ...candidate.data.tags,

@@ -1,0 +1,73 @@
+{
+  "scope": "Local simulated mobile Lighthouse 13.6.0; fresh headless Chrome per run; gzip; external requests blocked; not field data.",
+  "routes": [
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "before": {
+        "performance": 99,
+        "accessibility": 96,
+        "LCP_ms": 1810.3871,
+        "CLS": 0,
+        "TBT_ms": 0
+      },
+      "after": {
+        "performance": 98,
+        "accessibility": 100,
+        "LCP_ms": 1804.6437999999998,
+        "CLS": 0.003122473246135554,
+        "TBT_ms": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-automatische-katzentoiletten/",
+      "before": {
+        "performance": 99,
+        "accessibility": 96,
+        "LCP_ms": 1809.1264999999999,
+        "CLS": 0,
+        "TBT_ms": 0
+      },
+      "after": {
+        "performance": 98,
+        "accessibility": 100,
+        "LCP_ms": 1803.875,
+        "CLS": 0.001959511271809556,
+        "TBT_ms": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-mikrochip-katzenklappen/",
+      "before": {
+        "performance": 99,
+        "accessibility": 96,
+        "LCP_ms": 1808.7781,
+        "CLS": 0,
+        "TBT_ms": 0
+      },
+      "after": {
+        "performance": 99,
+        "accessibility": 100,
+        "LCP_ms": 1658.1864,
+        "CLS": 0.0028197845130918,
+        "TBT_ms": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-haustierkameras/",
+      "before": {
+        "performance": 99,
+        "accessibility": 96,
+        "LCP_ms": 1809.8177,
+        "CLS": 0,
+        "TBT_ms": 0
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "LCP_ms": 1504.2665,
+        "CLS": 0.003138404232085224,
+        "TBT_ms": 9
+      }
+    }
+  ]
+}

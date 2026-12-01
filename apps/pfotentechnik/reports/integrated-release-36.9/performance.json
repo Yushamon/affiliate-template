@@ -1,0 +1,110 @@
+{
+  "scope": "Lokale Einzelmessungen des öffentlichen Builds, Lighthouse 13.6.0; keine Feld-Core-Web-Vitals. Gleiche simulierte Netzwerk-/CPU-Drosselung bei mobilen und Desktop-Viewports. Startseite nach Accessibility-Fix erneut gemessen; übrige Seiten unverändert.",
+  "throttlingMethod": "simulate",
+  "throttling": {
+    "rttMs": 150,
+    "throughputKbps": 1638.4,
+    "requestLatencyMs": 562.5,
+    "downloadThroughputKbps": 1474.5600000000002,
+    "uploadThroughputKbps": 675,
+    "cpuSlowdownMultiplier": 4
+  },
+  "measurements": [
+    {
+      "stage": "after",
+      "route": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+      "mode": "mobile",
+      "version": "13.6.0",
+      "performance": 0.98,
+      "accessibility": 1,
+      "LCP": 1806.4877999999999,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+      "mode": "desktop",
+      "version": "13.6.0",
+      "performance": 0.79,
+      "accessibility": 1,
+      "LCP": 2254.5594,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/vergleiche/beste-gps-tracker-fuer-hunde/",
+      "mode": "mobile",
+      "version": "13.6.0",
+      "performance": 0.98,
+      "accessibility": 1,
+      "LCP": 1803.4809999999998,
+      "CLS": 0.001991373243708899,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/vergleiche/beste-gps-tracker-fuer-hunde/",
+      "mode": "desktop",
+      "version": "13.6.0",
+      "performance": 0.81,
+      "accessibility": 1,
+      "LCP": 2104.3293,
+      "CLS": 0.006380109739368998,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/katzentrinkbrunnen-stromverbrauch/",
+      "mode": "mobile",
+      "version": "13.6.0",
+      "performance": 1,
+      "accessibility": 1,
+      "LCP": 1209.4467,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "after",
+      "route": "/katzentrinkbrunnen-stromverbrauch/",
+      "mode": "desktop",
+      "version": "13.6.0",
+      "performance": 0.92,
+      "accessibility": 1,
+      "LCP": 1513.2878999999998,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "final-home",
+      "route": "/",
+      "mode": "mobile",
+      "version": "13.6.0",
+      "performance": 1,
+      "accessibility": 1,
+      "LCP": 1502.8285999999998,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    },
+    {
+      "stage": "final-home",
+      "route": "/",
+      "mode": "desktop",
+      "version": "13.6.0",
+      "performance": 0.89,
+      "accessibility": 1,
+      "LCP": 1877.9605000000001,
+      "CLS": 0,
+      "TBT": 0,
+      "runtimeError": null
+    }
+  ]
+}

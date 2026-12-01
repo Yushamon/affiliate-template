@@ -1,3 +1,4 @@
+import {accessorySchema} from './accessory.mjs';
 import { fact, consumablesSchema, consumablePolicySchema, replacementCommerceShape, fountainOperatingShape, validateFoundationEvidence } from "./consumables.mjs";
 import { productDecisionFactsSchema } from "./decision-facts.mjs";
 import { productAffiliateSchema, productPriceSchema, productPriceStateSchema, productAvailabilitySchema, productOffersSchema } from "./commerce.mjs";
@@ -830,8 +831,9 @@ export const createProductContentSchema = (image: ImageFunction) =>
       z.string()
       .optional(),
 
+    accessory: accessorySchema.optional(),
     images:
-      createProductImagesSchema(image),
+      createProductImagesSchema(image).optional(),
 
     affiliate:
       productAffiliateSchema
@@ -868,7 +870,7 @@ export const createProductContentSchema = (image: ImageFunction) =>
     rating: z
       .number()
       .min(0)
-      .max(5),
+      .max(5).optional(),
 
     score: z
       .number()
@@ -986,7 +988,7 @@ export const createProductContentSchema = (image: ImageFunction) =>
 
     comparisonFilters:
       productComparisonFiltersSchema
-  }).superRefine(validateFoundationEvidence).superRefine(validateAdvisorNormalizationEvidence);
+  }).superRefine((value,context)=>{if(!value.accessory){if(!value.images)context.addIssue({code:'custom',path:['images'],message:'Main devices require product images.'});if(value.rating==null)context.addIssue({code:'custom',path:['rating'],message:'Main devices require the existing rating.'});}else if(value.rating!=null||value.score!=null||Object.keys(value.ratings??{}).length){context.addIssue({code:'custom',path:['rating'],message:'Accessories have no invented editorial rating.'});}}).superRefine(validateFoundationEvidence).superRefine(validateAdvisorNormalizationEvidence);
 
 export const productsCollection =
   defineCollection({

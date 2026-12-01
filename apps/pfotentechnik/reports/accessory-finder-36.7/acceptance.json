@@ -1,0 +1,174 @@
+{
+  "task": "36.7",
+  "technicalAcceptance": "PASS",
+  "completeVisualAcceptance": "PARTIAL",
+  "published": false,
+  "commitPushDeployPerformed": false,
+  "summary": {
+    "markdownProducts": 65,
+    "byWorld": {
+      "trinkbrunnen": 16,
+      "futterautomaten": 21,
+      "katzenklappen": 7,
+      "automatische-katzentoiletten": 9,
+      "gps-tracker": 12
+    },
+    "variants": 115,
+    "confirmedCompatibilityRelations": 76,
+    "relationsByStatus": {
+      "manufacturer-confirmed": 73,
+      "documented": 3,
+      "conditional": 9,
+      "incompatible": 2
+    },
+    "asins": 2,
+    "newAccessoryPhotos": 0,
+    "affiliateOffers": 24,
+    "pricedProducts": 59,
+    "automaticCommerceProducts": 41,
+    "publishedMainDevices": 108,
+    "coveredMainDevices": 37,
+    "contextPages": 31,
+    "costCoveredDevices": 9,
+    "newPublicURLs": 66
+  },
+  "tests": {
+    "tests": 144,
+    "pass": 144,
+    "fail": 0
+  },
+  "build": {
+    "pages": 336,
+    "privacy": {
+      "passed": true,
+      "files": 6311,
+      "textFiles": 389,
+      "violations": []
+    }
+  },
+  "browser": {
+    "finderStates": 6,
+    "detailStates": 16,
+    "allAccessoryPagesAt320": 65,
+    "freshNoJavaScript": true,
+    "errors": [],
+    "failedResources": [],
+    "regressions": {
+      "gpsStates": 18,
+      "feederProducts": 12,
+      "categoryStates": 36,
+      "categoryNoJsRoutes": 6
+    }
+  },
+  "performance": {
+    "method": "Single mobile simulated Lighthouse 13.6.0 run per page; local compressed static build, headless Chrome, external requests blocked. Lab evidence, not field Core Web Vitals.",
+    "before": [
+      {
+        "stage": "before",
+        "route": "/produkt/petlibro-dockstream-2-smart/",
+        "mode": "mobile",
+        "version": "13.6.0",
+        "performance": 0.99,
+        "accessibility": 0.93,
+        "LCP": 1974.10425,
+        "CLS": 0,
+        "TBT": 0,
+        "runtimeError": null
+      }
+    ],
+    "after": [
+      {
+        "stage": "after",
+        "route": "/zubehoer/",
+        "mode": "mobile",
+        "version": "13.6.0",
+        "performance": 1,
+        "accessibility": 1,
+        "LCP": 1208.5944,
+        "CLS": 0,
+        "TBT": 0,
+        "runtimeError": null
+      },
+      {
+        "stage": "after",
+        "route": "/produkt/petlibro-dockstream-2-smart/",
+        "mode": "mobile",
+        "version": "13.6.0",
+        "performance": 0.99,
+        "accessibility": 0.93,
+        "LCP": 1963.3049999999998,
+        "CLS": 0,
+        "TBT": 0,
+        "runtimeError": null
+      },
+      {
+        "stage": "after",
+        "route": "/produkt/petlibro-dockstream-2-smart-fountain-replacement-filter/",
+        "mode": "mobile",
+        "version": "13.6.0",
+        "performance": 1,
+        "accessibility": 1,
+        "LCP": 1359.8212,
+        "CLS": 0,
+        "TBT": 0,
+        "runtimeError": null
+      }
+    ],
+    "layoutShiftFix": "Reserved control geometry before finder initialization; native noscript fallback.",
+    "pass": true
+  },
+  "seo": {
+    "beforePages": 270,
+    "afterPages": 336,
+    "newURLs": 66,
+    "existingMetadataDifferences": 0,
+    "changedExistingContentDocuments": 0,
+    "missingExistingLinks": 0,
+    "experimentInboundBefore": 398,
+    "experimentInboundAfter": 398,
+    "newPageIssues": [],
+    "brokenNewInternalLinks": []
+  },
+  "groups": {
+    "A": {
+      "status": "PASS",
+      "scope": "Model, compatibility, finder, shared UI and validation"
+    },
+    "B": {
+      "status": "PARTIAL",
+      "products": 16,
+      "gap": "No licensed accessory photos integrated; ASIN coverage limited"
+    },
+    "C": {
+      "status": "PARTIAL",
+      "products": 30,
+      "gap": "Photo coverage open; unsupported pack quantities and replacement intervals left unknown"
+    },
+    "D": {
+      "status": "PARTIAL",
+      "products": 19,
+      "gap": "Photo coverage open; unresolved revision relationships deliberately excluded"
+    },
+    "E": {
+      "status": "PASS_FUNCTIONAL",
+      "visualStatus": "PARTIAL",
+      "scope": "31 context pages, commerce, public URLs, browser and SEO protection"
+    }
+  },
+  "openItems": [
+    "0 new accessory photos: sources investigated, applicable reuse permission not established.",
+    "Only two verified accessory ASIN mappings; ambiguous candidates excluded.",
+    "Some real accessories retain unknown pack quantities, interval or current price. No zeros inferred."
+  ],
+  "evidence": {
+    "report": "README.md",
+    "catalog": "coverage.json",
+    "research": "../../research/accessory-finder-36.7/research-decisions.json",
+    "screenshots": "browser/",
+    "commerce": "commerce-live.json",
+    "admin": "admin-commerce-live.json",
+    "seo": "protection.json",
+    "business": "business-protection.json",
+    "manifest": "release-files.json"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "Review manifest for 36.6 implementation and shared presentation dependencies; source hashes, no credentials or private runtime data.",
+  "files": [
+    {
+      "path": "scripts/category-expansion-36.6/coverage.mjs",
+      "sha256": "7516de825fbb2caba85198689d16de09d11eee0fdf542476b4d0cd5523a49e0d"
+    },
+    {
+      "path": "scripts/category-expansion-36.6/inventory.mjs",
+      "sha256": "a546be7c18a23e3f993317bcafd9ae3fe35bbdb610545216c7bc4df14d2be47e"
+    },
+    {
+      "path": "scripts/category-expansion-36.6/lighthouse.mjs",
+      "sha256": "fe81efe496c214ab66ce8846bea99d23c8c18bf774cb1fb6ba85b994fc4c653e"
+    },
+    {
+      "path": "scripts/category-expansion-36.6/protection.py",
+      "sha256": "3f1f23d4a3200dd73057a244ca6817f85b1eff414eeb61b23df730fa5cfa6ebd"
+    },
+    {
+      "path": "src/components/market/CategoryDetails.astro",
+      "sha256": "dbccd20cc6256260debb4a49ff13e8b0dbabd0eb4be1595747183adc0663fb79"
+    },
+    {
+      "path": "src/components/market/GpsCostSummary.astro",
+      "sha256": "6598f405e63b2ce21516cdb9bd48a026e14c3f79c7e4c548fe41de3a3febae42"
+    },
+    {
+      "path": "src/components/market/GpsTariffs.astro",
+      "sha256": "95b070aa668dfd8451050aebe95b71e3bf2b7ef17fe31454a53ce1e72e6d4707"
+    },
+    {
+      "path": "src/components/market/MarketComparison.astro",
+      "sha256": "aded5f6c244d2bae693b771a0680349c90f45acc9ab8ee4d80cee090c19f05ed"
+    },
+    {
+      "path": "src/components/market/MarketFilters.astro",
+      "sha256": "42a8b40d4fb1a0faf5dea20976dde22d60e92c155cd1897716a8722515c44931"
+    },
+    {
+      "path": "src/components/market/MarketMerchantOffer.astro",
+      "sha256": "b1ae001692a19b756c0ce3a7b76f4caa0696ec230d6e2a09053aba6fa4477e55"
+    },
+    {
+      "path": "src/components/market/MarketProductCard.astro",
+      "sha256": "7fa9e786465a1360669ba6ccc1bcf96174902039b9c7b2ad64f8deacbea635e5"
+    },
+    {
+      "path": "src/components/market/QuickFilters.astro",
+      "sha256": "3994c7f7ef7e0fb9744edb187271e20ac69f597c45e0d948c5ed971f7a6f6d19"
+    },
+    {
+      "path": "src/components/market/feeder-card.css",
+      "sha256": "ddebc028f2e4aec2ac39322a4dad7625d006556837087bf9ba7e98cecb525d05"
+    },
+    {
+      "path": "src/components/market/gps-premium.css",
+      "sha256": "927e2859b271587a7f0bf4ecf11a494660378198c0c9435a75dca946a5e3f2de"
+    },
+    {
+      "path": "src/components/market/marketClient.ts",
+      "sha256": "81e65d9222ff83f7174357f601b286dcc3f64a2fffaaa80e097ac69d78406036"
+    },
+    {
+      "path": "src/components/market/premium-market.css",
+      "sha256": "8b4202cda63268b7b7bcdfcccae21eefe36dc70926f41e69828c0c64acde973d"
+    },
+    {
+      "path": "src/domain/market/buildCategoryProduct.mjs",
+      "sha256": "568834ed852aab29d886b72ee6af9bd58748b8a99748b888e952a3985238f548"
+    },
+    {
+      "path": "src/domain/market/categoryDecision.mjs",
+      "sha256": "53f8649fe504380af578c5025ce75da62dfc7e857722cf99afc4b53b901e2abf"
+    },
+    {
+      "path": "src/pages/vergleiche/[comparison].astro",
+      "sha256": "4ccf1de53891d721db168f851ad8a64ac895d7d4e3f633b5a9aa60d905b3a73d"
+    },
+    {
+      "path": "test/category-decision-36.6.test.mjs",
+      "sha256": "512dd2d8ce44485e38a11a711dbd4646acfc89347eec09f204a751e92cd05606"
+    },
+    {
+      "path": "test/category-expansion-36.6.browser.mjs",
+      "sha256": "8c1e9bd375cdabe72cebc10b2b0800ffe48e6263196eacdb5c44e67fd091329d"
+    },
+    {
+      "path": "test/category-fixtures-36.6.browser.mjs",
+      "sha256": "86a5f99431a0f7fb9274eeda01880d3bf26ad360779ad448379ac68bad2d5415"
+    },
+    {
+      "path": "test/category-interactions-36.6.browser.mjs",
+      "sha256": "ca5beb8db6fa417159899255d35227454c822736dad785561b675d7c8aaf6745"
+    },
+    {
+      "path": "test/gps-layout-fixtures-36.5.2.browser.mjs",
+      "sha256": "3efd7feed4f14c2257e8ee21153f5ebe0de65fec53a280b94e76116c6588fc3d"
+    }
+  ]
+}

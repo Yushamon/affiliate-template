@@ -23,7 +23,7 @@ export const accessoryOffersSchema = z.array(accessoryOfferSchema).superRefine((
   if (new Set(v.map(x=>x.id)).size !== v.length) c.addIssue({code:'custom',message:'Offer IDs must be unique within an item.'});
 });
 export const consumableSchema = z.object({
-  id:z.string().min(1), type:z.enum(['filter','sponge','prefilter','waterTreatment','cleaningConsumable']), name:z.string().min(1),
+  id:z.string().min(1), type:z.enum(['filter','sponge','prefilter','waterTreatment','cleaningConsumable','desiccant','liner','deodorizer','litter']), name:z.string().min(1),
   required:fact(z.boolean()).optional(),
   dependency:fact(z.enum(['proprietary','generic'])).optional(),
   filterType:fact(z.string().min(1)).optional(),

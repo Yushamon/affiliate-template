@@ -1,0 +1,4208 @@
+{
+  "source": "Nur vorhandene lokale Produktdaten und zentrale Commerce-Auflösung; kein neuer Händler-/API-Abruf.",
+  "publishedMainProducts": 108,
+  "accessoryContextProducts": 37,
+  "modelsWithKnownAccessoryCost": 9,
+  "contexts": [
+    {
+      "slug": "cat-mate-335-pet-fountain",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "closerpets-3-stage-filter-cartridges-pet-fountain-4-pack",
+        "closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339",
+        "closerpets-replacement-power-supply-pet-fountain-948e",
+        "closerpets-replacement-pump-pet-fountain-354"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "cat-mate-c200",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952",
+        "closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954",
+        "closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": false,
+      "protectedExperiment": true
+    },
+    {
+      "slug": "cat-mate-c300",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943",
+        "closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944",
+        "closerpets-replacement-ice-pack-c300-pet-feeder"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "cat-mate-c500",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946",
+        "closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947",
+        "closerpets-replacement-ice-pack-c500-pet-feeder"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": false,
+      "protectedExperiment": true
+    },
+    {
+      "slug": "cat-mate-elite-355w",
+      "category": {
+        "key": "katzenklappen",
+        "label": "Katzenklappen",
+        "path": "/katzenklappen/"
+      },
+      "accessories": [
+        "closerpets-electronic-id-disc-310",
+        "closerpets-elite-wandverkleidung-308w"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "cat-mate-shell-fountain",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "closerpets-3-stage-filter-cartridges-pet-fountain-4-pack",
+        "closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339",
+        "closerpets-replacement-power-supply-pet-fountain-948e",
+        "closerpets-replacement-pump-pet-fountain-354"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "catit-pixi-smart-trinkbrunnen",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "catit-pixi-trinkbrunnenfilter"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "catit-pixi-standard-trinkbrunnen",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "catit-pixi-trinkbrunnenfilter"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "oneisall-3-5l-cordless-fountain",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement",
+        "oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement"
+      ],
+      "costRows": [
+        {
+          "accessory": "oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement",
+          "offer": "official-46672426270955",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 2.8316666666666666,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 73.82559523809525,
+                "high": 73.82559523809525
+              },
+              "payments": {
+                "low": 84.94999999999999,
+                "high": 84.94999999999999,
+                "packsLow": 5,
+                "packsHigh": 5
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.8316666666666666,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 221.47678571428574,
+                "high": 221.47678571428574
+              },
+              "payments": {
+                "low": 237.85999999999999,
+                "high": 237.85999999999999,
+                "packsLow": 14,
+                "packsHigh": 14
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.8316666666666666,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 369.12797619047626,
+                "high": 369.12797619047626
+              },
+              "payments": {
+                "low": 373.78,
+                "high": 373.78,
+                "packsLow": 22,
+                "packsHigh": 22
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement",
+          "offer": "official-46672426303723",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 2.49875,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 65.14598214285714,
+                "high": 65.14598214285714
+              },
+              "payments": {
+                "low": 79.96,
+                "high": 79.96,
+                "packsLow": 4,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.49875,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 195.43794642857142,
+                "high": 195.43794642857142
+              },
+              "payments": {
+                "low": 199.89999999999998,
+                "high": 199.89999999999998,
+                "packsLow": 10,
+                "packsHigh": 10
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.49875,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 325.72991071428567,
+                "high": 325.72991071428567
+              },
+              "payments": {
+                "low": 339.83,
+                "high": 339.83,
+                "packsLow": 17,
+                "packsHigh": 17
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement",
+          "offer": "official-46715628060907",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 2.311875,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 60.273883928571436,
+                "high": 60.273883928571436
+              },
+              "payments": {
+                "low": 73.98,
+                "high": 73.98,
+                "packsLow": 2,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.311875,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 180.82165178571432,
+                "high": 180.82165178571432
+              },
+              "payments": {
+                "low": 184.95000000000002,
+                "high": 184.95000000000002,
+                "packsLow": 5,
+                "packsHigh": 5
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.311875,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 301.36941964285717,
+                "high": 301.36941964285717
+              },
+              "payments": {
+                "low": 332.91,
+                "high": 332.91,
+                "packsLow": 9,
+                "packsHigh": 9
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement",
+          "offer": "official-46846002626795",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 2.3745833333333333,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 61.90877976190476,
+                "high": 61.90877976190476
+              },
+              "payments": {
+                "low": 113.98,
+                "high": 113.98,
+                "packsLow": 2,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.3745833333333333,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 185.7263392857143,
+                "high": 185.7263392857143
+              },
+              "payments": {
+                "low": 227.96,
+                "high": 227.96,
+                "packsLow": 4,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 2.3745833333333333,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 309.5438988095238,
+                "high": 309.5438988095238
+              },
+              "payments": {
+                "low": 341.94,
+                "high": 341.94,
+                "packsLow": 6,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": false,
+      "protectedExperiment": true
+    },
+    {
+      "slug": "oneisall-7l-dog-water-fountain",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "oneisall-8pcs-carbon-filters-for-dog-water-fountain",
+        "oneisall-oneisall-7l-dog-water-fountain-pump-replacement"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petkit-eversweet-3-pro-uvc",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petkit-petkit-filter-unit-3-0-5-pcs"
+      ],
+      "costRows": [
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-46302719017195",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 52.11678571428571,
+                "high": 104.23357142857142
+              },
+              "payments": {
+                "low": 59.97,
+                "high": 119.94,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 156.35035714285715,
+                "high": 312.7007142857143
+              },
+              "payments": {
+                "low": 159.92,
+                "high": 319.84,
+                "packsLow": 8,
+                "packsHigh": 16
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 260.58392857142854,
+                "high": 521.1678571428571
+              },
+              "payments": {
+                "low": 279.85999999999996,
+                "high": 539.7299999999999,
+                "packsLow": 14,
+                "packsHigh": 27
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-46973644931307",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 48.21910714285715,
+                "high": 96.4382142857143
+              },
+              "payments": {
+                "low": 73.98,
+                "high": 110.97,
+                "packsLow": 2,
+                "packsHigh": 3
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 144.65732142857144,
+                "high": 289.31464285714287
+              },
+              "payments": {
+                "low": 147.96,
+                "high": 295.92,
+                "packsLow": 4,
+                "packsHigh": 8
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 241.09553571428575,
+                "high": 482.1910714285715
+              },
+              "payments": {
+                "low": 258.93,
+                "high": 517.86,
+                "packsLow": 7,
+                "packsHigh": 14
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-47229446783211",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 46.876428571428576,
+                "high": 93.75285714285715
+              },
+              "payments": {
+                "low": 89.9,
+                "high": 179.8,
+                "packsLow": 1,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 140.62928571428574,
+                "high": 281.2585714285715
+              },
+              "payments": {
+                "low": 179.8,
+                "high": 359.6,
+                "packsLow": 2,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 234.38214285714287,
+                "high": 468.76428571428573
+              },
+              "payments": {
+                "low": 269.70000000000005,
+                "high": 539.4000000000001,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petkit-eversweet-max-cordless",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petkit-petkit-filter-unit-rect"
+      ],
+      "costRows": [
+        {
+          "accessory": "petkit-petkit-filter-unit-rect",
+          "offer": "official-46302723244267",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 52.11678571428571,
+                "high": 104.23357142857142
+              },
+              "payments": {
+                "low": 59.97,
+                "high": 119.94,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 156.35035714285715,
+                "high": 312.7007142857143
+              },
+              "payments": {
+                "low": 159.92,
+                "high": 319.84,
+                "packsLow": 8,
+                "packsHigh": 16
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 260.58392857142854,
+                "high": 521.1678571428571
+              },
+              "payments": {
+                "low": 279.85999999999996,
+                "high": 539.7299999999999,
+                "packsLow": 14,
+                "packsHigh": 27
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-rect",
+          "offer": "official-46973648044267",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 48.21910714285715,
+                "high": 96.4382142857143
+              },
+              "payments": {
+                "low": 73.98,
+                "high": 110.97,
+                "packsLow": 2,
+                "packsHigh": 3
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 144.65732142857144,
+                "high": 289.31464285714287
+              },
+              "payments": {
+                "low": 147.96,
+                "high": 295.92,
+                "packsLow": 4,
+                "packsHigh": 8
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 241.09553571428575,
+                "high": 482.1910714285715
+              },
+              "payments": {
+                "low": 258.93,
+                "high": 517.86,
+                "packsLow": 7,
+                "packsHigh": 14
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-rect",
+          "offer": "official-47229516972267",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 46.876428571428576,
+                "high": 93.75285714285715
+              },
+              "payments": {
+                "low": 89.9,
+                "high": 179.8,
+                "packsLow": 1,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 140.62928571428574,
+                "high": 281.2585714285715
+              },
+              "payments": {
+                "low": 179.8,
+                "high": 359.6,
+                "packsLow": 2,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 234.38214285714287,
+                "high": 468.76428571428573
+              },
+              "payments": {
+                "low": 269.70000000000005,
+                "high": 539.4000000000001,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petkit-eversweet-solo-2-fountain",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petkit-petkit-filter-unit-3-0-5-pcs"
+      ],
+      "costRows": [
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-46302719017195",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 52.11678571428571,
+                "high": 104.23357142857142
+              },
+              "payments": {
+                "low": 59.97,
+                "high": 119.94,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 156.35035714285715,
+                "high": 312.7007142857143
+              },
+              "payments": {
+                "low": 159.92,
+                "high": 319.84,
+                "packsLow": 8,
+                "packsHigh": 16
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 260.58392857142854,
+                "high": 521.1678571428571
+              },
+              "payments": {
+                "low": 279.85999999999996,
+                "high": 539.7299999999999,
+                "packsLow": 14,
+                "packsHigh": 27
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-46973644931307",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 48.21910714285715,
+                "high": 96.4382142857143
+              },
+              "payments": {
+                "low": 73.98,
+                "high": 110.97,
+                "packsLow": 2,
+                "packsHigh": 3
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 144.65732142857144,
+                "high": 289.31464285714287
+              },
+              "payments": {
+                "low": 147.96,
+                "high": 295.92,
+                "packsLow": 4,
+                "packsHigh": 8
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 241.09553571428575,
+                "high": 482.1910714285715
+              },
+              "payments": {
+                "low": 258.93,
+                "high": 517.86,
+                "packsLow": 7,
+                "packsHigh": 14
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-47229446783211",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 46.876428571428576,
+                "high": 93.75285714285715
+              },
+              "payments": {
+                "low": 89.9,
+                "high": 179.8,
+                "packsLow": 1,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 140.62928571428574,
+                "high": 281.2585714285715
+              },
+              "payments": {
+                "low": 179.8,
+                "high": 359.6,
+                "packsLow": 2,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 234.38214285714287,
+                "high": 468.76428571428573
+              },
+              "payments": {
+                "low": 269.70000000000005,
+                "high": 539.4000000000001,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": false,
+      "protectedExperiment": true
+    },
+    {
+      "slug": "petkit-eversweet-solo-se",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petkit-petkit-filter-unit-3-0-5-pcs"
+      ],
+      "costRows": [
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-46302719017195",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 52.11678571428571,
+                "high": 104.23357142857142
+              },
+              "payments": {
+                "low": 59.97,
+                "high": 119.94,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 156.35035714285715,
+                "high": 312.7007142857143
+              },
+              "payments": {
+                "low": 159.92,
+                "high": 319.84,
+                "packsLow": 8,
+                "packsHigh": 16
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9979999999999998,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 260.58392857142854,
+                "high": 521.1678571428571
+              },
+              "payments": {
+                "low": 279.85999999999996,
+                "high": 539.7299999999999,
+                "packsLow": 14,
+                "packsHigh": 27
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-46973644931307",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 48.21910714285715,
+                "high": 96.4382142857143
+              },
+              "payments": {
+                "low": 73.98,
+                "high": 110.97,
+                "packsLow": 2,
+                "packsHigh": 3
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 144.65732142857144,
+                "high": 289.31464285714287
+              },
+              "payments": {
+                "low": 147.96,
+                "high": 295.92,
+                "packsLow": 4,
+                "packsHigh": 8
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.6990000000000003,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 241.09553571428575,
+                "high": 482.1910714285715
+              },
+              "payments": {
+                "low": 258.93,
+                "high": 517.86,
+                "packsLow": 7,
+                "packsHigh": 14
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petkit-petkit-filter-unit-3-0-5-pcs",
+          "offer": "official-47229446783211",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 46.876428571428576,
+                "high": 93.75285714285715
+              },
+              "payments": {
+                "low": 89.9,
+                "high": 179.8,
+                "packsLow": 1,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 140.62928571428574,
+                "high": 281.2585714285715
+              },
+              "payments": {
+                "low": 179.8,
+                "high": 359.6,
+                "packsLow": 2,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.596,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 234.38214285714287,
+                "high": 468.76428571428573
+              },
+              "payments": {
+                "low": 269.70000000000005,
+                "high": 539.4000000000001,
+                "packsLow": 3,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": false,
+      "protectedExperiment": true
+    },
+    {
+      "slug": "petkit-eversweet-ultra",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petkit-fountain-cube-c"
+      ],
+      "costRows": [
+        {
+          "accessory": "petkit-fountain-cube-c",
+          "offer": "official-48532562313451",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 5.18,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 63.023333333333326,
+                "high": 63.023333333333326
+              },
+              "payments": {
+                "low": 77.69999999999999,
+                "high": 77.69999999999999,
+                "packsLow": 3,
+                "packsHigh": 3
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 5.18,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 189.07,
+                "high": 189.07
+              },
+              "payments": {
+                "low": 207.2,
+                "high": 207.2,
+                "packsLow": 8,
+                "packsHigh": 8
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 5.18,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 315.1166666666666,
+                "high": 315.1166666666666
+              },
+              "payments": {
+                "low": 336.7,
+                "high": 336.7,
+                "packsLow": 13,
+                "packsHigh": 13
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petkit-puramax-2",
+      "category": {
+        "key": "automatische-katzentoiletten",
+        "label": "Automatische Katzentoiletten",
+        "path": "/automatische-katzentoiletten/"
+      },
+      "accessories": [
+        "petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro",
+        "petkit-pet-odor-eliminator-n50-2-0"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petkit-purobot-crystal-duo",
+      "category": {
+        "key": "automatische-katzentoiletten",
+        "label": "Automatische Katzentoiletten",
+        "path": "/automatische-katzentoiletten/"
+      },
+      "accessories": [
+        "petkit-petkit-crystal-litter-set",
+        "petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-capsule-dog-fountain",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petlibro-capsule-dog-fountain-replacement-filter"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-dockstream-2-smart-cordless",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petlibro-dockstream-2-smart-fountain-replacement-filter"
+      ],
+      "costRows": [
+        {
+          "accessory": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+          "offer": "official-52389590892910",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 4.9975,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 130.29196428571427,
+                "high": 130.29196428571427
+              },
+              "payments": {
+                "low": 139.92999999999998,
+                "high": 139.92999999999998,
+                "packsLow": 7,
+                "packsHigh": 7
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 4.9975,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 390.87589285714284,
+                "high": 390.87589285714284
+              },
+              "payments": {
+                "low": 399.79999999999995,
+                "high": 399.79999999999995,
+                "packsLow": 20,
+                "packsHigh": 20
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 4.9975,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 651.4598214285713,
+                "high": 651.4598214285713
+              },
+              "payments": {
+                "low": 659.67,
+                "high": 659.67,
+                "packsLow": 33,
+                "packsHigh": 33
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+          "offer": "official-52389590860142",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.74875,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 97.73526785714286,
+                "high": 97.73526785714286
+              },
+              "payments": {
+                "low": 119.96,
+                "high": 119.96,
+                "packsLow": 4,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.74875,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 293.2058035714286,
+                "high": 293.2058035714286
+              },
+              "payments": {
+                "low": 299.9,
+                "high": 299.9,
+                "packsLow": 10,
+                "packsHigh": 10
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.74875,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 488.6763392857143,
+                "high": 488.6763392857143
+              },
+              "payments": {
+                "low": 509.83,
+                "high": 509.83,
+                "packsLow": 17,
+                "packsHigh": 17
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+          "offer": "official-53582955250030",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.9975,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 104.22053571428572,
+                "high": 104.22053571428572
+              },
+              "payments": {
+                "low": 191.88,
+                "high": 191.88,
+                "packsLow": 2,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9975,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 312.6616071428572,
+                "high": 312.6616071428572
+              },
+              "payments": {
+                "low": 383.76,
+                "high": 383.76,
+                "packsLow": 4,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9975,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 521.1026785714286,
+                "high": 521.1026785714286
+              },
+              "payments": {
+                "low": 575.64,
+                "high": 575.64,
+                "packsLow": 6,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-dockstream-2-smart",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petlibro-dockstream-2-smart-fountain-replacement-filter"
+      ],
+      "costRows": [
+        {
+          "accessory": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+          "offer": "official-52389590892910",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 4.9975,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 130.29196428571427,
+                "high": 130.29196428571427
+              },
+              "payments": {
+                "low": 139.92999999999998,
+                "high": 139.92999999999998,
+                "packsLow": 7,
+                "packsHigh": 7
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 4.9975,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 390.87589285714284,
+                "high": 390.87589285714284
+              },
+              "payments": {
+                "low": 399.79999999999995,
+                "high": 399.79999999999995,
+                "packsLow": 20,
+                "packsHigh": 20
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 4.9975,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 651.4598214285713,
+                "high": 651.4598214285713
+              },
+              "payments": {
+                "low": 659.67,
+                "high": 659.67,
+                "packsLow": 33,
+                "packsHigh": 33
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+          "offer": "official-52389590860142",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.74875,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 97.73526785714286,
+                "high": 97.73526785714286
+              },
+              "payments": {
+                "low": 119.96,
+                "high": 119.96,
+                "packsLow": 4,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.74875,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 293.2058035714286,
+                "high": 293.2058035714286
+              },
+              "payments": {
+                "low": 299.9,
+                "high": 299.9,
+                "packsLow": 10,
+                "packsHigh": 10
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.74875,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 488.6763392857143,
+                "high": 488.6763392857143
+              },
+              "payments": {
+                "low": 509.83,
+                "high": 509.83,
+                "packsLow": 17,
+                "packsHigh": 17
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        },
+        {
+          "accessory": "petlibro-dockstream-2-smart-fountain-replacement-filter",
+          "offer": "official-53582955250030",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 3.9975,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 104.22053571428572,
+                "high": 104.22053571428572
+              },
+              "payments": {
+                "low": 191.88,
+                "high": 191.88,
+                "packsLow": 2,
+                "packsHigh": 2
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9975,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 312.6616071428572,
+                "high": 312.6616071428572
+              },
+              "payments": {
+                "low": 383.76,
+                "high": 383.76,
+                "packsLow": 4,
+                "packsHigh": 4
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 3.9975,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 521.1026785714286,
+                "high": 521.1026785714286
+              },
+              "payments": {
+                "low": 575.64,
+                "high": 575.64,
+                "packsLow": 6,
+                "packsHigh": 6
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-glacier-ultrafiltration",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "petlibro-glacier-replacement-filter"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-granary-2-vision",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "petlibro-granary-2-trockenmittelbeutel"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-granary-camera-feeder",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "petlibro-granary-slow-feeder-bowl",
+        "petlibro-pet-food-desiccant-bag"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-granary-wifi-feeder",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "petlibro-granary-slow-feeder-bowl",
+        "petlibro-pet-food-desiccant-bag"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-luma-smart-litter-box",
+      "category": {
+        "key": "automatische-katzentoiletten",
+        "label": "Automatische Katzentoiletten",
+        "path": "/automatische-katzentoiletten/"
+      },
+      "accessories": [
+        "petlibro-luma-abfallbehalter-einlagen",
+        "petlibro-luma-bodenplatte-fur-teppichboden",
+        "petlibro-luma-ersatz-aktivkohlefilter",
+        "petlibro-luma-ersatz-katzenstreumatte",
+        "petlibro-luma-streu-auffangmatte"
+      ],
+      "costRows": [
+        {
+          "accessory": "petlibro-luma-ersatz-aktivkohlefilter",
+          "offer": "official-53425849696622",
+          "quotes": [
+            {
+              "known": true,
+              "unitPrice": 22.99,
+              "years": 1,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 93.23722222222221,
+                "high": 279.71166666666664
+              },
+              "payments": {
+                "low": 114.94999999999999,
+                "high": 298.87,
+                "packsLow": 5,
+                "packsHigh": 13
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 22.99,
+              "years": 3,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 279.71166666666664,
+                "high": 839.135
+              },
+              "payments": {
+                "low": 298.87,
+                "high": 850.63,
+                "packsLow": 13,
+                "packsHigh": 37
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            },
+            {
+              "known": true,
+              "unitPrice": 22.99,
+              "years": 5,
+              "includedUnits": 0,
+              "consumption": {
+                "low": 466.1861111111111,
+                "high": 1398.5583333333332
+              },
+              "payments": {
+                "low": 482.78999999999996,
+                "high": 1402.3899999999999,
+                "packsLow": 21,
+                "packsHigh": 61
+              },
+              "scope": "Konstante Preise und dokumentiertes Wechselintervall; Verbrauchsanteil und volle Packungskäufe getrennt; Versand zusätzlich."
+            }
+          ]
+        }
+      ],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-one-rfid-smart-feeder",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "petlibro-rfid-collar-tag"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "petlibro-polar-wet-food-feeder",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "petlibro-polar-stainless-steel-food-bowl-2"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": false,
+      "protectedExperiment": true
+    },
+    {
+      "slug": "philips-pet-series-paw3210-02",
+      "category": {
+        "key": "trinkbrunnen",
+        "label": "Trinkbrunnen",
+        "path": "/trinkbrunnen/"
+      },
+      "accessories": [
+        "philips-paw0010-wasserfilter"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "surefeed-microchip-pet-feeder-connect",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "surefeed-connect-halbschalen",
+        "surefeed-edelstahlschalen",
+        "surefeed-matte",
+        "surefeed-schalen"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "surefeed-microchip-pet-feeder",
+      "category": {
+        "key": "futterautomaten",
+        "label": "Futterautomaten",
+        "path": "/smarte-futterautomaten/"
+      },
+      "accessories": [
+        "slofe3d-surefeed-cover-bar",
+        "slofe3d-surefeed-napfadapter",
+        "surefeed-edelstahlschalen",
+        "surefeed-matte",
+        "surefeed-schalen",
+        "surefeed-split-schalen"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "sureflap-dualscan-mikrochip-katzenklappe",
+      "category": {
+        "key": "katzenklappen",
+        "label": "Katzenklappen",
+        "path": "/katzenklappen/"
+      },
+      "accessories": [
+        "sureflap-katzenklappen-montageadapter",
+        "sureflap-katzenklappen-tunnel"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "sureflap-mikrochip-katzenklappe",
+      "category": {
+        "key": "katzenklappen",
+        "label": "Katzenklappen",
+        "path": "/katzenklappen/"
+      },
+      "accessories": [
+        "sureflap-katzenklappen-montageadapter",
+        "sureflap-katzenklappen-tunnel"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "tractive-cat-6-mini",
+      "category": {
+        "key": "gps-tracker",
+        "label": "GPS-Tracker",
+        "path": "/gps-tracker/"
+      },
+      "accessories": [
+        "tractive-cat-6-mini-ladekabel",
+        "tractive-cat-6-mini-rogz-halsband"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "tractive-dog-6-xl",
+      "category": {
+        "key": "gps-tracker",
+        "label": "GPS-Tracker",
+        "path": "/gps-tracker/"
+      },
+      "accessories": [
+        "tractive-dog-6-usb-c-ladekabel",
+        "tractive-dog-6-xl-gummiklammern"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "tractive-dog-6",
+      "category": {
+        "key": "gps-tracker",
+        "label": "GPS-Tracker",
+        "path": "/gps-tracker/"
+      },
+      "accessories": [
+        "tractive-dog-6-gummiklammern",
+        "tractive-dog-6-textilklammern",
+        "tractive-dog-6-usb-c-ladekabel"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "weenect-xs",
+      "category": {
+        "key": "gps-tracker",
+        "label": "GPS-Tracker",
+        "path": "/gps-tracker/"
+      },
+      "accessories": [
+        "weenect-xs-ladekabel"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    },
+    {
+      "slug": "weenect-xt",
+      "category": {
+        "key": "gps-tracker",
+        "label": "GPS-Tracker",
+        "path": "/gps-tracker/"
+      },
+      "accessories": [
+        "weenect-xt-klettverschluesse",
+        "weenect-xt-ladekabel",
+        "weenect-xt-silikonhuellen"
+      ],
+      "costRows": [],
+      "publicProductContextVisible": true,
+      "protectedExperiment": false
+    }
+  ],
+  "offers": [
+    {
+      "product": "aqara-smart-pet-feeder-c1",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 89.98,
+      "historicalAmount": 89.98,
+      "checkedAt": "2026-11-30T08:57:59.376Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0B9XZ96PH",
+      "source": "structured-html"
+    },
+    {
+      "product": "brook-glass-pet-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 111.74,
+      "historicalAmount": 111.74,
+      "checkedAt": "2026-11-30T08:58:01.251Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0D5DP2V53",
+      "source": "structured-html"
+    },
+    {
+      "product": "cat-mate-335-pet-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 24.65,
+      "historicalAmount": 24.65,
+      "checkedAt": "2026-11-30T08:58:03.648Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CMV42FVF",
+      "source": "structured-html"
+    },
+    {
+      "product": "cat-mate-c200",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 24.69,
+      "historicalAmount": 24.69,
+      "checkedAt": "2026-11-30T08:58:06.057Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B08B6G8PKZ",
+      "source": "structured-html"
+    },
+    {
+      "product": "cat-mate-c300",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 29.74,
+      "historicalAmount": 29.74,
+      "checkedAt": "2026-11-30T08:58:08.441Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B01MXDFB28",
+      "source": "structured-html"
+    },
+    {
+      "product": "cat-mate-c500",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 43.99,
+      "historicalAmount": 43.99,
+      "checkedAt": "2026-11-30T08:58:11.094Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B01AUYLVU8",
+      "source": "structured-html"
+    },
+    {
+      "product": "cat-mate-elite-355w",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 78.39,
+      "historicalAmount": 78.39,
+      "checkedAt": "2026-11-30T08:58:13.199Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B009GODTTK",
+      "source": "structured-html"
+    },
+    {
+      "product": "cat-mate-shell-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "catit-pixi-smart-6-meal-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 104.92,
+      "historicalAmount": 104.92,
+      "checkedAt": "2026-11-30T08:58:16.338Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0B9462LW1",
+      "source": "structured-html"
+    },
+    {
+      "product": "catit-pixi-smart-trinkbrunnen",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 79.9,
+      "historicalAmount": 79.9,
+      "checkedAt": "2026-11-30T08:58:18.568Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B093M57335",
+      "source": "structured-html"
+    },
+    {
+      "product": "catit-pixi-standard-trinkbrunnen",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 34.99,
+      "historicalAmount": 34.99,
+      "checkedAt": "2026-11-30T08:58:20.627Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B095PZRWB1",
+      "source": "structured-html"
+    },
+    {
+      "product": "catit-pixi-vision-smart-feeder",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 199,
+      "checkedAt": "2026-08-03T10:21:59.545Z",
+      "ageDays": 119,
+      "fresh": false,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "devoko-90l-automatisches-katzenklo",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 179.99,
+      "historicalAmount": 179.99,
+      "checkedAt": "2026-11-30T08:58:23.159Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FMRB7Z2S",
+      "source": "structured-html"
+    },
+    {
+      "product": "enabot-ebo-air-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 149.99,
+      "historicalAmount": 149.99,
+      "checkedAt": "2026-11-16T09:05:56.309Z",
+      "ageDays": 14,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DZHHNLFG",
+      "source": "structured-html"
+    },
+    {
+      "product": "enabot-rola-mini",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 139,
+      "historicalAmount": 139,
+      "checkedAt": "2026-11-30T08:58:27.598Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DNHX4FDJ",
+      "source": "structured-html"
+    },
+    {
+      "product": "feelneedy-fn-w18-8l-katzenbrunnen",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 47.49,
+      "historicalAmount": 47.49,
+      "checkedAt": "2026-11-30T08:58:30.069Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FH33SX4J",
+      "source": "structured-html"
+    },
+    {
+      "product": "flappie",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 429,
+      "historicalAmount": 429,
+      "checkedAt": "2026-11-30T19:46:56.779Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "furbo-360-hundekamera",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 44,
+      "historicalAmount": 44,
+      "checkedAt": "2026-11-30T08:58:33.376Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0BWN22T25",
+      "source": "structured-html"
+    },
+    {
+      "product": "furbo-360-katzenkamera",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 139,
+      "historicalAmount": 139,
+      "checkedAt": "2026-11-30T19:48:59.220Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0C4XXBY44",
+      "source": "structured-html"
+    },
+    {
+      "product": "furbo-mini-360",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 75,
+      "historicalAmount": 75,
+      "checkedAt": "2026-11-30T08:58:37.907Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0F8LNT9H7",
+      "source": "structured-html"
+    },
+    {
+      "product": "garmin-alpha-t-20",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 356.56,
+      "historicalAmount": 356.56,
+      "checkedAt": "2026-11-23T13:52:41.651Z",
+      "ageDays": 7,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0BYGVLRHV",
+      "source": "structured-html"
+    },
+    {
+      "product": "garmin-alpha-tt-25",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "temporarily-unavailable",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "honeyguardian-a305d",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "temporarily-unavailable",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "honeyguardian-a68",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 94.98,
+      "historicalAmount": 94.98,
+      "checkedAt": "2026-11-30T08:58:44.131Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CKSDL2V6",
+      "source": "structured-html"
+    },
+    {
+      "product": "honeyguardian-smart-pet-feeder-s305d",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "temporarily-unavailable",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "imipaw-3l-automatic-cat-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 34.99,
+      "historicalAmount": 34.99,
+      "checkedAt": "2026-11-23T13:52:54.367Z",
+      "ageDays": 7,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CY2942F7",
+      "source": "structured-html"
+    },
+    {
+      "product": "invoxia-biotracker-2026",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 153.3,
+      "historicalAmount": 153.3,
+      "checkedAt": "2026-11-23T13:52:56.945Z",
+      "ageDays": 7,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Paketangebot: Gerät inklusive Max-GPS-Jahrespaket (12 Monate)",
+      "asin": "B0H4QZMTSY",
+      "source": "structured-html"
+    },
+    {
+      "product": "litter-robot-4",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 799,
+      "historicalAmount": 799,
+      "checkedAt": "2026-11-30T08:58:51.492Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CFTFRZ43",
+      "source": "structured-html"
+    },
+    {
+      "product": "mova-suretrack-pro",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 49,
+      "historicalAmount": 49,
+      "checkedAt": "2026-11-30T19:46:59.373Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "SureTrack Pro",
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "neakasa-m1-lite",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": "2026-08-15",
+      "ageDays": 108,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DG59SQ5P",
+      "source": "structured-html"
+    },
+    {
+      "product": "neakasa-m1-plus",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 359.99,
+      "historicalAmount": 359.99,
+      "checkedAt": "2026-11-30T08:58:54.271Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CSKBWBF6",
+      "source": "structured-html"
+    },
+    {
+      "product": "oneisall-2-2l-cordless-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 24.99,
+      "historicalAmount": 24.99,
+      "checkedAt": "2026-11-30T08:58:56.759Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FN737L9G",
+      "source": "structured-html"
+    },
+    {
+      "product": "oneisall-2-in-1-feeder-water",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 56.52,
+      "historicalAmount": 56.52,
+      "checkedAt": "2026-11-30T08:58:59.030Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0G4DX3QR8",
+      "source": "structured-html"
+    },
+    {
+      "product": "oneisall-3-2l-cordless-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 60.5,
+      "historicalAmount": 60.5,
+      "checkedAt": "2026-11-23T13:53:16.626Z",
+      "ageDays": 7,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FJX69D2R",
+      "source": "structured-html"
+    },
+    {
+      "product": "oneisall-3-5l-cordless-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 55.68,
+      "checkedAt": "2026-08-21T11:27:18.639Z",
+      "ageDays": 101,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DMF2LH3Y",
+      "source": "structured-html"
+    },
+    {
+      "product": "oneisall-5l-automatic-cat-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 45.12,
+      "historicalAmount": 45.12,
+      "checkedAt": "2026-11-30T08:59:05.389Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0C772KDKT",
+      "source": "structured-html"
+    },
+    {
+      "product": "oneisall-7l-dog-water-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 50.57,
+      "historicalAmount": 50.57,
+      "checkedAt": "2026-11-30T08:59:07.584Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0D8VHHK8N",
+      "source": "structured-html"
+    },
+    {
+      "product": "onlycat-mikrochip-katzenklappe",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 335.99,
+      "historicalAmount": 335.99,
+      "checkedAt": "2026-11-30T19:47:00.616Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "paj-pet-finder-4g-mini",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 58.99,
+      "historicalAmount": 58.99,
+      "checkedAt": "2026-11-30T08:59:10.739Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0GQTVYXKX",
+      "source": "structured-html"
+    },
+    {
+      "product": "pawbby-smart-pet-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "pawfit-3",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 64.99,
+      "checkedAt": "2026-08-17T14:32:13.337Z",
+      "ageDays": 105,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B082F7J7LW",
+      "source": "structured-html"
+    },
+    {
+      "product": "pawsync-smart-pet-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 50.99,
+      "checkedAt": "2026-11-02T08:09:52.221Z",
+      "ageDays": 28,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0GKPQ4MYM",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-3-pro-uvc",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 64.5,
+      "historicalAmount": 64.5,
+      "checkedAt": "2026-11-30T08:59:18.444Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CXPG7K79",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-5-mini",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-max-2-uvc",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-max-cordless",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-solo-2-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 40.84,
+      "historicalAmount": 40.84,
+      "checkedAt": "2026-11-30T08:59:23.771Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0B4W8FDBV",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-solo-se",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 52.22,
+      "historicalAmount": 52.22,
+      "checkedAt": "2026-11-16T09:06:38.640Z",
+      "ageDays": 14,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B09SHH7TDS",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-eversweet-ultra",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 220.99,
+      "historicalAmount": 220.99,
+      "checkedAt": "2026-11-30T08:59:28.546Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0GX9Y5GYM",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-fresh-element-infinity",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "discontinued",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-fresh-element-solo",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 51.4,
+      "historicalAmount": 51.4,
+      "checkedAt": "2026-11-30T08:59:31.844Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CD7N5X3K",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-puramax-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 389,
+      "checkedAt": "2026-08-17T14:33:52.421Z",
+      "ageDays": 105,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0D9QJZ7FG",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-purobot-crystal-duo",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 169,
+      "checkedAt": "2026-08-21T11:26:35.179Z",
+      "ageDays": 101,
+      "fresh": false,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FLXZH359",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-purobot-max-3",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 439.99,
+      "historicalAmount": 439.99,
+      "checkedAt": "2026-11-30T08:59:34.172Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0H35RM32J",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-purobot-max-pro-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 474.05,
+      "historicalAmount": 474.05,
+      "checkedAt": "2026-11-30T08:59:36.464Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FJFB6YXB",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-yumshare-dual-hopper",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 109.99,
+      "historicalAmount": 109.99,
+      "checkedAt": "2026-11-30T08:59:38.655Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DMNN4CSZ",
+      "source": "structured-html"
+    },
+    {
+      "product": "petkit-yumshare-solo-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 118.99,
+      "historicalAmount": 118.99,
+      "checkedAt": "2026-11-30T08:59:40.981Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0GSZ7CWWH",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-air-automatic-feeder",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 54.99,
+      "historicalAmount": 54.99,
+      "checkedAt": "2026-11-30T19:47:03.403Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-air-automatic-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-air-wifi-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 109.99,
+      "checkedAt": "2026-07-29T20:37:53.952Z",
+      "ageDays": 124,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0C2J7JXZ4",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-air-wifi-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-capsule-dog-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-capsule-dog-fountain",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-dockstream-2-smart-cordless",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 105.99,
+      "checkedAt": "2026-10-16T07:59:42.118Z",
+      "ageDays": 45,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-dockstream-2-smart-cordless",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 115.99,
+      "historicalAmount": 115.99,
+      "checkedAt": "2026-11-30T19:47:03.833Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Weiß / Schnurlos",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-dockstream-2-smart",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 105.99,
+      "checkedAt": "2026-10-16T07:59:43.926Z",
+      "ageDays": 45,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-dockstream-2-smart",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 105.99,
+      "historicalAmount": 105.99,
+      "checkedAt": "2026-11-30T19:47:04.031Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Weiß / Plug-In",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-dockstream-cordless",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 56.97,
+      "historicalAmount": 56.97,
+      "checkedAt": "2026-11-30T08:59:48.562Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0BYCTMWB4",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-dockstream-cordless",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-dockstream-rfid-smart",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 99.99,
+      "checkedAt": "2026-10-16T07:59:49.096Z",
+      "ageDays": 45,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DB1THM28",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-dockstream-rfid-smart",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-glacier-ultrafiltration",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CX8WZWDM",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-glacier-ultrafiltration",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-granary-2-vision",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": false,
+      "verified": true,
+      "price": 269.99,
+      "historicalAmount": 269.99,
+      "checkedAt": "2026-11-16T10:02:36.754Z",
+      "ageDays": 14,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Granary 2 Vision",
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-granary-2-vision",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 269.99,
+      "historicalAmount": 269.99,
+      "checkedAt": "2026-11-30T19:47:04.747Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-granary-camera-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 159.99,
+      "historicalAmount": 159.99,
+      "checkedAt": "2026-11-30T08:59:56.535Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FPGGFLLH",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-granary-camera-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 169.99,
+      "historicalAmount": 169.99,
+      "checkedAt": "2026-11-30T19:47:05.351Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Weiß / Einzelne Schale",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-granary-dual-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 104.96,
+      "checkedAt": "2026-11-02T08:10:30.256Z",
+      "ageDays": 28,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CWKXG6Z8",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-granary-dual-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 119.99,
+      "historicalAmount": 119.99,
+      "checkedAt": "2026-11-30T19:47:05.584Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Weiß / Duale Schale",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-granary-wifi-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 104.96,
+      "checkedAt": "2026-11-02T08:10:32.553Z",
+      "ageDays": 28,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CWKXG6Z8",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-granary-wifi-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 109.99,
+      "historicalAmount": 109.99,
+      "checkedAt": "2026-11-30T19:47:05.879Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Weiß / Einzelne Schale",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-luma-smart-litter-box",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 529.99,
+      "historicalAmount": 529.99,
+      "checkedAt": "2026-11-30T09:00:03.731Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FPXF3CPK",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-luma-smart-litter-box",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 799.99,
+      "historicalAmount": 799.99,
+      "checkedAt": "2026-11-30T19:47:06.134Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "1 paket",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-one-rfid-smart-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 139.99,
+      "historicalAmount": 139.99,
+      "checkedAt": "2026-11-30T09:00:06.134Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0FV8WJTFB",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-one-rfid-smart-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 199.99,
+      "historicalAmount": 199.99,
+      "checkedAt": "2026-11-30T19:47:06.462Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "1 Paket / Schwarz",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-polar-wet-food-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 123.47,
+      "checkedAt": "2026-10-16T08:00:07.449Z",
+      "ageDays": 45,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DY18Z91T",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-polar-wet-food-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 199.99,
+      "historicalAmount": 199.99,
+      "checkedAt": "2026-11-30T19:47:06.685Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "Schwarz / Edelstahlnapf",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-scout-smart-camera",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 64.28,
+      "historicalAmount": 64.28,
+      "checkedAt": "2026-11-30T09:00:10.624Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0F93VQD7G",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-scout-smart-camera",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 109.99,
+      "historicalAmount": 109.99,
+      "checkedAt": "2026-11-30T19:47:06.965Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "1 Paket / Weiß",
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-space-smart-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 59.99,
+      "historicalAmount": 59.99,
+      "checkedAt": "2026-11-30T09:00:13.060Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CHRYJLH1",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-space-smart-feeder",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petlibro-stainless-steel-fountain",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 44.99,
+      "historicalAmount": 44.99,
+      "checkedAt": "2026-11-30T09:00:15.048Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0F8NFVVZD",
+      "source": "structured-html"
+    },
+    {
+      "product": "petlibro-stainless-steel-fountain",
+      "id": "petlibro-de",
+      "amazon": false,
+      "canLink": false,
+      "verified": null,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "unresolved",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "shopify-product"
+    },
+    {
+      "product": "petsafe-freshfeed-refrigerated-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 219,
+      "checkedAt": "2026-08-03T10:23:34.562Z",
+      "ageDays": 119,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0GLYYKQQD",
+      "source": "structured-html"
+    },
+    {
+      "product": "petsafe-healthy-pet-simply-feed",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 178.43,
+      "historicalAmount": 178.43,
+      "checkedAt": "2026-11-30T09:00:20.128Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B00VIXRB6O",
+      "source": "structured-html"
+    },
+    {
+      "product": "petsafe-mikrochip-katzenklappe",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 69.95,
+      "checkedAt": "2026-11-02T08:10:50.488Z",
+      "ageDays": 28,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0756GW8SJ",
+      "source": "structured-html"
+    },
+    {
+      "product": "petsafe-petporte-smart-flap",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 114.88,
+      "historicalAmount": 114.88,
+      "checkedAt": "2026-11-23T13:55:17.607Z",
+      "ageDays": 7,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B00MA3TH2M",
+      "source": "structured-html"
+    },
+    {
+      "product": "petsafe-smart-feed-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 188.39,
+      "historicalAmount": 188.39,
+      "checkedAt": "2026-11-30T09:00:26.437Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B07ZJF8MW5",
+      "source": "structured-html"
+    },
+    {
+      "product": "petsafe-streamside-trinkbrunnen",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 57.59,
+      "historicalAmount": 57.59,
+      "checkedAt": "2026-11-30T09:00:28.728Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B08FTPKD8Y",
+      "source": "structured-html"
+    },
+    {
+      "product": "petsnowy-snow-plus",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 599,
+      "checkedAt": "2026-08-17T11:07:32.088Z",
+      "ageDays": 105,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CLD3Z1TT",
+      "source": "structured-html"
+    },
+    {
+      "product": "pettec-cam-360",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 59.46,
+      "checkedAt": "2026-08-17T11:08:31.683Z",
+      "ageDays": 105,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B07BBN2C8J",
+      "source": "structured-html"
+    },
+    {
+      "product": "petwalk-medium-tiertuer",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 2016.67,
+      "historicalAmount": 2016.67,
+      "checkedAt": "2026-11-30T19:47:08.184Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "philips-pet-series-paw3210-02",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 24.99,
+      "historicalAmount": 24.99,
+      "checkedAt": "2026-11-16T09:24:10.418Z",
+      "ageDays": 14,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CWVKLXR8",
+      "source": "structured-html"
+    },
+    {
+      "product": "prothelis-area-pets",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B01N6WPMW3",
+      "source": "structured-html"
+    },
+    {
+      "product": "reolink-e1-zoom",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": 99.99,
+      "checkedAt": "2026-08-17T14:37:25.104Z",
+      "ageDays": 105,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0F18235L4",
+      "source": "structured-html"
+    },
+    {
+      "product": "satellai-collar-go",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 67,
+      "historicalAmount": 67,
+      "checkedAt": "2026-11-30T19:47:09.242Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": "EU Carbon Black / M",
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "surefeed-microchip-pet-feeder-connect",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B00O0UIPTY",
+      "source": "structured-html"
+    },
+    {
+      "product": "surefeed-microchip-pet-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 104.99,
+      "historicalAmount": 104.99,
+      "checkedAt": "2026-11-30T09:00:35.305Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B00O0UIPTY",
+      "source": "structured-html"
+    },
+    {
+      "product": "sureflap-dualscan-mikrochip-katzenklappe",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 155,
+      "historicalAmount": 155,
+      "checkedAt": "2026-11-30T19:47:10.691Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "sureflap-mikrochip-katzenklappe-connect",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 199.99,
+      "historicalAmount": 199.99,
+      "checkedAt": "2026-11-23T13:55:38.791Z",
+      "ageDays": 7,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B07HFHZ3GJ",
+      "source": "structured-html"
+    },
+    {
+      "product": "sureflap-mikrochip-katzenklappe",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 100,
+      "historicalAmount": 100,
+      "checkedAt": "2026-11-30T19:47:11.792Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "tractive-cat-6-mini",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 69,
+      "historicalAmount": 69,
+      "checkedAt": "2026-11-30T09:00:41.735Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0GKGDZ726",
+      "source": "structured-html"
+    },
+    {
+      "product": "tractive-dog-6-xl",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 53.35,
+      "historicalAmount": 53.35,
+      "checkedAt": "2026-11-30T09:00:43.961Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0G52NY6HZ",
+      "source": "structured-html"
+    },
+    {
+      "product": "tractive-dog-6",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 41.4,
+      "historicalAmount": 41.4,
+      "checkedAt": "2026-11-30T09:00:46.304Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0D6Z4L6BW",
+      "source": "structured-html"
+    },
+    {
+      "product": "weenect-xs",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 26.99,
+      "historicalAmount": 26.99,
+      "checkedAt": "2026-11-30T09:00:48.401Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0CHMZCYZC",
+      "source": "structured-html"
+    },
+    {
+      "product": "weenect-xt",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 29.99,
+      "historicalAmount": 29.99,
+      "checkedAt": "2026-11-30T09:00:50.666Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0G7KPLBLB",
+      "source": "structured-html"
+    },
+    {
+      "product": "wopet-cube-air-ca10",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0B5LCVT9M",
+      "source": "structured-html"
+    },
+    {
+      "product": "wopet-heritage-view-camera-feeder",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "wopet-patrol-f07-pro",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "wopet-pioneer-f01-plus",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": false,
+      "verified": true,
+      "price": null,
+      "historicalAmount": null,
+      "checkedAt": null,
+      "ageDays": null,
+      "fresh": false,
+      "availability": "out-of-stock",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    },
+    {
+      "product": "xiaomi-smart-pet-food-feeder-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 87.99,
+      "historicalAmount": 87.99,
+      "checkedAt": "2026-11-30T09:00:58.307Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DN9Z6P31",
+      "source": "structured-html"
+    },
+    {
+      "product": "xiaomi-smart-pet-fountain-2",
+      "id": "legacy",
+      "amazon": true,
+      "canLink": true,
+      "verified": true,
+      "price": 44.99,
+      "historicalAmount": 44.99,
+      "checkedAt": "2026-11-30T09:01:00.417Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "unknown",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": "B0DPX61N3C",
+      "source": "structured-html"
+    },
+    {
+      "product": "zeromouse-2-0",
+      "id": "legacy",
+      "amazon": false,
+      "canLink": true,
+      "verified": true,
+      "price": 179,
+      "historicalAmount": 179,
+      "checkedAt": "2026-11-30T19:47:13.333Z",
+      "ageDays": 0,
+      "fresh": true,
+      "availability": "available",
+      "mappingStatus": "verified",
+      "shipping": null,
+      "variant": null,
+      "asin": null,
+      "source": "structured-html"
+    }
+  ],
+  "summary": {
+    "linkableOffers": 99,
+    "linkableAmazonOffers": 79,
+    "freshNumericOffers": 78,
+    "amazonFreshNumericOffers": 59,
+    "offersWithoutKnownShipping": 99,
+    "publicProductAccessoryContexts": 31,
+    "publicProductKnownCostContexts": 6
+  },
+  "limitations": [
+    "Historischer Betrag wird nicht zum frischen Budgetwert; keine neu bestätigten Händlerpreise.",
+    "Eine Preisbestätigung belegt keine Lieferbarkeit.",
+    "Hersteller-/Tarif-/Packungsbelege bleiben auf ihre dokumentierte Ausführung beschränkt.",
+    "HTML-Quelle bleibt technisch abhängig von Amazon-Seitenstruktur, exakter ASIN, Währung und Buybox; HTTP-/CAPTCHA-/uneindeutige Antworten bestätigen keinen neuen Preis.",
+    "Creators-API-Katalogberechtigung zuletzt AssociateNotEligible; nicht erneut geprüft. OAuth-Erfolg ist kein Produktdatenzugang.",
+    "Die technische lokale Funktion bestätigt keine aktuelle Programmberechtigung oder neue Freigabe zur Datennutzung. Vorhandene Nutzungsbedingungen sind nicht neu extern revalidiert.",
+    "Öffentliche Preise sind statischer Buildstand; lokaler Commerce-Sync allein aktualisiert kein Cloudflare-Deployment."
+  ],
+  "protectedContextExceptions": [
+    {
+      "slug": "cat-mate-c200",
+      "protected": true,
+      "accessVia": "/zubehoer/#geraet=cat-mate-c200"
+    },
+    {
+      "slug": "cat-mate-c500",
+      "protected": true,
+      "accessVia": "/zubehoer/#geraet=cat-mate-c500"
+    },
+    {
+      "slug": "oneisall-3-5l-cordless-fountain",
+      "protected": true,
+      "accessVia": "/zubehoer/#geraet=oneisall-3-5l-cordless-fountain"
+    },
+    {
+      "slug": "petkit-eversweet-solo-2-fountain",
+      "protected": true,
+      "accessVia": "/zubehoer/#geraet=petkit-eversweet-solo-2-fountain"
+    },
+    {
+      "slug": "petkit-eversweet-solo-se",
+      "protected": true,
+      "accessVia": "/zubehoer/#geraet=petkit-eversweet-solo-se"
+    },
+    {
+      "slug": "petlibro-polar-wet-food-feeder",
+      "protected": true,
+      "accessVia": "/zubehoer/#geraet=petlibro-polar-wet-food-feeder"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "files": [
+    {
+      "file": "src/domain/market/gpsCosts.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/market/buildGpsMarketProduct.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/market/smartMatch.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/market/filterRelevance.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/subscriptionCosts.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/commerceOffers.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "src/lib/price-intelligence/commerce-refresh.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "src/lib/price-intelligence/service.mjs",
+      "unchanged": true
+    }
+  ],
+  "scope": "Tariff mathematics, device adapter, matching, relevance, commerce and refresh remain byte-identical to the start of 36.5.1."
+}
