@@ -60,11 +60,10 @@ images:
     - src: ../../assets/images/products/petkit-eversweet-3-pro-uvc/gallery-3.webp
       alt: PETKIT Eversweet 3 Pro UVC an einem Trinkplatz für eine Katze
 price:
-  current: 64.5
+  current: 74.99
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:53:41.958Z"
-  checkedAt: "2026-11-30T08:59:18.444Z"
+  checkedAt: "2026-12-04T09:19:49.453Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -79,7 +78,7 @@ rating: 4.2
 score: 84
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:18.444Z"
+priceUpdated: "2026-12-04T09:19:49.453Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

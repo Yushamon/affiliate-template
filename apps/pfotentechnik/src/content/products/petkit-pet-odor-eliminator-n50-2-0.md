@@ -56,94 +56,94 @@ tags:
   - automatische-katzentoiletten
   - deodorizer
 offers:
-  - id: official-46288563306731
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=46288563306731
-    mappingStatus: verified
+  - id: "official-46288563306731"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=46288563306731"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.894Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46288563306731"
     expectedSku: "6920251010018"
-    variantLabel: 2 Packs (6 pcs)
+    variantLabel: "2 Packs (6 pcs)"
     price:
       current: 56.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.894Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=46288563306731
-    priceState: available
-    availability: available
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=46288563306731"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:57:17.894Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=46288563306731
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=46288563306731"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0"
         accessedAt: "2026-11-30T23:57:17.894Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Pet Odor Eliminator N50 2.0; Variante 2 Packs (6 pcs); SKU
-          6920251010018. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-47229432692971
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=47229432692971
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Pet Odor Eliminator N50 2.0; Variante 2 Packs (6 pcs); SKU 6920251010018. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:00.290Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-47229432692971"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=47229432692971"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.894Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "47229432692971"
     expectedSku: "6920260102031"
-    variantLabel: 5 Packs (15 pcs)
+    variantLabel: "5 Packs (15 pcs)"
     price:
       current: 129.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.894Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=47229432692971
-    priceState: available
-    availability: available
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=47229432692971"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:57:17.894Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=47229432692971
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0?variant=47229432692971"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/pet-odor-eliminator-n50-2-0"
         accessedAt: "2026-11-30T23:57:17.894Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Pet Odor Eliminator N50 2.0; Variante 5 Packs (15 pcs); SKU
-          6920260102031. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Pet Odor Eliminator N50 2.0; Variante 5 Packs (15 pcs); SKU 6920260102031. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:00.377Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

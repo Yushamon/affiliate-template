@@ -51,12 +51,11 @@ subscription:
     - { name: "Standard monatlich", billingPeriod: monthly, commitmentMonths: 1, billingMode: recurring, price: 7.99, currency: EUR, effectiveMonthlyPrice: 7.99, autoRenew: true }
     - { name: "Premium monatlich", billingPeriod: monthly, commitmentMonths: 1, billingMode: recurring, price: 9.99, currency: EUR, effectiveMonthlyPrice: 9.99, autoRenew: true }
 price:
-  current: 44
+  current: 56.05
   currency: "EUR"
   status: "unknown"
   comparisonText: "https://amzn.to/46asA9o"
-  changedAt: "2026-11-23T13:52:32.041Z"
-  checkedAt: "2026-11-30T08:58:33.376Z"
+  checkedAt: "2026-12-04T09:19:00.883Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -160,7 +159,7 @@ affiliate:
   rel: "sponsored nofollow noopener"
   target: "_blank"
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:33.376Z"
+priceUpdated: "2026-12-04T09:19:00.883Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

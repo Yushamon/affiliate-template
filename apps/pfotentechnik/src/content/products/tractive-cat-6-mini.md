@@ -75,7 +75,7 @@ price:
   current: 69
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T09:00:41.735Z"
+  checkedAt: "2026-12-04T09:37:20.150Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -90,7 +90,7 @@ rating: 4.5
 score: 91
 
 priceState: "available"
-priceUpdated: "2026-11-30T09:00:41.735Z"
+priceUpdated: "2026-12-04T09:37:20.150Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

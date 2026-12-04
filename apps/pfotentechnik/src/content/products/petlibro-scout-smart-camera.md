@@ -325,7 +325,7 @@ offers:
       current: 109.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:06.965Z"
+      checkedAt: "2026-12-04T09:20:46.998Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -349,8 +349,8 @@ offers:
     variantId: "52157103145326"
     expectedSku: "PL-PC001-31W"
     variantLabel: "1 Paket / Weiß"
-    lastAttemptAt: "2026-11-30T19:47:06.965Z"
-    availabilityUpdated: "2026-11-30T19:47:06.965Z"
+    lastAttemptAt: "2026-12-04T09:20:46.998Z"
+    availabilityUpdated: "2026-12-04T09:20:46.998Z"
 ---
 
 ## Einordnung ohne eigenen Produkttest

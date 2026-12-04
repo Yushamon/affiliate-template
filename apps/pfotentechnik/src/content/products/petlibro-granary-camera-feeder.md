@@ -412,8 +412,9 @@ offers:
     variantId: "44070751502578"
     expectedSku: "PL-AF203-34W"
     variantLabel: "Weiß / Einzelne Schale"
-    lastAttemptAt: "2026-11-30T19:47:05.351Z"
+    lastAttemptAt: "2026-12-04T09:20:29.761Z"
     availabilityUpdated: "2026-11-30T19:47:05.351Z"
+    error: "Quelle antwortet mit HTTP 429."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ
     url: https://ca.petlibro.com/blogs/all/petlibro-app-outage-faq

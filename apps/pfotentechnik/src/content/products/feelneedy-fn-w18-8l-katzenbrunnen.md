@@ -59,11 +59,10 @@ images:
     - src: "../../assets/images/products/feelneedy-fn-w18-8l-katzenbrunnen/gallery-3.webp"
       alt: "Filterhalter, Mehrschichtfilter und Pumpenschwamm des FEELNEEDY FN-W18"
 price:
-  current: 47.49
+  current: 50.34
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:52:27.726Z"
-  checkedAt: "2026-11-30T08:58:30.069Z"
+  checkedAt: "2026-12-04T09:18:58.259Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +77,7 @@ rating: 4.0
 score: 80
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:30.069Z"
+priceUpdated: "2026-12-04T09:18:58.259Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

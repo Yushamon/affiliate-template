@@ -63,10 +63,10 @@ images:
     - src: ../../assets/images/products/petlibro-air-wifi-feeder/gallery-4.webp
       alt: PETLIBRO Air WiFi Feeder an einem Futterplatz für eine Katze
 price:
-  current: 109.99
+  current: 89.97
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-07-29T20:37:53.952Z"
+  checkedAt: "2026-12-04T09:20:15.013Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,15 +81,14 @@ rating: 4.2
 score: 84
 
 priceState: "available"
-priceUpdated: "2026-07-29T20:37:53.952Z"
+priceUpdated: "2026-12-04T09:20:15.013Z"
 priceAvailable: true
 affiliateAvailable: true
-availability: "available"
-availabilityReason: "Bei der automatischen Preisprüfung als verfügbar erkannt."
-availabilityUpdated: "2026-07-29T20:37:53.952Z"
+availability: "unknown"
+availabilityReason: "Früherer automatischer Status ohne belastbaren Liefernachweis; Verfügbarkeit erneut prüfen."
 editorialStatus: "complete"
-recommendationStatus: "recommended"
-maintenanceStatus: "complete"
+recommendationStatus: "limited"
+maintenanceStatus: "required"
 
 ratings:
   app: 4.3
@@ -486,7 +485,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-11-30T19:47:03.524Z"
+    lastAttemptAt: "2026-12-04T09:20:15.021Z"
     error: "Offizielle Produkt-URL unresolved."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ

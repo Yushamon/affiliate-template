@@ -53,82 +53,82 @@ tags:
   - automatische-katzentoiletten
   - liner
 offers:
-  - id: official-53425869128046
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=53425869128046
-    mappingStatus: verified
+  - id: "official-53425869128046"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=53425869128046"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.761Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "53425869128046"
-    expectedSku: PL-BL001-32W
-    variantLabel: 2 pakete
+    expectedSku: "PL-BL001-32W"
+    variantLabel: "2 pakete"
     price:
       current: 22.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.761Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=53425869128046
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=53425869128046"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.761Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/luma-abfallbehalter-einlagen
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen"
         accessedAt: "2026-11-30T23:36:31.761Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Luma Abfallbehälter-Einlagen; Variante 2 pakete; SKU PL-BL001-32W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-68545601995118
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=68545601995118
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Luma Abfallbehälter-Einlagen; Variante 2 pakete; SKU PL-BL001-32W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:34.823Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-68545601995118"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=68545601995118"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.761Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "68545601995118"
-    expectedSku: PL-BL001-32W*6
-    variantLabel: 12 pakete（Jahresvorrat）
+    expectedSku: "PL-BL001-32W*6"
+    variantLabel: "12 pakete（Jahresvorrat）"
     price:
       current: 119.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.761Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=68545601995118
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=68545601995118"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.761Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/luma-abfallbehalter-einlagen
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen"
         accessedAt: "2026-11-30T23:36:31.761Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Luma Abfallbehälter-Einlagen; Variante 12 pakete（Jahresvorrat）; SKU
-          PL-BL001-32W*6. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Luma Abfallbehälter-Einlagen; Variante 12 pakete（Jahresvorrat）; SKU PL-BL001-32W*6. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:34.906Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

@@ -54,50 +54,50 @@ tags:
   - automatische-katzentoiletten
   - litter
 offers:
-  - id: official-46700312789227
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227
-    mappingStatus: verified
+  - id: "official-46700312789227"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.153Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46700312789227"
     expectedSku: "6975069306551"
-    variantLabel: Lieferumfang beim Händler prüfen
+    variantLabel: "Lieferumfang beim Händler prüfen"
     price:
       current: 69.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.153Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227
-    priceState: available
-    availability: out-of-stock
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227"
+    priceState: "available"
+    availability: "out-of-stock"
     availabilityUpdated: "2026-11-30T23:36:34.153Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/petkit-crystal-litter-set
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/petkit-crystal-litter-set"
         accessedAt: "2026-11-30T23:36:34.153Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: PETKIT Crystal Litter Set; Variante Default Title; SKU 6975069306551.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: PETKIT Crystal Litter Set; Variante Default Title; SKU 6975069306551. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:00.590Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

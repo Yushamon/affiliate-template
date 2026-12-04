@@ -40,53 +40,49 @@ tags:
   - futterautomaten
   - replacement
 offers:
-  - id: official-43631341928678
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: >-
-      https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678
-    mappingStatus: verified
+  - id: "official-43631341928678"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:35.766Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "43631341928678"
     expectedSku: "946"
-    variantLabel: Lieferumfang beim Händler prüfen
+    variantLabel: "Lieferumfang beim Händler prüfen"
     price:
       current: 11
-      currency: EUR
-      status: unknown
-      checkedAt: "2026-11-30T23:36:35.766Z"
+      currency: "EUR"
+      status: "unknown"
+      checkedAt: "2026-12-04T09:18:46.837Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: >-
-          https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678
-    priceState: available
-    availability: available
-    availabilityUpdated: "2026-11-30T23:36:35.766Z"
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678"
+    priceState: "available"
+    availability: "available"
+    availabilityUpdated: "2026-12-04T09:18:46.837Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946"
         accessedAt: "2026-11-30T23:36:35.766Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Ersatzdeckel: Futterautomat für fünf Mahlzeiten (946); Variante Default
-          Title; SKU 946. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Ersatzdeckel: Futterautomat für fünf Mahlzeiten (946); Variante Default Title; SKU 946. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:46.837Z"
 price:
   current: null
   currency: EUR

@@ -52,44 +52,44 @@ tags:
   - automatische-katzentoiletten
   - replacement
 offers:
-  - id: official-53425806410094
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/luma-ersatz-katzenstreumatte?variant=53425806410094
-    mappingStatus: verified
+  - id: "official-53425806410094"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/luma-ersatz-katzenstreumatte?variant=53425806410094"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:32.730Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "53425806410094"
-    expectedSku: PL-LM001-31W
-    variantLabel: Lieferumfang beim Händler prüfen
+    expectedSku: "PL-LM001-31W"
+    variantLabel: "Lieferumfang beim Händler prüfen"
     price:
       current: 34.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:32.730Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/luma-ersatz-katzenstreumatte?variant=53425806410094
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/luma-ersatz-katzenstreumatte?variant=53425806410094"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:32.730Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/luma-ersatz-katzenstreumatte
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/luma-ersatz-katzenstreumatte"
         accessedAt: "2026-11-30T23:36:32.730Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Luma Ersatz-Katzenstreumatte; Variante Default Title; SKU PL-LM001-31W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Luma Ersatz-Katzenstreumatte; Variante Default Title; SKU PL-LM001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:35.429Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

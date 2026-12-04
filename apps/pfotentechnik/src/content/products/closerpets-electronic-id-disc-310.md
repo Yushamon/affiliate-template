@@ -54,50 +54,50 @@ tags:
   - katzenklappen
   - tag
 offers:
-  - id: official-43639735681254
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254
-    mappingStatus: verified
+  - id: "official-43639735681254"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:38:25.507Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "43639735681254"
     expectedSku: "310"
-    variantLabel: 1 Stück
+    variantLabel: "1 Stück"
     price:
       current: 12
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:38:25.507Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254
-    priceState: available
-    availability: available
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:38:25.507Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/electronic-id-disc-310
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/electronic-id-disc-310"
         accessedAt: "2026-11-30T23:38:25.507Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Electronic ID Disc (310); Variante Default Title; SKU 310. Preis gilt
-          für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Electronic ID Disc (310); Variante Default Title; SKU 310. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:46.348Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

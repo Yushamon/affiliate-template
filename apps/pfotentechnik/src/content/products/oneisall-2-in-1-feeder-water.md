@@ -58,11 +58,10 @@ images:
     - src: ../../assets/images/products/oneisall-2-in-1-feeder-water/gallery-1.webp
       alt: Getrennte Edelstahlbereiche für Trockenfutter und Wasser am Oneisall PF14
 price:
-  current: 56.52
+  current: 59.49
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:53:13.852Z"
-  checkedAt: "2026-11-30T08:58:59.030Z"
+  checkedAt: "2026-12-04T09:19:27.741Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -77,7 +76,7 @@ rating: 3.9
 score: 79
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:59.030Z"
+priceUpdated: "2026-12-04T09:19:27.741Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

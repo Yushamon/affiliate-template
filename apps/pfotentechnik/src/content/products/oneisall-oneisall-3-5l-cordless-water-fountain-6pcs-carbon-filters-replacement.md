@@ -53,251 +53,226 @@ tags:
   - trinkbrunnen
   - filter
 offers:
-  - id: official-46672426270955
-    merchant: oneisall
-    network: none
-    program: oneisall-official
-    officialProductUrl: >-
-      https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426270955
-    mappingStatus: verified
+  - id: "official-46672426270955"
+    merchant: "oneisall"
+    network: "none"
+    program: "oneisall-official"
+    officialProductUrl: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426270955"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.534Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46672426270955"
-    expectedSku: 9L11WAZ
-    variantLabel: 6PCS | 3-Month Supply
+    expectedSku: "9L11WAZ"
+    variantLabel: "6PCS | 3-Month Supply"
     price:
       current: 16.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.534Z"
       source:
-        id: oneisall-official
-        label: Oneisall
-        type: merchant
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426270955
-    priceState: available
-    availability: available
+        id: "oneisall-official"
+        label: "Oneisall"
+        type: "merchant"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426270955"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:57:17.534Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426270955
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426270955"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Oneisall · offizieller Produktnachweis
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement
+      - source: "Oneisall · offizieller Produktnachweis"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement"
         accessedAt: "2026-11-30T23:57:17.534Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters
-          Replacement; Variante 6PCS | 3-Month Supply; SKU 9L11WAZ. Preis gilt für genau diese
-          Variante, Versand zusätzlich.
-  - id: official-46672426303723
-    merchant: oneisall
-    network: none
-    program: oneisall-official
-    officialProductUrl: >-
-      https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426303723
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters Replacement; Variante 6PCS | 3-Month Supply; SKU 9L11WAZ. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:38.039Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-46672426303723"
+    merchant: "oneisall"
+    network: "none"
+    program: "oneisall-official"
+    officialProductUrl: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426303723"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.534Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46672426303723"
-    expectedSku: 9L14WAZ
-    variantLabel: 8PCS | 4-Month Supply
+    expectedSku: "9L14WAZ"
+    variantLabel: "8PCS | 4-Month Supply"
     price:
       current: 19.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.534Z"
       source:
-        id: oneisall-official
-        label: Oneisall
-        type: merchant
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426303723
-    priceState: available
-    availability: available
+        id: "oneisall-official"
+        label: "Oneisall"
+        type: "merchant"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426303723"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:57:17.534Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426303723
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426303723"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Oneisall · offizieller Produktnachweis
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement
+      - source: "Oneisall · offizieller Produktnachweis"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement"
         accessedAt: "2026-11-30T23:57:17.534Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters
-          Replacement; Variante 8PCS | 4-Month Supply; SKU 9L14WAZ. Preis gilt für genau diese
-          Variante, Versand zusätzlich.
-  - id: official-46715628060907
-    merchant: oneisall
-    network: none
-    program: oneisall-official
-    officialProductUrl: >-
-      https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46715628060907
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters Replacement; Variante 8PCS | 4-Month Supply; SKU 9L14WAZ. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:38.178Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-46715628060907"
+    merchant: "oneisall"
+    network: "none"
+    program: "oneisall-official"
+    officialProductUrl: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46715628060907"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.534Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46715628060907"
-    expectedSku: K9L14WAZ-2
-    variantLabel: 16PCS | 8-Month Supply
+    expectedSku: "K9L14WAZ-2"
+    variantLabel: "16PCS | 8-Month Supply"
     price:
       current: 36.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.534Z"
       source:
-        id: oneisall-official
-        label: Oneisall
-        type: merchant
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46715628060907
-    priceState: available
-    availability: available
+        id: "oneisall-official"
+        label: "Oneisall"
+        type: "merchant"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46715628060907"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:57:17.534Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46715628060907
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46715628060907"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Oneisall · offizieller Produktnachweis
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement
+      - source: "Oneisall · offizieller Produktnachweis"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement"
         accessedAt: "2026-11-30T23:57:17.534Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters
-          Replacement; Variante 16PCS | 8-Month Supply; SKU K9L14WAZ-2. Preis gilt für genau diese
-          Variante, Versand zusätzlich.
-  - id: official-46846002626795
-    merchant: oneisall
-    network: none
-    program: oneisall-official
-    officialProductUrl: >-
-      https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46846002626795
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters Replacement; Variante 16PCS | 8-Month Supply; SKU K9L14WAZ-2. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:38.284Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-46846002626795"
+    merchant: "oneisall"
+    network: "none"
+    program: "oneisall-official"
+    officialProductUrl: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46846002626795"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.534Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46846002626795"
-    expectedSku: K9L14WAZ-3
-    variantLabel: 24PCS | 12-Month Supply
+    expectedSku: "K9L14WAZ-3"
+    variantLabel: "24PCS | 12-Month Supply"
     price:
       current: 56.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.534Z"
       source:
-        id: oneisall-official
-        label: Oneisall
-        type: merchant
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46846002626795
-    priceState: available
-    availability: available
+        id: "oneisall-official"
+        label: "Oneisall"
+        type: "merchant"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46846002626795"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:57:17.534Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46846002626795
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46846002626795"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Oneisall · offizieller Produktnachweis
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement
+      - source: "Oneisall · offizieller Produktnachweis"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement"
         accessedAt: "2026-11-30T23:57:17.534Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters
-          Replacement; Variante 24PCS | 12-Month Supply; SKU K9L14WAZ-3. Preis gilt für genau diese
-          Variante, Versand zusätzlich.
-  - id: official-46672426336491
-    merchant: oneisall
-    network: none
-    program: oneisall-official
-    officialProductUrl: >-
-      https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426336491
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters Replacement; Variante 24PCS | 12-Month Supply; SKU K9L14WAZ-3. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:38.373Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-46672426336491"
+    merchant: "oneisall"
+    network: "none"
+    program: "oneisall-official"
+    officialProductUrl: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426336491"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:57:17.534Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46672426336491"
-    expectedSku: 9L15WAZ
-    variantLabel: 4PCS | 2-Month Supply
+    expectedSku: "9L15WAZ"
+    variantLabel: "4PCS | 2-Month Supply"
     price:
       current: 13.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:57:17.534Z"
       source:
-        id: oneisall-official
-        label: Oneisall
-        type: merchant
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426336491
-    priceState: available
-    availability: out-of-stock
+        id: "oneisall-official"
+        label: "Oneisall"
+        type: "merchant"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426336491"
+    priceState: "available"
+    availability: "out-of-stock"
     availabilityUpdated: "2026-11-30T23:57:17.534Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426336491
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement?variant=46672426336491"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Oneisall · offizieller Produktnachweis
-        url: >-
-          https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement
+      - source: "Oneisall · offizieller Produktnachweis"
+        url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement"
         accessedAt: "2026-11-30T23:57:17.534Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters
-          Replacement; Variante 4PCS | 2-Month Supply; SKU 9L15WAZ. Preis gilt für genau diese
-          Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain 6PCS Carbon Filters Replacement; Variante 4PCS | 2-Month Supply; SKU 9L15WAZ. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:38.549Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

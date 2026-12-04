@@ -53,44 +53,44 @@ tags:
   - automatische-katzentoiletten
   - deodorizer
 offers:
-  - id: official-53425849696622
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter?variant=53425849696622
-    mappingStatus: verified
+  - id: "official-53425849696622"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter?variant=53425849696622"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:32.730Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "53425849696622"
-    expectedSku: PL-CD001-31W
-    variantLabel: 1 Stück
+    expectedSku: "PL-CD001-31W"
+    variantLabel: "1 Stück"
     price:
       current: 22.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:32.730Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter?variant=53425849696622
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter?variant=53425849696622"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:32.730Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter"
         accessedAt: "2026-11-30T23:36:32.730Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Luma Ersatz-Aktivkohlefilter; Variante Default Title; SKU PL-CD001-31W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Luma Ersatz-Aktivkohlefilter; Variante Default Title; SKU PL-CD001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:35.266Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

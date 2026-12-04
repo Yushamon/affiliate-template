@@ -45,50 +45,50 @@ tags:
   - futterautomaten
   - cooling
 offers:
-  - id: official-55592608596344
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder?variant=55592608596344
-    mappingStatus: verified
+  - id: "official-55592608596344"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder?variant=55592608596344"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:35.299Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "55592608596344"
     expectedSku: "979"
-    variantLabel: 2 Pack
+    variantLabel: "2 Pack"
     price:
       current: 16.49
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:35.299Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder?variant=55592608596344
-    priceState: available
-    availability: available
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder?variant=55592608596344"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:35.299Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder?variant=55592608596344
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder?variant=55592608596344"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/replacement-ice-pack-c300-pet-feeder"
         accessedAt: "2026-11-30T23:36:35.299Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Ersatz-Kühlakku (Zweipackung): C300 Haustier-Futterautomat; Variante 2
-          Pack; SKU 979. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Ersatz-Kühlakku (Zweipackung): C300 Haustier-Futterautomat; Variante 2 Pack; SKU 979. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:48.063Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

@@ -62,11 +62,10 @@ images:
     - src: ../../assets/images/products/catit-pixi-smart-6-meal-feeder/gallery-3.webp
       alt: Catit PIXI Smart 6-Meal Feeder – weitere Produktansicht
 price:
-  current: 104.92
+  current: 105.24
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-30T08:58:16.338Z"
-  checkedAt: "2026-11-30T08:58:16.338Z"
+  checkedAt: "2026-12-04T09:18:38.326Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,7 +80,7 @@ rating: 4
 score: 80
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:16.338Z"
+priceUpdated: "2026-12-04T09:18:38.326Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

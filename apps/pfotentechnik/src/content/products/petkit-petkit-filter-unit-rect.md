@@ -52,138 +52,137 @@ tags:
   - trinkbrunnen
   - filter
 offers:
-  - id: official-46302723244267
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46302723244267
-    mappingStatus: verified
+  - id: "official-46302723244267"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46302723244267"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:33.539Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46302723244267"
     expectedSku: "6975069302959"
-    variantLabel: 1 Pack (5 pcs)
+    variantLabel: "1 Pack (5 pcs)"
     price:
       current: 19.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:33.539Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46302723244267
-    priceState: available
-    availability: available
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46302723244267"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:33.539Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46302723244267
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46302723244267"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/petkit-filter-unit-rect
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect"
         accessedAt: "2026-11-30T23:36:33.539Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: PETKIT Filter Unit RECT 5.0 | 5 pcs; Variante 1 Pack (5 pcs); SKU
-          6975069302959. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-46973648044267
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46973648044267
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: PETKIT Filter Unit RECT 5.0 | 5 pcs; Variante 1 Pack (5 pcs); SKU 6975069302959. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:01.205Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-46973648044267"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46973648044267"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:33.539Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "46973648044267"
     expectedSku: "6920251010020"
-    variantLabel: 2 Packs (10 pcs)
+    variantLabel: "2 Packs (10 pcs)"
     price:
       current: 36.99
-      currency: EUR
-      status: unknown
-      checkedAt: "2026-11-30T23:36:33.539Z"
+      currency: "EUR"
+      status: "unknown"
+      checkedAt: "2026-12-04T09:20:01.338Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46973648044267
-    priceState: available
-    availability: available
-    availabilityUpdated: "2026-11-30T23:36:33.539Z"
+        id: "petkit-official"
+        label: "PETKIT EU"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46973648044267"
+    priceState: "available"
+    availability: "available"
+    availabilityUpdated: "2026-12-04T09:20:01.338Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46973648044267
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=46973648044267"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/petkit-filter-unit-rect
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect"
         accessedAt: "2026-11-30T23:36:33.539Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: PETKIT Filter Unit RECT 5.0 | 5 pcs; Variante 2 Packs (10 pcs); SKU
-          6920251010020. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-47229516972267
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=47229516972267
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: PETKIT Filter Unit RECT 5.0 | 5 pcs; Variante 2 Packs (10 pcs); SKU 6920251010020. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:01.338Z"
+  - id: "official-47229516972267"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=47229516972267"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:33.539Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "47229516972267"
     expectedSku: "6920260102033"
-    variantLabel: 5 Packs (25 pcs)
+    variantLabel: "5 Packs (25 pcs)"
     price:
       current: 89.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:33.539Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=47229516972267
-    priceState: available
-    availability: available
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=47229516972267"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:33.539Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=47229516972267
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect?variant=47229516972267"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/petkit-filter-unit-rect
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/petkit-filter-unit-rect"
         accessedAt: "2026-11-30T23:36:33.539Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: PETKIT Filter Unit RECT 5.0 | 5 pcs; Variante 5 Packs (25 pcs); SKU
-          6920260102033. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: PETKIT Filter Unit RECT 5.0 | 5 pcs; Variante 5 Packs (25 pcs); SKU 6920260102033. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:01.424Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

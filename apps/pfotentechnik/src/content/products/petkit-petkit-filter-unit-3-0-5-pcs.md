@@ -90,7 +90,8 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: PETKIT Filter Unit 3.0 | 5 pcs; Variante 1 Pack (5 pcs); SKU 6973293803860. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-01T00:05:52.475Z"
+    lastAttemptAt: "2026-12-04T09:20:00.750Z"
+    error: "Quelle antwortet mit HTTP 429."
   - id: "official-46973644931307"
     merchant: "petkit"
     network: "none"
@@ -133,7 +134,8 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: PETKIT Filter Unit 3.0 | 5 pcs; Variante 2 Packs (10 pcs); SKU 6920251010019. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-01T00:05:52.926Z"
+    lastAttemptAt: "2026-12-04T09:20:00.834Z"
+    error: "Quelle antwortet mit HTTP 429."
   - id: "official-47229446783211"
     merchant: "petkit"
     network: "none"
@@ -150,7 +152,7 @@ offers:
       current: 89.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-01T00:05:54.037Z"
+      checkedAt: "2026-12-04T09:20:01.030Z"
       source:
         id: "petkit-official"
         label: "PETKIT EU"
@@ -158,7 +160,7 @@ offers:
         url: "https://www.petkit-eu.com/products/petkit-filter-unit-3-0-5-pcs?variant=47229446783211"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-01T00:05:54.037Z"
+    availabilityUpdated: "2026-12-04T09:20:01.030Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -176,7 +178,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: PETKIT Filter Unit 3.0 | 5 pcs; Variante 5 Packs (25 pcs); SKU 6920260102032. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-01T00:05:54.037Z"
+    lastAttemptAt: "2026-12-04T09:20:01.030Z"
 price:
   current: null
   currency: EUR

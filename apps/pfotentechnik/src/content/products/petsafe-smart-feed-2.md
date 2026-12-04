@@ -62,8 +62,7 @@ price:
   current: 188.39
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-30T09:00:26.437Z"
-  checkedAt: "2026-11-30T09:00:26.437Z"
+  checkedAt: "2026-12-04T09:37:04.575Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +77,7 @@ rating: 4.4
 score: 88
 
 priceState: "available"
-priceUpdated: "2026-11-30T09:00:26.437Z"
+priceUpdated: "2026-12-04T09:37:04.575Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"

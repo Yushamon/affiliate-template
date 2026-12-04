@@ -59,12 +59,11 @@ images:
     - src: ../../assets/images/products/aqara-smart-pet-feeder-c1/gallery-3.webp
       alt: Aqara Smart Pet Feeder C1 – weitere Produktansicht
 price:
-  current: 89.98
+  current: 89.99
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 9 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  changedAt: "2026-11-23T13:51:42.394Z"
-  checkedAt: "2026-11-30T08:57:59.376Z"
+  checkedAt: "2026-12-04T09:18:20.614Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -79,7 +78,7 @@ rating: 4.4
 score: 88
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:57:59.376Z"
+priceUpdated: "2026-12-04T09:18:20.614Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

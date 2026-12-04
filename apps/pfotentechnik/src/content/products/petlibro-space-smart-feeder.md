@@ -390,7 +390,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-11-30T19:47:07.059Z"
+    lastAttemptAt: "2026-12-04T09:20:49.355Z"
     error: "Offizielle Produkt-URL unresolved."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ

@@ -63,7 +63,7 @@ price:
   current: 104.96
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-02T08:10:32.553Z"
+  checkedAt: "2026-12-04T09:20:34.561Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +78,7 @@ rating: 4.1
 score: 82
 
 priceState: "available"
-priceUpdated: "2026-11-02T08:10:32.553Z"
+priceUpdated: "2026-12-04T09:20:34.561Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -376,8 +376,9 @@ offers:
     variantId: "44414075732210"
     expectedSku: "PL-AF103-34W"
     variantLabel: "Weiß / Einzelne Schale"
-    lastAttemptAt: "2026-11-30T19:47:05.879Z"
+    lastAttemptAt: "2026-12-04T09:20:34.656Z"
     availabilityUpdated: "2026-11-30T19:47:05.879Z"
+    error: "Quelle antwortet mit HTTP 429."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ
     url: https://ca.petlibro.com/blogs/all/petlibro-app-outage-faq

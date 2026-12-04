@@ -124,8 +124,9 @@ offers:
     variantId: "52389571527022"
     expectedSku: "PL-WF106-31W"
     variantLabel: "Weiß / Plug-In"
-    lastAttemptAt: "2026-11-30T19:47:04.031Z"
+    lastAttemptAt: "2026-12-04T09:20:16.567Z"
     availabilityUpdated: "2026-11-30T19:47:04.031Z"
+    error: "Quelle antwortet mit HTTP 429."
 priceState: "available"
 priceUpdated: "2026-10-16T07:59:43.926Z"
 priceAvailable: true

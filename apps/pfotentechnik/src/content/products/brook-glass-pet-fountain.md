@@ -63,11 +63,10 @@ images:
     - src: ../../assets/images/products/brook-glass-pet-fountain/gallery-3.webp
       alt: "Brook Ersatzfiltersets und Ersatzteile im Anbieterbild; Bildquelle: Amazon-Angebot"
 price:
-  current: 111.74
+  current: 127.71
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-30T08:58:01.251Z"
-  checkedAt: "2026-11-30T08:58:01.251Z"
+  checkedAt: "2026-12-04T09:18:22.707Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -82,7 +81,7 @@ affiliate:
 rating: 3.7
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:01.251Z"
+priceUpdated: "2026-12-04T09:18:22.707Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

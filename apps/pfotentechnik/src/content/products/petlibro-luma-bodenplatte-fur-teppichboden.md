@@ -53,44 +53,44 @@ tags:
   - automatische-katzentoiletten
   - adapter
 offers:
-  - id: official-67752691990894
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden?variant=67752691990894
-    mappingStatus: verified
+  - id: "official-67752691990894"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden?variant=67752691990894"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:33.538Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "67752691990894"
-    expectedSku: PL-CS001-31W
-    variantLabel: Weiß
+    expectedSku: "PL-CS001-31W"
+    variantLabel: "Weiß"
     price:
       current: 22.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:33.538Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden?variant=67752691990894
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden?variant=67752691990894"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:33.538Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden"
         accessedAt: "2026-11-30T23:36:33.538Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Luma Bodenplatte für Teppichböden; Variante Weiß; SKU PL-CS001-31W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Luma Bodenplatte für Teppichböden; Variante Weiß; SKU PL-CS001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:35.108Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

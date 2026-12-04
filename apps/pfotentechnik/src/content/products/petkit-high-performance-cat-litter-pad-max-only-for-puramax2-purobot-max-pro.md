@@ -51,102 +51,94 @@ tags:
   - automatische-katzentoiletten
   - replacement
 offers:
-  - id: official-47229336420587
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: >-
-      https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587
-    mappingStatus: verified
+  - id: "official-47229336420587"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.583Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "47229336420587"
     expectedSku: "6975069304342"
-    variantLabel: 1 Pack (1 pcs)
+    variantLabel: "1 Pack (1 pcs)"
     price:
       current: 39.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.583Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: >-
-          https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587
-    priceState: available
-    availability: out-of-stock
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587"
+    priceState: "available"
+    availability: "out-of-stock"
     availabilityUpdated: "2026-11-30T23:36:34.583Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: >-
-          https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro"
         accessedAt: "2026-11-30T23:36:34.583Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: High Performance Cat Litter Pad Max; Variante 1 Pack (1 pcs); SKU
-          6975069304342. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-47229336453355
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: >-
-      https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: High Performance Cat Litter Pad Max; Variante 1 Pack (1 pcs); SKU 6975069304342. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:00.058Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-47229336453355"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.583Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "47229336453355"
     expectedSku: "6920260102028"
-    variantLabel: 2 Packs (2 pcs)
+    variantLabel: "2 Packs (2 pcs)"
     price:
       current: 69.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.583Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: >-
-          https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355
-    priceState: available
-    availability: available
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:34.583Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: >-
-          https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro"
         accessedAt: "2026-11-30T23:36:34.583Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: High Performance Cat Litter Pad Max; Variante 2 Packs (2 pcs); SKU
-          6920260102028. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: High Performance Cat Litter Pad Max; Variante 2 Packs (2 pcs); SKU 6920260102028. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:00.139Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

@@ -62,11 +62,10 @@ images:
     - src: ../../assets/images/products/oneisall-7l-dog-water-fountain/gallery-3.webp
       alt: oneisall 7L Trinkbrunnen an einem Trinkplatz für große Hunde
 price:
-  current: 50.57
+  current: 56.51
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:53:26.380Z"
-  checkedAt: "2026-11-30T08:59:07.584Z"
+  checkedAt: "2026-12-04T09:19:37.132Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,7 +80,7 @@ rating: 4.1
 score: 82
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:07.584Z"
+priceUpdated: "2026-12-04T09:19:37.132Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

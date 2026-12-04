@@ -50,10 +50,10 @@ subscription:
     - { name: "Standard jährlich", billingPeriod: annual, commitmentMonths: 12, billingMode: upfront, price: 129.99, currency: EUR, effectiveMonthlyPrice: 10.83, autoRenew: true, featured: true, notes: "7 Tage Videospeicher" }
     - { name: "Premium jährlich", billingPeriod: annual, commitmentMonths: 12, billingMode: upfront, price: 189.99, currency: EUR, effectiveMonthlyPrice: 15.83, autoRenew: true, notes: "30 Tage Videospeicher" }
 price:
-  current: 529.99
+  current: 699.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T09:00:03.731Z"
+  checkedAt: "2026-12-04T09:20:37.652Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -179,8 +179,9 @@ offers:
     variantId: "53374260642158"
     expectedSku: "PL-LB001-31W"
     variantLabel: "1 paket"
-    lastAttemptAt: "2026-11-30T19:47:06.134Z"
+    lastAttemptAt: "2026-12-04T09:20:37.810Z"
     availabilityUpdated: "2026-11-30T19:47:06.134Z"
+    error: "Quelle antwortet mit HTTP 429."
 sensorLimits:
   automaticModeMinimumWeightKg: 1
   belowMinimumBehavior: manualOnly
@@ -188,7 +189,7 @@ sensorLimits:
   sourceType: manufacturer
   verifiedAt: "2026-08-15"
 priceState: "available"
-priceUpdated: "2026-11-30T09:00:03.731Z"
+priceUpdated: "2026-12-04T09:20:37.652Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

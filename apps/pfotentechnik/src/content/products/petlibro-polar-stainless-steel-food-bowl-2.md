@@ -53,44 +53,44 @@ tags:
   - futterautomaten
   - bowl
 offers:
-  - id: official-52240809984366
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2?variant=52240809984366
-    mappingStatus: verified
+  - id: "official-52240809984366"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2?variant=52240809984366"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.018Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "52240809984366"
-    expectedSku: PL-SS003-32B
-    variantLabel: Lieferumfang beim Händler prüfen
+    expectedSku: "PL-SS003-32B"
+    variantLabel: "Lieferumfang beim Händler prüfen"
     price:
       current: 29.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.018Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2?variant=52240809984366
-    priceState: available
-    availability: out-of-stock
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2?variant=52240809984366"
+    priceState: "available"
+    availability: "out-of-stock"
     availabilityUpdated: "2026-11-30T23:36:31.018Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2"
         accessedAt: "2026-11-30T23:36:31.018Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Polar Edelstahl-Futternapf; Variante Default Title; SKU PL-SS003-32B.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Polar Edelstahl-Futternapf; Variante Default Title; SKU PL-SS003-32B. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:42.091Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

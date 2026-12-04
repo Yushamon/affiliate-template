@@ -63,10 +63,10 @@ images:
     - src: ../../assets/images/products/petlibro-polar-wet-food-feeder/gallery-3.webp
       alt: PETLIBRO Polar an einem Katzenfutterplatz
 price:
-  current: 123.47
+  current: 123.46
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-10-16T08:00:07.449Z"
+  checkedAt: "2026-12-04T09:20:44.256Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,15 +81,14 @@ rating: 4
 score: 80
 
 priceState: "available"
-priceUpdated: "2026-10-16T08:00:07.449Z"
+priceUpdated: "2026-12-04T09:20:44.256Z"
 priceAvailable: true
 affiliateAvailable: true
-availability: "available"
-availabilityReason: "Bei der automatischen Preisprüfung als verfügbar erkannt."
-availabilityUpdated: "2026-10-16T08:00:07.449Z"
+availability: "unknown"
+availabilityReason: "Früherer automatischer Status ohne belastbaren Liefernachweis; Verfügbarkeit erneut prüfen."
 editorialStatus: "complete"
-recommendationStatus: "recommended"
-maintenanceStatus: "complete"
+recommendationStatus: "limited"
+maintenanceStatus: "required"
 
 ratings:
   app: 3.9
@@ -453,8 +452,9 @@ offers:
     variantId: "52122051084654"
     expectedSku: "PL-AF109-33B"
     variantLabel: "Schwarz / Edelstahlnapf"
-    lastAttemptAt: "2026-11-30T19:47:06.685Z"
+    lastAttemptAt: "2026-12-04T09:20:44.355Z"
     availabilityUpdated: "2026-11-30T19:47:06.685Z"
+    error: "Quelle antwortet mit HTTP 429."
 ---
 Der **PETLIBRO Polar Wet Food Feeder PLAF109** gehört zu den wenigen Nassfutterautomaten mit aktiver Kühlung. Drei vorbereitete Portionen werden nicht nur mit Kühlakkus temperiert, sondern über ein thermoelektrisches System gekühlt. Im [Vergleich der besten Nassfutterautomaten](/vergleiche/beste-futterautomaten-fuer-nassfutter/) ordnen wir ihn direkt gegen aktive Kühlung, Kühlakku-Modelle und Offline-Lösungen ein.
 

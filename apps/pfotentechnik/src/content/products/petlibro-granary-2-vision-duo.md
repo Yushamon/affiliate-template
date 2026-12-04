@@ -219,7 +219,8 @@ offers:
           - "price"
           - "availability"
         sourceType: "officialStore"
-    lastAttemptAt: "2026-11-30T19:47:04.500Z"
+    lastAttemptAt: "2026-12-04T09:20:27.009Z"
+    error: "Quelle antwortet mit HTTP 429."
 decision:
   bestFor:
     - Zwei Katzen mit gemeinsamem Stellplatz

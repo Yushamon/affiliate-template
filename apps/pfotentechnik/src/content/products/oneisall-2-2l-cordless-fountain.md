@@ -57,11 +57,10 @@ images:
     - src: ../../assets/images/products/oneisall-2-2l-cordless-fountain/gallery-3.webp
       alt: oneisall 2,2L Cordless Cat Fountain im Katzenhaushalt
 price:
-  current: 24.99
+  current: 26.99
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:53:10.485Z"
-  checkedAt: "2026-11-30T08:58:56.759Z"
+  checkedAt: "2026-12-04T09:19:25.160Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -76,7 +75,7 @@ rating: 3.8
 score: 76
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:56.759Z"
+priceUpdated: "2026-12-04T09:19:25.160Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

@@ -61,12 +61,11 @@ images:
     - src: ../../assets/images/products/oneisall-5l-automatic-cat-feeder/gallery-3.webp
       alt: Abgenommene Doppelnäpfe des oneisall Futterautomaten
 price:
-  current: 45.12
+  current: 49.99
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 14 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  changedAt: "2026-11-23T13:53:23.039Z"
-  checkedAt: "2026-11-30T08:59:05.389Z"
+  checkedAt: "2026-12-04T09:19:34.535Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,7 +80,7 @@ rating: 3.6
 score: 73
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:05.389Z"
+priceUpdated: "2026-12-04T09:19:34.535Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

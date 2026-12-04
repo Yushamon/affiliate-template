@@ -42,10 +42,10 @@ subscription:
     - { name: "Standard monatlich", billingPeriod: monthly, commitmentMonths: 1, billingMode: recurring, price: 7.99, currency: EUR, effectiveMonthlyPrice: 7.99, autoRenew: true }
     - { name: "Premium monatlich", billingPeriod: monthly, commitmentMonths: 1, billingMode: recurring, price: 9.99, currency: EUR, effectiveMonthlyPrice: 9.99, autoRenew: true }
 price:
-  current: 139
+  current: 150
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T19:48:59.220Z"
+  checkedAt: "2026-12-04T09:19:03.173Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -209,7 +209,7 @@ experience:
     individuelle Zuordnung ist damit keine verlässliche Mehrkatzenkontrolle. Die im US-Test genannte
     Abo-Pflicht wird wegen unterschiedlicher Angebote nicht als allgemeine EU-Pflicht übernommen.
 priceState: "available"
-priceUpdated: "2026-11-30T19:48:59.220Z"
+priceUpdated: "2026-12-04T09:19:03.173Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"

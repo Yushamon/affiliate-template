@@ -45,54 +45,50 @@ tags:
   - futterautomaten
   - cooling
 offers:
-  - id: official-55592613904760
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: >-
-      https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder?variant=55592613904760
-    mappingStatus: verified
+  - id: "official-55592613904760"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder?variant=55592613904760"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:35.300Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "55592613904760"
     expectedSku: "960"
-    variantLabel: 2 pack
+    variantLabel: "2 pack"
     price:
       current: 16.49
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:35.300Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: >-
-          https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder?variant=55592613904760
-    priceState: available
-    availability: available
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder?variant=55592613904760"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:35.300Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder?variant=55592613904760
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder?variant=55592613904760"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/replacement-ice-pack-c20-c50-and-c200-pet-feeder"
         accessedAt: "2026-11-30T23:36:35.300Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Ersatz-Kühlakku (Zweipackung): C20, C50 und C200
-          Haustier-Futterautomaten; Variante 2 pack; SKU 960. Preis gilt für genau diese Variante,
-          Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Ersatz-Kühlakku (Zweipackung): C20, C50 und C200 Haustier-Futterautomaten; Variante 2 pack; SKU 960. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:47.902Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

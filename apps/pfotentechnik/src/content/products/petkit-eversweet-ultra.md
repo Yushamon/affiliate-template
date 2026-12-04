@@ -76,10 +76,10 @@ subscription:
   additionalCostNote: "PETKIT belegt den optionalen Care+-Dienst, veröffentlicht aber keinen belastbaren Deutschlandtarif auf der geprüften Produktseite."
   plans: []
 price:
-  current: 220.99
+  current: 249.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T08:59:28.546Z"
+  checkedAt: "2026-12-04T09:19:57.072Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -94,7 +94,7 @@ rating: 4.1
 score: 83
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:28.546Z"
+priceUpdated: "2026-12-04T09:19:57.072Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

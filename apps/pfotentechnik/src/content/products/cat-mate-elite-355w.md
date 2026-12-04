@@ -39,11 +39,10 @@ images:
     - src: "../../assets/images/products/cat-mate-elite-355w/gallery-4.webp"
       alt: "Cat Mate Elite 355W Mikrochip-Katzenklappe mit Timer – Produktansicht 4"
 price:
-  current: 78.39
+  current: 85.6
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T12:17:50.712Z"
-  checkedAt: "2026-11-30T08:58:13.199Z"
+  checkedAt: "2026-12-04T09:18:34.857Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -58,7 +57,7 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:13.199Z"
+priceUpdated: "2026-12-04T09:18:34.857Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

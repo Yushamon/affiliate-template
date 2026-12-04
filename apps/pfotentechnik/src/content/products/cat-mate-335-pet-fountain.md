@@ -62,10 +62,10 @@ images:
     - src: ../../assets/images/products/cat-mate-335-pet-fountain/gallery-3.webp
       alt: Cat Mate Pet Fountain 335 an einem ruhigen Trinkplatz
 price:
-  current: 24.65
+  current: 29
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T08:58:03.648Z"
+  checkedAt: "2026-12-04T09:18:25.310Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -80,7 +80,7 @@ rating: 3.9
 score: 79
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:03.648Z"
+priceUpdated: "2026-12-04T09:18:25.310Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

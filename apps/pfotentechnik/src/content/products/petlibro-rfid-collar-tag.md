@@ -45,44 +45,43 @@ tags:
   - futterautomaten
   - tag
 offers:
-  - id: official-51662314537326
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/rfid-collar-tag?variant=51662314537326
-    mappingStatus: verified
+  - id: "official-51662314537326"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/rfid-collar-tag?variant=51662314537326"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.760Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "51662314537326"
-    expectedSku: PL-TG001-31W
-    variantLabel: Lieferumfang beim Händler prüfen
+    expectedSku: "PL-TG001-31W"
+    variantLabel: "Lieferumfang beim Händler prüfen"
     price:
       current: 12.99
-      currency: EUR
-      status: unknown
-      checkedAt: "2026-11-30T23:36:31.760Z"
+      currency: "EUR"
+      status: "unknown"
+      checkedAt: "2026-12-04T09:20:44.661Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/rfid-collar-tag?variant=51662314537326
-    priceState: available
-    availability: available
-    availabilityUpdated: "2026-11-30T23:36:31.760Z"
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/rfid-collar-tag?variant=51662314537326"
+    priceState: "available"
+    availability: "available"
+    availabilityUpdated: "2026-12-04T09:20:44.661Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/rfid-collar-tag
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/rfid-collar-tag"
         accessedAt: "2026-11-30T23:36:31.760Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: RFID-Halsband-Tag; Variante Default Title; SKU PL-TG001-31W. Preis gilt
-          für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: RFID-Halsband-Tag; Variante Default Title; SKU PL-TG001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:44.661Z"
 price:
   current: null
   currency: EUR

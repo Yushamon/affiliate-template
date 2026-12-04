@@ -51,94 +51,94 @@ tags:
   - trinkbrunnen
   - filter
 offers:
-  - id: official-48531627311339
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339
-    mappingStatus: verified
+  - id: "official-48531627311339"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.153Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "48531627311339"
     expectedSku: "6975069309071"
-    variantLabel: 1 Pack (3 pcs)
+    variantLabel: "1 Pack (3 pcs)"
     price:
       current: 15.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.153Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339
-    priceState: available
-    availability: out-of-stock
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339"
+    priceState: "available"
+    availability: "out-of-stock"
     availabilityUpdated: "2026-11-30T23:36:34.153Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/fountain-cube-c
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/fountain-cube-c"
         accessedAt: "2026-11-30T23:36:34.153Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Fountain Cube C; Variante 1 Pack (3 pcs); SKU 6975069309071. Preis gilt
-          für genau diese Variante, Versand zusätzlich.
-  - id: official-48532562313451
-    merchant: petkit
-    network: none
-    program: petkit-official
-    officialProductUrl: https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Fountain Cube C; Variante 1 Pack (3 pcs); SKU 6975069309071. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:57.359Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-48532562313451"
+    merchant: "petkit"
+    network: "none"
+    program: "petkit-official"
+    officialProductUrl: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.153Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "48532562313451"
     expectedSku: "6975069309163"
-    variantLabel: 1 Pack (5 pcs)
+    variantLabel: "1 Pack (5 pcs)"
     price:
       current: 25.9
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.153Z"
       source:
-        id: petkit-official
-        label: PETKIT
-        type: merchant
-        url: https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451
-    priceState: available
-    availability: available
+        id: "petkit-official"
+        label: "PETKIT"
+        type: "merchant"
+        url: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:34.153Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: PETKIT · offizieller Produktnachweis
-        url: https://www.petkit-eu.com/products/fountain-cube-c
+      - source: "PETKIT · offizieller Produktnachweis"
+        url: "https://www.petkit-eu.com/products/fountain-cube-c"
         accessedAt: "2026-11-30T23:36:34.153Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Fountain Cube C; Variante 1 Pack (5 pcs); SKU 6975069309163. Preis gilt
-          für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Fountain Cube C; Variante 1 Pack (5 pcs); SKU 6975069309163. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:19:57.444Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

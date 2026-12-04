@@ -54,100 +54,94 @@ tags:
   - trinkbrunnen
   - filter
 offers:
-  - id: official-42523611201766
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: >-
-      https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766
-    mappingStatus: verified
+  - id: "official-42523611201766"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.584Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "42523611201766"
     expectedSku: "339"
-    variantLabel: 2 Stück
+    variantLabel: "2 Stück"
     price:
       current: 5
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.584Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: >-
-          https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766
-    priceState: available
-    availability: out-of-stock
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766"
+    priceState: "available"
+    availability: "out-of-stock"
     availabilityUpdated: "2026-11-30T23:36:34.584Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339"
         accessedAt: "2026-11-30T23:36:34.584Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Ersatz-Filterelemente: Für Heimtier-Trinkbrunnen (2er-Packung) (339);
-          Variante Default Title; SKU 339. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-42425168265446
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: >-
-      https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Ersatz-Filterelemente: Für Heimtier-Trinkbrunnen (2er-Packung) (339); Variante Default Title; SKU 339. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:47.527Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-42425168265446"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:34.584Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "42425168265446"
     expectedSku: "389"
-    variantLabel: 6 Stück
+    variantLabel: "6 Stück"
     price:
       current: 17.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:34.584Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: >-
-          https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446
-    priceState: available
-    availability: available
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:34.584Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339"
         accessedAt: "2026-11-30T23:36:34.584Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Ersatz-Filterelemente: Für Haustier-Trinkbrunnen (6er-Packung) (389);
-          Variante Default Title; SKU 389. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Ersatz-Filterelemente: Für Haustier-Trinkbrunnen (6er-Packung) (389); Variante Default Title; SKU 389. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:47.716Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

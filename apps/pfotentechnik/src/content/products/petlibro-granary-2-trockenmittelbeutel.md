@@ -58,82 +58,82 @@ tags:
   - futterautomaten
   - desiccant
 offers:
-  - id: official-55063350313326
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350313326
-    mappingStatus: verified
+  - id: "official-55063350313326"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350313326"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.017Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "55063350313326"
-    expectedSku: PL-FD002-31W
-    variantLabel: 4 pakete
+    expectedSku: "PL-FD002-31W"
+    variantLabel: "4 pakete"
     price:
       current: 19.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.017Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350313326
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350313326"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.017Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/granary-2-trockenmittelbeutel
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel"
         accessedAt: "2026-11-30T23:36:31.017Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Granary 2 Trockenmittelbeutel; Variante 4 pakete; SKU PL-FD002-31W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-55063350346094
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350346094
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Granary 2 Trockenmittelbeutel; Variante 4 pakete; SKU PL-FD002-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:26.767Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-55063350346094"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350346094"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.017Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "55063350346094"
-    expectedSku: PL-FD002-33W
-    variantLabel: 8 pakete
+    expectedSku: "PL-FD002-33W"
+    variantLabel: "8 pakete"
     price:
       current: 22.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.017Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350346094
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350346094"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.017Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/granary-2-trockenmittelbeutel
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel"
         accessedAt: "2026-11-30T23:36:31.017Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Granary 2 Trockenmittelbeutel; Variante 8 pakete; SKU PL-FD002-33W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Granary 2 Trockenmittelbeutel; Variante 8 pakete; SKU PL-FD002-33W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:26.845Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

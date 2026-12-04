@@ -61,11 +61,11 @@ price:
   current: 64.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-08-17T14:32:13.337Z"
+  checkedAt: "2026-12-04T09:19:44.596Z"
   source:
-    id: "manual"
-    label: "Pawfit"
-    type: "manual"
+    id: "amazon.de"
+    label: "amazon.de"
+    type: "merchant"
 priceAutomation: "automatic"
 rating: 3
 affiliate:
@@ -76,14 +76,13 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-08-17T14:32:13.337Z"
+priceUpdated: "2026-12-04T09:19:44.596Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
-availabilityUpdated: "2026-08-17T14:32:13.337Z"
 editorialStatus: "complete"
 recommendationStatus: "limited"
-maintenanceStatus: "complete"
+maintenanceStatus: "required"
 
 ratings:
   ortung: 2.0

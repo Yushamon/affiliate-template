@@ -54,50 +54,50 @@ tags:
   - katzenklappen
   - tunnel
 offers:
-  - id: official-47253940961628
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628
-    mappingStatus: verified
+  - id: "official-47253940961628"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:38:25.468Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "47253940961628"
-    expectedSku: 308W
-    variantLabel: Single
+    expectedSku: "308W"
+    variantLabel: "Single"
     price:
       current: 11.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:38:25.468Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628
-    priceState: available
-    availability: available
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:38:25.468Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/elite-wandverkleidung-308w
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/elite-wandverkleidung-308w"
         accessedAt: "2026-11-30T23:38:25.468Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Elite Wandverkleidung (308W); Variante Single; SKU 308W. Preis gilt für
-          genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Elite Wandverkleidung (308W); Variante Single; SKU 308W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:46.580Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

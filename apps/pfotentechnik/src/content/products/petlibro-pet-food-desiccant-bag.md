@@ -54,120 +54,120 @@ tags:
   - futterautomaten
   - desiccant
 offers:
-  - id: official-52163421471086
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52163421471086
-    mappingStatus: verified
+  - id: "official-52163421471086"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52163421471086"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.017Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "52163421471086"
-    expectedSku: PL-FD001-31W*2
-    variantLabel: 12er-Pack
+    expectedSku: "PL-FD001-31W*2"
+    variantLabel: "12er-Pack"
     price:
       current: 35.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.017Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52163421471086
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52163421471086"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.017Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag"
         accessedAt: "2026-11-30T23:36:31.017Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Lebensmittel Trockenmittelbeutel; Variante 12er-Pack; SKU
-          PL-FD001-31W*2. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-52006822871406
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52006822871406
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Lebensmittel Trockenmittelbeutel; Variante 12er-Pack; SKU PL-FD001-31W*2. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:41.691Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-52006822871406"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52006822871406"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.017Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "52006822871406"
-    expectedSku: PL-FD001-31W
-    variantLabel: 6er-Pack
+    expectedSku: "PL-FD001-31W"
+    variantLabel: "6er-Pack"
     price:
       current: 19.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.017Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52006822871406
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=52006822871406"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.017Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag"
         accessedAt: "2026-11-30T23:36:31.017Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Lebensmittel Trockenmittelbeutel; Variante 6er-Pack; SKU PL-FD001-31W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-67969485898094
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=67969485898094
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Lebensmittel Trockenmittelbeutel; Variante 6er-Pack; SKU PL-FD001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:41.779Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-67969485898094"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=67969485898094"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:31.017Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "67969485898094"
-    expectedSku: PL-FD001-31W*4
-    variantLabel: 24er-Pack
+    expectedSku: "PL-FD001-31W*4"
+    variantLabel: "24er-Pack"
     price:
       current: 71.98
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:31.017Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=67969485898094
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag?variant=67969485898094"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:31.017Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/petlibro-pet-food-desiccant-bag"
         accessedAt: "2026-11-30T23:36:31.017Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Lebensmittel Trockenmittelbeutel; Variante 24er-Pack; SKU
-          PL-FD001-31W*4. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Lebensmittel Trockenmittelbeutel; Variante 24er-Pack; SKU PL-FD001-31W*4. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:41.927Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

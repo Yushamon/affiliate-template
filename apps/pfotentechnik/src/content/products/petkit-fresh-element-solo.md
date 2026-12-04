@@ -64,11 +64,10 @@ images:
     - src: ../../assets/images/products/petkit-fresh-element-solo/gallery-4.webp
       alt: PETKIT Fresh Element Solo an einem Futterplatz für eine Katze
 price:
-  current: 51.4
+  current: 60.99
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:54:03.950Z"
-  checkedAt: "2026-11-30T08:59:31.844Z"
+  checkedAt: "2026-12-04T09:19:59.894Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -83,7 +82,7 @@ rating: 4
 score: 81
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:31.844Z"
+priceUpdated: "2026-12-04T09:19:59.894Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

@@ -39,11 +39,10 @@ images:
     - src: "../../assets/images/products/petsafe-streamside-trinkbrunnen/gallery-4.webp"
       alt: "PetSafe Keramik-Trinkbrunnen Streamside – Produktansicht 4"
 price:
-  current: 57.59
+  current: 70.99
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:55:24.153Z"
-  checkedAt: "2026-11-30T09:00:28.728Z"
+  checkedAt: "2026-12-04T09:37:07.102Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -58,7 +57,7 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-11-30T09:00:28.728Z"
+priceUpdated: "2026-12-04T09:37:07.102Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

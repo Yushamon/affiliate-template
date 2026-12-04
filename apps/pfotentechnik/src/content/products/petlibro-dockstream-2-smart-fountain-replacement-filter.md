@@ -55,126 +55,119 @@ tags:
   - trinkbrunnen
   - filter
 offers:
-  - id: official-52389590892910
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: >-
-      https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590892910
-    mappingStatus: verified
+  - id: "official-52389590892910"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590892910"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:30.137Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "52389590892910"
-    expectedSku: PL-FF005-31W
-    variantLabel: 4er-Pack Filter
+    expectedSku: "PL-FF005-31W"
+    variantLabel: "4er-Pack Filter"
     price:
       current: 19.99
-      currency: EUR
-      status: unknown
-      checkedAt: "2026-11-30T23:36:30.137Z"
+      currency: "EUR"
+      status: "unknown"
+      checkedAt: "2026-12-04T09:20:16.234Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: >-
-          https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590892910
-    priceState: available
-    availability: available
-    availabilityUpdated: "2026-11-30T23:36:30.137Z"
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590892910"
+    priceState: "available"
+    availability: "available"
+    availabilityUpdated: "2026-12-04T09:20:16.234Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter"
         accessedAt: "2026-11-30T23:36:30.137Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Dockstream Ersatzfilter; Variante 4er-Pack Filter; SKU PL-FF005-31W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-52389590860142
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: >-
-      https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590860142
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Dockstream Ersatzfilter; Variante 4er-Pack Filter; SKU PL-FF005-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:16.234Z"
+  - id: "official-52389590860142"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590860142"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:30.137Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "52389590860142"
-    expectedSku: PL-FF005-32W
-    variantLabel: 8er-Pack Filter
+    expectedSku: "PL-FF005-32W"
+    variantLabel: "8er-Pack Filter"
     price:
       current: 29.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:30.137Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: >-
-          https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590860142
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590860142"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:30.137Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter"
         accessedAt: "2026-11-30T23:36:30.137Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Dockstream Ersatzfilter; Variante 8er-Pack Filter; SKU PL-FF005-32W.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-53582955250030
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: >-
-      https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=53582955250030
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Dockstream Ersatzfilter; Variante 8er-Pack Filter; SKU PL-FF005-32W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:16.324Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-53582955250030"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=53582955250030"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:30.137Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "53582955250030"
-    expectedSku: PL-FF005-32W*3
-    variantLabel: 24er-Pack Filter (Für 1 Jahr)
+    expectedSku: "PL-FF005-32W*3"
+    variantLabel: "24er-Pack Filter (Für 1 Jahr)"
     price:
       current: 95.94
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:30.137Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: >-
-          https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=53582955250030
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=53582955250030"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:30.137Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter"
         accessedAt: "2026-11-30T23:36:30.137Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Dockstream Ersatzfilter; Variante 24er-Pack Filter (Für 1 Jahr); SKU
-          PL-FF005-32W*3. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Dockstream Ersatzfilter; Variante 24er-Pack Filter (Für 1 Jahr); SKU PL-FF005-32W*3. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:16.412Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

@@ -56,11 +56,11 @@ images:
     - src: ../../assets/images/products/petkit-eversweet-solo-2-fountain/gallery-3.webp
       alt: Eversweet Solo 2 im Wohnbereich
 price:
-  current: 40.84
+  current: 45.99
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 8 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-11-30T08:59:23.771Z"
+  checkedAt: "2026-12-04T09:19:52.253Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -75,7 +75,7 @@ rating: 4.4
 score: 87
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:23.771Z"
+priceUpdated: "2026-12-04T09:19:52.253Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

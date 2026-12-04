@@ -45,120 +45,120 @@ tags:
   - trinkbrunnen
   - filter
 offers:
-  - id: official-53668455252334
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/glacier-replacement-filter?variant=53668455252334
-    mappingStatus: verified
+  - id: "official-53668455252334"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/glacier-replacement-filter?variant=53668455252334"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:30.176Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "53668455252334"
-    expectedSku: PL-FF007-31W*6
-    variantLabel: 6 Ultrafilters (Für 1 Jahr)
+    expectedSku: "PL-FF007-31W*6"
+    variantLabel: "6 Ultrafilters (Für 1 Jahr)"
     price:
       current: 77.97
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:30.176Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/glacier-replacement-filter?variant=53668455252334
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/glacier-replacement-filter?variant=53668455252334"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:30.176Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/glacier-replacement-filter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/glacier-replacement-filter"
         accessedAt: "2026-11-30T23:36:30.176Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Glacier Ersatzfilter; Variante 6 Ultrafilters (Für 1 Jahr); SKU
-          PL-FF007-31W*6. Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-45005300728050
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300728050
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Glacier Ersatzfilter; Variante 6 Ultrafilters (Für 1 Jahr); SKU PL-FF007-31W*6. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:23.049Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-45005300728050"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300728050"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:30.176Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "45005300728050"
-    expectedSku: PL-FF007-31W*2
-    variantLabel: 2 Ultrafilters
+    expectedSku: "PL-FF007-31W*2"
+    variantLabel: "2 Ultrafilters"
     price:
       current: 49.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:30.176Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300728050
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300728050"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:30.176Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/glacier-replacement-filter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/glacier-replacement-filter"
         accessedAt: "2026-11-30T23:36:30.176Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Glacier Ersatzfilter; Variante 2 Ultrafilters; SKU PL-FF007-31W*2.
-          Preis gilt für genau diese Variante, Versand zusätzlich.
-  - id: official-45005300695282
-    merchant: petlibro
-    network: awin
-    program: petlibro-de
-    officialProductUrl: https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300695282
-    mappingStatus: verified
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Glacier Ersatzfilter; Variante 2 Ultrafilters; SKU PL-FF007-31W*2. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:23.135Z"
+    error: "Quelle antwortet mit HTTP 429."
+  - id: "official-45005300695282"
+    merchant: "petlibro"
+    network: "awin"
+    program: "petlibro-de"
+    officialProductUrl: "https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300695282"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:30.176Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "45005300695282"
-    expectedSku: PL-FF007-31W
-    variantLabel: 1 Ultrafilter
+    expectedSku: "PL-FF007-31W"
+    variantLabel: "1 Ultrafilter"
     price:
       current: 25.99
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:30.176Z"
       source:
-        id: petlibro-official
-        label: PETLIBRO
-        type: merchant
-        url: https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300695282
-    priceState: available
-    availability: available
+        id: "petlibro-official"
+        label: "PETLIBRO"
+        type: "merchant"
+        url: "https://de.petlibro.com/products/glacier-replacement-filter?variant=45005300695282"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:30.176Z"
     evidenceSources:
-      - source: PETLIBRO · offizieller Produktnachweis
-        url: https://de.petlibro.com/products/glacier-replacement-filter
+      - source: "PETLIBRO · offizieller Produktnachweis"
+        url: "https://de.petlibro.com/products/glacier-replacement-filter"
         accessedAt: "2026-11-30T23:36:30.176Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Glacier Ersatzfilter; Variante 1 Ultrafilter; SKU PL-FF007-31W. Preis
-          gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Glacier Ersatzfilter; Variante 1 Ultrafilter; SKU PL-FF007-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:20:24.228Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

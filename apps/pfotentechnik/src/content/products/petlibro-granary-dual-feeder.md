@@ -65,7 +65,7 @@ price:
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 17 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-11-02T08:10:30.256Z"
+  checkedAt: "2026-12-04T09:20:32.124Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -80,7 +80,7 @@ rating: 4.5
 score: 90
 
 priceState: "available"
-priceUpdated: "2026-11-02T08:10:30.256Z"
+priceUpdated: "2026-12-04T09:20:32.124Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -306,8 +306,9 @@ offers:
     variantId: "44414075764978"
     expectedSku: "PL-AF103-36W"
     variantLabel: "Weiß / Duale Schale"
-    lastAttemptAt: "2026-11-30T19:47:05.584Z"
+    lastAttemptAt: "2026-12-04T09:20:32.212Z"
     availabilityUpdated: "2026-11-30T19:47:05.584Z"
+    error: "Quelle antwortet mit HTTP 429."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ
     url: https://ca.petlibro.com/blogs/all/petlibro-app-outage-faq

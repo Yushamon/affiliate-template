@@ -46,53 +46,50 @@ tags:
   - futterautomaten
   - replacement
 offers:
-  - id: official-43487300321510
-    merchant: closerpets
-    network: none
-    program: closerpets-official
-    officialProductUrl: >-
-      https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954?variant=43487300321510
-    mappingStatus: verified
+  - id: "official-43487300321510"
+    merchant: "closerpets"
+    network: "none"
+    program: "closerpets-official"
+    officialProductUrl: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954?variant=43487300321510"
+    mappingStatus: "verified"
     verifiedAt: "2026-11-30T23:36:35.766Z"
-    identityNote: Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit.
-    commerceDataProvider: shopify-product
+    identityNote: "Exakte öffentliche Hersteller-Variante und Shop-SKU; keine abgeleitete Modellgleichheit."
+    commerceDataProvider: "shopify-product"
     variantId: "43487300321510"
     expectedSku: "954"
-    variantLabel: Lieferumfang beim Händler prüfen
+    variantLabel: "Lieferumfang beim Händler prüfen"
     price:
       current: 6
-      currency: EUR
-      status: unknown
+      currency: "EUR"
+      status: "unknown"
       checkedAt: "2026-11-30T23:36:35.766Z"
       source:
-        id: closerpets-official
-        label: Closer Pets
-        type: merchant
-        url: >-
-          https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954?variant=43487300321510
-    priceState: available
-    availability: available
+        id: "closerpets-official"
+        label: "Closer Pets"
+        type: "merchant"
+        url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954?variant=43487300321510"
+    priceState: "available"
+    availability: "available"
     availabilityUpdated: "2026-11-30T23:36:35.766Z"
     affiliate:
-      provider: official
-      label: Beim Hersteller ansehen
-      url: >-
-        https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954?variant=43487300321510
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller ansehen"
+      url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954?variant=43487300321510"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Closer Pets · offizieller Produktnachweis
-        url: https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954
+      - source: "Closer Pets · offizieller Produktnachweis"
+        url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954"
         accessedAt: "2026-11-30T23:36:35.766Z"
-        sourceType: officialStore
+        sourceType: "officialStore"
         fields:
-          - identity
-          - price
-          - variantId
-          - expectedSku
-        assertion: >-
-          Herstellerkatalog: Ersatzdeckel: Futterautomat für zwei Mahlzeiten (954); Variante Default
-          Title; SKU 954. Preis gilt für genau diese Variante, Versand zusätzlich.
+          - "identity"
+          - "price"
+          - "variantId"
+          - "expectedSku"
+        assertion: "Herstellerkatalog: Ersatzdeckel: Futterautomat für zwei Mahlzeiten (954); Variante Default Title; SKU 954. Preis gilt für genau diese Variante, Versand zusätzlich."
+    lastAttemptAt: "2026-12-04T09:18:47.000Z"
+    error: "Quelle antwortet mit HTTP 429."
 price:
   current: null
   currency: EUR

@@ -29,7 +29,7 @@ price:
   current: 155
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T19:47:10.691Z"
+  checkedAt: "2026-12-04T09:37:14.205Z"
   source:
     id: "surepetcare.com"
     label: "surepetcare.com"
@@ -113,12 +113,12 @@ weaknesses:
   - "Zum Prüfzeitpunkt nicht vorrätig"
 
 priceState: "available"
-priceUpdated: "2026-11-30T19:47:10.691Z"
+priceUpdated: "2026-12-04T09:37:14.205Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"
 availabilityReason: "Händler meldet https://schema.org/InStock bei der automatischen Prüfung."
-availabilityUpdated: "2026-11-30T19:47:10.691Z"
+availabilityUpdated: "2026-12-04T09:37:14.205Z"
 editorialStatus: "complete"
 recommendationStatus: "recommended"
 maintenanceStatus: "complete"

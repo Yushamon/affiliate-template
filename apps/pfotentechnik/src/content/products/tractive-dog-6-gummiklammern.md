@@ -79,77 +79,73 @@ evidenceSources:
       Zwei Original-Gummiklammern für DOG 6. Nicht für DOG 6 XL oder frühere Tracker-Generationen
       ableiten.
 offers:
-  - id: official-black
-    merchant: Tractive
-    network: none
-    officialProductUrl: https://tractive.com/de/pd/dog-tracker-clips
-    mappingStatus: verified
-    verifiedAt: '2026-11-30T23:39:33.715Z'
-    identityNote: >-
-      Tractive DOG 6 Gummiklammern · Schwarz · 2 Stück; beim Hersteller genau diese Ausführung
-      wählen.
-    commerceDataProvider: manual
-    variantLabel: Schwarz · 2 Stück
-    availability: unknown
+  - id: "official-black"
+    merchant: "Tractive"
+    network: "none"
+    officialProductUrl: "https://tractive.com/de/pd/dog-tracker-clips"
+    mappingStatus: "verified"
+    verifiedAt: "2026-11-30T23:39:33.715Z"
+    identityNote: "Tractive DOG 6 Gummiklammern · Schwarz · 2 Stück; beim Hersteller genau diese Ausführung wählen."
+    commerceDataProvider: "manual"
+    variantLabel: "Schwarz · 2 Stück"
+    availability: "unknown"
     price:
       current: 9.99
-      currency: EUR
-      status: unknown
-      checkedAt: '2026-11-30T23:39:33.715Z'
+      currency: "EUR"
+      status: "unknown"
+      checkedAt: "2026-11-30T23:39:33.715Z"
       source:
-        id: manufacturer-observation
-        label: Tractive
-        type: merchant
-        url: https://tractive.com/de/pd/dog-tracker-clips
-    priceState: available
+        id: "manufacturer-observation"
+        label: "Tractive"
+        type: "merchant"
+        url: "https://tractive.com/de/pd/dog-tracker-clips"
+    priceState: "available"
     affiliate:
-      provider: official
-      label: Beim Hersteller auswählen
-      url: https://tractive.com/de/pd/dog-tracker-clips
-      rel: nofollow noopener
-      target: _blank
+      provider: "official"
+      label: "Beim Hersteller auswählen"
+      url: "https://tractive.com/de/pd/dog-tracker-clips"
+      rel: "nofollow noopener"
+      target: "_blank"
     evidenceSources:
-      - source: Tractive · Produktnachweis
-        url: https://tractive.com/de/pd/dog-tracker-clips
-        accessedAt: '2026-11-30T23:39:33.715Z'
-        sourceType: manufacturer
+      - source: "Tractive · Produktnachweis"
+        url: "https://tractive.com/de/pd/dog-tracker-clips"
+        accessedAt: "2026-11-30T23:39:33.715Z"
+        sourceType: "manufacturer"
         fields:
-          - identity
-          - price
-          - variantLabel
-        assertion: >-
-          Zwei Original-Gummiklammern für DOG 6. Nicht für DOG 6 XL oder frühere
-          Tracker-Generationen ableiten.
-  - id: amazon-B0DM9GWPR2
-    merchant: amazon
-    network: partnernet
-    officialProductUrl: https://www.amazon.de/dp/B0DM9GWPR2
-    mappingStatus: verified
-    verifiedAt: '2026-11-30T23:28:37.182Z'
-    identityNote: Tractive DOG 6 Gummiklammern · Mint · 2 Stück
-    commerceDataProvider: structured-html
-    availability: unknown
+          - "identity"
+          - "price"
+          - "variantLabel"
+        assertion: "Zwei Original-Gummiklammern für DOG 6. Nicht für DOG 6 XL oder frühere Tracker-Generationen ableiten."
+  - id: "amazon-B0DM9GWPR2"
+    merchant: "amazon"
+    network: "partnernet"
+    officialProductUrl: "https://www.amazon.de/dp/B0DM9GWPR2"
+    mappingStatus: "verified"
+    verifiedAt: "2026-11-30T23:28:37.182Z"
+    identityNote: "Tractive DOG 6 Gummiklammern · Mint · 2 Stück"
+    commerceDataProvider: "structured-html"
+    availability: "unknown"
     price:
       current: 9.99
-      currency: EUR
-      status: unknown
-      checkedAt: '2026-11-30T23:28:37.182Z'
+      currency: "EUR"
+      status: "unknown"
+      checkedAt: "2026-12-04T09:37:22.202Z"
       source:
-        id: amazon-de
-        label: Amazon.de
-        type: merchant
-        url: https://www.amazon.de/dp/B0DM9GWPR2
-    priceState: available
+        id: "amazon.de"
+        label: "amazon.de"
+        type: "merchant"
+    priceState: "available"
     evidenceSources:
-      - source: Amazon.de · konkrete Zubehörvariante
-        url: https://www.amazon.de/dp/B0DM9GWPR2
-        accessedAt: '2026-11-30T23:28:37.182Z'
-        sourceType: retailer
+      - source: "Amazon.de · konkrete Zubehörvariante"
+        url: "https://www.amazon.de/dp/B0DM9GWPR2"
+        accessedAt: "2026-11-30T23:28:37.182Z"
+        sourceType: "retailer"
         fields:
-          - asin
-          - accessory.variants
-          - offers
-        assertion: Tractive DOG 6 Gummiklammern · Mint · 2 Stück · ASIN B0DM9GWPR2
+          - "asin"
+          - "accessory.variants"
+          - "offers"
+        assertion: "Tractive DOG 6 Gummiklammern · Mint · 2 Stück · ASIN B0DM9GWPR2"
+    lastAttemptAt: "2026-12-04T09:37:22.202Z"
 accessory:
   imageSource:
     url: https://m.media-amazon.com/images/I/51dviohpd+L._AC_SL1500_.jpg

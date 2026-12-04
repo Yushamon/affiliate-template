@@ -112,8 +112,9 @@ offers:
     variantId: "52389571494254"
     expectedSku: "PL-WF116-31W"
     variantLabel: "Weiß / Schnurlos"
-    lastAttemptAt: "2026-11-30T19:47:03.833Z"
+    lastAttemptAt: "2026-12-04T09:20:15.998Z"
     availabilityUpdated: "2026-11-30T19:47:03.833Z"
+    error: "Quelle antwortet mit HTTP 429."
 priceState: "available"
 priceUpdated: "2026-10-16T07:59:42.118Z"
 priceAvailable: true

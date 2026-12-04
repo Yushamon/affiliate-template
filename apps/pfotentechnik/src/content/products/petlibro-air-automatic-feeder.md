@@ -66,10 +66,10 @@ images:
     - src: ../../assets/images/products/petlibro-air-automatic-feeder/gallery-4.webp
       alt: PETLIBRO Air Automatic Feeder, weitere redaktionelle Ansicht 4
 price:
-  current: 54.99
+  current: 57.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T19:47:03.403Z"
+  checkedAt: "2026-12-04T09:20:12.657Z"
   source:
     id: "mediamarkt.de"
     label: "mediamarkt.de"
@@ -84,12 +84,12 @@ rating: 3.6
 score: 72
 
 priceState: "available"
-priceUpdated: "2026-11-30T19:47:03.403Z"
+priceUpdated: "2026-12-04T09:20:12.657Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"
 availabilityReason: "Händler meldet https://schema.org/InStock bei der automatischen Prüfung."
-availabilityUpdated: "2026-11-30T19:47:03.403Z"
+availabilityUpdated: "2026-12-04T09:20:12.657Z"
 editorialStatus: "complete"
 recommendationStatus: "recommended"
 maintenanceStatus: "complete"
@@ -299,7 +299,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-11-30T19:47:03.407Z"
+    lastAttemptAt: "2026-12-04T09:20:12.669Z"
     error: "Offizielle Produkt-URL unresolved."
 experience:
   summary: "Dies ist die lokale Air-Version mit Bedienfeld und Display, nicht Air WiFi. Es gibt keine Fernsteuerung oder Fütterungsprotokolle. Zwei Liter und bis zu sechs Mahlzeiten müssen zur tatsächlichen Tagesration passen; der Vorrat ist keine Portionsmessung."
