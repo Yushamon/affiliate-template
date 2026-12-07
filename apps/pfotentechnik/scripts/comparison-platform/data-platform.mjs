@@ -1,3 +1,4 @@
+import {documentedOfflineSchedule} from '../../src/domain/productExperience/technicalSemantics.mjs';
 export const normalizeKey = (value) =>
   String(value ?? "")
     .toLocaleLowerCase("de-DE")
@@ -273,6 +274,7 @@ const knownValue = (product, item, normalized) => {
 export function resolveComparisonValue({ product, item = {}, criterion }) {
   const normalized = normalizeKey(criterion.key);
   const candidates = comparisonAliasCandidates(normalized, criterion.label);
+  if(product&&normalized==='offlinezeitplan')return documentedOfflineSchedule(product.data)??criterion.fallback??'–';
   const isScoreCriterion = candidates.has("score") || candidates.has("editorialscore");
   const isRatingCriterion = candidates.has("bewertung") || candidates.has("rating");
 

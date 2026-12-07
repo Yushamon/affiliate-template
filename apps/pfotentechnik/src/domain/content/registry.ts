@@ -1,3 +1,4 @@
+import {stableContentEntries} from './stableOrder.mjs';
 import {
   getCollection,
   type CollectionEntry
@@ -277,11 +278,11 @@ let allContentPromise: Promise<HubContentEntry[]> | undefined;
 
 export const getPages = (): Promise<PageEntry[]> =>
   import.meta.env.PROD
-    ? (pagesPromise ??= getCollection("pages"))
-    : getCollection("pages");
+    ? (pagesPromise ??= getCollection("pages").then(stableContentEntries))
+    : getCollection("pages").then(stableContentEntries);
 
 const loadPublicProducts = async (): Promise<ProductEntry[]> =>
-  (await getCollection("products", ({ data }) => isPublishedProduct(data) && !data.accessory))
+  stableContentEntries(await getCollection("products", ({ data }) => isPublishedProduct(data) && !data.accessory))
     .map(entry => ({...entry, data:publicCommerceProduct(preserveExperimentCommerceLinks(entry.data))}));
 
 export const getProducts = (): Promise<ProductEntry[]> =>
@@ -292,20 +293,20 @@ export const getProducts = (): Promise<ProductEntry[]> =>
 // Same file-based collection; accessories do not enter main-device alternatives or experiments.
 let accessoriesPromise:Promise<ProductEntry[]>|undefined;
 const loadAccessories = async (): Promise<ProductEntry[]> =>
-  (await getCollection("products", ({data})=>isPublishedProduct(data)&&!!data.accessory))
+  stableContentEntries(await getCollection("products", ({data})=>isPublishedProduct(data)&&!!data.accessory))
     .map(entry=>({...entry,data:publicCommerceProduct(entry.data)}));
 export const getAccessoryProducts = ():Promise<ProductEntry[]> => import.meta.env.PROD?(accessoriesPromise??=loadAccessories()):loadAccessories();
 export const getCatalogProducts = async (): Promise<ProductEntry[]> => [...await getProducts(),...await getAccessoryProducts()];
 
 export const getManufacturers = (): Promise<ManufacturerEntry[]> =>
   import.meta.env.PROD
-    ? (manufacturersPromise ??= getCollection("manufacturers"))
-    : getCollection("manufacturers");
+    ? (manufacturersPromise ??= getCollection("manufacturers").then(stableContentEntries))
+    : getCollection("manufacturers").then(stableContentEntries);
 
 export const getComparisons = (): Promise<ComparisonEntry[]> =>
   import.meta.env.PROD
-    ? (comparisonsPromise ??= getCollection("comparisons"))
-    : getCollection("comparisons");
+    ? (comparisonsPromise ??= getCollection("comparisons").then(stableContentEntries))
+    : getCollection("comparisons").then(stableContentEntries);
 
 const loadAllContent = async (): Promise<HubContentEntry[]> => {
     const [

@@ -61,7 +61,7 @@ offers:
       current: 12.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:20:44.661Z"
+      checkedAt: "2026-12-07T11:47:15.191Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -69,7 +69,7 @@ offers:
         url: "https://de.petlibro.com/products/rfid-collar-tag?variant=51662314537326"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-04T09:20:44.661Z"
+    availabilityUpdated: "2026-12-07T11:47:15.191Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/rfid-collar-tag"
@@ -81,7 +81,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: RFID-Halsband-Tag; Variante Default Title; SKU PL-TG001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:44.661Z"
+    lastAttemptAt: "2026-12-07T11:47:15.191Z"
 price:
   current: null
   currency: EUR

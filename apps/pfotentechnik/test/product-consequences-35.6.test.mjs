@@ -23,7 +23,10 @@ for (const value of [
 
 for (const value of ['Kein integrierter Akku', 'Ohne Akku', 'Nein', 'Akku nicht vorhanden', 'Akku nicht vorgesehen']) {
   test(`Akku fehlt: ${value}`, () => {
-    assert.match(derive('Akku', value)[0]?.consequence ?? '', /Kein integrierter Akku/);
+    // A tracker without a documented battery must not receive the stationary
+    // mains/backup fallback. Other categories retain their existing handling.
+    assert.deepEqual(derive('Akku', value), []);
+    assert.match(derive('Akku', value, 'Trinkbrunnen')[0]?.consequence ?? '', /Kein integrierter Akku/);
   });
 }
 

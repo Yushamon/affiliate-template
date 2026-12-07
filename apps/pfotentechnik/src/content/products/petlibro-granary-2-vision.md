@@ -93,7 +93,7 @@ offers:
       current: 269.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:04.747Z"
+      checkedAt: "2026-12-07T11:46:58.835Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -101,7 +101,7 @@ offers:
         url: "https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie?variant=54477261242734"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T19:47:04.747Z"
+    availabilityUpdated: "2026-12-07T11:46:58.835Z"
     evidenceSources:
       - source: "petlibro-variants"
         url: "https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie.js"
@@ -114,8 +114,7 @@ offers:
           - "price"
           - "availability"
         sourceType: "officialStore"
-    lastAttemptAt: "2026-12-04T09:20:27.243Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:58.835Z"
 evidenceSources:
   - source: petlibro-variants
     url: https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie.js
@@ -411,7 +410,7 @@ decisionFacts:
     consequence: "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird."
   - label: "Krokettengröße"
     value: "2 bis 18 mm; keine übergroßen oder unregelmäßigen Formen"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Stromversorgung"
     value: "Netzbetrieb und wiederaufladbarer Akku"
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."

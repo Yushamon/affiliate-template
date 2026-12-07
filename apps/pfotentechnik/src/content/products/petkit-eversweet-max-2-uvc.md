@@ -279,7 +279,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "3 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "BPA-freies ABS und Edelstahl 304"
     consequence: "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen."

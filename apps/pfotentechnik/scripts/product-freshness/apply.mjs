@@ -20,15 +20,16 @@ export function replaceBlock(frontmatter,key,value){
  let end=start+1;while(end<lines.length&&(!lines[end].trim()||/^\s/.test(lines[end])))end++;
  lines.splice(start,end-start,...block);return lines.join('\n');
 }
-export async function applyDecisions(write=false){
+export async function applyDecisions(write=false,{readCurrent}={}){
+ assert.ok(!write||!readCurrent,'Fixture input is read-only');
  const records=[];
  const originals=fs.existsSync(path.join(root,'originals.json'))?JSON.parse(fs.readFileSync(path.join(root,'originals.json'))):{};
  const previous=fs.existsSync(path.join(root,'changes.json'))?JSON.parse(fs.readFileSync(path.join(root,'changes.json'))):null;
- if(write)for(const decision of decisions(baseline)){const file=path.join(app,'src/content/products',decision.slug+'.md');assert.equal(fs.readFileSync(file,'utf8'),readBeforeEvidence(file,'utf8'),decision.slug+': spätere Evidenzänderung darf nicht überschrieben werden');}
+ if(write)for(const decision of decisions(baseline)){const file=path.join(app,'src/content/products',decision.slug+'.md'),record=previous?.products.find(r=>r.slug===decision.slug),initial=baseline.products.find(p=>p.slug===decision.slug);assert.ok([initial.sha256,record?.afterSha256].includes(hash(fs.readFileSync(file,'utf8'))),decision.slug+': spätere Evidenzänderung darf nicht überschrieben werden');}
  for(const decision of decisions(baseline)){
   const p=baseline.products.find(p=>p.slug===decision.slug);assert.ok(p,decision.slug);
   assert.ok(!protectedSlugs.has(`/produkt/${p.slug}/`),'35.5: '+p.slug);
-  const file=path.join(app,p.file),current=readBeforeEvidence(file,'utf8');
+  const file=path.join(app,p.file),current=readCurrent?readCurrent(file):readBeforeEvidence(file,'utf8');
   if(write)assert.equal(fs.readFileSync(file,'utf8'),current,p.slug+': spätere Evidenzänderung darf nicht überschrieben werden');
   const oldRecord=previous?.products.find(r=>r.slug===p.slug);
   assert.ok(hash(current)===p.sha256||hash(current)===oldRecord?.afterSha256,p.slug+': Ausgangsdatei inzwischen geändert');

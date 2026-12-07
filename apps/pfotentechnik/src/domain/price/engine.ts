@@ -1,3 +1,4 @@
+import {referenceTime,referenceDate} from '../buildClock.mjs';
 import { contentPriceAdapter } from "./adapters/contentPriceAdapter.ts";
 import type {
   CategoryPriceRange,
@@ -138,7 +139,7 @@ const comparisonText = (
   return `Die typische Spanne basiert auf ${range.sampleSize} aktuell hinterlegten Vergleichspreisen derselben Kategorie.`;
 };
 
-const freshness = (checkedAt?: string, now = Date.now()) => {
+const freshness = (checkedAt?: string, now = referenceTime()) => {
   if (!checkedAt) return { isStale: true, freshnessDays: null };
   const timestamp = Date.parse(checkedAt);
   if (!Number.isFinite(timestamp)) return { isStale: true, freshnessDays: null };
@@ -156,7 +157,7 @@ export type PriceIndex = {
 export const buildPriceIndex = <TProduct>(
   products: TProduct[],
   adapters: PriceAdapter<TProduct>[] = [contentPriceAdapter as PriceAdapter<TProduct>],
-  now = new Date()
+  now = referenceDate()
 ): PriceIndex => {
   const generatedAt = now.toISOString();
   const snapshots = products

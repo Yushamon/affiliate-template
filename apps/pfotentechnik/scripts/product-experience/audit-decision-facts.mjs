@@ -11,7 +11,8 @@ import { qualityCheckNames, reviewProductDecisionFacts } from './decision-fact-q
 const app = fileURLToPath(new URL('../../', import.meta.url));
 const sourceOnly = process.argv.includes('--source-only');
 const check = process.argv.includes('--check');
-const output = path.join(app, 'reports/decision-facts-quality-35.7');
+const outputIndex=process.argv.indexOf('--output');
+const output = outputIndex>=0 ? path.resolve(process.argv[outputIndex+1]) : path.join(app, 'reports/decision-facts-quality-35.7');
 const hash = source => createHash('sha256').update(source).digest('hex');
 const directory = path.join(app, 'src/content/products');
 const products = fs.readdirSync(directory).filter(name => /\.mdx?$/.test(name)).sort().map(name => {

@@ -39,11 +39,10 @@ images:
     - src: "../../assets/images/products/catit-pixi-smart-trinkbrunnen/gallery-5.webp"
       alt: "Catit PIXI Smart-Trinkbrunnen – Produktansicht 4"
 price:
-  current: 79.9
+  current: 80
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-30T08:58:18.568Z"
-  checkedAt: "2026-11-30T08:58:18.568Z"
+  checkedAt: "2026-12-07T11:45:14.926Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -58,7 +57,7 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:18.568Z"
+priceUpdated: "2026-12-07T11:45:14.926Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

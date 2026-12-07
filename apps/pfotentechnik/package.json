@@ -7,7 +7,7 @@
     "test": "node --test test/*.test.mjs",
     "test:current": "npm test",
     "dev": "astro dev --background",
-    "build": "astro build && node scripts/admin-privacy/public-build.mjs",
+    "build": "node scripts/build-release.mjs",
     "preview": "astro preview",
     "audit:products": "node scripts/audit-product-data.mjs",
     "audit:products:strict": "node scripts/audit-product-data.mjs --strict",
@@ -255,7 +255,13 @@
     "check:public-privacy": "node scripts/admin-privacy/public-build.mjs",
     "amazon:status": "node scripts/amazon/check.mjs",
     "amazon:test": "node scripts/amazon/check.mjs --test",
-    "amazon:read-only": "node scripts/amazon/check.mjs --read-all"
+    "amazon:read-only": "node scripts/amazon/check.mjs --read-all",
+    "prebuild": "node scripts/audit-gps-cluster.mjs && node scripts/product-quality/audit.mjs",
+    "audit:gps:rendered": "node scripts/audit-gps-cluster.mjs --rendered",
+    "test:gps": "node --test test/gps-quality.test.mjs",
+    "audit:product-quality": "node scripts/product-quality/audit.mjs",
+    "audit:product-quality:rendered": "node scripts/product-quality/audit.mjs --rendered",
+    "test:product-quality": "node --test test/product-quality-37.2.test.mjs"
   },
   "dependencies": {
     "@affiliate-core/core": "*",

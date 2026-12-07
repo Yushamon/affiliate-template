@@ -60,10 +60,10 @@ images:
     - src: ../../assets/images/products/petkit-eversweet-3-pro-uvc/gallery-3.webp
       alt: PETKIT Eversweet 3 Pro UVC an einem Trinkplatz für eine Katze
 price:
-  current: 74.99
+  current: 64.5
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:49.453Z"
+  checkedAt: "2026-12-07T11:46:21.747Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +78,7 @@ rating: 4.2
 score: 84
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:49.453Z"
+priceUpdated: "2026-12-07T11:46:21.747Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -399,10 +399,10 @@ metadata:
 decisionFacts:
   - label: "Nutzbare Kapazität"
     value: "1,6 Liter beziehungsweise 54 fl. oz."
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Maximales Behältervolumen"
     value: "1,8 Liter laut Verpackung und älterer Anleitung; PETKIT weist 1,6 Liter als tatsächlich nutzbar aus"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Materialien"
     value: "BPA-freies ABS, Silikon, Polypropylen und Edelstahl 304"
     consequence: "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen."

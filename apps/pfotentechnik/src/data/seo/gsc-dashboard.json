@@ -1,39 +1,109 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T09:26:04.389Z",
+  "generatedAt": "2026-12-07T11:50:34.622Z",
   "property": "sc-domain:pfotentechnik.de",
   "provider": "google",
   "range": "7d",
   "key": "7d",
   "label": "Letzte 7 Tage",
-  "startDate": "2026-11-23",
-  "endDate": "2026-11-29",
-  "comparisonStartDate": "2026-11-16",
-  "comparisonEndDate": "2026-11-22",
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-06",
+  "comparisonStartDate": "2026-11-23",
+  "comparisonEndDate": "2026-11-29",
   "dataState": "all",
   "partial": false,
   "lowData": true,
   "metrics": {
     "current": {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 21.7
+      "position": 2
     },
     "previous": {
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 9
+      "position": 21.7
     },
     "change": {
       "clicks": 0,
-      "impressions": 0,
+      "impressions": -66.7,
       "ctr": 0,
-      "position": -12.7
+      "position": 19.7
     }
   },
   "pages": [
+    {
+      "page": "/produkt/petlibro-polar-wet-food-feeder/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    }
+  ],
+  "queries": [],
+  "pageQueries": [],
+  "trend": [
+    {
+      "date": "2026-11-30",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "date": "2026-12-01",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "date": "2026-12-02",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "date": "2026-12-03",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "date": "2026-12-04",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "date": "2026-12-05",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "date": "2026-12-06",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    }
+  ],
+  "recommendations": [],
+  "previousPages": [
     {
       "page": "/produkt/petlibro-polar-wet-food-feeder/",
       "clicks": 0,
@@ -56,157 +126,8 @@
       "position": 58
     }
   ],
-  "queries": [
-    {
-      "query": "futterautomat mit app",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 58
-    }
-  ],
-  "pageQueries": [
-    {
-      "page": "/vergleiche/futterautomat-mit-app/",
-      "query": "futterautomat mit app",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 58
-    }
-  ],
-  "trend": [
-    {
-      "date": "2026-11-23",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 31.5
-    },
-    {
-      "date": "2026-11-24",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": 0
-    },
-    {
-      "date": "2026-11-25",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": 0
-    },
-    {
-      "date": "2026-11-26",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": 0
-    },
-    {
-      "date": "2026-11-27",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": 0
-    },
-    {
-      "date": "2026-11-28",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": 0
-    },
-    {
-      "date": "2026-11-29",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    }
-  ],
-  "recommendations": [],
-  "previousPages": [
-    {
-      "page": "/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
-      "page": "/berater/futterautomat/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "page": "/hersteller/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
-      "page": "/impressum/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "page": "/kontakt/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "page": "/redaktion/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "page": "/smarte-haustiertechnik/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
-      "page": "/so-bewerten-wir/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "page": "/trinkbrunnen-seniorenkatzen/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
-      "page": "/vergleiche/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 23
-    }
-  ],
-  "germanyPages": [
+  "germanyPages": [],
+  "previousGermanyPages": [
     {
       "page": "/vergleiche/futterautomat-mit-app/",
       "clicks": 0,
@@ -214,6 +135,5 @@
       "ctr": 0,
       "position": 58
     }
-  ],
-  "previousGermanyPages": []
+  ]
 }

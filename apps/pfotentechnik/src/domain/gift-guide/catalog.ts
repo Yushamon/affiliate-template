@@ -1,3 +1,4 @@
+import {referenceTime} from '../buildClock.mjs';
 import {giftPricePresentation} from './presentation.ts';
 import {mapProductToAdvisor} from '../advisor/mapProduct.ts';
 import {assessProductReview} from '../productReview.ts';
@@ -29,11 +30,11 @@ export function documentedFoodType(value:unknown){
  return undefined;
 }
 const known=(value:any)=>value==null?{status:'unknown' as const}:{status:'known' as const,value};
-export function buildGiftCatalog(entries:any[],{now=Date.now()}={}){
+export function buildGiftCatalog(entries:any[],{now=referenceTime()}={}){
  const allowed=new Set(['futterautomaten','trinkbrunnen','gps-tracker','haustierkameras']);
  const records:any[]=[],omitted:any[]=[];
  for(const entry of entries){
-  const d=publicCommerceProduct(entry.data),slug=d.slug,category=d.category?.key;
+  const d=publicCommerceProduct(entry.data,{now}),slug=d.slug,category=d.category?.key;
   if(!allowed.has(category))continue;
   const operations=deriveProductOperations(d,{now});
   // Keep the running experiment's product text and every incoming link frozen.

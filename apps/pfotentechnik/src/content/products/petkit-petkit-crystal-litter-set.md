@@ -70,15 +70,15 @@ offers:
       current: 69.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.153Z"
+      checkedAt: "2026-12-07T11:46:33.221Z"
       source:
         id: "petkit-official"
-        label: "PETKIT"
+        label: "PETKIT EU"
         type: "merchant"
         url: "https://www.petkit-eu.com/products/petkit-crystal-litter-set?variant=46700312789227"
     priceState: "available"
-    availability: "out-of-stock"
-    availabilityUpdated: "2026-11-30T23:36:34.153Z"
+    availability: "available"
+    availabilityUpdated: "2026-12-07T11:46:33.221Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -96,8 +96,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: PETKIT Crystal Litter Set; Variante Default Title; SKU 6975069306551. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:00.590Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:33.221Z"
 price:
   current: null
   currency: EUR

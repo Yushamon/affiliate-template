@@ -279,7 +279,7 @@ decisionFacts:
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
   - label: "Krokettengröße"
     value: "4 bis 15 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Stromversorgung"
     value: "5 V Netzteil plus 3 D-Batterien"
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."

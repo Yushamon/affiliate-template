@@ -1,3 +1,5 @@
+import os from 'node:os';
+import path from 'node:path';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -53,7 +55,11 @@ test('alle 73 echten Produktseiten veröffentlichen ohne Freigabe ausschließlic
 });
 
 test('vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben', () => {
-  const report = JSON.parse(fs.readFileSync(new URL('../reports/decision-facts-quality-35.7.json', import.meta.url), 'utf8'));
+  const directory=fs.mkdtempSync(path.join(os.tmpdir(),'pt-decision-report-'));
+  const output=path.join(directory,'audit');
+  const script=new URL('../scripts/product-experience/audit-decision-facts.mjs',import.meta.url).pathname;
+  execFileSync(process.execPath,[script,'--output',output],{stdio:'pipe'});
+  const report=JSON.parse(fs.readFileSync(output+'.json','utf8'));
   assert.equal(report.summary.products, 73);
   assert.equal(report.summary.facts, 437);
   assert.equal(report.summary.retainedProducts, 73);
@@ -63,5 +69,6 @@ test('vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freig
     assert.deepEqual(product.facts.map(fact => fact.original), data.decisionFacts);
     assert.ok(product.facts.every(fact => fact.editorialReview === 'unreviewed' && fact.publication === 'blocked-fallback-only'));
   }
-  execFileSync(process.execPath, [new URL('../scripts/product-experience/audit-decision-facts.mjs', import.meta.url).pathname, '--check'], { stdio: 'pipe' });
+  execFileSync(process.execPath, [script, '--check','--output',output], { stdio: 'pipe' });
+  fs.rmSync(directory,{recursive:true,force:true});
 });

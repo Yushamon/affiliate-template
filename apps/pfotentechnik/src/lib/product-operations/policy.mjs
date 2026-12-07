@@ -1,3 +1,4 @@
+import {referenceTime} from '../../domain/buildClock.mjs';
 import {AVAILABILITY_LABELS,formatPrice,buildOperationsDashboard} from './display.mjs';
 export {AVAILABILITY_LABELS,formatPrice,buildOperationsDashboard};
 import {decisionQualitySummary} from '../../domain/productExperience/decisionQuality.mjs';
@@ -108,7 +109,7 @@ export function parseLocalizedPrice(value) {
 
 
 
-export function ageInDays(value, now = Date.now()) {
+export function ageInDays(value, now = referenceTime()) {
   const timestamp = dateValue(value);
   if (timestamp == null) return null;
   return Math.max(0, Math.floor((now - timestamp) / DAY_MS));
@@ -148,7 +149,7 @@ export function availabilityFromOffer(value) {
   return null;
 }
 
-export function inferInitialAvailability(data, now = Date.now()) {
+export function inferInitialAvailability(data, now = referenceTime()) {
   if (data?.productStatus === "discontinued") return "discontinued";
   const explicit = choice(data?.availability, AVAILABILITY_VALUES, "unknown");
   // Historical automatic checks used this same message with and without stock evidence.
@@ -179,7 +180,7 @@ export function deriveProductOperations(data, options = {}) {
     ? options.now.getTime()
     : Number.isFinite(Number(options.now))
       ? Number(options.now)
-      : Date.now();
+      : referenceTime();
 
   const rawCurrent = validPrice(data?.price?.current);
   let current=rawCurrent;

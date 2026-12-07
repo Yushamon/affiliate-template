@@ -129,7 +129,7 @@ offers:
       current: 9.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:37:22.202Z"
+      checkedAt: "2026-12-07T11:47:51.090Z"
       source:
         id: "amazon.de"
         label: "amazon.de"
@@ -145,7 +145,7 @@ offers:
           - "accessory.variants"
           - "offers"
         assertion: "Tractive DOG 6 Gummiklammern · Mint · 2 Stück · ASIN B0DM9GWPR2"
-    lastAttemptAt: "2026-12-04T09:37:22.202Z"
+    lastAttemptAt: "2026-12-07T11:47:51.090Z"
 accessory:
   imageSource:
     url: https://m.media-amazon.com/images/I/51dviohpd+L._AC_SL1500_.jpg

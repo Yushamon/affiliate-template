@@ -105,14 +105,16 @@ export const evaluateCategoryFit = (
     if (answers.wifi === "optional") checks.push({ key: "wifi", factor: 1, neutral: "App und WLAN sind nicht kaufentscheidend." });
     else if (answers.wifi === "required") {
       checks.push(profile.hasWifi === true
-        ? { key: "wifi", factor: 1, positive: "App- oder WLAN-Funktionen sind vorhanden." }
+        ? { key: "wifi", factor: 1, positive: "WLAN-Funktionen sind vorhanden." }
         : profile.hasWifi === false
-          ? { key: "wifi", factor: .15, negative: "App- oder WLAN-Funktionen fehlen." }
-          : { key: "wifi", factor: .65, neutral: "App- oder WLAN-Funktionen sind nicht eindeutig belegt." });
+          ? { key: "wifi", factor: .15, negative: "WLAN-Funktionen fehlen." }
+          : { key: "wifi", factor: .65, neutral: "WLAN-Funktionen sind nicht eindeutig belegt." });
     } else {
-      checks.push(profile.worksOffline === true || profile.hasWifi === false
+      checks.push(profile.worksOffline === true
         ? { key: "wifi", factor: 1, positive: "Ein sinnvoller Offline-Betrieb ist möglich." }
-        : { key: "wifi", factor: .35, negative: "Der gewünschte Offline-Betrieb ist nicht klar abgesichert." });
+        : profile.worksOffline === false
+          ? { key: "wifi", factor: .35, negative: "Der gewünschte Offline-Betrieb ist nicht klar abgesichert." }
+          : { key: "wifi", factor: .65, neutral: "Offline-Funktionen sind nicht eindeutig dokumentiert." });
     }
   }
 
@@ -120,7 +122,9 @@ export const evaluateCategoryFit = (
     if (answers.camera === "optional") checks.push({ key: "camera", factor: 1, neutral: "Eine Kamera ist nicht kaufentscheidend." });
     else if (answers.camera === "required") checks.push(profile.hasCamera
       ? { key: "camera", factor: 1, positive: "Eine Kamera ist vorhanden." }
-      : { key: "camera", factor: .1, negative: "Eine Kamera ist nicht ausgewiesen." });
+      : profile.hasCamera === false
+        ? { key: "camera", factor: .1, negative: "Eine Kamera ist nicht ausgewiesen." }
+        : { key: "camera", factor: .65, neutral: "Eine Kamera ist nicht eindeutig dokumentiert." });
     else checks.push(profile.hasCamera === false
       ? { key: "camera", factor: 1, positive: "Das Produkt verzichtet auf eine Kamera." }
       : { key: "camera", factor: .55, neutral: "Das Produkt kann eine Kamera besitzen." });
@@ -163,7 +167,9 @@ export const evaluateCategoryFit = (
   if (answers.chip === "required") {
     checks.push(profile.supportsChip === true
       ? { key: "chip", factor: 1, positive: "Mikrochip-Steuerung ist vorhanden." }
-      : { key: "chip", factor: .1, negative: "Mikrochip-Steuerung ist nicht ausgewiesen." });
+      : profile.supportsChip === false
+        ? { key: "chip", factor: .1, negative: "Mikrochip-Steuerung ist nicht ausgewiesen." }
+        : { key: "chip", factor: .65, neutral: "Mikrochip-Steuerung ist nicht eindeutig dokumentiert." });
   }
 
   if (answers.timer === "required") {

@@ -1,0 +1,23 @@
+[
+  {
+    "file": "test/decision-consequences-35.9.test.mjs",
+    "oldExpectation": "Baseline plus 15 GPS-Konsequenzkorrekturen; geschützte Render-Fakten entsprechen unverändert p.rendered.",
+    "newExpectation": "Zusätzlich genau 41 gespeicherte Konsequenzen und 18 geschützte Renderkonsequenzen aus den Einzelbelegen projizieren; alten Wert, Label und Wert vor jeder Projektion prüfen.",
+    "reason": "37.2 gestattet gezielte Korrekturen belegter Fehler an geschützten Eigenschaften.",
+    "preserved": "Ganze Faktenlisten, Labels, Werte, Reihenfolge, Anzahl, alle nicht genannten Konsequenzen und historische Archivbytes bleiben exakt geprüft."
+  },
+  {
+    "file": "test/gift-guide-37.1.test.mjs",
+    "oldExpectation": "Technische Geschenk-Hinweise aller Nicht-GPS-Produkte identisch zum alten Katalog.",
+    "newExpectation": "Nur bei den 13 dokumentierten Generatorprodukten muss die vollständige technische Projektion der aktuellen gemeinsamen Funktion entsprechen. Bei allen übrigen Nicht-GPS-Produkten bleibt der exakte historische Vergleich.",
+    "reason": "Die Ratgeberintegration übernimmt die belegten Generator-Korrekturen statt alte Fehler einzufrieren.",
+    "preserved": "Scores, Stärken/Schwächen, übrige technische Inhalte, kanonische Preise und Summen, sichere Händlerziele und SSR/Transport bleiben geprüft."
+  },
+  {
+    "file": "scripts/release-readiness/current-contract.mjs",
+    "oldExpectation": "Übernommene Quellhashes aus 37.1; statischer Text der 20 Seiten ohne zusätzliche technische Änderungen; bisher 20 explizit eingefrorene Befunde.",
+    "newExpectation": "Neue exakt eingefrorene Inputs nach bestätigter paralleler Preisaktualisierung und den 43 technischen Feldern; exakt 18 definierte Renderkonsequenzen; alle bisherigen 23 Befunde samt Historie exakt prüfen.",
+    "reason": "Alte Baselines bleiben unverändert. Bestätigter paralleler Commerce-Refresh und technische Korrekturen sind getrennt dokumentiert.",
+    "preserved": "Geräteidentitäten, technische Spezifikationen, Bewertungen, SEO, GPS-Korrekturen, 85 Archive, 205 historische Kanten samt Häufigkeit und übriger statischer Text."
+  }
+]

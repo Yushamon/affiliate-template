@@ -1,0 +1,58 @@
+[
+  {
+    "route": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/",
+    "previousProtection": [
+      {
+        "slug": "petkit-eversweet-solo-2-fountain",
+        "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
+      },
+      {
+        "slug": "xiaomi-smart-pet-fountain-2",
+        "reason": "Mehr Ausstattung oder ein höherer redaktioneller Score, wenn das Budget zweitrangig ist."
+      },
+      {
+        "slug": "oneisall-7l-dog-water-fountain",
+        "reason": "Die Produktdaten weisen dieses Modell ausdrücklich für große Hunde oder hohe Kapazität aus."
+      }
+    ],
+    "restoredTargets": [
+      "/produkt/xiaomi-smart-pet-fountain-2/",
+      "/produkt/oneisall-3-5l-cordless-fountain/",
+      "/produkt/oneisall-7l-dog-water-fountain/"
+    ],
+    "evidence": "research/indexation-improvements-36.1/baseline.json.gz: pages[].links; research/product-integration-35.8/baseline.json: incomingLinks"
+  },
+  {
+    "route": "/produkt/petsafe-streamside-trinkbrunnen/",
+    "previousProtection": [
+      {
+        "slug": "xiaomi-smart-pet-fountain-2",
+        "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
+      },
+      {
+        "slug": "petlibro-dockstream-2-smart-cordless",
+        "reason": "Mehr Ausstattung oder ein höherer redaktioneller Score, wenn das Budget zweitrangig ist."
+      },
+      {
+        "slug": "oneisall-7l-dog-water-fountain",
+        "reason": "Die Produktdaten weisen dieses Modell ausdrücklich für große Hunde oder hohe Kapazität aus."
+      }
+    ],
+    "restoredTargets": [
+      "/produkt/xiaomi-smart-pet-fountain-2/",
+      "/produkt/oneisall-7l-dog-water-fountain/",
+      "/produkt/oneisall-3-5l-cordless-fountain/"
+    ],
+    "evidence": "research/indexation-improvements-36.1/baseline.json.gz: pages[].links; research/product-integration-35.8/baseline.json: incomingLinks"
+  },
+  {
+    "route": "/produkt/philips-pet-series-paw3210-02/",
+    "previousProtection": [],
+    "restoredTargets": [
+      "/produkt/xiaomi-smart-pet-fountain-2/",
+      "/produkt/oneisall-7l-dog-water-fountain/",
+      "/produkt/oneisall-3-5l-cordless-fountain/"
+    ],
+    "evidence": "research/indexation-improvements-36.1/baseline.json.gz: pages[].links; research/product-integration-35.8/baseline.json: incomingLinks"
+  }
+]

@@ -254,7 +254,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "3 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Stromversorgung"
     value: "Niedervolt-Netzbetrieb mit etwa 3 m Kabel"
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."

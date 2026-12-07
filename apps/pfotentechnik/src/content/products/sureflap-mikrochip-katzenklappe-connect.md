@@ -51,10 +51,10 @@ images:
     - src: "../../assets/images/products/sureflap-mikrochip-katzenklappe-connect/gallery-3.webp"
       alt: "Frontansicht der SureFlap Mikrochip Katzenklappe Connect"
 price:
-  current: 259.99
+  current: 275.66
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:37:16.646Z"
+  checkedAt: "2026-12-07T11:47:45.965Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -70,7 +70,7 @@ testStatus: "manufacturer-data"
 rating: 3.9
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:37:16.646Z"
+priceUpdated: "2026-12-07T11:47:45.965Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

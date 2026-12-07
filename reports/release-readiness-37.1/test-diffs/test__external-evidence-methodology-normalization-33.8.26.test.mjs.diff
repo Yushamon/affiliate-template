@@ -1,0 +1,13 @@
+diff --git a/apps/pfotentechnik/test/external-evidence-methodology-normalization-33.8.26.test.mjs b/apps/pfotentechnik/test/external-evidence-methodology-normalization-33.8.26.test.mjs
+index 1490b83e..1fc0a8e9 100644
+--- a/apps/pfotentechnik/test/external-evidence-methodology-normalization-33.8.26.test.mjs
++++ b/apps/pfotentechnik/test/external-evidence-methodology-normalization-33.8.26.test.mjs
+@@ -62,7 +62,7 @@ test("redaktionelle Ratings und Scores werden durch den Patch nicht entfernt", (
+   const missing = [];
+   for (const filename of fs.readdirSync(productsDir).filter((f) => f.endsWith(".md"))) {
+     const text = fs.readFileSync(path.join(productsDir, filename), "utf8");
+-    if (!/^rating:\s*[0-9.]+\s*$/m.test(text)) missing.push(filename);
++    if (!/^accessory:/m.test(text) && !/^rating:\s*[0-9.]+\s*$/m.test(text)) missing.push(filename);
+   }
+   assert.deepEqual(missing, []);
+ });

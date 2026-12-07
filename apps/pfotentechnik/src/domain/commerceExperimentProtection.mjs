@@ -31,12 +31,12 @@ const alternatives = Object.freeze({
   ],
   "feelneedy-fn-w18-8l-katzenbrunnen": [
     {
-      "slug": "petkit-eversweet-solo-2-fountain",
-      "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
-    },
-    {
       "slug": "xiaomi-smart-pet-fountain-2",
       "reason": "Mehr Ausstattung oder ein höherer redaktioneller Score, wenn das Budget zweitrangig ist."
+    },
+    {
+      "slug": "oneisall-3-5l-cordless-fountain",
+      "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
     },
     {
       "slug": "oneisall-7l-dog-water-fountain",
@@ -147,12 +147,12 @@ const alternatives = Object.freeze({
       "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
     },
     {
-      "slug": "petlibro-dockstream-2-smart-cordless",
-      "reason": "Mehr Ausstattung oder ein höherer redaktioneller Score, wenn das Budget zweitrangig ist."
-    },
-    {
       "slug": "oneisall-7l-dog-water-fountain",
       "reason": "Die Produktdaten weisen dieses Modell ausdrücklich für große Hunde oder hohe Kapazität aus."
+    },
+    {
+      "slug": "oneisall-3-5l-cordless-fountain",
+      "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
     }
   ],
   "xiaomi-smart-pet-food-feeder-2": [
@@ -181,6 +181,20 @@ const alternatives = Object.freeze({
     {
       "slug": "oneisall-7l-dog-water-fountain",
       "reason": "Die Produktdaten weisen dieses Modell ausdrücklich für große Hunde oder hohe Kapazität aus."
+    }
+  ],
+  "philips-pet-series-paw3210-02": [
+    {
+      "slug": "xiaomi-smart-pet-fountain-2",
+      "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
+    },
+    {
+      "slug": "oneisall-7l-dog-water-fountain",
+      "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
+    },
+    {
+      "slug": "oneisall-3-5l-cordless-fountain",
+      "reason": "Bestehendes Vergleichsmodell für diesen Einsatzzweck. Den aktuellen Händlerpreis vor dem Kauf prüfen."
     }
   ]
 });

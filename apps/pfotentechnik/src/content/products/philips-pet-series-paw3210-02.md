@@ -64,10 +64,10 @@ images:
     - src: ../../assets/images/products/philips-pet-series-paw3210-02/gallery-3.webp
       alt: "Katze trinkt am Philips Pet Series PAW3210/02; Bildquelle: Amazon-Angebot"
 price:
-  current: 34.99
+  current: 29.58
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:37:09.819Z"
+  checkedAt: "2026-12-07T11:47:38.615Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -82,7 +82,7 @@ affiliate:
 rating: 3.7
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:37:09.819Z"
+priceUpdated: "2026-12-07T11:47:38.615Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

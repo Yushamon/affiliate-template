@@ -59,11 +59,11 @@ images:
     - src: ../../assets/images/products/aqara-smart-pet-feeder-c1/gallery-3.webp
       alt: Aqara Smart Pet Feeder C1 – weitere Produktansicht
 price:
-  current: 89.99
+  current: 89.98
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 9 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-12-04T09:18:20.614Z"
+  checkedAt: "2026-12-07T11:44:56.216Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -78,7 +78,7 @@ rating: 4.4
 score: 88
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:18:20.614Z"
+priceUpdated: "2026-12-07T11:44:56.216Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -295,7 +295,7 @@ decisionFacts:
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
   - label: "Krokettengröße"
     value: "2 bis 12 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Portionierung"
     value: "Etwa 6 bis 10 g je Ausgabeeinheit, futterabhängig"
     consequence: "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird."

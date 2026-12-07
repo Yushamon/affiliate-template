@@ -1,3 +1,4 @@
+import {referenceDate} from '../../buildClock.mjs';
 import { legacyCommerceOffer, selectCommercePrice } from "../../commerceOffers.mjs";
 import type {
   PriceAdapter,
@@ -85,7 +86,7 @@ const sourceFrom = (data: any, raw: any, affiliateUrl?: string): PriceSource | u
 export const contentPriceAdapter: PriceAdapter<any> = {
   id: "content",
   supports: () => true,
-  read(product, {now=new Date()}={}) {
+  read(product, {now=referenceDate()}={}) {
     const data = product?.data ?? product ?? {};
     const selected=selectCommercePrice(data,{now:+now});
     const raw = selected?.offer.price ?? data.price ?? {};

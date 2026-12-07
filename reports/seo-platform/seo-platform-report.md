@@ -1,8 +1,8 @@
 # PfotenTechnik SEO Platform Report
 
-- Dokumente: 248
-- Fehler: 10
-- Warnungen: 92
+- Dokumente: 340
+- Fehler: 59
+- Warnungen: 184
 
 ## Portfolio-Befunde
 
@@ -25,20 +25,33 @@ Keine Portfolio-Konflikte erkannt.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/comparisons/futterautomat-mit-app.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/comparisons/kleine-gps-tracker-fuer-katzen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/aqara.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/brook.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/enabot.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/mova.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/pettec.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/philips.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/satellai.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/whisker.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/manufacturers/zeromouse.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/automatische-katzentoilette-laufende-kosten.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/automatische-katzentoilette-ohne-spezialstreu.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/automatische-katzentoiletten.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/futterautomat-gibt-kein-futter-aus.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/futterautomat-hund.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/futterautomat-richtig-reinigen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/futterautomat-und-ernaehrung.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/futterautomat-und-sommerzeit.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/futtermenge-katze.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/gps-tracker-akku-schnell-leer.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/gps-tracker-im-ausland.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/gps-tracker-richtig-laden.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/haustiergeraete-mit-24-ghz-wlan-verbinden.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/haustierkameras.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · CHECKLIST_OVERUSE** — `apps/pfotentechnik/src/content/pages/hund-frisst-nicht.md`: 2 Checklisten erkannt.
+- **ERROR · MEDICAL_PROMISE** — `apps/pfotentechnik/src/content/pages/hund-frisst-zu-schnell.md`: Problematische medizinische Zusicherung erkannt.
 - **WARNING · CHECKLIST_OVERUSE** — `apps/pfotentechnik/src/content/pages/hund-hat-durchfall.md`: 2 Checklisten erkannt.
 - **WARNING · CHECKLIST_OVERUSE** — `apps/pfotentechnik/src/content/pages/hund-ist-muede.md`: 2 Checklisten erkannt.
-- **WARNING · MEDICATION_DOSAGE** — `apps/pfotentechnik/src/content/pages/hund-trinkt-ploetzlich-viel.md`: Mögliche Dosierungsangabe gefunden.
+- **WARNING · MEDICAL_RISK_GROUPS** — `apps/pfotentechnik/src/content/pages/hund-trinkt-ploetzlich-viel.md`: Welpen und Senioren möglicherweise nicht berücksichtigt.
 - **WARNING · MEDICATION_DOSAGE** — `apps/pfotentechnik/src/content/pages/hund-trinkt-zu-wenig.md`: Mögliche Dosierungsangabe gefunden.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/katze-an-katzenklappe-gewoehnen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **ERROR · MEDICAL_ESCALATION** — `apps/pfotentechnik/src/content/pages/katze-an-katzenklappe-gewoehnen.md`: Kein Tierarzt- oder Notfallhinweis erkannt.
@@ -47,65 +60,193 @@ Keine Portfolio-Konflikte erkannt.
 - **WARNING · MEDICAL_RISK_GROUPS** — `apps/pfotentechnik/src/content/pages/katze-entlaufen-gps-sinnvoll.md`: Welpen und Senioren möglicherweise nicht berücksichtigt.
 - **WARNING · MEDICATION_DOSAGE** — `apps/pfotentechnik/src/content/pages/katze-trinkt-viel.md`: Mögliche Dosierungsangabe gefunden.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/katzenklappe-einbauen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzenklappe-erkennt-chip-nicht.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/katzenklappe-fuer-mehrere-katzen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzenklappe-in-glas-einbauen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzenklappe-in-metalltuer-einbauen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/katzenklappe-zugluft-und-waermedaemmung.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/katzenklappen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-filter-richtig-einsetzen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-pumpe-laeuft-nicht.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-stromverbrauch.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/pages/katzentrinkbrunnen-verliert-wasser.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · MEDICAL_RISK_GROUPS** — `apps/pfotentechnik/src/content/pages/nierenkranke-katze-trinken.md`: Welpen und Senioren möglicherweise nicht berücksichtigt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/smarte-futterautomaten.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/smarte-gadgets-fuer-hunde-und-katzen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
+- **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/technikgeschenke-haustiere.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/trinkbrunnen.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · MEDICAL_RISK_GROUPS** — `apps/pfotentechnik/src/content/pages/trinkmenge-katze-messen.md`: Welpen und Senioren möglicherweise nicht berücksichtigt.
 - **WARNING · SOURCES_MISSING** — `apps/pfotentechnik/src/content/pages/welcher-futterautomat-ist-der-richtige.md`: Keine Quellenmetadaten oder Quellenüberschrift erkannt.
 - **WARNING · MEDICATION_DOSAGE** — `apps/pfotentechnik/src/content/pages/woran-erkennt-man-dass-die-katze-zu-wenig-trinkt.md`: Mögliche Dosierungsangabe gefunden.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/aqara-smart-pet-feeder-c1.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/brook-glass-pet-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/brook-glass-pet-fountain.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/cat-mate-335-pet-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/cat-mate-c200.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/cat-mate-c300.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/cat-mate-shell-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/catit-pixi-smart-6-meal-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/catit-pixi-standard-trinkbrunnen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/catit-pixi-standard-trinkbrunnen.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/catit-pixi-trinkbrunnenfilter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-cat-mate-futterautomat-fur-drei-mahlzeiten-943.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-electronic-id-disc-310.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-electronic-id-disc-310.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-elite-wandverkleidung-308w.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-elite-wandverkleidung-308w.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-ersatzdeckel-futterautomat-fur-zwei-mahlzeiten-954.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-five-meal-automatic-pet-feeder-947.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-bowl-three-meal-automatic-pet-feeder-944.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c20-c50-and-c200-pet-feeder.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c300-pet-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c300-pet-feeder.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c500-pet-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-ice-pack-c500-pet-feeder.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-power-supply-pet-fountain-948e.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-power-supply-pet-fountain-948e.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/closerpets-replacement-pump-pet-fountain-354.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/closerpets-replacement-pump-pet-fountain-354.md`: Testbehauptung widerspricht dem Teststatus.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/devoko-90l-automatisches-katzenklo.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/garmin-alpha-t-20.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/garmin-alpha-tt-25.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/honeyguardian-a305d.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/honeyguardian-a68.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/imipaw-3l-automatic-cat-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/litter-robot-5-pro.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/mova-suretrack-pro.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/mova-suretrack-pro.md`: Testbehauptung widerspricht dem Teststatus.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/neakasa-m1-lite.md`: Testbehauptung widerspricht dem Teststatus.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/neakasa-riko.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-2-in-1-feeder-water.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-3-2l-cordless-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-5l-automatic-cat-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-7l-dog-water-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-8pcs-carbon-filters-for-dog-water-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/oneisall-8pcs-carbon-filters-for-dog-water-fountain.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-pet-water-fountain-pump-replacement.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/oneisall-oneisall-7l-dog-water-fountain-pump-replacement.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/oneisall-oneisall-7l-dog-water-fountain-pump-replacement.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/onlycat-mikrochip-katzenklappe.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/onlycat-mikrochip-katzenklappe.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/paj-pet-finder-4g-mini.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-eversweet-3-pro-uvc.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-eversweet-max-2-uvc.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-eversweet-ultra.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-fountain-cube-c.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-fountain-cube-c.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-fresh-element-infinity.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-fresh-element-solo.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-pet-odor-eliminator-n50-2-0.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-pet-odor-eliminator-n50-2-0.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-petkit-crystal-litter-set.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-petkit-crystal-litter-set.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-3-0-5-pcs.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-3-0-5-pcs.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-rect.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-petkit-filter-unit-rect.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-urine-monitor-crystal-litter-set-ph-detection-4-packs.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-yumshare-dual-hopper.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-yumshare-dual-hopper.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petkit-yumshare-solo-2.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petkit-yumshare-solo-2.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-air-automatic-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain-replacement-filter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain-replacement-filter.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-capsule-dog-fountain.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-fountain-replacement-filter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-dockstream-2-smart-fountain-replacement-filter.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-dockstream-cordless.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-glacier-replacement-filter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-glacier-replacement-filter.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-glacier-ultrafiltration.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-granary-2-trockenmittelbeutel.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-granary-2-trockenmittelbeutel.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-granary-2-vision-duo.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-granary-2-vision-duo.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-granary-2.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-granary-2.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-granary-dual-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-granary-slow-feeder-bowl.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-granary-slow-feeder-bowl.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-granary-wifi-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-luma-abfallbehalter-einlagen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-luma-abfallbehalter-einlagen.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-luma-bodenplatte-fur-teppichboden.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-luma-bodenplatte-fur-teppichboden.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-aktivkohlefilter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-aktivkohlefilter.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-katzenstreumatte.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-luma-ersatz-katzenstreumatte.md`: Testbehauptung widerspricht dem Teststatus.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-luma-smart-litter-box.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-luma-streu-auffangmatte.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-luma-streu-auffangmatte.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-one-rfid-smart-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-pet-food-desiccant-bag.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-pet-food-desiccant-bag.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-polar-stainless-steel-food-bowl-2.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-polar-wet-food-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-rfid-collar-tag.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-rfid-collar-tag.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petlibro-space-smart-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/petlibro-space-smart-feeder.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petsafe-freshfeed-refrigerated-feeder.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petsafe-petporte-smart-flap.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/petsafe-smart-feed-2.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/philips-paw0010-wasserfilter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/philips-pet-series-paw3210-02.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/philips-pet-series-paw3210-02.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/satellai-collar-go.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/satellai-collar-go.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/slofe3d-surefeed-cover-bar.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/slofe3d-surefeed-napfadapter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/surefeed-connect-halbschalen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/surefeed-edelstahlschalen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/surefeed-matte.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/surefeed-schalen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/surefeed-split-schalen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/sureflap-ersatz-kunststoffklappe.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/sureflap-katzenklappen-montageadapter.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/sureflap-katzenklappen-tunnel.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/sureflap-rfid-halsbandanhaenger.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/surepetcare-hub.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-cat-6-mini-ladekabel.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-cat-6-mini-rogz-halsband.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-cat-6-mini.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-dog-6-gummiklammern.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-dog-6-textilklammern.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-dog-6-usb-c-ladekabel.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-dog-6-xl-gummiklammern.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-dog-6-xl.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/tractive-dog-6-xl.md`: Testbehauptung widerspricht dem Teststatus.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/tractive-dog-6.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **ERROR · TEST_CLAIM_CONFLICT** — `apps/pfotentechnik/src/content/products/tractive-dog-6.md`: Testbehauptung widerspricht dem Teststatus.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xs-cats-silikonhuellen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xs-dogs-silikonhuellen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xs-ladekabel.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xs.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xt-klettverschluesse.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xt-ladekabel.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
+- **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xt-silikonhuellen.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/weenect-xt.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/wopet-cube-air-ca10.md`: Description sollte ungefähr 90–180 Zeichen lang sein.
 - **WARNING · META_DESCRIPTION_LENGTH** — `apps/pfotentechnik/src/content/products/wopet-patrol-f07-pro.md`: Description sollte ungefähr 90–180 Zeichen lang sein.

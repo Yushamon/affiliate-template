@@ -1,3 +1,4 @@
+import {validateProductTechnicalCollection} from '../../domain/productExperience/technicalSemantics.mjs';
 import {accessorySchema} from './accessory.mjs';
 import { fact, consumablesSchema, consumablePolicySchema, replacementCommerceShape, fountainOperatingShape, validateFoundationEvidence } from "./consumables.mjs";
 import { productDecisionFactsSchema } from "./decision-facts.mjs";
@@ -377,9 +378,9 @@ const productGpsSchema =
     batteryMaxDays: z.number().positive().optional(),
     batteryCondition: z.string().optional(),
     waterproofRating: z.string().optional(),
-    liveTracking: z.boolean().default(false),
-    virtualFence: z.boolean().default(false),
-    activityTracking: z.boolean().default(false),
+    liveTracking: z.boolean().optional(),
+    virtualFence: z.boolean().optional(),
+    activityTracking: z.boolean().optional(),
     healthCapabilities: productHealthCapabilitiesSchema,
     attachmentType: z.enum([
       "clip",
@@ -988,7 +989,7 @@ export const createProductContentSchema = (image: ImageFunction) =>
 
     comparisonFilters:
       productComparisonFiltersSchema
-  }).superRefine((value,context)=>{if(!value.accessory){if(!value.images)context.addIssue({code:'custom',path:['images'],message:'Main devices require product images.'});if(value.rating==null)context.addIssue({code:'custom',path:['rating'],message:'Main devices require the existing rating.'});}else if(value.rating!=null||value.score!=null||Object.keys(value.ratings??{}).length){context.addIssue({code:'custom',path:['rating'],message:'Accessories have no invented editorial rating.'});}}).superRefine(validateFoundationEvidence).superRefine(validateAdvisorNormalizationEvidence);
+  }).superRefine((value,context)=>{if(!value.accessory){if(!value.images)context.addIssue({code:'custom',path:['images'],message:'Main devices require product images.'});if(value.rating==null)context.addIssue({code:'custom',path:['rating'],message:'Main devices require the existing rating.'});}else if(value.rating!=null||value.score!=null||Object.keys(value.ratings??{}).length){context.addIssue({code:'custom',path:['rating'],message:'Accessories have no invented editorial rating.'});}}).superRefine(validateProductTechnicalCollection).superRefine(validateFoundationEvidence).superRefine(validateAdvisorNormalizationEvidence);
 
 export const productsCollection =
   defineCollection({

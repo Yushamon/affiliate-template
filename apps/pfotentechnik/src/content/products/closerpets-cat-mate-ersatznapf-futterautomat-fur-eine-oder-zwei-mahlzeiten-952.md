@@ -60,7 +60,7 @@ offers:
       current: 6
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:35.501Z"
+      checkedAt: "2026-12-07T11:45:19.962Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -68,7 +68,7 @@ offers:
         url: "https://closerpets.de/products/cat-mate-ersatznapf-futterautomat-fur-eine-oder-zwei-mahlzeiten-952?variant=43499579277542"
     priceState: "available"
     availability: "out-of-stock"
-    availabilityUpdated: "2026-11-30T23:36:35.501Z"
+    availabilityUpdated: "2026-12-07T11:45:19.962Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -86,8 +86,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Cat Mate Ersatznapf: Futterautomat für eine oder zwei Mahlzeiten (952); Variante Default Title; SKU 952. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:45.809Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:19.962Z"
 price:
   current: null
   currency: EUR

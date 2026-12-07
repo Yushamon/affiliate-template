@@ -56,7 +56,7 @@ offers:
       current: 11
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:18:46.837Z"
+      checkedAt: "2026-12-07T11:45:20.982Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -64,7 +64,7 @@ offers:
         url: "https://closerpets.de/products/ersatzdeckel-futterautomat-fur-funf-mahlzeiten-946?variant=43631341928678"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-04T09:18:46.837Z"
+    availabilityUpdated: "2026-12-07T11:45:20.982Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -82,7 +82,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatzdeckel: Futterautomat für fünf Mahlzeiten (946); Variante Default Title; SKU 946. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:46.837Z"
+    lastAttemptAt: "2026-12-07T11:45:20.982Z"
 price:
   current: null
   currency: EUR

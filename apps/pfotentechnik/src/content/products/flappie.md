@@ -68,11 +68,11 @@ subscription:
     sind nicht belastbar veröffentlicht; deshalb wird kein Tarif und keine 12-/24-Monats-Summe berechnet.
   plans: []
 price:
-  current: 429
+  current: 479
   currency: "EUR"
   status: "unknown"
   comparisonText: "Deutscher Gerätepreis inkl. MwSt.; Versandkosten werden erst im Checkout ausgewiesen."
-  checkedAt: "2026-11-30T19:46:56.779Z"
+  checkedAt: "2026-12-07T11:45:33.142Z"
   source:
     id: "flappiedoors.com"
     label: "flappiedoors.com"
@@ -90,7 +90,7 @@ conversion:
   showSecondaryCta: true
 
 priceState: "available"
-priceUpdated: "2026-11-30T19:46:56.779Z"
+priceUpdated: "2026-12-07T11:45:33.142Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

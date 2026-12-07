@@ -58,10 +58,10 @@ images:
     - src: ../../assets/images/products/oneisall-2-in-1-feeder-water/gallery-1.webp
       alt: Getrennte Edelstahlbereiche für Trockenfutter und Wasser am Oneisall PF14
 price:
-  current: 59.49
+  current: 56.51
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:27.741Z"
+  checkedAt: "2026-12-07T11:46:01.030Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -76,7 +76,7 @@ rating: 3.9
 score: 79
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:27.741Z"
+priceUpdated: "2026-12-07T11:46:01.030Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -359,7 +359,7 @@ decisionFacts:
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
   - label: "Krokettengröße"
     value: "bis 13 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Portionierung"
     value: "einstellbare Portionseinheiten; tatsächliches Gewicht hängt vom Futter ab"
     consequence: "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird."

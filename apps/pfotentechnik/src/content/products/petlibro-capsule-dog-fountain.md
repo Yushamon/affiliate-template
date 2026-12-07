@@ -286,7 +286,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "2,1 Gallonen, etwa 7,95 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Stromversorgung"
     value: "USB 5 V/1 A, Kabel etwa 2 m"
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
@@ -317,7 +317,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-12-04T09:20:15.816Z"
+    lastAttemptAt: "2026-12-07T11:46:49.387Z"
     error: "Offizielle Produkt-URL unresolved."
 evidenceSources:
   - source: Herstellerdokumentation · PETLIBRO Capsule Dog Fountain

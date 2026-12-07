@@ -88,7 +88,7 @@ offers:
       current: 115.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:03.833Z"
+      checkedAt: "2026-12-07T11:46:49.584Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -112,9 +112,8 @@ offers:
     variantId: "52389571494254"
     expectedSku: "PL-WF116-31W"
     variantLabel: "Weiß / Schnurlos"
-    lastAttemptAt: "2026-12-04T09:20:15.998Z"
-    availabilityUpdated: "2026-11-30T19:47:03.833Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:49.584Z"
+    availabilityUpdated: "2026-12-07T11:46:49.584Z"
 priceState: "available"
 priceUpdated: "2026-10-16T07:59:42.118Z"
 priceAvailable: true
@@ -360,7 +359,7 @@ comparisonData:
 decisionFacts:
   - label: "Kapazität"
     value: "3 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "ABS-Kunststoff und Edelstahl"
     consequence: "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen."
@@ -372,7 +371,7 @@ decisionFacts:
     consequence: "Das Gewicht beeinflusst je nach Produkt Tragekomfort, Standfestigkeit oder Handhabung."
   - label: "Akkukapazität"
     value: "5200 mAh"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Die Akkuangabe allein belegt keine Laufzeit im Dauerbetrieb. Vergleiche sie mit dem dokumentierten Betriebsmodus, bevor du einen Standort ohne Steckdose wählst."
   - label: "Akkulaufzeit"
     value: "laut Hersteller bis zu 30 Tage bei einer Katze, 30 Sitzungen täglich und je 45 Sekunden"
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."

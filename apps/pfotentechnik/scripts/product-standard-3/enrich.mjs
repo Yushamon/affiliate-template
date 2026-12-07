@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+import yaml from "js-yaml";
+import {isGpsProduct} from "../../src/domain/productExperience/technicalSemantics.mjs";
+import {inspectDecisionFacts} from "../../src/domain/productExperience/decisionQuality.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -115,100 +118,6 @@ function parseSpecs(frontmatter) {
   return items;
 }
 
-function consequenceFor(label, value) {
-  const key = normalize(label);
-  const normalizedValue = normalize(value);
-
-  if (key.includes("kapazitaet") || key.includes("volumen")) {
-    return "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.";
-  }
-
-  if (key.includes("app") || key.includes("wlan") || key.includes("wifi")) {
-    if (/(ja|vorhanden|app|wlan|wifi)/.test(normalizedValue)) {
-      return "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger.";
-    }
-    if (/(nein|ohne|nicht vorhanden)/.test(normalizedValue)) {
-      return "Die Nutzung bleibt unabhängiger von Konto, Cloud und WLAN.";
-    }
-  }
-
-  if (key.includes("kamera")) {
-    if (/(ja|vorhanden|integriert)/.test(normalizedValue)) {
-      return "Du kannst zusätzlich kontrollieren, was am Gerät oder beim Tier tatsächlich passiert.";
-    }
-    if (/(nein|ohne)/.test(normalizedValue)) {
-      return "Die Kontrolle beschränkt sich auf Statusmeldungen, Protokolle oder die direkte Sichtprüfung.";
-    }
-  }
-
-  if (key.includes("akku") || key.includes("batterie") || key.includes("stromversorgung")) {
-    return "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält.";
-  }
-
-  if (key.includes("material")) {
-    if (normalizedValue.includes("edelstahl")) {
-      return "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen.";
-    }
-    if (normalizedValue.includes("keramik")) {
-      return "Keramik ist schwer und standfest, kann bei Stößen aber beschädigt werden.";
-    }
-    if (normalizedValue.includes("kunststoff")) {
-      return "Kunststoff ist leicht, sollte wegen Kratzern und möglicher Geruchsaufnahme regelmäßig kontrolliert werden.";
-    }
-  }
-
-  if (key.includes("gewicht")) {
-    return "Das Gewicht beeinflusst je nach Produkt Tragekomfort, Standfestigkeit oder Handhabung.";
-  }
-
-  if (key.includes("abmess") || key.includes("groesse") || key.includes("durchgang")) {
-    return "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.";
-  }
-
-  if (key.includes("filter")) {
-    return "Filter funktionieren nur bei regelmäßigem Wechsel und verursachen laufende Folgekosten.";
-  }
-
-  if (key.includes("laut") || key.includes("geraeusch")) {
-    return "Geräusche können bei schreckhaften Tieren und in Schlafräumen kaufentscheidend sein.";
-  }
-
-  if (key.includes("portion")) {
-    return "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird.";
-  }
-
-  if (key.includes("abo") || key.includes("monat") || key.includes("laufende kosten")) {
-    return "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre.";
-  }
-
-  if (key.includes("schutz") || key.includes("wasserdicht") || key === "ip" || key.startsWith("ip ")) {
-    return "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant.";
-  }
-
-  if (key.includes("chip") || key.includes("mikrochip")) {
-    return "Die Chip-Erkennung kann den Zugang einzelnen Tieren zuordnen, ersetzt aber keine Prüfung von Kompatibilität und Einbau.";
-  }
-
-  return null;
-}
-
-function buildFacts(specs) {
-  const output = [];
-  const seen = new Set();
-
-  for (const spec of specs) {
-    const consequence = consequenceFor(spec.label, spec.value);
-    if (!consequence) continue;
-    const key = normalize(spec.label);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    output.push({ ...spec, consequence });
-    if (output.length >= 6) break;
-  }
-
-  return output;
-}
-
 function renderFacts(facts) {
   const lines = ["decisionFacts:"];
   for (const fact of facts) {
@@ -250,7 +159,8 @@ for (const file of walk(PRODUCT_ROOT).sort()) {
   }
 
   const specs = parseSpecs(range.body);
-  const facts = buildFacts(specs);
+  const data = yaml.load(range.body);
+  const facts = data.accessory ? [] : inspectDecisionFacts(data, data.specs ?? [], []).facts;
 
   if (!facts.length) {
     noSafeFacts += 1;

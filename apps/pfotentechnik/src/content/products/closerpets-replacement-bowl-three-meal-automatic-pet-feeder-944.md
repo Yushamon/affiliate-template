@@ -62,7 +62,7 @@ offers:
       current: 8
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:35.501Z"
+      checkedAt: "2026-12-07T11:45:21.646Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -70,7 +70,7 @@ offers:
         url: "https://closerpets.de/products/replacement-bowl-three-meal-automatic-pet-feeder-944?variant=42425156108518"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:35.501Z"
+    availabilityUpdated: "2026-12-07T11:45:21.646Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -88,8 +88,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatznapf: Drei-Mahlzeiten-Automatenfutterspender (944); Variante Default Title; SKU 944. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:47.351Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:21.646Z"
 price:
   current: null
   currency: EUR

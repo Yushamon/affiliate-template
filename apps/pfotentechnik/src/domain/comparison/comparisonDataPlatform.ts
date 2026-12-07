@@ -1,3 +1,4 @@
+import {documentedOfflineSchedule,formatGpsRuntime} from '../productExperience/technicalSemantics.mjs';
 import type { CollectionEntry } from "astro:content";
 import { calculateProductScore } from "../productScore.ts";
 import { formatSubscriptionComparison } from "../subscriptionCosts.ts";
@@ -356,7 +357,7 @@ const deriveKnownValue = (
           : undefined);
     }
     case "streu": return formatLitterCompatibilityComparison(data.litterCompatibility);
-    case "akkulaufzeit": return gps?.batteryMaxDays ? `Bis zu ${gps.batteryMaxDays} Tage` : undefined;
+    case "akkulaufzeit": return formatGpsRuntime(data);
     case "gewicht": {
       const grams = gps?.deviceWeightGrams ?? gps?.totalWeightGrams;
       return grams ? `${grams} g` : undefined;
@@ -374,6 +375,7 @@ export function resolveComparisonValue({
 }: ResolveInput): string {
   const normalized = normalizeKey(criterion.key);
   const candidates = comparisonAliasCandidates(normalized, criterion.label);
+  if(product&&normalized==='offlinezeitplan')return documentedOfflineSchedule(product.data)??criterion.fallback??'–';
   const isScoreCriterion = candidates.has("score") || candidates.has("editorialscore");
   const isRatingCriterion = candidates.has("bewertung") || candidates.has("rating");
 

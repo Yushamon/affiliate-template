@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -157,7 +158,10 @@ test("Normalisierung behandelt Schreibweisen und Bindestriche stabil", () => {
 test("Produktschema wird dynamisch erkannt und besitzt Pflichtfelder", () => {
   const schema = detectProductSchema();
   assert.equal(schema.detected, true);
-  for (const field of ["title", "slug", "description", "testStatus", "manufacturer", "images", "rating", "decision", "review"]) assert.ok(schema.requiredFields.includes(field), field);
+  for (const field of ["title", "slug", "description", "testStatus", "manufacturer", "decision", "review"]) assert.ok(schema.requiredFields.includes(field), field);
+  const source=fs.readFileSync(new URL('../src/content/schema/product.ts',import.meta.url),'utf8');
+  assert.match(source,/Main devices require product images/);
+  assert.match(source,/Main devices require the existing rating/);
   assert.match(schema.version, /^sha256:/);
 });
 

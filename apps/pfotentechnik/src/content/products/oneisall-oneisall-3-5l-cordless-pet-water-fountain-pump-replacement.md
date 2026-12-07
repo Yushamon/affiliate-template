@@ -70,15 +70,15 @@ offers:
       current: 16.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:57:17.575Z"
+      checkedAt: "2026-12-07T11:46:10.601Z"
       source:
         id: "oneisall-official"
-        label: "Oneisall"
+        label: "Oneisall EU"
         type: "merchant"
         url: "https://eu.oneisall.com/products/oneisall-3-5l-cordless-pet-water-fountain-pump-replacement?variant=46319270494443"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:57:17.575Z"
+    availabilityUpdated: "2026-12-07T11:46:10.601Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -96,8 +96,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Oneisall 3.5L Cordless Pet Water Fountain Pump Replacement; Variante Default Title; SKU 9D13WAZ. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:37.788Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:10.601Z"
 price:
   current: null
   currency: EUR

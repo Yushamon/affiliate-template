@@ -67,15 +67,15 @@ offers:
       current: 39.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.583Z"
+      checkedAt: "2026-12-07T11:46:32.417Z"
       source:
         id: "petkit-official"
-        label: "PETKIT"
+        label: "PETKIT EU"
         type: "merchant"
         url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336420587"
     priceState: "available"
     availability: "out-of-stock"
-    availabilityUpdated: "2026-11-30T23:36:34.583Z"
+    availabilityUpdated: "2026-12-07T11:46:32.417Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -93,8 +93,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: High Performance Cat Litter Pad Max; Variante 1 Pack (1 pcs); SKU 6975069304342. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:00.058Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:32.417Z"
   - id: "official-47229336453355"
     merchant: "petkit"
     network: "none"
@@ -111,15 +110,15 @@ offers:
       current: 69.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.583Z"
+      checkedAt: "2026-12-07T11:46:32.628Z"
       source:
         id: "petkit-official"
-        label: "PETKIT"
+        label: "PETKIT EU"
         type: "merchant"
         url: "https://www.petkit-eu.com/products/high-performance-cat-litter-pad-max-only-for-puramax2-purobot-max-pro?variant=47229336453355"
     priceState: "available"
-    availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:34.583Z"
+    availability: "out-of-stock"
+    availabilityUpdated: "2026-12-07T11:46:32.628Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -137,8 +136,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: High Performance Cat Litter Pad Max; Variante 2 Packs (2 pcs); SKU 6920260102028. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:00.139Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:32.628Z"
 price:
   current: null
   currency: EUR

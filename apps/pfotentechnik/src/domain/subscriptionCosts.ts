@@ -1,3 +1,4 @@
+import {referenceDate} from './buildClock.mjs';
 export const SUBSCRIPTION_PRICE_STALE_DAYS = 120;
 
 export type SubscriptionStatus =
@@ -29,7 +30,7 @@ export type SubscriptionPlan = {
  * Renewal beyond the documented first term requires evidence or explicit consent
  * to a constant-current-price scenario. Never infer cancellation from billing. */
 export function subscriptionPaymentSchedule(subscription: SubscriptionData | null | undefined, plan: SubscriptionPlan | undefined,
-  months: number, { now = new Date(), assumeRenewal = false }: {now?: Date | string; assumeRenewal?: boolean} = {}) {
+  months: number, { now = referenceDate(), assumeRenewal = false }: {now?: Date | string; assumeRenewal?: boolean} = {}) {
   const empty = { cash: null, initial: null, allocated: null, remaining: null, monthly: null, assumed: false, reason: 'Tarif nicht ausreichend belegt' };
   if (!Number.isInteger(months) || months < 1 || !subscription) return empty;
   if (subscription.status === 'no-subscription' || subscription.status === 'optional-subscription') return {cash:0,initial:0,allocated:0,remaining:0,monthly:0,assumed:false,reason:null};
@@ -89,7 +90,7 @@ const dateValue = (value: Date | string | undefined): number | null => {
 
 export const isSubscriptionEvidenceStale = (
   subscription: SubscriptionData,
-  now: Date | string = new Date(),
+  now: Date | string = referenceDate(),
   staleDays = SUBSCRIPTION_PRICE_STALE_DAYS
 ): boolean => {
   const researched = dateValue(subscription.checkedAt ?? subscription.researchedAt);
@@ -108,7 +109,7 @@ const planCostForMonths = (plan: SubscriptionPlan, months: number): number | nul
 export const subscriptionServiceCost = (
   subscription: SubscriptionData | null | undefined,
   months: number,
-  now: Date | string = new Date()
+  now: Date | string = referenceDate()
 ): number | null => {
   if (!subscription || !Number.isInteger(months) || months < 0) return null;
   if (subscription.status === "unknown") return null;
@@ -148,7 +149,7 @@ export const buildSubscriptionCostModel = ({
   subscription,
   devicePrice,
   deviceCurrency = "EUR",
-  now = new Date()
+  now = referenceDate()
 }: {
   subscription?: SubscriptionData | null;
   devicePrice?: number | null;
@@ -236,7 +237,7 @@ export const buildSubscriptionCostModel = ({
   };
 };
 
-export const formatSubscriptionComparison = (subscription: SubscriptionData | undefined, devicePrice?: number | null, now: Date | string = new Date()): string | undefined => {
+export const formatSubscriptionComparison = (subscription: SubscriptionData | undefined, devicePrice?: number | null, now: Date | string = referenceDate()): string | undefined => {
   const model = buildSubscriptionCostModel({ subscription, devicePrice, now });
   if (!model) return undefined;
   const total = model.totals.months24;

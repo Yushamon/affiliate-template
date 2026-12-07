@@ -1,0 +1,21 @@
+diff --git a/apps/pfotentechnik/test/growth-36.2.test.mjs b/apps/pfotentechnik/test/growth-36.2.test.mjs
+index ed2ce95e..930163de 100644
+--- a/apps/pfotentechnik/test/growth-36.2.test.mjs
++++ b/apps/pfotentechnik/test/growth-36.2.test.mjs
+@@ -50,14 +50,14 @@ test('Documented local schedule and microchip access remain separate functions',
+ test('Amazon prices remain suppressed and ambiguous cross-model ASINs are quarantined',()=>{
+  const raw=read('petkit-fresh-element-solo');const clone={...raw,slug:'different-model'};const conflicts=amazonConflictSlugs([raw,clone]);assert.ok(conflicts.has(raw.slug));
+  const r=buildMarketProduct(raw,{amazonConflicts:conflicts});assert.ok(!r.offers.some(o=>o.amazon));
+- const normal=buildMarketProduct(raw);for(const offer of normal.offers.filter(o=>o.amazon)){assert.equal(offer.price,null);assert.equal(offer.cta,'Preis bei Amazon prüfen');assert.match(offer.rel,/noopener/);assert.match(offer.rel,/sponsored/);}
++ const neutral=structuredClone(raw);neutral.price={...neutral.price,current:null};neutral.offers=[];const normal=buildMarketProduct(neutral);for(const offer of normal.offers.filter(o=>o.amazon)){assert.equal(offer.price,null);assert.equal(offer.cta,'Preis bei Amazon prüfen');assert.match(offer.rel,/noopener/);assert.match(offer.rel,/sponsored/);}
+ });
+ test('No new tracking payload includes form inputs, referrer paths or price figures',()=>{
+  const source=fs.readFileSync(new URL('../src/components/market/marketClient.ts',import.meta.url),'utf8');const fn=source.slice(source.indexOf('export function marketEvent'),source.indexOf('for(const root'));
+  assert.ok(!/fetch\(|sendBeacon|localStorage|sessionStorage|FormData|requirements/.test(fn));assert.match(fn,/referrerProvider:source/);assert.match(fn,/CustomEvent/);
+ });
+ 
+-test('Legacy Amazon mapping is not independently verified for new public cards',()=>{const p=buildMarketProduct(read('petkit-fresh-element-solo'));assert.equal(p.offers.filter(o=>o.amazon).length,0);});
++test('Legacy Amazon mapping is not independently verified for new public cards',()=>{const source=read('petkit-fresh-element-solo');const p=buildMarketProduct({...source,affiliate:{...source.affiliate,url:'https://amzn.to/unverified-fixture'},offers:[]});assert.equal(p.offers.filter(o=>o.amazon).length,0);});
+ test('A battery alone is not proof of continuing feeding; explicit statements can qualify',()=>{
+  const air=buildMarketProduct(read('petlibro-air-wifi-feeder'));assert.equal(air.facts.backup,true);
+  const base=read('petlibro-granary-wifi-feeder');base.comparisonData.custom.notstrom='4 AA-Batterien';assert.equal(buildMarketProduct(base).facts.backup,null);

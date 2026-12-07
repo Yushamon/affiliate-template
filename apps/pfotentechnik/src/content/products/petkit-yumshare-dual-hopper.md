@@ -82,7 +82,7 @@ price:
   current: 109.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T08:59:38.655Z"
+  checkedAt: "2026-12-07T11:46:42.644Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -97,7 +97,7 @@ rating: 4.8
 score: 95
 
 priceState: "available"
-priceUpdated: "2026-11-30T08:59:38.655Z"
+priceUpdated: "2026-12-07T11:46:42.644Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -477,10 +477,10 @@ decisionFacts:
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
   - label: "Krokettengröße Trockenfutter"
     value: "höchstens 12 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Krokettengröße gefriergetrocknet"
     value: "höchstens 9 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Portionen je Mahlzeit"
     value: "1 bis 10 Portionseinheiten pro Kammer"
     consequence: "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird."

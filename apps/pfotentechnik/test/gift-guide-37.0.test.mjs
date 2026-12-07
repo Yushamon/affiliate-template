@@ -1,3 +1,4 @@
+import {assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
 import {readBeforeEvidence} from '../scripts/product-evidence/approved-changes.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import path from 'node:path';import zlib from 'node:zlib';import {createHash} from 'node:crypto';import {parse} from 'parse5';
 import {selectGifts,parseGiftAnswers,giftSearchParams} from '../src/domain/gift-guide/selection.ts';
@@ -20,7 +21,10 @@ test('inspiration never silently asserts food or tracker fit',()=>{assert.equal(
 test('food parsing uses positive explicit facts and rejects absent/negated documentation',()=>{for(const s of ['Nicht dokumentiert','Kein Nassfutter','Ohne Trockenfutter','Nassfutter nicht geeignet','Trockenfutter ungeeignet','Unbekannt'])assert.equal(documentedFoodType(s),undefined,s);assert.deepEqual(documentedFoodType('Trockenfutter (2–12 mm)'),['dry']);assert.deepEqual(documentedFoodType('Trocken- und Nassfutter'),['dry','wet'])});
 test('URL state is validated, deterministic and excludes arbitrary parameters',()=>{const a={...answers,goal:'outdoors',weight:4.5,subscription:'no'};const p=giftSearchParams(a);assert.deepEqual(parseGiftAnswers(p),{animal:'dog',goal:'outdoors',budget:'150',food:'unknown',weight:4.5,catWeight:null,dogWeight:null,catSize:'medium',dogSize:'medium'});assert.equal(parseGiftAnswers(new URLSearchParams('tier=cat&ziel=__proto__&budget=150')),null);assert.equal(parseGiftAnswers(new URLSearchParams('tier=<script>&ziel=open&budget=open')),null);assert.equal(parseGiftAnswers(new URLSearchParams('tier=cat&ziel=outdoors&budget=50&gewicht=999')).weight,null);assert.ok(!p.has('score'))});
 test('existing advisor wrapper and extracted generic engine retain identical decisions',()=>{const p=product('gps',{}, {category:'gps-tracker'}).advisor;p.category='gps-tracker';const session=createAdvisorSession({category:'gps',pet:'dog',weight:4,subscription:'yes',priorities:[]});assert.deepEqual(recommendAdvisorProducts([p],session),recommendAdvisorCandidates([p],session))});
-test('all 110 product sources remain byte-identical, including original decisionFacts',()=>{const rows=baseline.sources.filter(p=>p.collection==='products');assert.equal(rows.length,110);for(const row of rows)assert.equal(createHash('sha256').update(read(row.file)).digest('hex'),row.sha256,row.file)});
+test("all 110 product sources remain byte-identical, including original decisionFacts · archivierter Stand und aktueller semantischer Vertrag",()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ assert.equal(assertCurrentSources().devices,110);assertHistoricalArchives();
+});
 const html=()=>read('dist/ratgeber/technikgeschenke-haustiere/index.html');
 function* walk(n){yield n;for(const c of n.childNodes??[])yield*walk(c)}
 const attrs=n=>Object.fromEntries((n.attrs??[]).map(a=>[a.name,a.value]));

@@ -87,7 +87,7 @@ test("Hero zeigt unbewertete Produkte nicht als nicht empfohlen", () => {
 });
 
 test("Route und Modell verwenden die zentrale Score-Berechnung", () => {
-  const route = fs.readFileSync(path.join(APP, "src", "pages", "produkt", "[product].astro"), "utf8");
+  const route = fs.readFileSync(path.join(APP, "src", "pages", "produkt", "_DevicePage.astro"), "utf8");
   const model = fs.readFileSync(path.join(APP, "src", "domain", "productExperience", "model.ts"), "utf8");
   assert.match(route, /calculateProductScore\(contentProduct\)/);
   assert.match(model, /calculateProductScore\(data\)\.score/);

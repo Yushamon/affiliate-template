@@ -69,7 +69,7 @@ offers:
       current: 83.97
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:30.175Z"
+      checkedAt: "2026-12-07T11:46:48.914Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -77,7 +77,7 @@ offers:
         url: "https://de.petlibro.com/products/capsule-dog-fountain-replacement-filter?variant=53668485497198"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:30.175Z"
+    availabilityUpdated: "2026-12-07T11:46:48.914Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/capsule-dog-fountain-replacement-filter"
@@ -89,8 +89,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Capsule Ersatzfilter; Variante 24er-Packung Filter (Für 1 Jahr); SKU PL-FF008-32W*6. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:15.290Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:48.914Z"
   - id: "official-46496383172850"
     merchant: "petlibro"
     network: "awin"
@@ -107,7 +106,7 @@ offers:
       current: 27.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:20:15.423Z"
+      checkedAt: "2026-12-07T11:46:49.020Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -115,7 +114,7 @@ offers:
         url: "https://de.petlibro.com/products/capsule-dog-fountain-replacement-filter?variant=46496383172850"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-04T09:20:15.423Z"
+    availabilityUpdated: "2026-12-07T11:46:49.020Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/capsule-dog-fountain-replacement-filter"
@@ -127,7 +126,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Capsule Ersatzfilter; Variante 8er-Packung Filter; SKU PL-FF008-32W*2. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:15.423Z"
+    lastAttemptAt: "2026-12-07T11:46:49.020Z"
   - id: "official-46496383140082"
     merchant: "petlibro"
     network: "awin"
@@ -144,7 +143,7 @@ offers:
       current: 15.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:30.175Z"
+      checkedAt: "2026-12-07T11:46:49.119Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -152,7 +151,7 @@ offers:
         url: "https://de.petlibro.com/products/capsule-dog-fountain-replacement-filter?variant=46496383140082"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:30.175Z"
+    availabilityUpdated: "2026-12-07T11:46:49.119Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/capsule-dog-fountain-replacement-filter"
@@ -164,8 +163,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Capsule Ersatzfilter; Variante 4er-Packung Filter; SKU PL-FF008-32W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:15.523Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:49.119Z"
 price:
   current: null
   currency: EUR

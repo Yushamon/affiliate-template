@@ -74,7 +74,7 @@ offers:
       current: 19.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:31.017Z"
+      checkedAt: "2026-12-07T11:46:58.336Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -82,7 +82,7 @@ offers:
         url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350313326"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:31.017Z"
+    availabilityUpdated: "2026-12-07T11:46:58.336Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel"
@@ -94,8 +94,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Granary 2 Trockenmittelbeutel; Variante 4 pakete; SKU PL-FD002-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:26.767Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:58.336Z"
   - id: "official-55063350346094"
     merchant: "petlibro"
     network: "awin"
@@ -112,7 +111,7 @@ offers:
       current: 22.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:31.017Z"
+      checkedAt: "2026-12-07T11:46:58.446Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -120,7 +119,7 @@ offers:
         url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel?variant=55063350346094"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:31.017Z"
+    availabilityUpdated: "2026-12-07T11:46:58.446Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/granary-2-trockenmittelbeutel"
@@ -132,8 +131,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Granary 2 Trockenmittelbeutel; Variante 8 pakete; SKU PL-FD002-33W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:26.845Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:58.446Z"
 price:
   current: null
   currency: EUR

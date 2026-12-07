@@ -76,10 +76,10 @@ subscription:
   additionalCostNote: "PETKIT belegt den optionalen Care+-Dienst, veröffentlicht aber keinen belastbaren Deutschlandtarif auf der geprüften Produktseite."
   plans: []
 price:
-  current: 249.99
+  current: 220.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:57.072Z"
+  checkedAt: "2026-12-07T11:46:29.141Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -94,7 +94,7 @@ rating: 4.1
 score: 83
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:57.072Z"
+priceUpdated: "2026-12-07T11:46:29.141Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -449,7 +449,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "5 Liter Frischwasser plus 1,8 Liter Abwasser"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Klassischer Hauptfilter"
     value: "Nein"
     consequence: "Filter funktionieren nur bei regelmäßigem Wechsel und verursachen laufende Folgekosten."

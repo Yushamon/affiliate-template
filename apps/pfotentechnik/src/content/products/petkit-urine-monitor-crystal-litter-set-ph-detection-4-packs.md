@@ -69,15 +69,15 @@ offers:
       current: 69.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.153Z"
+      checkedAt: "2026-12-07T11:46:40.178Z"
       source:
         id: "petkit-official"
-        label: "PETKIT"
+        label: "PETKIT EU"
         type: "merchant"
         url: "https://www.petkit-eu.com/products/urine-monitor-crystal-litter-set-ph-detection-4-packs?variant=47167275532523"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:34.153Z"
+    availabilityUpdated: "2026-12-07T11:46:40.178Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -95,8 +95,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Urine Monitor Crystal Litter Set (pH Detection) - 4 Packs; Variante Default Title; SKU 6975069306650. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:06.449Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:40.178Z"
 price:
   current: null
   currency: EUR

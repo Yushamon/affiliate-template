@@ -1,0 +1,42 @@
+{
+  "recommendation": "READY WITH KNOWN ISSUES",
+  "checkedAt": "2026-12-07T12:43:55.681Z",
+  "sourceFingerprint": "81fb73f8d2f32262a9dc74072085c3df8e26679fd13c36a5184873f122083999",
+  "manifestSha256": "691b3fb4f1157dda2a57c8cf5fefe407868168ccc73b9dc2362d775e8e33ee5b",
+  "artifactFingerprint": "f1b06779d3ac5e127ecf3ee1612cd8693b89bfffc5f38c6a25b84ca7591fd916",
+  "counts": {
+    "html": 351,
+    "indexable": 347,
+    "intentionallyNoindex": 4,
+    "sitemap": 347,
+    "resources": 6462,
+    "mainProducts": 110,
+    "accessories": 65,
+    "drafts": 2,
+    "firstHttpVerification": 82,
+    "findings": 31,
+    "locallyCorrectedFindings": 21
+  },
+  "acceptanceCommands": 15,
+  "tests": {
+    "tests": 1468,
+    "pass": 1468,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "headlessViews": 46,
+  "headlessInteractions": 15,
+  "sourceAndDataUnchangedFrom372": true,
+  "existingFindingsUnchanged": 31,
+  "artifactFilesMatch": true,
+  "releaseBlockers": [],
+  "knownLimitations": [
+    "Four manufacturer questions remain transparently bounded (PTE-0031).",
+    "PTE-0028 includes two intentionally unpublished drafts; verify HTTP 404 and defer full group live closure.",
+    "Production HTTP/headers/CDN and merchant reachability await the prepared post-publication plan.",
+    "Earlier exact deployed Git revision is not reliably recorded; complete current snapshot and all 258 historical URLs are covered."
+  ],
+  "liveVerificationPreparedOnly": true,
+  "publicationPerformed": false
+}

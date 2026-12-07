@@ -56,7 +56,7 @@ offers:
       current: 10
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:35.766Z"
+      checkedAt: "2026-12-07T11:45:20.190Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -64,7 +64,7 @@ offers:
         url: "https://closerpets.de/products/cat-mate-futterautomat-fur-drei-mahlzeiten-943?variant=54830377730424"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:35.766Z"
+    availabilityUpdated: "2026-12-07T11:45:20.190Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -82,8 +82,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatzdeckel: Cat Mate Futterautomat für drei Mahlzeiten (943); Variante Default Title; SKU 943. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:46.055Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:20.190Z"
 price:
   current: null
   currency: EUR

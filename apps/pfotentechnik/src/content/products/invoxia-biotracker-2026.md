@@ -64,7 +64,7 @@ price:
   currency: "EUR"
   status: "unknown"
   variantLabel: "Paketangebot: Gerät inklusive Max-GPS-Jahrespaket (12 Monate)"
-  checkedAt: "2026-12-04T09:19:17.758Z"
+  checkedAt: "2026-12-07T11:45:51.237Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -79,7 +79,7 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:17.758Z"
+priceUpdated: "2026-12-07T11:45:51.237Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

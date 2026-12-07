@@ -1,0 +1,1065 @@
+[
+  {
+    "slug": "aqara-smart-pet-feeder-c1",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "cat-mate-335-pet-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "cat-mate-shell-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "catit-pixi-vision-smart-feeder",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-2-2l-cordless-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-2-in-1-feeder-water",
+    "path": [
+      "decisionFacts",
+      2,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-3-2l-cordless-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-3-5l-cordless-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-7l-dog-water-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "pawsync-smart-pet-feeder",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-3-pro-uvc",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Nutzbare Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-3-pro-uvc",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Maximales Behältervolumen"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-5-mini",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-max-2-uvc",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-max-cordless",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-solo-2-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-solo-se",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-ultra",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-fresh-element-solo",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße Trockenfutter"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-fresh-element-solo",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße gefriergetrocknet"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-yumshare-dual-hopper",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße Trockenfutter"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-yumshare-dual-hopper",
+    "path": [
+      "decisionFacts",
+      2,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße gefriergetrocknet"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-air-wifi-feeder",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-capsule-dog-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-2-smart-cordless",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-2-smart-cordless",
+    "path": [
+      "decisionFacts",
+      4,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Die Akkuangabe allein belegt keine Laufzeit im Dauerbetrieb. Vergleiche sie mit dem dokumentierten Betriebsmodus, bevor du einen Standort ohne Steckdose wählst.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.4.label",
+        "value": "Akkukapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-2-smart",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-cordless",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-rfid-smart",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-glacier-ultrafiltration",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-granary-2-vision",
+    "path": [
+      "decisionFacts",
+      2,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-granary-dual-feeder",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-granary-wifi-feeder",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-space-smart-feeder",
+    "path": [
+      "decisionFacts",
+      2,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-stainless-steel-fountain",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petsafe-healthy-pet-simply-feed",
+    "path": [
+      "decisionFacts",
+      1,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "surefeed-microchip-pet-feeder",
+    "path": [
+      "decisionFacts",
+      5,
+      "consequence"
+    ],
+    "old": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger.",
+    "new": "Ohne diese dokumentierte Verbindung steht dieser Bedienweg nicht zur Verfügung; daraus folgt keine Zusage über andere App-, Cloud- oder Offline-Funktionen.",
+    "reason": "CONSEQUENCE_CONTRADICTS_VALUE",
+    "evidence": [
+      {
+        "path": "decisionFacts.5.value",
+        "value": "Nein; die Standardversion arbeitet lokal ohne App oder Hub"
+      }
+    ]
+  },
+  {
+    "slug": "wopet-patrol-f07-pro",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "xiaomi-smart-pet-food-feeder-2",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen.",
+    "new": "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "xiaomi-smart-pet-fountain-2",
+    "path": [
+      "decisionFacts",
+      0,
+      "consequence"
+    ],
+    "old": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab.",
+    "new": "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon.",
+    "reason": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-solo-2-fountain",
+    "path": [
+      "comparisonData",
+      "custom",
+      "stromversorgung"
+    ],
+    "old": "Akku, Netzbetrieb",
+    "new": "Netzbetrieb über Netzteil; kein Akku",
+    "reason": "TECH_COMPARISON_POWER",
+    "evidence": [
+      {
+        "label": "Betrieb",
+        "value": "Netzteil"
+      },
+      {
+        "label": "Reinigung",
+        "value": "vollständig zerlegbar; nicht spülmaschinengeeignet"
+      },
+      {
+        "label": "Akku",
+        "value": "Nein; dauerhafter Netzbetrieb erforderlich"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-solo-2-fountain",
+    "path": [
+      "comparisonData",
+      "custom",
+      "reinigung"
+    ],
+    "old": "Entnehmbare Teile spülmaschinengeeignet",
+    "new": "Vollständig zerlegbar; nicht spülmaschinengeeignet",
+    "reason": "TECH_COMPARISON_CLEANING",
+    "evidence": [
+      {
+        "label": "Betrieb",
+        "value": "Netzteil"
+      },
+      {
+        "label": "Reinigung",
+        "value": "vollständig zerlegbar; nicht spülmaschinengeeignet"
+      },
+      {
+        "label": "Akku",
+        "value": "Nein; dauerhafter Netzbetrieb erforderlich"
+      }
+    ]
+  },
+  {
+    "slug": "surefeed-microchip-pet-feeder",
+    "path": [
+      "decisionFacts",
+      4,
+      "consequence"
+    ],
+    "old": "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird.",
+    "new": "Der Napf wird manuell befüllt; die Zugangskontrolle ersetzt keine automatische Dosierung oder zeitgesteuerte Ausgabe. Wiege die eingefüllte Ration separat ab.",
+    "reason": "TECH_MANUAL_DISPENSING",
+    "evidence": [
+      {
+        "label": "Zugang",
+        "value": "Mikrochip oder RFID-Halsbandanhänger"
+      },
+      {
+        "label": "Portionierung",
+        "value": "manuell eingefüllte Napfportion; keine automatische Dosierung"
+      }
+    ]
+  }
+]

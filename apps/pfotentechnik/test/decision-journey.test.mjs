@@ -25,7 +25,7 @@ test("current experiences expose a contextual next-step journey", () => {
   const guideRoute = read("src/pages/[slug].astro");
   const guide = read("src/components/guide/GuideExperience.astro");
   const comparison = read("src/pages/vergleiche/[comparison].astro");
-  const product = read("src/pages/produkt/[product].astro");
+  const product = read("src/pages/produkt/_DevicePage.astro");
 
   assert.match(guideRoute, /<GuideExperience/);
   assert.match(guide, /model\.nextSteps\.map/);

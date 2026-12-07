@@ -306,7 +306,7 @@ gps:
   subscriptionRequired: false
   includedServiceMonths: 0
   transmission: vhf
-  batteryMaxDays: 3
+  batteryMaxDays: 2.8333333333333335
   batteryCondition: bis zu 68 Stunden mit Standardakku; bis zu 136 Stunden mit optionalem erweitertem Akkuteil
   waterproofRating: 1 ATM
   liveTracking: true
@@ -368,7 +368,7 @@ comparisonData:
     deviceWeightGrams: 238
     subscriptionRequired: false
     transmission: vhf
-    batteryMaxDays: 3
+    batteryMaxDays: 2.8333333333333335
     waterproofRating: 1 ATM
     liveTracking: true
     virtualFence: false
@@ -442,13 +442,13 @@ decisionFacts:
     consequence: "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
   - label: "Akkutyp"
     value: "wiederaufladbarer, austauschbarer Lithium-Ionen-Akku"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Akkulaufzeit"
     value: "bis zu 68 Stunden mit Standardakku"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Optionale Akkulaufzeit"
     value: "bis zu 136 Stunden mit erweitertem Akkuteil"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Wasserschutz"
     value: "1 ATM; widersteht laut Garmin einem Druck entsprechend 10 m Wassertiefe"
     consequence: "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."

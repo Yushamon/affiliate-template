@@ -69,15 +69,15 @@ offers:
       current: 16.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:57:17.575Z"
+      checkedAt: "2026-12-07T11:46:10.137Z"
       source:
         id: "oneisall-official"
-        label: "Oneisall"
+        label: "Oneisall EU"
         type: "merchant"
         url: "https://eu.oneisall.com/products/8pcs-carbon-filters-for-dog-water-fountain?variant=46677157544171"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:57:17.575Z"
+    availabilityUpdated: "2026-12-07T11:46:10.137Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -95,8 +95,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Oneisall 7L Pet Water Fountain 8Pcs Carbon Filters Replacement; Variante 8PCS | 4-Month Supply; SKU PJ17023. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:37.437Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:10.137Z"
   - id: "official-46677157576939"
     merchant: "oneisall"
     network: "none"
@@ -113,15 +112,15 @@ offers:
       current: 29.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:57:17.575Z"
+      checkedAt: "2026-12-07T11:46:10.264Z"
       source:
         id: "oneisall-official"
-        label: "Oneisall"
+        label: "Oneisall EU"
         type: "merchant"
         url: "https://eu.oneisall.com/products/8pcs-carbon-filters-for-dog-water-fountain?variant=46677157576939"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:57:17.575Z"
+    availabilityUpdated: "2026-12-07T11:46:10.264Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -139,8 +138,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Oneisall 7L Pet Water Fountain 8Pcs Carbon Filters Replacement; Variante 16PCS | 8-Month Supply; SKU KPJ17023-2. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:37.525Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:10.264Z"
   - id: "official-46845988372715"
     merchant: "oneisall"
     network: "none"
@@ -157,15 +155,15 @@ offers:
       current: 49.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:57:17.575Z"
+      checkedAt: "2026-12-07T11:46:10.367Z"
       source:
         id: "oneisall-official"
-        label: "Oneisall"
+        label: "Oneisall EU"
         type: "merchant"
         url: "https://eu.oneisall.com/products/8pcs-carbon-filters-for-dog-water-fountain?variant=46845988372715"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:57:17.575Z"
+    availabilityUpdated: "2026-12-07T11:46:10.367Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -183,8 +181,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Oneisall 7L Pet Water Fountain 8Pcs Carbon Filters Replacement; Variante 24PCS | 12-Month Supply; SKU KPJ17023-3. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:37.617Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:10.367Z"
 price:
   current: null
   currency: EUR

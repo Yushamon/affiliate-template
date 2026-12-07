@@ -212,7 +212,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "1 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "Keramik, PP und Silikon"
     consequence: "Keramik ist schwer und standfest, kann bei Stößen aber beschädigt werden."

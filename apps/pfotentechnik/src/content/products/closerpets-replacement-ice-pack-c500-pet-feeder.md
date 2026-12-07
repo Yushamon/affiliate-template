@@ -61,7 +61,7 @@ offers:
       current: 21.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:35.300Z"
+      checkedAt: "2026-12-07T11:45:22.661Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -69,7 +69,7 @@ offers:
         url: "https://closerpets.de/products/replacement-ice-pack-c500-pet-feeder?variant=55586876064120"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:35.300Z"
+    availabilityUpdated: "2026-12-07T11:45:22.661Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -87,8 +87,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatz-Kühlakku (Zweierpackung): C500 Haustier-Futterautomat; Variante Pack of 2; SKU 958. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:48.236Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:22.661Z"
 price:
   current: null
   currency: EUR

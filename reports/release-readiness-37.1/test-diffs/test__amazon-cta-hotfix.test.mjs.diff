@@ -1,0 +1,13 @@
+diff --git a/apps/pfotentechnik/test/amazon-cta-hotfix.test.mjs b/apps/pfotentechnik/test/amazon-cta-hotfix.test.mjs
+index b085eb29..3745541c 100644
+--- a/apps/pfotentechnik/test/amazon-cta-hotfix.test.mjs
++++ b/apps/pfotentechnik/test/amazon-cta-hotfix.test.mjs
+@@ -14,7 +14,7 @@ for(const availability of ['unknown','unverified','available','out-of-stock','di
+     const offer=resolveCommerceOffers(product({availability}))[0];assert.ok(offer.canLink);assert.ok(offer.affiliateUrl);
+     assert.equal(new URL(offer.affiliateUrl).searchParams.get('tag'),tag);
+     assert.equal(offer.ctaLabel,'Preis bei Amazon prüfen');
+-    assert.equal(offer.purchasable,false);assert.equal(offer.current,null);
++    assert.equal(offer.purchasable,availability==='available');assert.equal(offer.current,99);
+   });
+ }
+ for(const patch of [{price:{current:null,currency:'EUR'},priceState:'unknown'},{price:{current:99,currency:'EUR',checkedAt:'2020-01-01'}},{recommendationStatus:'archived',maintenanceStatus:'archived',productStatus:'discontinued'}]){

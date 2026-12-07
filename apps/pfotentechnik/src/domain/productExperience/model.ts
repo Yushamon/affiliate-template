@@ -1,3 +1,4 @@
+import {batteryPresence, isGpsProduct, scopedCapability, documentedOffline, documentedBattery} from './technicalSemantics.mjs';
 import {experimentAlternativeAssignments} from './experiment35-5.mjs';
 import { buildPriceIndex, type PriceIndex } from "../price/engine.ts";
 import type { ProductPriceInsight } from "../price/types.ts";
@@ -107,23 +108,13 @@ const booleanFromSpecs = (data: any, labels: string[]): boolean | null => {
 };
 
 const batteryCapabilityFromSpecs = (data: any): boolean | null => {
-  const explicitBattery = specValueFor(data, "Akku", "Akkubetrieb");
-  if (explicitBattery) {
-    const normalizedBattery = normalize(explicitBattery);
-    if (["nein", "kein", "ohne", "nicht vorhanden", "nicht vorgesehen"].some((term) => normalizedBattery.includes(term))) {
-      return false;
-    }
-    return true;
+  if (isGpsProduct(data)) {
+    const states = list<any>(data.specs)
+      .filter(spec => /akku|stromversorgung/.test(normalize(spec.label)))
+      .map(spec => batteryPresence(spec.value)).filter(value => value !== null);
+    return states.length && states.every(value => value === states[0]) ? states[0] : null;
   }
-
-  const power = normalize(specValueFor(data, "Stromversorgung", "Netzbetrieb", "Power"));
-  if (!power) return null;
-  if (["backup", "notstrom", "ausfallsicherung"].some((term) => power.includes(term))) return false;
-  if (["akkubetrieb", "wiederaufladbar", "kabellos", "cordless", "batteriebetrieb"].some((term) => power.includes(term))) {
-    return true;
-  }
-  if (["netzteil", "netzbetrieb", "netzanschluss"].some((term) => power.includes(term))) return false;
-  return null;
+  return documentedBattery(data);
 };
 
 const foodTypesFromData = (data: any): string[] => {
@@ -205,26 +196,15 @@ const decisionProfileFor = (data: any, price: ProductPriceInsight | undefined): 
     ? foodTypesFromData(data)
     : [];
 
-  const hasWifi = typeof data.comparisonFilters?.app === "boolean"
-    ? data.comparisonFilters.app
-    : booleanFromSpecs(data, ["WLAN", "WiFi", "App"])
-      ?? booleanFromText(haystack, ["wlan", "wifi", "wi fi", "app steuerung"], ["ohne wlan", "ohne app"]);
+  const hasWifi = scopedCapability(data,'wifi');
+  const hasCamera = scopedCapability(data,'camera');
 
-  const hasCamera = typeof data.comparisonFilters?.camera === "boolean"
-    ? data.comparisonFilters.camera
-    : booleanFromSpecs(data, ["Kamera", "Camera"])
-      ?? booleanFromText(haystack, ["kamera", "camera", "video"], ["ohne kamera", "keine kamera"]);
-
-  const supportsMultiplePets = booleanFromText(
-    haystack,
-    ["mehrtier", "mehrere tiere", "zwei katzen", "mehrkatzen", "dual hopper", "zwei naepfe", "rfid", "mikrochip"],
-    ["nur ein tier", "einzeltier"]
-  );
-  const worksOffline = booleanFromText(
-    haystack,
-    ["offline", "ohne wlan", "lokal gespeicherte zeitplaene", "batteriebetrieb"],
-    ["cloud pflicht", "nur mit wlan", "internet erforderlich"]
-  ) ?? (hasWifi === false ? true : null);
+  const shared=data.multiPet?.sharedUse;
+  const suitability=normalize(specValueFor(data,"Geeignet für","Geeignete Tiere"));
+  const supportsMultiplePets = shared==='supported'?true:shared==='unavailable'?false:
+    /^(?:nur ein tier|einzeltier)/.test(suitability)?false:
+    /mehrkatzen|mehrere tiere|zwei katzen|mehrtier/.test(suitability)?true:null;
+  const worksOffline = documentedOffline(data);
 
   return {
     productName: text(data.title, "Dieses Produkt"),
@@ -582,13 +562,13 @@ export const buildProductExperienceModel = ({
     material: specsText,
     subscriptionRequired: booleanFromText(specsText, ["abo erforderlich", "abonnement", "monatliche kosten"], ["ohne abo", "kein abo"]),
     suitableForOutdoor: booleanFromText(specsText, ["wasserdicht", "wasserfest", "ip67", "ip68", "outdoor"], ["nur innen"]),
-    supportsChip: booleanFromText(specsText, ["mikrochip", "chip erkennung", "rfid"], ["ohne chip"]),
+    supportsChip: scopedCapability(data,'chip'),
     hasTimer: booleanFromText(specsText, ["timer", "zeitsteuerung", "sperrzeiten"], ["ohne timer"]),
-    installTypes: [
-      specsText.includes("tuer") || specsText.includes("tur") ? "door" : "",
-      specsText.includes("wand") ? "wall" : "",
-      specsText.includes("glas") ? "glass" : ""
-    ].filter(Boolean)
+    installTypes: categoryKind === "cat-flap" ? [
+      ["door", data.comparisonData?.catFlap?.installation?.doorSupported],
+      ["wall", data.comparisonData?.catFlap?.installation?.wallSupported],
+      ["glass", data.comparisonData?.catFlap?.installation?.glassSupported]
+    ].filter(([,fact]:any[])=>fact?.status==='known'&&fact.value===true).map(([type]:any[])=>type) : []
   };
 
   const baseDecisionFacts = buildDecisionFacts(data, list<any>(data.specs)

@@ -66,7 +66,7 @@ price:
   current: 89.97
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:20:15.013Z"
+  checkedAt: "2026-12-07T11:46:48.381Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,7 +81,7 @@ rating: 4.2
 score: 84
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:20:15.013Z"
+priceUpdated: "2026-12-07T11:46:48.381Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -454,7 +454,7 @@ metadata:
 decisionFacts:
   - label: "Krokettengröße"
     value: "2 bis 15 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Kapazität"
     value: "2 Liter"
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
@@ -485,7 +485,7 @@ offers:
     availability: "unknown"
     identityNote: "Keine sichere aktuelle DE-Produktzuordnung im offiziellen Katalog gefunden; keine US-/Nachfolgemodelle substituiert."
     evidenceSources: []
-    lastAttemptAt: "2026-12-04T09:20:15.021Z"
+    lastAttemptAt: "2026-12-07T11:46:48.389Z"
     error: "Offizielle Produkt-URL unresolved."
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ

@@ -55,11 +55,10 @@ images:
     - src: ../../assets/images/products/petsafe-healthy-pet-simply-feed/gallery-1.webp
       alt: PetSafe Healthy Pet Simply Feed, weitere redaktionelle Ansicht 1
 price:
-  current: 178.43
+  current: 219.99
   currency: "EUR"
   status: "unknown"
-  changedAt: "2026-11-23T13:55:10.811Z"
-  checkedAt: "2026-11-30T09:00:20.128Z"
+  checkedAt: "2026-12-07T11:47:27.329Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -74,7 +73,7 @@ rating: 4.3
 score: 86
 
 priceState: "available"
-priceUpdated: "2026-11-30T09:00:20.128Z"
+priceUpdated: "2026-12-07T11:47:27.329Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -280,7 +279,7 @@ decisionFacts:
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
   - label: "Krokettengröße"
     value: "Bis 3/4 Zoll / etwa 19 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Portionierung"
     value: "1/8 bis 4 Cups"
     consequence: "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird."

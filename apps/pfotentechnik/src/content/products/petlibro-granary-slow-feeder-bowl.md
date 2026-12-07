@@ -70,7 +70,7 @@ offers:
       current: 25.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:31.760Z"
+      checkedAt: "2026-12-07T11:47:04.097Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -78,7 +78,7 @@ offers:
         url: "https://de.petlibro.com/products/granary-slow-feeder-bowl?variant=53298945720686"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:31.760Z"
+    availabilityUpdated: "2026-12-07T11:47:04.097Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/granary-slow-feeder-bowl"
@@ -90,8 +90,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Granary Anti-Schling Napf; Variante Default Title; SKU PL-SS004-31S. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:32.379Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:04.097Z"
 price:
   current: null
   currency: EUR

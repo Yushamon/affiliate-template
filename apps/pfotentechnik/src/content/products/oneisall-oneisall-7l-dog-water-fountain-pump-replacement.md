@@ -70,15 +70,15 @@ offers:
       current: 19.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:57:17.894Z"
+      checkedAt: "2026-12-07T11:46:11.457Z"
       source:
         id: "oneisall-official"
-        label: "Oneisall"
+        label: "Oneisall EU"
         type: "merchant"
         url: "https://eu.oneisall.com/products/oneisall-7l-dog-water-fountain-pump-replacement?variant=46319274885355"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:57:17.894Z"
+    availabilityUpdated: "2026-12-07T11:46:11.457Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -96,8 +96,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Oneisall 7L Pet Water Fountain Pump Replacement; Variante Default Title; SKU 9D05WAZ. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:38.721Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:11.457Z"
 price:
   current: null
   currency: EUR

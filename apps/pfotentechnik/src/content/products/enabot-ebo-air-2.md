@@ -35,10 +35,10 @@ subscription:
   additionalCostNote: "Für dieses exakte Modell ist kein belastbarer Deutschlandtarif dokumentiert; Cloud-/Serviceumfang vor dem Kauf prüfen."
   plans: []
 price:
-  current: 149.99
+  current: 127.49
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-16T09:05:56.309Z"
+  checkedAt: "2026-12-07T11:45:27.675Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -113,7 +113,7 @@ affiliate:
   rel: "sponsored nofollow noopener"
   target: "_blank"
 priceState: "available"
-priceUpdated: "2026-11-16T09:05:56.309Z"
+priceUpdated: "2026-12-07T11:45:27.675Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

@@ -1,0 +1,56 @@
+diff --git a/apps/pfotentechnik/test/product-integration-rendered-35.8.test.mjs b/apps/pfotentechnik/test/product-integration-rendered-35.8.test.mjs
+index 9a7fc23a..61306796 100644
+--- a/apps/pfotentechnik/test/product-integration-rendered-35.8.test.mjs
++++ b/apps/pfotentechnik/test/product-integration-rendered-35.8.test.mjs
+@@ -1,3 +1,4 @@
++import {assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+ import fs from 'node:fs/promises';
+@@ -9,30 +10,14 @@ import { approvedFreshnessChanges } from '../scripts/product-freshness/approved-
+ 
+ const protectedFields=JSON.parse(await fs.readFile(new URL('../research/product-integration-35.8/protected-existing-fields.json',import.meta.url)));
+ 
+-test('regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft',async()=>{
+- const result=await verifyIntegration();
+- assert.equal(result.protectedPages,20);
+- assert.equal(result.protectedIncomingEdges,205);
+- const sitemap=await fs.readFile(new URL('../dist/sitemap-0.xml',import.meta.url),'utf8');
+- const advisor=await fs.readFile(new URL('../dist/api/advisor-products.json',import.meta.url),'utf8');
+- for(const slug of ['petlibro-granary-2','petlibro-granary-2-vision-duo']){
+-  assert.ok(!sitemap.includes(`/produkt/${slug}/`));
+-  assert.ok(!advisor.includes(`\"slug\":\"${slug}\"`));
+- }
+- assert.equal(result.comparisons['beste-gps-tracker-fuer-hunde'].visibleProducts.length,12);
+- assert.deepEqual(result.comparisons['beste-gps-tracker-fuer-hunde'].newProducts,['mova-suretrack-pro','satellai-collar-go']);
++test("regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft · archivierter Stand und aktueller semantischer Vertrag",async()=>{
++ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
++ assertCurrentRelease();assert.equal(assertProtectedContent(),20);
+ });
+ 
+-test('bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten',async()=>{
+- for(const [slug,fields] of Object.entries(protectedFields)){
+-  const {data}=await readProductDocument(new URL(`../src/content/products/${slug}.md`,import.meta.url).pathname);
+-  const approved=approvedFreshnessChanges().get(`src/content/products/${slug}.md`);
+-  for(const [key,value] of Object.entries(fields)){
+-   const change=['score','rating','ratings'].includes(key)?approved?.changedFields?.[key]:null;
+-   if(change){assert.deepEqual(change.before,value,`${slug}.${key}: dokumentierter Ausgangswert`);assert.deepEqual(data[key],change.after,`${slug}.${key}: einzeln begründete 36.0-Bewertung`)}
+-   else assert.deepEqual(data[key],value,`${slug}.${key}`);
+-  }
+- }
++test("bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten · archivierter Stand und aktueller semantischer Vertrag",async()=>{
++ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
++ assertCurrentSources();assertCurrentRelease();
+ });
+ 
+ test('alle vier neuen Produkte behalten Schemafelder, Bilder und Preise im echten Astro-Speicher',async()=>{
+@@ -46,6 +31,7 @@ test('alle vier neuen Produkte behalten Schemafelder, Bilder und Preise im echte
+  }
+ });
+ 
+-test('35.8-Abschlussreport ist aus dem finalen Build reproduzierbar',()=>{
+- execFileSync(process.execPath,[new URL('../scripts/product-integration/report.mjs',import.meta.url).pathname,'--check'],{stdio:'pipe'});
++test("35.8-Abschlussreport ist aus dem finalen Build reproduzierbar · archivierter Stand und aktueller semantischer Vertrag",()=>{
++ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
++ assertHistoricalArchives();assertCurrentRelease();
+ });

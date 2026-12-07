@@ -1,3 +1,4 @@
+import {referenceTime} from './buildClock.mjs';
 import { buildNetworkLink, httpsDestination, AFFILIATE_REL } from '../../../../packages/affiliate-core/src/affiliate/networks.mjs';
 import { resolveAmazonProductAffiliate } from '../../../../packages/affiliate-core/src/affiliate/amazon.ts';
 import { projectConfig } from '../project.config.ts';
@@ -25,7 +26,7 @@ export function legacyCommerceOffer(data) {
   };
 }
 
-export function resolveCommerceOffers(data, context = {}, {now = Date.now(), programs = affiliatePrograms, amazonTrackingId = projectConfig.affiliate.amazon.trackingId, shortLinks = amazonShortLinks} = {}) {
+export function resolveCommerceOffers(data, context = {}, {now = referenceTime(), programs = affiliatePrograms, amazonTrackingId = projectConfig.affiliate.amazon.trackingId, shortLinks = amazonShortLinks} = {}) {
   const legacy = legacyCommerceOffer(data);
   const raw = [...(legacy ? [legacy] : []), ...(data.offers ?? [])];
   return raw.map(offer => {
@@ -90,7 +91,7 @@ export function commerceDiagnostics(offers) {
 
 // One selection policy for advisor/catalog, page prices and Cockpit freshness.
 // A recent attempt never replaces a successful price confirmation.
-export function selectCommercePrice(data,{now=Date.now(),offers=resolveCommerceOffers(data,{}, {now})}={}){
+export function selectCommercePrice(data,{now=referenceTime(),offers=resolveCommerceOffers(data,{}, {now})}={}){
  const usable=offers.filter(o=>o.verified&&o.domestic&&o.canLink&&o.priceState!=='removed'&&Number.isFinite(o.price?.current)&&o.price.current>0);
  const candidates=usable.map((offer,index)=>({offer,index,at:new Date(offer.price?.checkedAt).getTime()})).filter(o=>Number.isFinite(o.at)&&o.at<=Number(now)+60000);
  candidates.sort((a,b)=>{const freshA=a.offer.current!=null,freshB=b.offer.current!=null;return Number(freshB)-Number(freshA)||(freshA&&freshB?(Number(b.offer.availability==='available')-Number(a.offer.availability==='available')||a.index-b.index):(b.at-a.at||a.index-b.index))});
@@ -100,10 +101,10 @@ export function selectCommercePrice(data,{now=Date.now(),offers=resolveCommerceO
 
 // Public projection only: preserve the source documents and private operations data.
 // All public collection consumers (cards, filters, costs and JSON-LD) share this boundary.
-export function publicCommerceProduct(data) {
+export function publicCommerceProduct(data,{now=referenceTime()}={}) {
   const amazon = offer => offer.merchant === 'amazon' || offer.network === 'partnernet' ||
     resolveAmazonProductAffiliate(offer.affiliate?.url || offer.officialProductUrl, projectConfig.affiliate.amazon.trackingId, amazonShortLinks).isAmazon;
-  const referenceOffer = offer => amazon(offer) && independentPriceReference(offer.price);
+  const referenceOffer = offer => amazon(offer) && independentPriceReference(offer.price,now);
   const offers = data.offers?.map(offer => referenceOffer(offer) ? {...offer,priceState:'stale',availability:'unknown',availabilityUpdated:undefined} : offer);
   const legacy = legacyCommerceOffer(data);
   if (!legacy || !referenceOffer(legacy)) return offers ? {...data,offers} : data;

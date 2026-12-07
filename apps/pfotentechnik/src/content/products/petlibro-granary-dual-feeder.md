@@ -65,7 +65,7 @@ price:
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 17 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-12-04T09:20:32.124Z"
+  checkedAt: "2026-12-07T11:47:03.648Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -80,7 +80,7 @@ rating: 4.5
 score: 90
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:20:32.124Z"
+priceUpdated: "2026-12-07T11:47:03.648Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -255,7 +255,7 @@ metadata:
 decisionFacts:
   - label: "Krokettengröße"
     value: "2 bis 15 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Kapazität"
     value: "5 Liter"
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
@@ -282,7 +282,7 @@ offers:
       current: 119.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:05.584Z"
+      checkedAt: "2026-12-07T11:47:03.769Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -306,9 +306,8 @@ offers:
     variantId: "44414075764978"
     expectedSku: "PL-AF103-36W"
     variantLabel: "Weiß / Duale Schale"
-    lastAttemptAt: "2026-12-04T09:20:32.212Z"
-    availabilityUpdated: "2026-11-30T19:47:05.584Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:03.769Z"
+    availabilityUpdated: "2026-12-07T11:47:03.769Z"
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ
     url: https://ca.petlibro.com/blogs/all/petlibro-app-outage-faq

@@ -1,7 +1,11 @@
 ---
 import { projectConfig } from "@app/project.config";
 
-const year = new Date().getFullYear();
+// Reproducible releases provide the standard Unix build timestamp.
+const buildEpoch = process.env.SOURCE_DATE_EPOCH;
+const year = buildEpoch === undefined
+  ? new Date().getFullYear()
+  : new Date(Number(buildEpoch) * 1000).getUTCFullYear();
 const productWorldLinks = projectConfig.headerLinks
   .filter((link) => link.mobileGroup === "Produktwelten")
   .map((link) => ({

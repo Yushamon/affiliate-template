@@ -273,7 +273,7 @@ metadata:
 decisionFacts:
   - label: "Krokettengröße"
     value: "offiziell uneinheitlich mit 2 bis 15 oder 5 bis 15 mm angegeben"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Kapazität"
     value: "6 Liter"
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."

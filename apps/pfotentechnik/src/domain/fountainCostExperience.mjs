@@ -1,3 +1,4 @@
+import {referenceDate} from './buildClock.mjs';
 import { calculateConsumableCost } from "./consumableCosts.mjs";
 import { ACCESSORY_COMMERCE_STATUS, classifyAccessoryOffer } from "./accessoryCommerce.mjs";
 
@@ -39,7 +40,7 @@ export function buildFountainCostExperience({
   manifestEntry,
   datasetRecord,
   trackingId = "",
-  now = new Date()
+  now = referenceDate()
 } = {}) {
   if (!enabled || !manifestEntry || manifestEntry.state === "HIDE") return null;
   if (!datasetRecord || datasetRecord.slug !== manifestEntry.slug) return null;

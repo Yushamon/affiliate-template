@@ -65,7 +65,7 @@ price:
   current: 29
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:18:25.310Z"
+  checkedAt: "2026-12-07T11:45:00.568Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -80,7 +80,7 @@ rating: 3.9
 score: 79
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:18:25.310Z"
+priceUpdated: "2026-12-07T11:45:00.568Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -360,7 +360,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "70 fl. oz., rund 2 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "BPA- und BHT-freier Kunststoff; Schale und Basis aus Polypropylen"
     consequence: "Kunststoff ist leicht, sollte wegen Kratzern und möglicher Geruchsaufnahme regelmäßig kontrolliert werden."

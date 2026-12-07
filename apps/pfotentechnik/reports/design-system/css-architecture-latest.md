@@ -1,16 +1,16 @@
 # CSS Architecture Audit
 
-Erzeugt: 2026-12-01T07:18:28.105Z
+Erzeugt: 2026-12-07T12:32:18.312Z
 
 ## Zusammenfassung
 
 - CSS-Dateien: 49
 - Astro-Dateien mit Style-Block: 56
-- Quell-CSS: 816155 Bytes
-- Regeln: 8707
+- Quell-CSS: 816542 Bytes
+- Regeln: 8709
 - !important-Deklarationen: 1233
 - mehrfach definierte Selektoren: 1713
-- identische Deklarationsblöcke: 1035
+- identische Deklarationsblöcke: 1036
 - Importkanten: 81
 - kaputte CSS-Imports: 0
 - nicht statisch importierte CSS-Dateien: 0
@@ -20,7 +20,7 @@ Erzeugt: 2026-12-01T07:18:28.105Z
 
 | Owner | Dateien | Bytes | Regeln | !important |
 |---|---:|---:|---:|---:|
-| design-system | 38 | 349304 | 4466 | 893 |
+| design-system | 38 | 349691 | 4468 | 893 |
 | editorial-content | 1 | 28810 | 172 | 255 |
 | component-owner-unresolved | 31 | 200042 | 1812 | 28 |
 | manufacturer-pages | 3 | 17222 | 197 | 27 |
@@ -45,7 +45,7 @@ Erzeugt: 2026-12-01T07:18:28.105Z
 | `apps/pfotentechnik/src/components/market/premium-market.css` | component | component-owner-unresolved | 29765 | 298 | 7 | 1 |
 | `packages/affiliate-core/src/components/product/AlternativeRecommendationCard.astro` | product | product-experience | 5977 | 34 | 6 | 0 |
 | `apps/pfotentechnik/src/styles/pfotentechnik-product-mobile-premium.css` | global | design-system | 13890 | 136 | 5 | 2 |
-| `apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css` | global | design-system | 4453 | 33 | 5 | 1 |
+| `apps/pfotentechnik/src/styles/pfotentechnik-home-hero.css` | global | design-system | 4840 | 35 | 5 | 1 |
 | `apps/pfotentechnik/src/components/accessories/accessories.css` | component | component-owner-unresolved | 6851 | 97 | 3 | 3 |
 | `apps/pfotentechnik/src/components/market/gps-premium.css` | component | component-owner-unresolved | 21770 | 179 | 2 | 1 |
 | `apps/pfotentechnik/src/styles/pfotentechnik.css` | global | design-system | 15114 | 162 | 2 | 1 |

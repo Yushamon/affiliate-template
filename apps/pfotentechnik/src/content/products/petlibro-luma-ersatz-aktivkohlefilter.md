@@ -69,7 +69,7 @@ offers:
       current: 22.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:32.730Z"
+      checkedAt: "2026-12-07T11:47:07.138Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -77,7 +77,7 @@ offers:
         url: "https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter?variant=53425849696622"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:32.730Z"
+    availabilityUpdated: "2026-12-07T11:47:07.138Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/luma-ersatz-aktivkohlefilter"
@@ -89,8 +89,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Luma Ersatz-Aktivkohlefilter; Variante Default Title; SKU PL-CD001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:35.266Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:07.138Z"
 price:
   current: null
   currency: EUR

@@ -60,7 +60,7 @@ price:
   current: 26.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:25.160Z"
+  checkedAt: "2026-12-07T11:45:58.909Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -75,7 +75,7 @@ rating: 3.8
 score: 76
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:25.160Z"
+priceUpdated: "2026-12-07T11:45:58.909Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -243,7 +243,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "2,2 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Stromversorgung"
     value: "Akku, Laden über USB-C mit 5 V/1 A"
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."

@@ -1,10 +1,11 @@
+import {referenceDate} from './buildClock.mjs';
 import { subscriptionServiceCost } from './subscriptionCosts.ts';
 
 const amount = value => value === '' || value == null ? null
   : Number.isFinite(Number(value)) && Number(value) >= 0 ? Number(value) : null;
 
 /** Partial sums remain partial. A blank input is unknown, never a free item. */
-export function ownershipCostScenarios(product, inputs = {}, now = new Date()) {
+export function ownershipCostScenarios(product, inputs = {}, now = referenceDate()) {
   const purchase = amount(inputs.purchase);
   const recurring = [['filters', 'Filter'], ['batteries', 'Batterien'], ['parts', 'Regelmäßige Ersatzteile']];
   return [1, 3, 5].map(years => {

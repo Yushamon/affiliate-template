@@ -38,7 +38,7 @@ test("ungetestete Produkte erzeugen keine falschen Bewertungs-Signale", () => {
     assert.match(product, /testedHandsOn: false/);
     assert.match(product, /evidenceSources:/);
   }
-  const route = read("src/pages/produkt/[product].astro");
+  const route = read("src/pages/produkt/_DevicePage.astro");
   assert.match(route, /rating: undefined/);
   assert.match(route, /productScore100 !== null && productScore100 > 0/);
 });

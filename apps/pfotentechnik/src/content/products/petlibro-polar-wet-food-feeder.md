@@ -66,7 +66,7 @@ price:
   current: 123.46
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:20:44.256Z"
+  checkedAt: "2026-12-07T11:47:14.865Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -81,7 +81,7 @@ rating: 4
 score: 80
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:20:44.256Z"
+priceUpdated: "2026-12-07T11:47:14.865Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -428,7 +428,7 @@ offers:
       current: 199.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:06.685Z"
+      checkedAt: "2026-12-07T11:47:15.003Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -452,9 +452,8 @@ offers:
     variantId: "52122051084654"
     expectedSku: "PL-AF109-33B"
     variantLabel: "Schwarz / Edelstahlnapf"
-    lastAttemptAt: "2026-12-04T09:20:44.355Z"
-    availabilityUpdated: "2026-11-30T19:47:06.685Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:15.003Z"
+    availabilityUpdated: "2026-12-07T11:47:15.003Z"
 ---
 Der **PETLIBRO Polar Wet Food Feeder PLAF109** gehört zu den wenigen Nassfutterautomaten mit aktiver Kühlung. Drei vorbereitete Portionen werden nicht nur mit Kühlakkus temperiert, sondern über ein thermoelektrisches System gekühlt. Im [Vergleich der besten Nassfutterautomaten](/vergleiche/beste-futterautomaten-fuer-nassfutter/) ordnen wir ihn direkt gegen aktive Kühlung, Kühlakku-Modelle und Offline-Lösungen ein.
 

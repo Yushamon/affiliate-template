@@ -1,3 +1,4 @@
+import {referenceDate} from "../../domain/buildClock.mjs";
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { getProducts } from "../../domain/content/registry";
@@ -10,7 +11,7 @@ export const GET: APIRoute = async () => {
 
   return new Response(
     JSON.stringify({
-      generatedAt: new Date().toISOString(),
+      generatedAt: referenceDate().toISOString(),
       products
     }),
     {

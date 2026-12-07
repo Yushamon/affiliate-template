@@ -100,7 +100,7 @@ offers:
       current: 105.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:04.031Z"
+      checkedAt: "2026-12-07T11:46:50.556Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -124,9 +124,8 @@ offers:
     variantId: "52389571527022"
     expectedSku: "PL-WF106-31W"
     variantLabel: "Weiß / Plug-In"
-    lastAttemptAt: "2026-12-04T09:20:16.567Z"
-    availabilityUpdated: "2026-11-30T19:47:04.031Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:50.556Z"
+    availabilityUpdated: "2026-12-07T11:46:50.556Z"
 priceState: "available"
 priceUpdated: "2026-10-16T07:59:43.926Z"
 priceAvailable: true
@@ -373,7 +372,7 @@ comparisonData:
 decisionFacts:
   - label: "Kapazität"
     value: "3 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "ABS-Kunststoff und Edelstahl"
     consequence: "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen."

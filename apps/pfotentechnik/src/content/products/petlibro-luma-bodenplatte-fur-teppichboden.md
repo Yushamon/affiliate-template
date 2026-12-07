@@ -69,7 +69,7 @@ offers:
       current: 22.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:33.538Z"
+      checkedAt: "2026-12-07T11:47:06.897Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -77,7 +77,7 @@ offers:
         url: "https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden?variant=67752691990894"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:33.538Z"
+    availabilityUpdated: "2026-12-07T11:47:06.897Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/luma-bodenplatte-fur-teppichboden"
@@ -89,8 +89,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Luma Bodenplatte für Teppichböden; Variante Weiß; SKU PL-CS001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:35.108Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:06.897Z"
 price:
   current: null
   currency: EUR

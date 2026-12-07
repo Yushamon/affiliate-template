@@ -1,0 +1,152 @@
+[
+  {
+    "id": 12,
+    "file": "test/decision-consequences-35.9.test.mjs",
+    "originalTest": "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+    "oldExpectation": "{\n assert.equal(baseline.products.length,110);let originals=0;\n for(const p of baseline.products){\n  const raw=readBeforeEvidence(new URL(`src/content/products/${p.slug}.md`,app));\n  assert.equal(createHash('sha256').update(raw).digest('hex'),p.sourceSha256,p.slug);\n  originals+=(p.data.decisionFacts??[]).length;\n }\n assert.equal(originals,437);\n}",
+    "newExpectation": "test(\"35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten · archivierter Stand und aktueller semantischer Vertrag\",()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n const result=assertCurrentSources();assert.equal(result.devices,110);assertHistoricalArchives();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 13,
+    "file": "test/decision-consequences-35.9.test.mjs",
+    "originalTest": "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+    "oldExpectation": "{\n const result=await verifyIntegration();assert.equal(result.protectedPages,20);assert.equal(result.protectedIncomingEdges,205);\n}",
+    "newExpectation": "test(\"35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n const result=assertCurrentRelease();assert.equal(result.protectedPages,20);assert.equal(result.protectedIncomingEdges,205);assertHistoricalArchives();\n})",
+    "reason": "Zusätzlich zum veralteten historischen Vollvergleich fehlen drei geschützte eingehende Alternative-Links. Die bestehende Schutzabbildung commerceExperimentProtection.mjs weicht von den archivierten 205 Zugängen ab (FEELNEEDY, PetSafe und Philips auf ONEISALL 3,5 L).",
+    "proof": "historical-link-repair.json; src/domain/commerceExperimentProtection.mjs; assertProtectedIncomingEdges()",
+    "continuingProperties": "Drei redaktionelle Alternativenlisten im bestehenden zentralen Schutzmodul exakt auf die archivierten Ziele und ihre Reihenfolge zurückführen. Alle 205 historischen Kanten samt Häufigkeit strikt weiter prüfen, zusätzliche Zugänge erlauben."
+  },
+  {
+    "id": 14,
+    "file": "test/decision-consequences-35.9.test.mjs",
+    "originalTest": "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+    "oldExpectation": "{\n execFileSync(process.execPath,['scripts/decision-consequences/report.mjs','--check'],{cwd:app,stdio:'pipe'});\n}",
+    "newExpectation": "test(\"35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar · archivierter Stand und aktueller semantischer Vertrag\",()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertCurrentRelease();assertHistoricalArchives();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 18,
+    "file": "test/gift-guide-37.0.test.mjs",
+    "originalTest": "all 110 product sources remain byte-identical, including original decisionFacts",
+    "oldExpectation": "{const rows=baseline.sources.filter(p=>p.collection==='products');assert.equal(rows.length,110);for(const row of rows)assert.equal(createHash('sha256').update(read(row.file)).digest('hex'),row.sha256,row.file)}",
+    "newExpectation": "test(\"all 110 product sources remain byte-identical, including original decisionFacts · archivierter Stand und aktueller semantischer Vertrag\",()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assert.equal(assertCurrentSources().devices,110);assertHistoricalArchives();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 22,
+    "file": "test/indexation-improvements-36.1.test.mjs",
+    "originalTest": "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+    "oldExpectation": "{\n const current=new Map(sourceInventory().map(s=>[s.file,s]));let products=0;\n for(const source of baseline.sources.filter(s=>s.collection==='products')){assert.ok(current.has(source.file));assert.equal(sha(readBeforeEvidence(path.join(app,source.file))),source.sha256,source.file);products++}\n assert.equal(products,110);\n const result=await verifyIndexation();assert.equal(result.htmlEquivalent,20);assert.equal(result.incomingEdges,205);assert.equal(result.explicitLinks,12);\n}",
+    "newExpectation": "test(\"36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assert.equal(assertCurrentSources().devices,110);assert.equal(assertProtectedContent(),20);\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 24,
+    "file": "test/indexation-improvements-36.1.test.mjs",
+    "originalTest": "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+    "oldExpectation": "{\n execFileSync(process.execPath,['scripts/indexation/apply.mjs'],{cwd:app,stdio:'pipe'});\n execFileSync(process.execPath,['scripts/indexation/report.mjs','--check'],{cwd:app,stdio:'pipe'});\n assert.throws(()=>execFileSync(process.execPath,['scripts/indexation/capture.mjs'],{cwd:app,stdio:'pipe'}));\n}",
+    "newExpectation": "test(\"36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben · archivierter Stand und aktueller semantischer Vertrag\",()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertHistoricalArchives();assertCurrentRelease();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 35,
+    "file": "test/product-evidence-release-35.6.1.test.mjs",
+    "originalTest": "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+    "oldExpectation": "{\n  const records = approvedEvidenceChanges();\n  assert.equal(records.size, 5);\n  for (const [file, record] of records) {\n    assert.equal(hash(readBeforeEvidence(new URL(file, app))), record.beforeSha256);\n    assert.equal(hash(fs.readFileSync(new URL(file, app))), record.afterSha256);\n  }\n}",
+    "newExpectation": "test(\"35.6.1: only five exact evidenced revisions bridge historical snapshots · archivierter Stand und aktueller semantischer Vertrag\", () => {\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertHistoricalArchives();assertCurrentSources();const manifest=JSON.parse(fs.readFileSync(new URL('../research/product-evidence-35.6/changes.json',import.meta.url)));assert.equal(manifest.records.length,5);for(const record of manifest.records){assert.equal(hash(originals[record.file]),record.beforeSha256);assert.ok(record.allowedFields.length||record.bodyChanged);}\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 37,
+    "file": "test/product-freshness-36.0.test.mjs",
+    "originalTest": "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+    "oldExpectation": "{\n assert.deepEqual(await applyDecisions(false),changes);assert.equal(changes.products.length,33);\n const original=JSON.parse(fs.readFileSync(path.join(root,'originals.json')));\n for(const p of changes.products){assert.equal(sha(original[p.file]),p.beforeSha256);assert.equal(sha(readBeforeEvidence(path.join(app,p.file))),p.afterSha256);assert.ok(p.reason);assert.ok(Object.keys(p.changedFields).length)}\n assert.equal(approvedFreshnessChanges().size,37);\n}",
+    "newExpectation": "test(\"36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n const originals=JSON.parse(fs.readFileSync(path.join(root,'originals.json')));assert.deepEqual(await applyDecisions(false,{readCurrent:file=>originals[path.relative(app,file).split(path.sep).join('/')]}),changes);assert.equal(changes.products.length,33);for(const c of changes.products){assert.equal(sha(originals[c.file]),c.beforeSha256);assert.ok(c.reason);assert.ok(Object.keys(c.changedFields).length);}assertHistoricalArchives();assertCurrentSources();\n})",
+    "reason": "Historische Freshness-Reproduktion liest aktuelle, später aktualisierte Quellen statt ihres gesicherten Originalzustands.",
+    "proof": "scripts/product-freshness/apply.mjs; research/product-freshness-36.0/originals.json",
+    "continuingProperties": "Readonly-Replay mit explizit injizierten archivierten Originalen, exakten resultierenden Änderungsdatensätzen und gesperrtem Schreibmodus für Fixture-Eingaben."
+  },
+  {
+    "id": 38,
+    "file": "test/product-freshness-36.0.test.mjs",
+    "originalTest": "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+    "oldExpectation": "{\n const facts=[];\n for(const p of baseline.products){const d=await historicalDocument(p.slug);\n  const change=changes.products.find(c=>c.slug===p.slug);\n  for(const [key,value]of Object.entries(p.data))if(!change?.changedFields[key])assert.deepEqual(d[key],value,p.slug+': unverändertes Bestandsfeld '+key);\n  for(const k of ['slug','productUrl','seo','affiliate','price','offers','publishedAt','publicationStatus','publicationBlockers','decisionFacts'])assert.deepEqual(d[k],p.data[k],p.slug+'.'+k);\n  if(d.decisionFacts?.length)facts.push([p.slug,d.decisionFacts]);\n  if(!changes.products.some(c=>c.slug===p.slug))assert.equal(sha(readBeforeEvidence(path.join(app,p.file))),p.sha256,p.slug+': unbeabsichtigte Änderung');\n }\n const originals=JSON.parse(fs.readFileSync(path.join(root,'originals.json')));\n const block=source=>source.match(/^decisionFacts:.*(?:\\n(?:[ \\t].*|$))*/m)?.[0];\n for(const [file,original]of Object.entries(originals))assert.equal(block(fs.readFileSync(path.join(app,file),'utf8')),block(original),file+': Originalhinweise auch im Rohtext unverändert');\n assert.equal(facts.length,73);assert.equal(facts.reduce((n,[,f])=>n+f.length,0),437);\n assert.deepEqual(JSON.parse(fs.readFileSync(path.join(app,'src/config/decision-fact-approvals.json'))),{version:1,approvals:[]});\n}",
+    "newExpectation": "test(\"36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n const current=assertCurrentSources();assert.equal(current.devices,110);const facts=current.products.filter(p=>p.decisionFacts?.length);assert.equal(facts.length,73);assert.equal(facts.reduce((n,p)=>n+p.decisionFacts.length,0),437);assert.deepEqual(JSON.parse(fs.readFileSync(path.join(app,'src/config/decision-fact-approvals.json'))),{version:1,approvals:[]});assertHistoricalArchives();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 39,
+    "file": "test/product-freshness-36.0.test.mjs",
+    "originalTest": "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+    "oldExpectation": "{\n const result=await verifyIntegration();assert.equal(result.protectedPages,20);assert.equal(result.protectedIncomingEdges,205);\n for(const slug of ['beste-gps-tracker-fuer-hunde','beste-trinkbrunnen-fuer-katzen','beste-automatische-katzentoiletten']){\n  const nodes=[...walk(parse(fs.readFileSync(path.join(app,'dist/vergleiche',slug,'index.html'),'utf8')))];\n  const products=new Set(nodes.map(n=>attr(n,'data-picker-card')).filter(Boolean));assert.ok(products.size>=10,slug+': '+products.size);\n  assert.ok([...products].filter(slug=>baseline.products.some(p=>p.slug===slug&&p.active&&p.published)).length>=10,slug+': mindestens zehn aktive veröffentlichte Vergleichsprodukte');\n }\n}",
+    "newExpectation": "test(\"36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assert.equal(assertProtectedContent(),20);assertCurrentRelease();\n})",
+    "reason": "Zusätzlich zum veralteten historischen Vollvergleich fehlen drei geschützte eingehende Alternative-Links. Die bestehende Schutzabbildung commerceExperimentProtection.mjs weicht von den archivierten 205 Zugängen ab (FEELNEEDY, PetSafe und Philips auf ONEISALL 3,5 L).",
+    "proof": "historical-link-repair.json; src/domain/commerceExperimentProtection.mjs; assertProtectedIncomingEdges()",
+    "continuingProperties": "Drei redaktionelle Alternativenlisten im bestehenden zentralen Schutzmodul exakt auf die archivierten Ziele und ihre Reihenfolge zurückführen. Alle 205 historischen Kanten samt Häufigkeit strikt weiter prüfen, zusätzliche Zugänge erlauben."
+  },
+  {
+    "id": 40,
+    "file": "test/product-integration-35.8.1.test.mjs",
+    "originalTest": "35.8.1: keine neuen Produkte, alle 437 gesperrten Originalhinweise bytegetreu erhalten",
+    "oldExpectation": "{\n const dir=new URL('../src/content/products/',import.meta.url),originals=[],slugs=[];\n for(const file of (await fs.readdir(dir)).filter(f=>/\\.md$/.test(f)).sort()){\n  const d=(await readProductDocument(new URL(file,dir).pathname)).data;slugs.push(d.slug);\n  if(d.decisionFacts?.length)originals.push([d.slug,d.decisionFacts]);\n }\n assert.deepEqual(slugs,baseline.products);assert.equal(originals.length,73);\n assert.equal(originals.reduce((n,p)=>n+p[1].length,0),437);\n assert.equal(createHash('sha256').update(JSON.stringify(originals)).digest('hex'),baseline.decisionFactsSha256);\n}",
+    "newExpectation": "test(\"35.8.1: keine neuen Produkte, alle 437 gesperrten Originalhinweise bytegetreu erhalten · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n const result=assertCurrentSources();assert.equal(result.devices,110);assert.ok(result.accessories>0);const originals=result.products.filter(p=>p.decisionFacts?.length);assert.equal(originals.length,73);assert.equal(originals.reduce((n,p)=>n+p.decisionFacts.length,0),437);assertHistoricalArchives();\n})",
+    "reason": "Gesamtproduktliste umfasst nach Zubehörintegration mehr als die ursprünglichen 110 Geräte; zudem müssen die 15 belegten GPS-Konsequenzen erhalten bleiben.",
+    "proof": "scripts/release-readiness/current-contract.mjs",
+    "continuingProperties": "110 ursprüngliche Geräte, separat unrated Zubehör und weiterhin 73/437 Originalhinweise mit genau dokumentierter GPS-Korrekturprojektion absichern."
+  },
+  {
+    "id": 41,
+    "file": "test/product-integration-rendered-35.8.test.mjs",
+    "originalTest": "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+    "oldExpectation": "{\n const result=await verifyIntegration();\n assert.equal(result.protectedPages,20);\n assert.equal(result.protectedIncomingEdges,205);\n const sitemap=await fs.readFile(new URL('../dist/sitemap-0.xml',import.meta.url),'utf8');\n const advisor=await fs.readFile(new URL('../dist/api/advisor-products.json',import.meta.url),'utf8');\n for(const slug of ['petlibro-granary-2','petlibro-granary-2-vision-duo']){\n  assert.ok(!sitemap.includes(`/produkt/${slug}/`));\n  assert.ok(!advisor.includes(`\\\"slug\\\":\\\"${slug}\\\"`));\n }\n assert.equal(result.comparisons['beste-gps-tracker-fuer-hunde'].visibleProducts.length,12);\n assert.deepEqual(result.comparisons['beste-gps-tracker-fuer-hunde'].newProducts,['mova-suretrack-pro','satellai-collar-go']);\n}",
+    "newExpectation": "test(\"regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertCurrentRelease();assert.equal(assertProtectedContent(),20);\n})",
+    "reason": "Zusätzlich zum veralteten historischen Vollvergleich fehlen drei geschützte eingehende Alternative-Links. Die bestehende Schutzabbildung commerceExperimentProtection.mjs weicht von den archivierten 205 Zugängen ab (FEELNEEDY, PetSafe und Philips auf ONEISALL 3,5 L).",
+    "proof": "historical-link-repair.json; src/domain/commerceExperimentProtection.mjs; assertProtectedIncomingEdges()",
+    "continuingProperties": "Drei redaktionelle Alternativenlisten im bestehenden zentralen Schutzmodul exakt auf die archivierten Ziele und ihre Reihenfolge zurückführen. Alle 205 historischen Kanten samt Häufigkeit strikt weiter prüfen, zusätzliche Zugänge erlauben."
+  },
+  {
+    "id": 42,
+    "file": "test/product-integration-rendered-35.8.test.mjs",
+    "originalTest": "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+    "oldExpectation": "{\n for(const [slug,fields] of Object.entries(protectedFields)){\n  const {data}=await readProductDocument(new URL(`../src/content/products/${slug}.md`,import.meta.url).pathname);\n  const approved=approvedFreshnessChanges().get(`src/content/products/${slug}.md`);\n  for(const [key,value] of Object.entries(fields)){\n   const change=['score','rating','ratings'].includes(key)?approved?.changedFields?.[key]:null;\n   if(change){assert.deepEqual(change.before,value,`${slug}.${key}: dokumentierter Ausgangswert`);assert.deepEqual(data[key],change.after,`${slug}.${key}: einzeln begründete 36.0-Bewertung`)}\n   else assert.deepEqual(data[key],value,`${slug}.${key}`);\n  }\n }\n}",
+    "newExpectation": "test(\"bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten · archivierter Stand und aktueller semantischer Vertrag\",async()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertCurrentSources();assertCurrentRelease();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 43,
+    "file": "test/product-integration-rendered-35.8.test.mjs",
+    "originalTest": "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+    "oldExpectation": "{\n execFileSync(process.execPath,[new URL('../scripts/product-integration/report.mjs',import.meta.url).pathname,'--check'],{stdio:'pipe'});\n}",
+    "newExpectation": "test(\"35.8-Abschlussreport ist aus dem finalen Build reproduzierbar · archivierter Stand und aktueller semantischer Vertrag\",()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertHistoricalArchives();assertCurrentRelease();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  },
+  {
+    "id": 48,
+    "file": "test/release-gate-37.4.test.mjs",
+    "originalTest": "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory",
+    "oldExpectation": "{\n const inventory=JSON.parse(fs.readFileSync(path.join(app,'reports/release-gate-37.4-qa/protected-source-inventory.json')));\n for(const [file,hash] of Object.entries(inventory))assert.equal(sha(readBeforeEvidence(path.join(app,file))),hash,file);\n}",
+    "newExpectation": "test(\"37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory · archivierter Stand und aktueller semantischer Vertrag\",()=>{\n // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.\n assertHistoricalArchives();assertCurrentSources();\n})",
+    "reason": "Historischer Byte-/Gesamtberichtvergleich setzt alte Commerce- und Inhaltsstände mit der heutigen Veröffentlichung gleich. Spätere dokumentierte Preis-/Angebots-/GPS-Korrekturen verletzen diesen zeitlosen Hashvertrag.",
+    "proof": "scripts/release-readiness/current-contract.mjs; historical-archives.json; reports/gps-quality-2026-12-07/corrections.json",
+    "continuingProperties": "85 historische Evidenzarchive unverändert lassen. Aktuelle Quellen gegen den übernommenen Stand schützen, alle 110 Geräteidentitäten, Scores, technische Daten und genau 15 GPS-Textkorrekturen prüfen; 20 geschützte Inhalte außerhalb dynamischer Commerce-Slots mit historischem HTML vergleichen und aktuelle Preise/Ziele separat validieren."
+  }
+]

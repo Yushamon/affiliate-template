@@ -77,7 +77,7 @@ price:
   current: 46.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:42.000Z"
+  checkedAt: "2026-12-07T11:46:14.631Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -92,7 +92,7 @@ rating: 4.1
 score: 82
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:42.000Z"
+priceUpdated: "2026-12-07T11:46:14.631Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -537,16 +537,16 @@ decisionFacts:
     consequence: "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
   - label: "Akku"
     value: "integrierter 700-mAh-Lithium-Polymer-Akku mit 3,7 V und 2,59 Wh"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Akkulaufzeit Energiesparmodus"
     value: "bis zu 10 Tage laut Hersteller"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Akkulaufzeit gemischte Nutzung"
     value: "aktuelle Detailangabe 4 bis 6 Tage"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Akkulaufzeit kontinuierliches Tracking"
     value: "aktuelle Detailangabe etwa 1 bis 2 Tage; FAQ nennt teils 1 bis 3 Tage"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
 reviewedAlternatives:
   - slug: tractive-dog-6
     reason: >-

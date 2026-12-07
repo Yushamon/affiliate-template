@@ -1,3 +1,4 @@
+import {referenceDate} from '../buildClock.mjs';
 import type { CollectionEntry } from 'astro:content';
 import type { AdvisorFact, AdvisorProduct } from './types';
 import { mapProductToAdvisor } from './mapProduct.ts';
@@ -7,7 +8,7 @@ const unknown = (): AdvisorFact<any> => ({ status: 'unknown' });
 const fact = (value: unknown): AdvisorFact<any> => value == null ? unknown() : { status: 'known', value };
 const known = (value: any) => value?.status === 'known' ? value.value : undefined;
 // Raw GPS data avoids turning schema-defaulted missing booleans into documented FALSE.
-export const mapDecisionProduct = (entry: CollectionEntry<'products'>, raw: any, foundation?: any, now = new Date()): AdvisorProduct => {
+export const mapDecisionProduct = (entry: CollectionEntry<'products'>, raw: any, foundation?: any, now = referenceDate()): AdvisorProduct => {
   const product = mapProductToAdvisor(entry);
   const image = entry.data.images?.thumbnail ?? entry.data.images?.hero;
   if (image) product.image = { src: typeof image.src === 'string' ? image.src : image.src.src, alt: image.alt };

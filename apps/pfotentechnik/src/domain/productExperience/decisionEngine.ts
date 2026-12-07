@@ -164,8 +164,8 @@ export const evaluateDecision = (
         ? unknown ? 0.7 : profile.hasWifi ? 1 : 0.25
         : profile.worksOffline === true
           ? 1
-          : profile.hasWifi === false
-            ? 1
+          : profile.worksOffline == null
+            ? 0.7
             : unknown
               ? 0.7
               : 0.35;

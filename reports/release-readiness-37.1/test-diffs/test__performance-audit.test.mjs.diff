@@ -1,0 +1,22 @@
+diff --git a/apps/pfotentechnik/test/performance-audit.test.mjs b/apps/pfotentechnik/test/performance-audit.test.mjs
+index 0dd0dda8..f3d3bfac 100644
+--- a/apps/pfotentechnik/test/performance-audit.test.mjs
++++ b/apps/pfotentechnik/test/performance-audit.test.mjs
+@@ -99,7 +99,7 @@ test("runtime cleanup is static and the release gate contains one performance ph
+   const appRoot = path.resolve(import.meta.dirname, "..");
+   const repoRoot = path.resolve(appRoot, "../..");
+   const projectLayout = fs.readFileSync(path.join(appRoot, "src/layouts/ProjectLayout.astro"), "utf8");
+-  const productPage = fs.readFileSync(path.join(appRoot, "src/pages/produkt/[product].astro"), "utf8");
++  const productPage = fs.readFileSync(path.join(appRoot, "src/pages/produkt/_DevicePage.astro"), "utf8");
+   const renderer = fs.readFileSync(path.join(repoRoot, "packages/affiliate-core/src/renderer/PremiumRenderer.astro"), "utf8");
+   const preflight = fs.readFileSync(path.join(appRoot, "scripts/seo/release-preflight.mjs"), "utf8");
+ 
+@@ -118,7 +118,7 @@ test("dynamic routes reuse build-scoped content and derived indexes", () => {
+   const dynamicRoutes = [
+     "src/pages/[slug].astro",
+     "src/pages/hersteller/[manufacturer].astro",
+-    "src/pages/produkt/[product].astro",
++    "src/pages/produkt/_DevicePage.astro",
+     "src/pages/vergleiche/[comparison].astro",
+   ].map((relativePath) => fs.readFileSync(path.join(appRoot, relativePath), "utf8"));
+ 

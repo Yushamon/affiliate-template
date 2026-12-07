@@ -1,0 +1,954 @@
+[
+  {
+    "slug": "aqara-smart-pet-feeder-c1",
+    "position": 2,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "2 bis 12 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "cat-mate-335-pet-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "70 fl. oz., rund 2 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "cat-mate-shell-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "catit-pixi-vision-smart-feeder",
+    "position": 2,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "Bis 9 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-2-2l-cordless-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "2,2 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-2-in-1-feeder-water",
+    "position": 3,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "bis 13 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-3-2l-cordless-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3,2 Liter beziehungsweise 108 fl. oz.",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-3-5l-cordless-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3,5 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "oneisall-7l-dog-water-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "7 Liter beziehungsweise rund 230 fl. oz.",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "pawsync-smart-pet-feeder",
+    "position": 2,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "4 bis 15 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-3-pro-uvc",
+    "position": 1,
+    "original": {
+      "label": "Nutzbare Kapazität",
+      "value": "1,6 Liter beziehungsweise 54 fl. oz.",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Nutzbare Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-3-pro-uvc",
+    "position": 2,
+    "original": {
+      "label": "Maximales Behältervolumen",
+      "value": "1,8 Liter laut Verpackung und älterer Anleitung; PETKIT weist 1,6 Liter als tatsächlich nutzbar aus",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Maximales Behältervolumen"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-5-mini",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "1 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-max-2-uvc",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-max-cordless",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-solo-2-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "2 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-solo-se",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "1,8 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-eversweet-ultra",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "5 Liter Frischwasser plus 1,8 Liter Abwasser",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-fresh-element-solo",
+    "position": 1,
+    "original": {
+      "label": "Krokettengröße Trockenfutter",
+      "value": "höchstens 12 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße Trockenfutter"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-fresh-element-solo",
+    "position": 2,
+    "original": {
+      "label": "Krokettengröße gefriergetrocknet",
+      "value": "aktuelle Produktseite nennt höchstens 9 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße gefriergetrocknet"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-yumshare-dual-hopper",
+    "position": 2,
+    "original": {
+      "label": "Krokettengröße Trockenfutter",
+      "value": "höchstens 12 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße Trockenfutter"
+      }
+    ]
+  },
+  {
+    "slug": "petkit-yumshare-dual-hopper",
+    "position": 3,
+    "original": {
+      "label": "Krokettengröße gefriergetrocknet",
+      "value": "höchstens 9 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße gefriergetrocknet"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-air-wifi-feeder",
+    "position": 1,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "2 bis 15 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-capsule-dog-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "2,1 Gallonen, etwa 7,95 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-2-smart-cordless",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-2-smart-cordless",
+    "position": 5,
+    "original": {
+      "label": "Akkukapazität",
+      "value": "5200 mAh",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.4.label",
+        "value": "Akkukapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-2-smart",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-cordless",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "2,5 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-dockstream-rfid-smart",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-glacier-ultrafiltration",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "2,5 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-granary-2-vision",
+    "position": 3,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "2 bis 18 mm; keine übergroßen oder unregelmäßigen Formen",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-granary-dual-feeder",
+    "position": 1,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "2 bis 15 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-granary-wifi-feeder",
+    "position": 1,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "2 bis 15 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-space-smart-feeder",
+    "position": 3,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "2 bis 18 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.2.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "petlibro-stainless-steel-fountain",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  },
+  {
+    "slug": "petsafe-healthy-pet-simply-feed",
+    "position": 2,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "Bis 3/4 Zoll / etwa 19 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.1.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "surefeed-microchip-pet-feeder",
+    "position": 6,
+    "original": {
+      "label": "WLAN",
+      "value": "Nein; die Standardversion arbeitet lokal ohne App oder Hub",
+      "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+    },
+    "code": "CONSEQUENCE_CONTRADICTS_VALUE",
+    "evidence": [
+      {
+        "path": "decisionFacts.5.value",
+        "value": "Nein; die Standardversion arbeitet lokal ohne App oder Hub"
+      }
+    ]
+  },
+  {
+    "slug": "wopet-patrol-f07-pro",
+    "position": 1,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "offiziell uneinheitlich mit 2 bis 15 oder 5 bis 15 mm angegeben",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "xiaomi-smart-pet-food-feeder-2",
+    "position": 1,
+    "original": {
+      "label": "Krokettengröße",
+      "value": "bis 12 mm",
+      "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "futterautomaten",
+          "label": "Futterautomaten",
+          "path": "/smarte-futterautomaten/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Krokettengröße"
+      }
+    ]
+  },
+  {
+    "slug": "xiaomi-smart-pet-fountain-2",
+    "position": 1,
+    "original": {
+      "label": "Kapazität",
+      "value": "3 Liter",
+      "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    },
+    "code": "WRONG_DECISION_CONTEXT",
+    "evidence": [
+      {
+        "path": "category",
+        "value": {
+          "key": "trinkbrunnen",
+          "label": "Trinkbrunnen",
+          "path": "/trinkbrunnen/"
+        }
+      },
+      {
+        "path": "decisionFacts.0.label",
+        "value": "Kapazität"
+      }
+    ]
+  }
+]

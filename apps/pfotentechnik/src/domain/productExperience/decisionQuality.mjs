@@ -1,3 +1,4 @@
+import {boundedTechnicalConsequence,batteryPresence, foreignGpsContext, gpsBatteryConsequence} from './technicalSemantics.mjs';
 import {decisionFactApprovals, isDecisionFactApproved} from './decisionFactReview.mjs';
 import {buildLitterCompatibilityModel} from '../litterCompatibility.ts';
 import {reviewProductDecisionFacts} from './editorialQuality.mjs';
@@ -12,8 +13,8 @@ export const protectedDecisionSlugs = Object.freeze([
 ]);
 const unknown=v=>/\b(?:unbekannt|unklar|keine angaben|nicht (?:vom hersteller |eindeutig |ausreichend |belastbar )?(?:dokumentiert|ausgewiesen|angegeben|belegt|bekannt|bestaetigt)|nicht spezifiziert|offen)\b/.test(norm(v));
 const negative=v=>/^(?:nein|ohne|kein(?:e[nrs]?)?|nicht (?:vorhanden|unterstuetzt|vorgesehen|integriert|erforderlich))\b|\b(?:app|kamera|wlan) (?:ist )?nicht (?:vorhanden|integriert|unterstuetzt)\b/.test(norm(v));
-const batteryAbsent=v=>/^(?:nein\b|ohne (?:integrierten? )?akku\b|kein(?:e[nrs]?)? (?:integrierter? )?akku\b)|\bakku (?:ist )?nicht (?:vorhanden|integriert|vorgesehen)\b/.test(norm(v));
-const batteryKnown=v=>/\b(?:integrierter? (?:wiederaufladbarer? )?akku|akku (?:ist )?(?:vorhanden|integriert)|mit (?:einem )?akku|\d+(?: \d+)? (?:mah|ah|wh|tage|stunden|wochen))\b/.test(norm(v))||batteryAbsent(v)||/^ja\b/.test(norm(v));
+const batteryAbsent=v=>batteryPresence(v)===false;
+const batteryKnown=v=>batteryPresence(v)!==null;
 const units={volume:/\d[\d.,]*\s*(?:l\b|liter\b|ml\b|kg\b|g\b)/i,energy:/\d[\d.,]*\s*(?:mAh|Ah|Wh)\b/i,weight:/\d[\d.,]*\s*(?:g|kg)\b/i,length:/\d[\d.,]*\s*(?:mm|cm|m)\b/i};
 const categoryOf=data=>norm(data?.category?.key??data?.category?.label??data?.category);
 
@@ -23,17 +24,21 @@ function ruleFor(spec,category){
  const key=norm(spec.label),v=scalar(spec.value),n=norm(v);
  const gps=/gps|tracker/.test(category),feeder=/futter/.test(category),water=/trink|brunnen/.test(category),litter=/katzentoilett/.test(category),flap=/klappe/.test(category),camera=/kamera/.test(category);
  const r=(topic,priority,consequence)=>({topic,priority,consequence});
+ const bounded=boundedTechnicalConsequence({category},spec.label,v);
+ if(bounded===null)return {issue:'UNKNOWN_VALUE'};
  if(!key||!v)return {issue:'MISSING_VALUE'};
+ if(gps&&foreignGpsContext(key+' '+v))return {issue:'WRONG_DECISION_CONTEXT'};
  if(/(?:unbekannt|unklar|keine angaben|nicht dokumentiert) (?:darueber |dazu )?ob\b/.test(n))return {issue:'UNKNOWN_VALUE'};
  if(/(?:kapazitaet|volumen|gewicht|laufzeit|krokett|abmess)/.test(key)&&(/^-\s*\d/.test(v)||/^0(?:[.,]0+)?\s*(?:mAh|Ah|Wh|l|Liter|ml|g|kg|mm|cm|Tage|Stunden)\b/i.test(v)))return {issue:'INVALID_UNIT'};
  if(/akkulaufzeit/.test(key)&&units.energy.test(v))return {issue:'INVALID_UNIT'};
  if(units.energy.test(v)&&! /^(?:akku|kapazitaet|stromversorgung)/.test(key))return {issue:'INVALID_UNIT'};
  if(/gewicht/.test(key)&&units.energy.test(v))return {issue:'INVALID_UNIT'};
  if(unknown(v)&&!( /akku/.test(key)&&batteryKnown(v)&&! /ob .*akku|akkustatus/.test(n))&&!/^(?:ja|nein)\b|\b(?:app|kamera|wlan) (?:ist )?vorhanden\b/.test(n))return {issue:'UNKNOWN_VALUE'};
- if(/akku/.test(key)||units.energy.test(v)){
+ if(/akku/.test(key)||units.energy.test(v)||(gps&&/stromversorgung/.test(key)&&batteryPresence(v)===true)){
   if(!batteryKnown(v))return {issue:'UNSUPPORTED_BATTERY'};
+  if(gps&&batteryAbsent(v))return {issue:'UNSUPPORTED_GPS_POWER'};
   if(batteryAbsent(v))return r('power',82,'Kein integrierter Akku: Ohne Netzstrom läuft das Gerät nur weiter, wenn eine separate Batterie- oder Notstromlösung ausdrücklich vorgesehen ist.');
-  if(gps)return r('battery',99,'Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.');
+  if(gps)return r('battery',99,gpsBatteryConsequence);
   if(/backup|notstrom/.test(key+' '+n))return r('power',91,'Der dokumentierte Akku ist als Backup einzuordnen; daraus folgt kein uneingeschränkter kabelloser Betrieb aller Funktionen.');
   return r('battery',83,'Die Akkuangabe allein belegt keine Laufzeit im Dauerbetrieb. Vergleiche sie mit dem dokumentierten Betriebsmodus, bevor du einen Standort ohne Steckdose wählst.');
  }
@@ -45,9 +50,10 @@ function ruleFor(spec,category){
   if(/ortung|live tracking|geozaun|aktualisier|superlive/.test(key))return r('location',94,'Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.');
  }
  if(feeder){
-  if(/krokett/.test(key))return units.length.test(v)?r('food-fit',98,'Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.'):{issue:'INVALID_UNIT'};
+  if(/krokett/.test(key))return units.length.test(v)?r('food-fit',98,bounded):{issue:'INVALID_UNIT'};
   if(/futterart/.test(key))return r('food-fit',96,'Wähle das Gerät nur für die dokumentierte Futterart; eine Freigabe für Trockenfutter schließt Nassfutter oder Medikamente nicht ein.');
-  if(/portion|dosier|waage|wiegenapf/.test(key))return r('portion',97,'Wiege mehrere Ausgaben mit deinem eigenen Futter nach. Die angegebene Portionseinheit ist keine Zusage einer gleichbleibenden Grammmenge bei jeder Futtersorte.');
+  if(/portion/.test(key)&&/mahlzeiten/.test(n)&&/taeglich|pro tag/.test(n))return r('schedule',81,'Gleiche die Zahl und Verteilung der planbaren Ausgaben mit dem Tagesplan deines Tieres ab; mehrere Ausgaben ersetzen keine Kontrolle der Tagesration.');
+  if(/portion|dosier|waage|wiegenapf/.test(key))return r('portion',97,bounded??'Wiege mehrere Ausgaben mit deinem eigenen Futter nach. Die angegebene Portionseinheit ist keine Zusage einer gleichbleibenden Grammmenge bei jeder Futtersorte.');
   if(/tiererkennung|zugang|schutz vor futterzugriff|napfanzahl|^naepfe$/.test(key))return r('access',95,/zwei|2|dual/.test(n)&&!/rfid|chip/.test(n)?'Mehrere Näpfe teilen das Futter räumlich auf; sie belegen keine getrennte Ration oder Zugangskontrolle pro Tier.':'Prüfe die dokumentierte Zugangskontrolle pro Tier, wenn unterschiedliche Rationen oder Diätfutter getrennt bleiben müssen.');
   if(/kuehlung|frischhaltesystem/.test(key))return r('food-storage',87,'Plane die Futterstandzeit nach der dokumentierten Kühl- oder Frischhaltetechnik; die Angabe ist keine allgemeine Haltbarkeitsgarantie für jede Futterart.');
   if(/mahlzeiten|zeitplan|programmierung/.test(key))return r('schedule',81,'Gleiche die Zahl und Verteilung der planbaren Ausgaben mit dem Tagesplan deines Tieres ab; mehrere Ausgaben ersetzen keine Kontrolle der Tagesration.');
@@ -101,7 +107,9 @@ function ruleFor(spec,category){
   return r('connectivity',76,'Prüfe die dokumentierten App- und Kontovoraussetzungen vor dem Kauf; App-Unterstützung allein belegt keinen Fernzugriff und keinen Betrieb bei Cloud-Ausfall.');
  }
  if(water&&/trinkhoehe/.test(key)&&units.length.test(v))return r('drinking-height',81,'Vergleiche die dokumentierte Trinkhöhe mit der Haltung deines Tieres; ein großes Tankvolumen sagt nichts über eine passend erreichbare Trinkfläche aus.');
+ if(gps&&/reinigung/.test(key))return r('cleaning',50,'Reinige Gehäuse, Befestigung und Ladekontakte nach der modellspezifischen Anleitung; vor dem Laden vollständig trocknen.');
  if(/reinigung|spuelmaschine/.test(key))return r('cleaning',water?93:84,'Plane die Reinigung nach den freigegebenen Bauteilen; eine Spülmaschinenfreigabe einzelner Teile gilt nicht automatisch für Elektronik, Pumpe oder das gesamte Gerät.');
+ if(gps&&/kamera/.test(key))return r('visual',70,'Prüfe die dokumentierten Kamerafunktionen und deren Nutzungsgrenzen; eine Kamera ersetzt keine verlässliche Standortübertragung.');
  if(/kamera/.test(key))return r('visual',70,negative(v)?'Ohne Kamera ist keine visuelle Kontrolle über dieses Gerät möglich; Statusmeldungen oder Protokolle werden damit nicht zugesichert.':'Prüfe den dokumentierten Bildbereich: Eine Kameraansicht belegt nicht die tatsächlich gefressene Menge oder eine vollständige Überwachung des Tieres.');
  if(/durchgang|oeffnung|einstieg|schulterbreite/.test(key)&&! /manuell/.test(key)&&units.length.test(v))return r('animal-dimensions',flap?96:89,'Vergleiche die nutzbare Öffnung und Einstiegshöhe mit den Körpermaßen deines Tieres; Außenmaße allein belegen keinen passenden Durchgang.');
  if(!gps&&/(?:abmess|^masse$|stellflaeche)/.test(key)&&units.length.test(v))return r('dimensions',60,'Miss den vorgesehenen Stellplatz vor dem Kauf aus und berücksichtige zusätzlich den Zugang zum Befüllen und Reinigen.');
@@ -156,14 +164,14 @@ export function inspectDecisionFacts(data,specs=data?.specs??[],approvals=decisi
  const compatibility=buildLitterCompatibilityModel(data?.litterCompatibility);
  if(compatibility&&/katzentoilett/.test(category))candidates.push({...compatibility.decisionFact,topic:'litter-fit',priority:98});
  const editorial=reviewProductDecisionFacts({...data,specs},{approvals});
- const explicit=(Array.isArray(data?.decisionFacts)?data.decisionFacts:[]).filter((f,i)=>isDecisionFactApproved(data?.slug,f,approvals)&&!dataConflicts.some(c=>c.topic===ruleFor(f,category).topic)&&!editorial[i]?.issues.some(issue=>['FEATURE_CONTRADICTION','NUMERIC_VALUE_DIFFERS','PRESENCE_WITH_UNKNOWN_PROPERTY','WRONG_DECISION_CONTEXT','CONSEQUENCE_CONTRADICTS_VALUE','INCOMPLETE_FACT'].includes(issue.code))).map(f=>({...f,source:'editorial',topic:ruleFor(f,category).topic??`editorial:${norm(f.label)}`,priority:1000}));
+ const explicit=(Array.isArray(data?.decisionFacts)?data.decisionFacts:[]).filter((f,i)=>isDecisionFactApproved(data?.slug,f,approvals)&&!(/gps|tracker/.test(category)&&foreignGpsContext(f.label+' '+f.value+' '+f.consequence))&&!dataConflicts.some(c=>c.topic===ruleFor(f,category).topic)&&!editorial[i]?.issues.some(issue=>['FEATURE_CONTRADICTION','NUMERIC_VALUE_DIFFERS','PRESENCE_WITH_UNKNOWN_PROPERTY','WRONG_DECISION_CONTEXT','CONSEQUENCE_CONTRADICTS_VALUE','INCOMPLETE_FACT'].includes(issue.code))).map(f=>({...f,source:'editorial',topic:ruleFor(f,category).topic??`editorial:${norm(f.label)}`,priority:1000}));
  const seen=new Map(),selected=[];
  for(const candidate of [...explicit,...candidates].sort((a,b)=>b.priority-a.priority)){
   const existing=seen.get(candidate.topic)??selected.find(f=>norm(f.consequence)===norm(candidate.consequence));
   if(existing){
    rejected.push({label:candidate.label,value:candidate.value,code:'DUPLICATE_TOPIC',topic:candidate.topic});
    // Preserve complementary documented values without repeating the decision topic.
-   if(existing.source!=='editorial'&&candidate.source===existing.source&&!existing.value.includes(candidate.value)&&((['battery','subscription'].includes(candidate.topic)&&/gps|tracker/.test(category))||(['food-fit','filter','power'].includes(candidate.topic)&&existing.value.split(' · ').length<2))){
+   if(existing.source!=='editorial'&&candidate.source===existing.source&&!existing.value.includes(candidate.value)&&!(/gps|tracker/.test(category)&&/stromversorgung/.test(norm(candidate.label)))&&((['battery','subscription'].includes(candidate.topic)&&/gps|tracker/.test(category))||(['food-fit','filter','power'].includes(candidate.topic)&&existing.value.split(' · ').length<2))){
     existing.label+=` / ${candidate.label}`;existing.value+=` · ${candidate.value}`;
    }
    continue;

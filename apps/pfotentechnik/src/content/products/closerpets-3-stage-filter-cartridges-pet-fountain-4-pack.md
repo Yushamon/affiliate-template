@@ -71,7 +71,7 @@ offers:
       current: 16
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.909Z"
+      checkedAt: "2026-12-07T11:45:19.762Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -79,7 +79,7 @@ offers:
         url: "https://closerpets.de/products/3-stage-filter-cartridges-pet-fountain-4-pack?variant=42425166594278"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:34.909Z"
+    availabilityUpdated: "2026-12-07T11:45:19.762Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -97,8 +97,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: 3-Stufen-Filterelemente: Haustier-Trinkbrunnen (4er Packung) (386); Variante Default Title; SKU 386. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:45.639Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:19.762Z"
 price:
   current: null
   currency: EUR

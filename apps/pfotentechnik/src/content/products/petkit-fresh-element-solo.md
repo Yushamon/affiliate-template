@@ -64,10 +64,10 @@ images:
     - src: ../../assets/images/products/petkit-fresh-element-solo/gallery-4.webp
       alt: PETKIT Fresh Element Solo an einem Futterplatz für eine Katze
 price:
-  current: 60.99
+  current: 51.4
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:59.894Z"
+  checkedAt: "2026-12-07T11:46:32.215Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -82,7 +82,7 @@ rating: 4
 score: 81
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:59.894Z"
+priceUpdated: "2026-12-07T11:46:32.215Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -399,10 +399,10 @@ metadata:
 decisionFacts:
   - label: "Krokettengröße Trockenfutter"
     value: "höchstens 12 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Krokettengröße gefriergetrocknet"
     value: "aktuelle Produktseite nennt höchstens 9 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus."
   - label: "Kapazität"
     value: "3 Liter beziehungsweise 12 Cups"
     consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."

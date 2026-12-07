@@ -1,0 +1,4670 @@
+[
+  {
+    "file": "enabot-rola-pettracker.md",
+    "slug": "enabot-rola-pettracker",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog",
+        "cat"
+      ],
+      "minimumPetWeightKg": 4,
+      "deviceWeightGrams": 70,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "other",
+      "batteryMaxDays": 5,
+      "batteryCondition": "Herstellerwert; Kamera und Funknutzung können verkürzen",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Abmessungen",
+        "value": "62 × 37,5 × 27,1 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "70 g"
+      },
+      {
+        "label": "Herstellerempfehlung",
+        "value": "Hunde und Katzen ab 4 kg"
+      },
+      {
+        "label": "Akku",
+        "value": "1500 mAh; 3 bis 5 Tage laut Hersteller"
+      },
+      {
+        "label": "Kamera",
+        "value": "480p, 89,8° Sichtfeld, Sechsachsen-Stabilisierung"
+      },
+      {
+        "label": "Nachtsicht",
+        "value": "Nicht unterstützt"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS + AGPS, ergänzend LBS sowie Ton-/Licht-/Bildpositionierung"
+      },
+      {
+        "label": "Funk",
+        "value": "2,4-GHz-WLAN, Bluetooth 4.2, Nano-SIM"
+      },
+      {
+        "label": "Speicher",
+        "value": "32 GB ROM, 1 GB RAM; MP4"
+      },
+      {
+        "label": "Übertragung",
+        "value": "Nano-SIM/Mobilfunk zur ROLA-App; 2,4-GHz-WLAN und Bluetooth 4.2 für Gerätefunktionen"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzangabe; abhängig von unterstützter Mobilfunk-, Satelliten- und Dienstabdeckung"
+      },
+      {
+        "label": "Abo",
+        "value": "Nano-SIM und Mobilfunkdienst erforderlich; konkreten Tarif vor Kauf prüfen"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde und Katzen ab 4 kg laut Hersteller; 70-g-Komfort individuell prüfen"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Halsbandbefestigung; sicheren Sitz und Scheuern unter Aufsicht prüfen"
+      },
+      {
+        "label": "App",
+        "value": "ROLA-App für iOS und Android laut Hersteller"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 4.2"
+      },
+      {
+        "label": "Material",
+        "value": "Nicht ausgewiesen"
+      },
+      {
+        "label": "Temperaturschutz",
+        "value": "Warnung über 45 °C; Kamera ab über 55 °C aus, bis unter 40 °C erreicht sind; Tracker bleibt laut FAQ aktiv"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "Keine IP-Schutzklasse dokumentiert"
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akku",
+        "value": "1500 mAh; 3 bis 5 Tage laut Hersteller",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Nano-SIM und Mobilfunkdienst erforderlich; konkreten Tarif vor Kauf prüfen",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Herstellerempfehlung",
+        "value": "Hunde und Katzen ab 4 kg",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Funk",
+        "value": "2,4-GHz-WLAN, Bluetooth 4.2, Nano-SIM",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS + AGPS, ergänzend LBS sowie Ton-/Licht-/Bildpositionierung",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "70 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Abmessungen",
+        "value": "62 × 37,5 × 27,1 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Nachtsicht",
+        "value": "Nicht unterstützt",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Speicher",
+        "value": "32 GB ROM, 1 GB RAM; MP4",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "App",
+        "value": "ROLA-App für iOS und Android laut Hersteller",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 4.2",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Material",
+        "value": "Nicht ausgewiesen",
+        "code": "UNKNOWN_VALUE"
+      },
+      {
+        "label": "Temperaturschutz",
+        "value": "Warnung über 45 °C; Kamera ab über 55 °C aus, bis unter 40 °C erreicht sind; Tracker bleibt laut FAQ aktiv",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "Keine IP-Schutzklasse dokumentiert",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde und Katzen ab 4 kg laut Hersteller; 70-g-Komfort individuell prüfen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Halsbandbefestigung; sicheren Sitz und Scheuern unter Aufsicht prüfen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Übertragung",
+        "value": "Nano-SIM/Mobilfunk zur ROLA-App; 2,4-GHz-WLAN und Bluetooth 4.2 für Gerätefunktionen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzangabe; abhängig von unterstützter Mobilfunk-, Satelliten- und Dienstabdeckung",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Kamera",
+        "value": "480p, 89,8° Sichtfeld, Sechsachsen-Stabilisierung",
+        "code": "LOWER_PRIORITY",
+        "topic": "visual"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "external-cellular",
+      "serviceModel": "subscription",
+      "provider": "Mobilfunkanbieter nach Wahl",
+      "researchedAt": "2026-09-02",
+      "source": "https://de.store.enabot.com/products/rola-pettracker-gps-tracker-for-pets",
+      "additionalCostNote": "Eine Nano-SIM und ein passender Mobilfunktarif sind erforderlich; Enabot veröffentlicht dafür keinen eigenen Deutschlandtarif.",
+      "plans": []
+    },
+    "comparisonData": {
+      "version": 1,
+      "custom": {
+        "einsatzgebiet": "Ortung plus Live-Bild",
+        "hundegroesse": "Ab 4 kg; 70 g Komfort prüfen",
+        "ortung": "GPS + AGPS/LBS",
+        "abo": "Nano-SIM/Mobilfunkdienst erforderlich; Tarif prüfen",
+        "gewicht": "70 g",
+        "mindestgewicht": "4 kg",
+        "kamera": "480p; 89,8°",
+        "nachtsicht": "Nein",
+        "akkulaufzeit": "3-5 Tage laut Hersteller",
+        "geofencing": "50-150 m",
+        "audio": "Zwei-Wege-Audio",
+        "groesse": "62 × 37,5 × 27,1 mm"
+      }
+    }
+  },
+  {
+    "file": "garmin-alpha-t-20.md",
+    "slug": "garmin-alpha-t-20",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "deviceWeightGrams": 238,
+      "weightBasis": "device",
+      "subscriptionRequired": false,
+      "includedServiceMonths": 0,
+      "transmission": "vhf",
+      "batteryMaxDays": 3,
+      "batteryCondition": "bis zu 68 Stunden mit Standardakku; bis zu 136 Stunden mit optionalem erweitertem Akkuteil",
+      "waterproofRating": "1 ATM",
+      "liveTracking": true,
+      "virtualFence": false,
+      "activityTracking": false,
+      "attachmentType": "collar"
+    },
+    "specs": [
+      {
+        "label": "Übertragung",
+        "value": "VHF-Direktübertragung an ein kompatibles Garmin-Alpha-Handgerät"
+      },
+      {
+        "label": "Produkttyp",
+        "value": "GPS-Hundehalsbandgerät mit VHF-Direktübertragung"
+      },
+      {
+        "label": "Deutsche Ausführung",
+        "value": "Alpha T 20 K, Garmin-Teilenummer 010-02447-05"
+      },
+      {
+        "label": "Ortung",
+        "value": "Satellitenposition am Hund, Übertragung per VHF an kompatibles Handgerät"
+      },
+      {
+        "label": "Reichweite",
+        "value": "bis zu 14,48 km laut Garmin; kein garantierter Praxiswert"
+      },
+      {
+        "label": "Aktualisierungsraten",
+        "value": "2,5 Sekunden, 5 Sekunden, 10 Sekunden, 2 Minuten und dynamisch"
+      },
+      {
+        "label": "Dynamische Aktualisierung",
+        "value": "passt das Sendeintervall an Bewegung, Stillstand oder Ruhephase an"
+      },
+      {
+        "label": "Abo",
+        "value": "für die VHF-Hundeortung nicht erforderlich"
+      },
+      {
+        "label": "Benötigtes Zusatzgerät",
+        "value": "kompatibles Garmin-Alpha-Handgerät; nicht im Halsbandgerät enthalten"
+      },
+      {
+        "label": "Smartphone-App",
+        "value": "kein eigenständiger Smartphone-Tracker; optionale App-Funktionen hängen vom verwendeten Handgerät ab"
+      },
+      {
+        "label": "WLAN",
+        "value": "für automatische Softwareupdates; nicht für die Ortungsübertragung"
+      },
+      {
+        "label": "ANT",
+        "value": "bis zu 10 m laut Hersteller"
+      },
+      {
+        "label": "Akkutyp",
+        "value": "wiederaufladbarer, austauschbarer Lithium-Ionen-Akku"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "bis zu 68 Stunden mit Standardakku"
+      },
+      {
+        "label": "Optionale Akkulaufzeit",
+        "value": "bis zu 136 Stunden mit erweitertem Akkuteil"
+      },
+      {
+        "label": "Bakenlicht",
+        "value": "mehrfarbige LEDs, über kompatibles Handgerät aktivierbar"
+      },
+      {
+        "label": "Trainingsfunktion",
+        "value": "Nein; das T 20 ist ein reines Ortungshalsband"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "1 ATM; widersteht laut Garmin einem Druck entsprechend 10 m Wassertiefe"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-20 °C bis 60 °C"
+      },
+      {
+        "label": "Ladetemperatur",
+        "value": "0 °C bis 40 °C"
+      },
+      {
+        "label": "Gerätemaße",
+        "value": "ca. 8,1 × 4,6 × 3,6 cm"
+      },
+      {
+        "label": "Gerätegewicht",
+        "value": "ca. 238 g ohne Halsband; je nach Band und Ausführung höher"
+      },
+      {
+        "label": "Halsbandbreite",
+        "value": "ca. 25,4 mm; kleinere Flexbänder separat verfügbar"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "vor allem mittelgroße und große Jagd-, Such- und Arbeitshunde"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Flexband, VHF-Antenne, GPS-Antenne, Ladeanschlüsse, Akkuabdeckung und Dichtflächen regelmäßig kontrollieren. Gerät nach Nässe reinigen und trocknen; keine aggressiven Chemikalien oder noch feuchte Floh- und Zeckenmittel an Band oder Gehäuse bringen."
+      },
+      {
+        "label": "Kapazität",
+        "value": "Ein Hundehalsbandgerät; Anzahl gleichzeitig verfolgbarer Hunde vom Handgerät abhängig"
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "für die VHF-Hundeortung nicht erforderlich",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "Smartphone-App",
+        "value": "kein eigenständiger Smartphone-Tracker; optionale App-Funktionen hängen vom verwendeten Handgerät ab",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akkutyp",
+        "value": "wiederaufladbarer, austauschbarer Lithium-Ionen-Akku",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "bis zu 68 Stunden mit Standardakku",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Optionale Akkulaufzeit",
+        "value": "bis zu 136 Stunden mit erweitertem Akkuteil",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "1 ATM; widersteht laut Garmin einem Druck entsprechend 10 m Wassertiefe",
+        "consequence": "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkulaufzeit / Optionale Akkulaufzeit",
+        "value": "bis zu 68 Stunden mit Standardakku · bis zu 136 Stunden mit erweitertem Akkuteil",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "für die VHF-Hundeortung nicht erforderlich",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "vor allem mittelgroße und große Jagd-, Such- und Arbeitshunde",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "VHF-Direktübertragung an ein kompatibles Garmin-Alpha-Handgerät",
+        "consequence": "Die dokumentierte Funkverbindung setzt die passende Gegenstelle und deren Reichweite voraus; eine Smartphone-Ortung über Mobilfunk ist damit nicht zugesichert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "Satellitenposition am Hund, Übertragung per VHF an kompatibles Handgerät",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gerätegewicht",
+        "value": "ca. 238 g ohne Halsband; je nach Band und Ausführung höher",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Produkttyp",
+        "value": "GPS-Hundehalsbandgerät mit VHF-Direktübertragung",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Deutsche Ausführung",
+        "value": "Alpha T 20 K, Garmin-Teilenummer 010-02447-05",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Smartphone-App",
+        "value": "kein eigenständiger Smartphone-Tracker; optionale App-Funktionen hängen vom verwendeten Handgerät ab",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "für automatische Softwareupdates; nicht für die Ortungsübertragung",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "ANT",
+        "value": "bis zu 10 m laut Hersteller",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkutyp",
+        "value": "wiederaufladbarer, austauschbarer Lithium-Ionen-Akku",
+        "code": "UNSUPPORTED_BATTERY"
+      },
+      {
+        "label": "Bakenlicht",
+        "value": "mehrfarbige LEDs, über kompatibles Handgerät aktivierbar",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Trainingsfunktion",
+        "value": "Nein; das T 20 ist ein reines Ortungshalsband",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "1 ATM; widersteht laut Garmin einem Druck entsprechend 10 m Wassertiefe",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-20 °C bis 60 °C",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Ladetemperatur",
+        "value": "0 °C bis 40 °C",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Gerätemaße",
+        "value": "ca. 8,1 × 4,6 × 3,6 cm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Halsbandbreite",
+        "value": "ca. 25,4 mm; kleinere Flexbänder separat verfügbar",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Kapazität",
+        "value": "Ein Hundehalsbandgerät; Anzahl gleichzeitig verfolgbarer Hunde vom Handgerät abhängig",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Optionale Akkulaufzeit",
+        "value": "bis zu 136 Stunden mit erweitertem Akkuteil",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Reichweite",
+        "value": "bis zu 14,48 km laut Garmin; kein garantierter Praxiswert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Benötigtes Zusatzgerät",
+        "value": "kompatibles Garmin-Alpha-Handgerät; nicht im Halsbandgerät enthalten",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Aktualisierungsraten",
+        "value": "2,5 Sekunden, 5 Sekunden, 10 Sekunden, 2 Minuten und dynamisch",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Dynamische Aktualisierung",
+        "value": "passt das Sendeintervall an Bewegung, Stillstand oder Ruhephase an",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Flexband, VHF-Antenne, GPS-Antenne, Ladeanschlüsse, Akkuabdeckung und Dichtflächen regelmäßig kontrollieren. Gerät nach Nässe reinigen und trocknen; keine aggressiven Chemikalien oder noch feuchte Floh- und Zeckenmittel an Band oder Gehäuse bringen.",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      }
+    ],
+    "subscription": {
+      "status": "no-subscription",
+      "requiredForCoreFunction": false,
+      "serviceType": "non-cellular",
+      "serviceModel": "none",
+      "provider": "Garmin",
+      "researchedAt": "2026-09-02",
+      "source": "https://www.garmin.com/de-DE/p/714362",
+      "additionalCostNote": "Die VHF-Ortung benötigt kein Mobilfunkabo, aber ein kompatibles Garmin-Alpha-Handgerät als separate Hardware.",
+      "plans": []
+    },
+    "comparisonData": {
+      "version": 1,
+      "gps": {
+        "animal": [
+          "dog"
+        ],
+        "deviceWeightGrams": 238,
+        "subscriptionRequired": false,
+        "transmission": "vhf",
+        "batteryMaxDays": 3,
+        "waterproofRating": "1 ATM",
+        "liveTracking": true,
+        "virtualFence": false,
+        "activityTracking": false
+      },
+      "general": {
+        "animal": [
+          "dog"
+        ],
+        "petSize": [
+          "medium",
+          "large"
+        ],
+        "foodType": [],
+        "priceTier": "premium"
+      },
+      "editorial": {
+        "rating": 4,
+        "score": 81,
+        "priceCategory": "premium",
+        "productStatus": "active"
+      },
+      "custom": {
+        "einsatzgebiet": "Jagd und Arbeit",
+        "hundegroesse": "Mittelgroße bis große Hunde",
+        "ortung": "GPS und VHF",
+        "abo": false,
+        "ubertragung": "VHF-Direktübertragung an ein kompatibles Garmin-Alpha-Handgerät",
+        "produkttyp": "GPS-Hundehalsbandgerät mit VHF-Direktübertragung",
+        "deutsche_ausfuhrung": "Alpha T 20 K, Garmin-Teilenummer 010-02447-05",
+        "reichweite": "bis zu 14,48 km laut Garmin; kein garantierter Praxiswert",
+        "aktualisierungsraten": "2,5 Sekunden, 5 Sekunden, 10 Sekunden, 2 Minuten und dynamisch",
+        "dynamische_aktualisierung": "passt das Sendeintervall an Bewegung, Stillstand oder Ruhephase an",
+        "benotigtes_zusatzgerat": "kompatibles Garmin-Alpha-Handgerät; nicht im Halsbandgerät enthalten",
+        "smartphone_app": "kein eigenständiger Smartphone-Tracker; optionale App-Funktionen hängen vom verwendeten Handgerät ab",
+        "wlan": "für automatische Softwareupdates; nicht für die Ortungsübertragung",
+        "ant": "bis zu 10 m laut Hersteller",
+        "akkutyp": "wiederaufladbarer, austauschbarer Lithium-Ionen-Akku",
+        "akkulaufzeit": "bis zu 68 Stunden mit Standardakku",
+        "optionale_akkulaufzeit": "bis zu 136 Stunden mit erweitertem Akkuteil",
+        "bakenlicht": "mehrfarbige LEDs, über kompatibles Handgerät aktivierbar",
+        "trainingsfunktion": "Nein; das T 20 ist ein reines Ortungshalsband",
+        "wasserschutz": "1 ATM; widersteht laut Garmin einem Druck entsprechend 10 m Wassertiefe",
+        "betriebstemperatur": "-20 °C bis 60 °C",
+        "ladetemperatur": "0 °C bis 40 °C",
+        "geratemasse": "ca. 8,1 × 4,6 × 3,6 cm",
+        "gerategewicht": "ca. 238 g ohne Halsband; je nach Band und Ausführung höher",
+        "halsbandbreite": "ca. 25,4 mm; kleinere Flexbänder separat verfügbar",
+        "geeignet_fur": "vor allem mittelgroße und große Jagd-, Such- und Arbeitshunde",
+        "reinigung": "Flexband, VHF-Antenne, GPS-Antenne, Ladeanschlüsse, Akkuabdeckung und Dichtflächen regelmäßig kontrollieren. Gerät nach Nässe reinigen und trocknen; keine aggressiven Chemikalien oder noch feuchte Floh- und Zeckenmittel an Band oder Gehäuse bringen.",
+        "kapazitat": "Ein Hundehalsbandgerät; Anzahl gleichzeitig verfolgbarer Hunde vom Handgerät abhängig"
+      }
+    }
+  },
+  {
+    "file": "garmin-alpha-tt-25.md",
+    "slug": "garmin-alpha-tt-25",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "deviceWeightGrams": 253,
+      "weightBasis": "device",
+      "subscriptionRequired": false,
+      "includedServiceMonths": 0,
+      "transmission": "vhf",
+      "batteryMaxDays": 3,
+      "batteryCondition": "abhängig vom Aktualisierungsintervall",
+      "waterproofRating": "1 ATM",
+      "liveTracking": true,
+      "virtualFence": false,
+      "activityTracking": false,
+      "attachmentType": "collar"
+    },
+    "specs": [
+      {
+        "label": "Ortung",
+        "value": "GPS-Hundehalsbandgerät"
+      },
+      {
+        "label": "Übertragung",
+        "value": "VHF-Funk direkt zum kompatiblen Alpha-Handgerät"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Bis zu 14,48 km VHF-Funkreichweite laut Hersteller"
+      },
+      {
+        "label": "Abo",
+        "value": "Für die VHF-Hundeortung nicht erforderlich"
+      },
+      {
+        "label": "App",
+        "value": "Nur indirekt über kompatibles Alpha-Handgerät; Kernbetrieb am Handgerät"
+      },
+      {
+        "label": "WLAN",
+        "value": "Für Geräteeinrichtung und Updates"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "ANT-Reichweite bis 10 m; kein Smartphone-Bluetooth-Tracker"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 68 Stunden; optional bis zu 136 Stunden"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Austauschbarer Lithium-Ionen-Akku"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "1 ATM"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "Nicht im offiziellen Handbuch ausgewiesen"
+      },
+      {
+        "label": "Gewicht",
+        "value": "Nicht im offiziellen Handbuch ausgewiesen"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Jagd- und Arbeitshunde; nicht für Katzen"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Flexibles Hundehalsband"
+      },
+      {
+        "label": "Material",
+        "value": "Genaue Werkstoffe nicht ausgewiesen"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Band, Antenne, Akku und Kontaktpunkte nach Garmin-Anleitung kontrollieren."
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "Für die VHF-Hundeortung nicht erforderlich",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 68 Stunden; optional bis zu 136 Stunden",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Austauschbarer Lithium-Ionen-Akku",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "1 ATM",
+        "consequence": "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
+      },
+      {
+        "label": "Abmessungen",
+        "value": "Nicht im offiziellen Handbuch ausgewiesen",
+        "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+      },
+      {
+        "label": "Gewicht",
+        "value": "Nicht im offiziellen Handbuch ausgewiesen",
+        "consequence": "Das Gewicht beeinflusst je nach Produkt Tragekomfort, Standfestigkeit oder Handhabung."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 68 Stunden; optional bis zu 136 Stunden",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Für die VHF-Hundeortung nicht erforderlich",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Jagd- und Arbeitshunde; nicht für Katzen",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "VHF-Funk direkt zum kompatiblen Alpha-Handgerät",
+        "consequence": "Die dokumentierte Funkverbindung setzt die passende Gegenstelle und deren Reichweite voraus; eine Smartphone-Ortung über Mobilfunk ist damit nicht zugesichert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS-Hundehalsbandgerät",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Band, Antenne, Akku und Kontaktpunkte nach Garmin-Anleitung kontrollieren.",
+        "consequence": "Plane die Reinigung nach den freigegebenen Bauteilen; eine Spülmaschinenfreigabe einzelner Teile gilt nicht automatisch für Elektronik, Pumpe oder das gesamte Gerät.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "App",
+        "value": "Nur indirekt über kompatibles Alpha-Handgerät; Kernbetrieb am Handgerät",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "Für Geräteeinrichtung und Updates",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "ANT-Reichweite bis 10 m; kein Smartphone-Bluetooth-Tracker",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Austauschbarer Lithium-Ionen-Akku",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "1 ATM",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "Nicht im offiziellen Handbuch ausgewiesen",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Gewicht",
+        "value": "Nicht im offiziellen Handbuch ausgewiesen",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Material",
+        "value": "Genaue Werkstoffe nicht ausgewiesen",
+        "code": "UNKNOWN_VALUE"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Flexibles Hundehalsband",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Bis zu 14,48 km VHF-Funkreichweite laut Hersteller",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      }
+    ],
+    "subscription": {
+      "status": "no-subscription",
+      "requiredForCoreFunction": false,
+      "serviceType": "non-cellular",
+      "serviceModel": "none",
+      "provider": "Garmin",
+      "researchedAt": "2026-09-02",
+      "source": "https://www.garmin.com/en-US/p/714439/",
+      "additionalCostNote": "Die VHF-Ortung benötigt kein Mobilfunkabo, aber ein kompatibles Garmin-Alpha-Handgerät als separate Hardware.",
+      "plans": []
+    },
+    "comparisonData": {
+      "gps": {
+        "animal": [
+          "dog"
+        ],
+        "deviceWeightGrams": 253,
+        "subscriptionRequired": false,
+        "transmission": "vhf",
+        "batteryMaxDays": 3,
+        "waterproofRating": "1 ATM",
+        "liveTracking": true,
+        "virtualFence": false,
+        "activityTracking": false
+      },
+      "general": {
+        "animal": [
+          "dog",
+          "cat"
+        ],
+        "petSize": [
+          "small"
+        ],
+        "foodType": [],
+        "priceTier": "premium"
+      },
+      "editorial": {
+        "rating": 3.9,
+        "score": 78,
+        "priceCategory": "premium",
+        "productStatus": "active"
+      },
+      "custom": {
+        "ortung": "GPS-Hundehalsbandgerät",
+        "ubertragung": "VHF-Funk direkt zum kompatiblen Alpha-Handgerät",
+        "reichweite": "Bis zu 14,48 km VHF-Funkreichweite laut Hersteller",
+        "abo": "Für die VHF-Hundeortung nicht erforderlich",
+        "app": "Nur indirekt über kompatibles Alpha-Handgerät; Kernbetrieb am Handgerät",
+        "wlan": "Für Geräteeinrichtung und Updates",
+        "bluetooth": "ANT-Reichweite bis 10 m; kein Smartphone-Bluetooth-Tracker",
+        "akkulaufzeit": "Bis zu 68 Stunden; optional bis zu 136 Stunden",
+        "stromversorgung": "Austauschbarer Lithium-Ionen-Akku",
+        "wasserschutz": "1 ATM",
+        "abmessungen": "Nicht im offiziellen Handbuch ausgewiesen",
+        "gewicht": "Nicht im offiziellen Handbuch ausgewiesen",
+        "geeignet_fur": "Jagd- und Arbeitshunde; nicht für Katzen",
+        "befestigung": "Flexibles Hundehalsband",
+        "material": "Genaue Werkstoffe nicht ausgewiesen",
+        "reinigung": "Band, Antenne, Akku und Kontaktpunkte nach Garmin-Anleitung kontrollieren."
+      }
+    }
+  },
+  {
+    "file": "invoxia-biotracker-2026.md",
+    "slug": "invoxia-biotracker-2026",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "deviceWeightGrams": 37,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 12,
+      "transmission": "lte",
+      "batteryMaxDays": 15,
+      "batteryCondition": "Herstellermaximum; abhängig von Netz, GPS und Nutzung",
+      "waterproofRating": "IP67",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Ortung",
+        "value": "GPS; 1-Sekunden-Live-Tracking im Max-GPS-Tarif"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE-M und Bluetooth 5.3"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Mobilfunkabhängig; keine garantierte Distanz"
+      },
+      {
+        "label": "Abo",
+        "value": "Max GPS für Fern-GPS, Live-Tracking und Geofences erforderlich; Tarifumfang aktuell prüfen"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 15 Tage laut Hersteller; nutzungs- und netzabhängig"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Wiederaufladbarer Akku; volle Ladung laut Hersteller bis zu zwei Stunden"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde; Passform von Tracker und Befestigung prüfen"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Halsband-Clip"
+      },
+      {
+        "label": "Gewicht",
+        "value": "37 g"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP67"
+      },
+      {
+        "label": "App",
+        "value": "Ortung, Aktivität, Schlaf sowie Herz- und Atemfrequenztrends; keine Diagnose"
+      },
+      {
+        "label": "WLAN",
+        "value": "Wi-Fi/WPS unterstützt"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.3 (BLE)"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "59 × 30 × 23 mm"
+      },
+      {
+        "label": "Material",
+        "value": "PC-LN2250 (Polycarbonat) und eloxiertes Aluminium"
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 15 Tage laut Hersteller; nutzungs- und netzabhängig",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Max GPS für Fern-GPS, Live-Tracking und Geofences erforderlich; Tarifumfang aktuell prüfen",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde; Passform von Tracker und Befestigung prüfen",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE-M und Bluetooth 5.3",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS; 1-Sekunden-Live-Tracking im Max-GPS-Tarif",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "37 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Stromversorgung",
+        "value": "Wiederaufladbarer Akku; volle Ladung laut Hersteller bis zu zwei Stunden",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "App",
+        "value": "Ortung, Aktivität, Schlaf sowie Herz- und Atemfrequenztrends; keine Diagnose",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "Wi-Fi/WPS unterstützt",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.3 (BLE)",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "59 × 30 × 23 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Material",
+        "value": "PC-LN2250 (Polycarbonat) und eloxiertes Aluminium",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Halsband-Clip",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Mobilfunkabhängig; keine garantierte Distanz",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP67",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "service-included",
+      "includedServiceMonths": 12,
+      "additionalCostNote": "Das bestätigte Amazon-Angebot enthält zwölf Monate Max GPS. Danach ist für Fern-GPS eine kostenpflichtige Verlängerung erforderlich; aktuellen Tarif prüfen.",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Invoxia",
+      "researchedAt": "2026-09-02",
+      "source": "https://invoxia-petcare.zendesk.com/hc/en-150/articles/9652732933533--What-are-the-subscription-plans-for-the-Minitailz-Biotracker-GPS-and-how-do-I-subscribe",
+      "freeFunctions": [
+        "Basisplan ohne Fern-GPS"
+      ],
+      "paidFunctions": [
+        "Fern-GPS",
+        "Live-Tracking",
+        "Sicherheitszonen"
+      ],
+      "plans": [
+        {
+          "name": "Max GPS monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 12.99,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 12.99,
+          "autoRenew": true
+        },
+        {
+          "name": "Max GPS jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 129.9,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 10.83,
+          "autoRenew": true,
+          "featured": true,
+          "notes": "Jahresbetrag im Voraus"
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "custom": {
+        "einsatzgebiet": "Gesundheits-/Aktivitätstracking plus GPS",
+        "hundegroesse": "Passform am Halsband prüfen",
+        "ortung": "GPS; 1-Sekunden-Live im Max-GPS-Tarif",
+        "abo": "Max GPS für Fernortung erforderlich",
+        "gewicht": "37 g",
+        "mindestgewicht": "Nicht separat ausgewiesen",
+        "kamera": "Nein",
+        "nachtsicht": "Nein",
+        "akkulaufzeit": "Bis 15 Tage Herstellerwert",
+        "geofencing": "Im Max-GPS-Tarif",
+        "audio": "Nein",
+        "groesse": "Nicht separat ausgewiesen"
+      }
+    }
+  },
+  {
+    "file": "mova-suretrack-pro.md",
+    "slug": "mova-suretrack-pro",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog",
+        "cat"
+      ],
+      "deviceWeightGrams": 36.4,
+      "subscriptionRequired": true,
+      "includedServiceMonths": 1,
+      "transmission": "lte",
+      "batteryMaxDays": 7,
+      "batteryCondition": "Hersteller-Maximalwert; abhängig von Live-Ortung und Empfang.",
+      "waterproofRating": "IP67",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment",
+      "minimumPetWeightKg": 3.5
+    },
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "SureTrack Pro"
+      },
+      {
+        "label": "Gewicht",
+        "value": "36,4 g laut Hersteller"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage im Energiesparmodus laut Hersteller"
+      },
+      {
+        "label": "Schutzklasse",
+        "value": "IP67"
+      },
+      {
+        "label": "Abo",
+        "value": "Für Mobilfunkortung erforderlich"
+      },
+      {
+        "label": "App",
+        "value": "MOVAhome"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Für Halsbänder bis 3 cm; Tiere ab 3,5 kg"
+      },
+      {
+        "label": "Abo-Kosten",
+        "value": "Herstellerseite: 96 EUR für 1 Jahr, 160 EUR für 2 Jahre, 220 EUR für 3 Jahre; bei Abschluss erneut prüfen."
+      }
+    ],
+    "decisionFacts": [],
+    "generated": [
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage im Energiesparmodus laut Hersteller",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo / Abo-Kosten",
+        "value": "Für Mobilfunkortung erforderlich · Herstellerseite: 96 EUR für 1 Jahr, 160 EUR für 2 Jahre, 220 EUR für 3 Jahre; bei Abschluss erneut prüfen.",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Für Halsbänder bis 3 cm; Tiere ab 3,5 kg",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "product-data"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "product-data"
+      },
+      {
+        "label": "Gewicht",
+        "value": "36,4 g laut Hersteller",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Modell",
+        "value": "SureTrack Pro",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "App",
+        "value": "MOVAhome",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Abo-Kosten",
+        "value": "Herstellerseite: 96 EUR für 1 Jahr, 160 EUR für 2 Jahre, 220 EUR für 3 Jahre; bei Abschluss erneut prüfen.",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "subscription"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde und Katzen ab 3.5 kg",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Schutzklasse",
+        "value": "IP67",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "MOVA",
+      "researchedAt": "2026-11-16",
+      "source": "https://de.mova.tech/products/suretrack-pro-gps-tiertracker",
+      "includedServiceMonths": 1,
+      "freeFunctions": [],
+      "paidFunctions": [
+        "Fern-GPS",
+        "Live-Ortung",
+        "Virtuelle Sicherheitszonen"
+      ],
+      "plans": [
+        {
+          "name": "Jahrestarif laut deutschem Shop",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 96,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 8,
+          "autoRenew": null,
+          "featured": true,
+          "notes": "Vor Vertragsabschluss aktuellen Preis und Verlängerung prüfen."
+        }
+      ],
+      "additionalCostNote": "Der deutsche Shop nennt einen ersten Gratismonat und 96 EUR für ein Jahr. Regionale Bedingungen und Verlängerung vor Abschluss prüfen."
+    }
+  },
+  {
+    "file": "paj-pet-finder-4g-mini.md",
+    "slug": "paj-pet-finder-4g-mini",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog",
+        "cat"
+      ],
+      "minimumPetWeightKg": 3,
+      "deviceWeightGrams": 33.1,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 27,
+      "transmission": "lte",
+      "batteryMaxDays": 10,
+      "batteryCondition": "bis zu 10 Tage im Energiesparmodus; etwa 1 bis 2 Tage bei kontinuierlichem Tracking",
+      "waterproofRating": "IP67",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Abo",
+        "value": "27 Monate Tracking enthalten; danach kostenpflichtiger PAJ-Tarif erforderlich"
+      },
+      {
+        "label": "Übertragung",
+        "value": "GPS-Position über 4G/LTE mit integriertem 2G-Fallback an App und Webportal"
+      },
+      {
+        "label": "Produkttyp",
+        "value": "GPS-Haustiertracker mit integrierter Mobilfunk-SIM"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS im Freien; ergänzende Bluetooth- und WLAN-Funktionen zur Nähe- und Energiesparlogik"
+      },
+      {
+        "label": "Mobilfunk",
+        "value": "4G/LTE mit integriertem 2G-Fallback laut Frequenzangaben"
+      },
+      {
+        "label": "Abdeckung",
+        "value": "Europa beziehungsweise mehr als 40 europäische Länder laut PAJ"
+      },
+      {
+        "label": "Reichweite",
+        "value": "keine feste Distanzgrenze innerhalb unterstützter Mobilfunkabdeckung"
+      },
+      {
+        "label": "GPS-Genauigkeit",
+        "value": "Herstellerangabe bis zu 5 m unter geeigneten Bedingungen"
+      },
+      {
+        "label": "Enthaltener Service",
+        "value": "3 Monate Premium plus anschließend 24 Monate Lite"
+      },
+      {
+        "label": "Enthaltener Gesamtzeitraum",
+        "value": "27 Monate"
+      },
+      {
+        "label": "Kosten danach",
+        "value": "Lite laut aktueller Herstellerangabe ab 2 € pro Monat bei jährlicher Zahlung"
+      },
+      {
+        "label": "Lite-Tarif",
+        "value": "Live-Tracking und Geozaun; Funktionsumfang geringer als Basic und Premium"
+      },
+      {
+        "label": "Premium-Tarif",
+        "value": "unter anderem 365 Tage Routenverlauf, priorisierter Support und Geräteaustausch während aktivem Premium-Abo"
+      },
+      {
+        "label": "App",
+        "value": "PAJ FINDER Portal für iOS und Android"
+      },
+      {
+        "label": "Webportal",
+        "value": "Ja"
+      },
+      {
+        "label": "Live-Tracking",
+        "value": "Ja"
+      },
+      {
+        "label": "Geozaun",
+        "value": "Ja"
+      },
+      {
+        "label": "Rückrufsignal",
+        "value": "Tracker kann per App ein akustisches Signal ausgeben"
+      },
+      {
+        "label": "Aktivität",
+        "value": "Schritte, Kalorien und aktive Minuten abhängig vom Tarif"
+      },
+      {
+        "label": "Standortfreigabe",
+        "value": "Live-Standort ohne zusätzliches Konto teilbar"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4-GHz-WLAN kann als Energiesparzone eingerichtet werden"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Näherkennung zum Smartphone und Energiesparunterstützung in Innenräumen"
+      },
+      {
+        "label": "Akku",
+        "value": "integrierter 700-mAh-Lithium-Polymer-Akku mit 3,7 V und 2,59 Wh"
+      },
+      {
+        "label": "Akkulaufzeit Energiesparmodus",
+        "value": "bis zu 10 Tage laut Hersteller"
+      },
+      {
+        "label": "Akkulaufzeit gemischte Nutzung",
+        "value": "aktuelle Detailangabe 4 bis 6 Tage"
+      },
+      {
+        "label": "Akkulaufzeit kontinuierliches Tracking",
+        "value": "aktuelle Detailangabe etwa 1 bis 2 Tage; FAQ nennt teils 1 bis 3 Tage"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP67, bis zu 1 m für maximal 30 Minuten"
+      },
+      {
+        "label": "Abmessungen ohne Halterung",
+        "value": "51 × 33,16 × 17 mm"
+      },
+      {
+        "label": "Abmessungen mit Halterung",
+        "value": "51 × 41,16 × 17 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "33,1 g"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-20 °C bis 75 °C laut Hersteller"
+      },
+      {
+        "label": "Befestigung",
+        "value": "drei Gummi-Halsbandbefestigungen im aktuellen Hersteller-Lieferumfang"
+      },
+      {
+        "label": "Geeignet für Hunde",
+        "value": "laut Hauptproduktseite ab 3 kg"
+      },
+      {
+        "label": "Geeignet für Katzen",
+        "value": "PAJ nennt in einem redaktionellen Hinweis mindestens etwa 4 kg; Passform individuell prüfen"
+      },
+      {
+        "label": "Zusätzliches Licht",
+        "value": "PAJ LIGHT Mini mit 8 Modi und 7 Farben im aktuellen Herstellerangebot enthalten"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Halterung, Gummibänder, Gehäuse, Ladeanschluss und Dichtflächen regelmäßig prüfen. Tracker nach Salzwasser, Schmutz oder starkem Regen reinigen und trocknen. Vor längeren Ausflügen vollständig laden und Mobilfunkabdeckung sowie Geozaun testen."
+      },
+      {
+        "label": "Kapazität",
+        "value": "27 Monate Tracking enthalten"
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "27 Monate Tracking enthalten; danach kostenpflichtiger PAJ-Tarif erforderlich",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4-GHz-WLAN kann als Energiesparzone eingerichtet werden",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akku",
+        "value": "integrierter 700-mAh-Lithium-Polymer-Akku mit 3,7 V und 2,59 Wh",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Akkulaufzeit Energiesparmodus",
+        "value": "bis zu 10 Tage laut Hersteller",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Akkulaufzeit gemischte Nutzung",
+        "value": "aktuelle Detailangabe 4 bis 6 Tage",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      },
+      {
+        "label": "Akkulaufzeit kontinuierliches Tracking",
+        "value": "aktuelle Detailangabe etwa 1 bis 2 Tage; FAQ nennt teils 1 bis 3 Tage",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akku / Akkulaufzeit Energiesparmodus / Akkulaufzeit gemischte Nutzung / Akkulaufzeit kontinuierliches Tracking",
+        "value": "integrierter 700-mAh-Lithium-Polymer-Akku mit 3,7 V und 2,59 Wh · bis zu 10 Tage laut Hersteller · aktuelle Detailangabe 4 bis 6 Tage · aktuelle Detailangabe etwa 1 bis 2 Tage; FAQ nennt teils 1 bis 3 Tage",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo / Enthaltener Service / Kosten danach",
+        "value": "27 Monate Tracking enthalten; danach kostenpflichtiger PAJ-Tarif erforderlich · 3 Monate Premium plus anschließend 24 Monate Lite · Lite laut aktueller Herstellerangabe ab 2 € pro Monat bei jährlicher Zahlung",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Befestigung",
+        "value": "drei Gummi-Halsbandbefestigungen im aktuellen Hersteller-Lieferumfang",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "GPS-Position über 4G/LTE mit integriertem 2G-Fallback an App und Webportal",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS im Freien; ergänzende Bluetooth- und WLAN-Funktionen zur Nähe- und Energiesparlogik",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "33,1 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Produkttyp",
+        "value": "GPS-Haustiertracker mit integrierter Mobilfunk-SIM",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "GPS-Genauigkeit",
+        "value": "Herstellerangabe bis zu 5 m unter geeigneten Bedingungen",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Lite-Tarif",
+        "value": "Live-Tracking und Geozaun; Funktionsumfang geringer als Basic und Premium",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Premium-Tarif",
+        "value": "unter anderem 365 Tage Routenverlauf, priorisierter Support und Geräteaustausch während aktivem Premium-Abo",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "App",
+        "value": "PAJ FINDER Portal für iOS und Android",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Webportal",
+        "value": "Ja",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Rückrufsignal",
+        "value": "Tracker kann per App ein akustisches Signal ausgeben",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Aktivität",
+        "value": "Schritte, Kalorien und aktive Minuten abhängig vom Tarif",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Standortfreigabe",
+        "value": "Live-Standort ohne zusätzliches Konto teilbar",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4-GHz-WLAN kann als Energiesparzone eingerichtet werden",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Näherkennung zum Smartphone und Energiesparunterstützung in Innenräumen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Abmessungen ohne Halterung",
+        "value": "51 × 33,16 × 17 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Abmessungen mit Halterung",
+        "value": "51 × 41,16 × 17 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Betriebstemperatur",
+        "value": "-20 °C bis 75 °C laut Hersteller",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Zusätzliches Licht",
+        "value": "PAJ LIGHT Mini mit 8 Modi und 7 Farben im aktuellen Herstellerangebot enthalten",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Kapazität",
+        "value": "27 Monate Tracking enthalten",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkulaufzeit Energiesparmodus",
+        "value": "bis zu 10 Tage laut Hersteller",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Akkulaufzeit gemischte Nutzung",
+        "value": "aktuelle Detailangabe 4 bis 6 Tage",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Akkulaufzeit kontinuierliches Tracking",
+        "value": "aktuelle Detailangabe etwa 1 bis 2 Tage; FAQ nennt teils 1 bis 3 Tage",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Enthaltener Service",
+        "value": "3 Monate Premium plus anschließend 24 Monate Lite",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "subscription"
+      },
+      {
+        "label": "Enthaltener Gesamtzeitraum",
+        "value": "27 Monate",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "subscription"
+      },
+      {
+        "label": "Kosten danach",
+        "value": "Lite laut aktueller Herstellerangabe ab 2 € pro Monat bei jährlicher Zahlung",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "subscription"
+      },
+      {
+        "label": "Geeignet für Hunde",
+        "value": "laut Hauptproduktseite ab 3 kg",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Geeignet für Katzen",
+        "value": "PAJ nennt in einem redaktionellen Hinweis mindestens etwa 4 kg; Passform individuell prüfen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde und Katzen ab 3 kg",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Mobilfunk",
+        "value": "4G/LTE mit integriertem 2G-Fallback laut Frequenzangaben",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Abdeckung",
+        "value": "Europa beziehungsweise mehr als 40 europäische Länder laut PAJ",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Reichweite",
+        "value": "keine feste Distanzgrenze innerhalb unterstützter Mobilfunkabdeckung",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Tracking",
+        "value": "Ja",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Geozaun",
+        "value": "Ja",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Halterung, Gummibänder, Gehäuse, Ladeanschluss und Dichtflächen regelmäßig prüfen. Tracker nach Salzwasser, Schmutz oder starkem Regen reinigen und trocknen. Vor längeren Ausflügen vollständig laden und Mobilfunkabdeckung sowie Geozaun testen.",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP67, bis zu 1 m für maximal 30 Minuten",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "PAJ GPS",
+      "researchedAt": "2026-09-02",
+      "source": "https://www.paj-gps.de/store/pet-finder-4g-mini-katzen/",
+      "additionalCostNote": "Inklusivmonate hängen vom gekauften Paket ab und werden deshalb im Rechenbeispiel nicht pauschal abgezogen.",
+      "plans": [
+        {
+          "name": "Lite jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 36,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 3,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "Lite 2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 48,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 2,
+          "autoRenew": true
+        },
+        {
+          "name": "Basic monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 12,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 12,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 96,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 8,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "gps": {
+        "animal": [
+          "dog",
+          "cat"
+        ],
+        "minimumPetWeightKg": 3,
+        "deviceWeightGrams": 33.1,
+        "subscriptionRequired": true,
+        "transmission": "lte",
+        "batteryMaxDays": 10,
+        "waterproofRating": "IP67",
+        "liveTracking": true,
+        "virtualFence": true,
+        "activityTracking": true
+      },
+      "general": {
+        "animal": [
+          "dog",
+          "cat"
+        ],
+        "petSize": [
+          "small",
+          "medium",
+          "large"
+        ],
+        "foodType": [],
+        "priceTier": "midrange"
+      },
+      "editorial": {
+        "rating": 4.1,
+        "score": 82,
+        "priceCategory": "midrange",
+        "productStatus": "active"
+      },
+      "custom": {
+        "einsatzgebiet": "Alltag",
+        "hundegroesse": "Kleine bis mittelgroße Hunde",
+        "ortung": "GPS und Mobilfunk",
+        "abo": true,
+        "ubertragung": "GPS-Position über 4G/LTE mit integriertem 2G-Fallback an App und Webportal",
+        "produkttyp": "GPS-Haustiertracker mit integrierter Mobilfunk-SIM",
+        "mobilfunk": "4G/LTE mit integriertem 2G-Fallback laut Frequenzangaben",
+        "abdeckung": "Europa beziehungsweise mehr als 40 europäische Länder laut PAJ",
+        "reichweite": "keine feste Distanzgrenze innerhalb unterstützter Mobilfunkabdeckung",
+        "gps_genauigkeit": "Herstellerangabe bis zu 5 m unter geeigneten Bedingungen",
+        "enthaltener_service": "3 Monate Premium plus anschließend 24 Monate Lite",
+        "enthaltener_gesamtzeitraum": "27 Monate",
+        "kosten_danach": "Lite laut aktueller Herstellerangabe ab 2 € pro Monat bei jährlicher Zahlung",
+        "lite_tarif": "Live-Tracking und Geozaun; Funktionsumfang geringer als Basic und Premium",
+        "premium_tarif": "unter anderem 365 Tage Routenverlauf, priorisierter Support und Geräteaustausch während aktivem Premium-Abo",
+        "app": "PAJ FINDER Portal für iOS und Android",
+        "webportal": "Ja",
+        "live_tracking": "Ja",
+        "geozaun": "Ja",
+        "ruckrufsignal": "Tracker kann per App ein akustisches Signal ausgeben",
+        "aktivitat": "Schritte, Kalorien und aktive Minuten abhängig vom Tarif",
+        "standortfreigabe": "Live-Standort ohne zusätzliches Konto teilbar",
+        "wlan": "2,4-GHz-WLAN kann als Energiesparzone eingerichtet werden",
+        "bluetooth": "Näherkennung zum Smartphone und Energiesparunterstützung in Innenräumen",
+        "akku": "integrierter 700-mAh-Lithium-Polymer-Akku mit 3,7 V und 2,59 Wh",
+        "akkulaufzeit_energiesparmodus": "bis zu 10 Tage laut Hersteller",
+        "akkulaufzeit_gemischte_nutzung": "aktuelle Detailangabe 4 bis 6 Tage",
+        "akkulaufzeit_kontinuierliches_tracking": "aktuelle Detailangabe etwa 1 bis 2 Tage; FAQ nennt teils 1 bis 3 Tage",
+        "wasserschutz": "IP67, bis zu 1 m für maximal 30 Minuten",
+        "abmessungen_ohne_halterung": "51 × 33,16 × 17 mm",
+        "abmessungen_mit_halterung": "51 × 41,16 × 17 mm",
+        "gewicht": "33,1 g",
+        "betriebstemperatur": "-20 °C bis 75 °C laut Hersteller",
+        "befestigung": "drei Gummi-Halsbandbefestigungen im aktuellen Hersteller-Lieferumfang",
+        "geeignet_fur_hunde": "laut Hauptproduktseite ab 3 kg",
+        "geeignet_fur_katzen": "PAJ nennt in einem redaktionellen Hinweis mindestens etwa 4 kg; Passform individuell prüfen",
+        "zusatzliches_licht": "PAJ LIGHT Mini mit 8 Modi und 7 Farben im aktuellen Herstellerangebot enthalten",
+        "reinigung": "Halterung, Gummibänder, Gehäuse, Ladeanschluss und Dichtflächen regelmäßig prüfen. Tracker nach Salzwasser, Schmutz oder starkem Regen reinigen und trocknen. Vor längeren Ausflügen vollständig laden und Mobilfunkabdeckung sowie Geozaun testen.",
+        "kapazitat": "27 Monate Tracking enthalten"
+      }
+    }
+  },
+  {
+    "file": "pawfit-3.md",
+    "slug": "pawfit-3",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "minimumPetWeightKg": 3.5,
+      "deviceWeightGrams": 27,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 8,
+      "batteryCondition": "Herstellermaximum; abhängig von Ortung, Netz und Warnfunktionen",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Ortung",
+        "value": "GPS mit WLAN- und Bluetooth-Unterstützung"
+      },
+      {
+        "label": "Übertragung",
+        "value": "4G-LTE über eSIM"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Mobilfunkabhängig; unterstützte Länder vor Reise prüfen"
+      },
+      {
+        "label": "Abo",
+        "value": "Pawfit-Abonnement erforderlich"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu acht Tage laut Hersteller"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Wiederaufladbarer Akku"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde über 3,5 kg laut Hersteller"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Verriegelbare Halsbandbefestigung"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "1,89 × 1,3 × 0,55 Zoll, etwa 48 × 33 × 14 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "27 g"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68; Tauchtiefe ist Herstellerclaim"
+      },
+      {
+        "label": "App",
+        "value": "Pawfit App für iOS und Android; Ortung, Aktivität, Sicherheitszonen, Audio-ID und weitere Trackerfunktionen"
+      },
+      {
+        "label": "WLAN",
+        "value": "Wi-Fi wird zusammen mit GPS und Bluetooth zur Standortbestimmung beziehungsweise Ortungsunterstützung genutzt"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth unterstützt; Find Nearby nutzt Bluetooth zur Nahbereichsortung, Audio-ID-Updates benötigen beim Pawfit 3 eine Bluetooth-Verbindung"
+      }
+    ],
+    "generated": [
+      {
+        "label": "Abo",
+        "value": "Pawfit-Abonnement erforderlich",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde über 3,5 kg laut Hersteller",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "4G-LTE über eSIM",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS mit WLAN- und Bluetooth-Unterstützung",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "27 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68; Tauchtiefe ist Herstellerclaim",
+        "consequence": "Halte dich beim Kontakt mit Wasser an die konkrete IP-Angabe und die Reinigungsvorgaben; daraus folgt keine allgemeine Freigabe für Hochdruck oder Reinigungsmittel.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu acht Tage laut Hersteller",
+        "code": "UNSUPPORTED_BATTERY"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Wiederaufladbarer Akku",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "1,89 × 1,3 × 0,55 Zoll, etwa 48 × 33 × 14 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "App",
+        "value": "Pawfit App für iOS und Android; Ortung, Aktivität, Sicherheitszonen, Audio-ID und weitere Trackerfunktionen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "Wi-Fi wird zusammen mit GPS und Bluetooth zur Standortbestimmung beziehungsweise Ortungsunterstützung genutzt",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth unterstützt; Find Nearby nutzt Bluetooth zur Nahbereichsortung, Audio-ID-Updates benötigen beim Pawfit 3 eine Bluetooth-Verbindung",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Verriegelbare Halsbandbefestigung",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Mobilfunkabhängig; unterstützte Länder vor Reise prüfen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Pawfit",
+      "researchedAt": "2026-09-03",
+      "source": "https://www.pawfit.com/de-de/product/pawfit-3.html?locale=de",
+      "plans": [
+        {
+          "name": "Basic monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 6.59,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 6.59,
+          "autoRenew": true
+        },
+        {
+          "name": "Basic 6 Monate",
+          "billingPeriod": "term",
+          "commitmentMonths": 6,
+          "billingMode": "upfront",
+          "price": 27.54,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.59,
+          "autoRenew": true
+        },
+        {
+          "name": "Basic jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 49.08,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.09,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "Basic 2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 93.36,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 3.89,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 7.69,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 7.69,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium 6 Monate",
+          "billingPeriod": "term",
+          "commitmentMonths": 6,
+          "billingMode": "upfront",
+          "price": 33.54,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5.59,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 58.68,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.89,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium 2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 110.16,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.59,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "custom": {
+        "einsatzgebiet": "Audio-ID und Warnfunktionen",
+        "hundegroesse": "Hunde über 3,5 kg",
+        "ortung": "GPS, WLAN und Bluetooth",
+        "abo": "eSIM-Abonnement erforderlich",
+        "gewicht": "27 g",
+        "mindestgewicht": "3,5 kg",
+        "kamera": "Nein",
+        "nachtsicht": "Tracking-Licht, keine Kamera",
+        "akkulaufzeit": "Bis 8 Tage Herstellerwert",
+        "geofencing": "Sicherheitszonen",
+        "audio": "Audio-ID und Pawfit Voice",
+        "groesse": "ca. 48 × 33 × 14 mm"
+      }
+    }
+  },
+  {
+    "file": "prothelis-area-pets.md",
+    "slug": "prothelis-area-pets",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "deviceWeightGrams": 38,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "other",
+      "batteryMaxDays": 8,
+      "batteryCondition": "Herstellermaximum bei nutzungsabhängigen Ortungsintervallen",
+      "waterproofRating": "IP67",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": false,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Ortung",
+        "value": "GPS und GLONASS"
+      },
+      {
+        "label": "Übertragung",
+        "value": "GSM/GPRS/EDGE mit integrierter SIM"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Mobilfunkabhängig; laut Hersteller nahezu weltweit, regional prüfen"
+      },
+      {
+        "label": "Abo",
+        "value": "Servicepaket für integrierte SIM erforderlich; aktuelle Laufzeiten prüfen"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 8 Tage Nutzung, bis zu 30 Tage Standby laut aktuellem deutschen Shop; abhängig vom Intervall"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "950-mAh-LiPo-Akku"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Tiere mit passender Befestigung; hier als Hundetracker eingeordnet"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Halsbandbefestigung; Passform prüfen"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "64,3 × 29 × 25,7 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "38 g"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP67"
+      },
+      {
+        "label": "App",
+        "value": "Prothelis-App zur Ortung und Verwaltung des area Pets"
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 8 Tage Nutzung, bis zu 30 Tage Standby laut aktuellem deutschen Shop; abhängig vom Intervall",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Servicepaket für integrierte SIM erforderlich; aktuelle Laufzeiten prüfen",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Tiere mit passender Befestigung; hier als Hundetracker eingeordnet",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "GSM/GPRS/EDGE mit integrierter SIM",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS und GLONASS",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "38 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Stromversorgung",
+        "value": "950-mAh-LiPo-Akku",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "64,3 × 29 × 25,7 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "App",
+        "value": "Prothelis-App zur Ortung und Verwaltung des area Pets",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Halsbandbefestigung; Passform prüfen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Mobilfunkabhängig; laut Hersteller nahezu weltweit, regional prüfen",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP67",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription-or-prepaid",
+      "provider": "Prothelis",
+      "researchedAt": "2026-09-03",
+      "source": "https://shop.prothelis.de/servicegebuehren/",
+      "plans": [
+        {
+          "name": "Abo 12 Monate",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 12,
+          "billingMode": "recurring",
+          "price": 6.99,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 6.99,
+          "autoRenew": true
+        },
+        {
+          "name": "Abo 24 Monate",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 24,
+          "billingMode": "recurring",
+          "price": 5.99,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5.99,
+          "autoRenew": true
+        },
+        {
+          "name": "Prepaid 1 Monat",
+          "billingPeriod": "term",
+          "commitmentMonths": 1,
+          "billingMode": "prepaid",
+          "price": 8.49,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 8.49,
+          "autoRenew": false
+        },
+        {
+          "name": "Prepaid 12 Monate",
+          "billingPeriod": "term",
+          "commitmentMonths": 12,
+          "billingMode": "prepaid",
+          "price": 71.88,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5.99,
+          "autoRenew": false,
+          "featured": true
+        },
+        {
+          "name": "Prepaid 24 Monate",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "prepaid",
+          "price": 119.76,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.99,
+          "autoRenew": false
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "custom": {
+        "einsatzgebiet": "Geofence-Zeitpläne und deutsches Systemmodell",
+        "hundegroesse": "Befestigung und 38 g prüfen",
+        "ortung": "GPS + GLONASS",
+        "abo": "Servicepaket für integrierte SIM",
+        "gewicht": "38 g",
+        "mindestgewicht": "Nicht ausgewiesen",
+        "kamera": "Nein",
+        "nachtsicht": "Nein",
+        "akkulaufzeit": "Bis 8 Tage; bis 30 Tage Standby",
+        "geofencing": "Unbegrenzt und zeitplanbar laut Hersteller",
+        "audio": "Nein",
+        "groesse": "64,3 × 29 × 25,7 mm"
+      }
+    }
+  },
+  {
+    "file": "satellai-collar-go.md",
+    "slug": "satellai-collar-go",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "deviceWeightGrams": 49,
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 12.5,
+      "batteryCondition": "Hersteller-Maximalwert; abhängig von Live-Ortung und Empfang.",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Modell",
+        "value": "Collar Go, EU Carbon Black / M"
+      },
+      {
+        "label": "Gewicht",
+        "value": "49 g laut EU-Produktseite"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 12,5 Tage laut aktueller EU-Produktseite"
+      },
+      {
+        "label": "Schutzklasse",
+        "value": "IP68"
+      },
+      {
+        "label": "Abo",
+        "value": "Für Mobilfunkortung erforderlich"
+      },
+      {
+        "label": "App",
+        "value": "SATELLAI Go"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Carbon Black / M; Halsbandpassform vor Kauf prüfen"
+      }
+    ],
+    "decisionFacts": [],
+    "generated": [
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 12,5 Tage laut aktueller EU-Produktseite",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Für Mobilfunkortung erforderlich",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Carbon Black / M; Halsbandpassform vor Kauf prüfen",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "product-data"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "product-data"
+      },
+      {
+        "label": "Gewicht",
+        "value": "49 g laut EU-Produktseite",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Modell",
+        "value": "Collar Go, EU Carbon Black / M",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "App",
+        "value": "SATELLAI Go",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Schutzklasse",
+        "value": "IP68",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "SATELLAI",
+      "researchedAt": "2026-11-16",
+      "source": "https://global.satellai.com/en-eu/products/satellai-collar-go-smart-dog-gps-tracker?variant=53484972802332",
+      "includedServiceMonths": 0,
+      "freeFunctions": [],
+      "paidFunctions": [
+        "Fern-GPS",
+        "Live-Ortung",
+        "Virtuelle Sicherheitszonen"
+      ],
+      "plans": [],
+      "additionalCostNote": "Die offiziellen Seiten nennen uneinheitliche regionale Tarife. Deshalb ist hier kein konkreter Abopreis und keine daraus berechnete Gesamtsumme hinterlegt; EU-Tarif vor dem Kauf prüfen."
+    }
+  },
+  {
+    "file": "tractive-cat-6-mini.md",
+    "slug": "tractive-cat-6-mini",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "cat"
+      ],
+      "minimumPetWeightKg": 3,
+      "maximumPetWeightKg": 8,
+      "deviceWeightGrams": 32,
+      "weightBasis": "including-collar",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 7,
+      "batteryCondition": "bis zu 7 Tage mit Energiesparzone, bis zu 4 Tage ohne Energiesparzone; abhängig von Nutzung, GPS-Signal und Mobilfunkabdeckung",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "healthCapabilities": {
+        "activity": "supported",
+        "sleep": "supported",
+        "restingHeartRate": "supported",
+        "restingRespiratoryRate": "supported",
+        "scratching": "notApplicable",
+        "barking": "notApplicable",
+        "otherBehavior": [
+          "Territory für Katzen"
+        ],
+        "healthAlerts": "conditional",
+        "baselineDaysRequired": 7,
+        "medicalDeviceStatus": "wellnessOnly",
+        "sourceUrl": "https://help.tractive.com/hc/en-us/articles/360011024119-What-health-features-does-Tractive-track",
+        "sourceType": "support",
+        "verifiedAt": "2026-08-31"
+      },
+      "attachmentType": "safety-collar"
+    },
+    "specs": [
+      {
+        "label": "Laden",
+        "value": "Mit magnetischem Ladekabel; ungefähr zwei Stunden bis zur vollständigen Ladung laut Tractive"
+      },
+      {
+        "label": "Akkutechnik und Austausch",
+        "value": "Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, GLONASS und Galileo"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE/4G (Cat 1 bis)"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; unterstützte Mobilfunkabdeckung erforderlich"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein Abo pro Tracker"
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS 17 oder neuer"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz b/g/n für Energiesparzonen"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.0"
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "450 mAh"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage mit Energiesparzone; bis zu 4 Tage ohne Energiesparzone"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "95 × 20 × 13 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "32 g inklusive Halsband"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Katzen von 3 bis 8 kg"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Integriertes Sicherheitshalsband für 19 bis 22,9 cm Halsumfang"
+      },
+      {
+        "label": "Zusatzfunktionen",
+        "value": "Signalton und LED-Licht"
+      },
+      {
+        "label": "Material",
+        "value": "Nicht vom Hersteller konkret ausgewiesen"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Passform und Sicherheitsverschluss regelmäßig kontrollieren, das Halsband nach starker Belastung prüfen und den Akku vor längerem Freigang ausreichend laden."
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein Abo pro Tracker",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS 17 oder neuer",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "450 mAh",
+        "consequence": "Die Kapazität allein bestimmt keine Laufzeit; Live-Ortung und Empfang beeinflussen den Verbrauch."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage mit Energiesparzone; bis zu 4 Tage ohne Energiesparzone",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68",
+        "consequence": "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkutechnik und Austausch / Akkukapazität / Akkulaufzeit",
+        "value": "Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert · 450 mAh · Bis zu 7 Tage mit Energiesparzone; bis zu 4 Tage ohne Energiesparzone",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein Abo pro Tracker",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Katzen von 3 bis 8 kg",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE/4G (Cat 1 bis)",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, GLONASS und Galileo",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "32 g inklusive Halsband",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "Laden",
+        "value": "Mit magnetischem Ladekabel; ungefähr zwei Stunden bis zur vollständigen Ladung laut Tractive",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS 17 oder neuer",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz b/g/n für Energiesparzonen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.0",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "95 × 20 × 13 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Zusatzfunktionen",
+        "value": "Signalton und LED-Licht",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Material",
+        "value": "Nicht vom Hersteller konkret ausgewiesen",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "450 mAh",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage mit Energiesparzone; bis zu 4 Tage ohne Energiesparzone",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Integriertes Sicherheitshalsband für 19 bis 22,9 cm Halsumfang",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; unterstützte Mobilfunkabdeckung erforderlich",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Passform und Sicherheitsverschluss regelmäßig kontrollieren, das Halsband nach starker Belastung prüfen und den Akku vor längerem Freigang ausreichend laden.",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Tractive",
+      "researchedAt": "2026-09-02",
+      "source": "https://tractive.com/de/pd/gps-tracker-dog?shopCountry=DE",
+      "additionalCostNote": "Jeder Tracker benötigt ein eigenes Abo.",
+      "plans": [
+        {
+          "name": "Basic monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 13,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 13,
+          "autoRenew": true
+        },
+        {
+          "name": "Basic jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 84,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 7,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "Basic 2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 120,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 96,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 8,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "gps": {
+        "animal": [
+          "cat"
+        ],
+        "minimumPetWeightKg": 3,
+        "deviceWeightGrams": 32,
+        "subscriptionRequired": true,
+        "transmission": "lte",
+        "batteryMaxDays": 7,
+        "waterproofRating": "IP68",
+        "liveTracking": true,
+        "virtualFence": true,
+        "activityTracking": true
+      },
+      "general": {
+        "animal": [
+          "cat"
+        ],
+        "petSize": [],
+        "foodType": [],
+        "priceTier": "midrange"
+      },
+      "editorial": {
+        "rating": 4.5,
+        "score": 91,
+        "priceCategory": "midrange",
+        "productStatus": "active"
+      },
+      "custom": {
+        "ortung": "GPS, GLONASS und Galileo",
+        "ubertragung": "LTE/4G (Cat 1 bis)",
+        "reichweite": "Keine feste Distanzgrenze; unterstützte Mobilfunkabdeckung erforderlich",
+        "abo": "Erforderlich; ein Abo pro Tracker",
+        "app": "Tractive GPS App; Android 10 oder neuer, iOS 17 oder neuer",
+        "wlan": "2,4 GHz b/g/n für Energiesparzonen",
+        "bluetooth": "Bluetooth 5.0",
+        "akkukapazitat": "450 mAh",
+        "akkulaufzeit": "Bis zu 7 Tage mit Energiesparzone; bis zu 4 Tage ohne Energiesparzone",
+        "stromversorgung": "Integrierter Akku",
+        "wasserschutz": "IP68",
+        "abmessungen": "95 × 20 × 13 mm",
+        "gewicht": "32 g inklusive Halsband",
+        "geeignet_fur": "Katzen von 3 bis 8 kg",
+        "befestigung": "Integriertes Sicherheitshalsband für 19 bis 22,9 cm Halsumfang",
+        "zusatzfunktionen": "Signalton und LED-Licht",
+        "reinigung": "Passform und Sicherheitsverschluss regelmäßig kontrollieren, das Halsband nach starker Belastung prüfen und den Akku vor längerem Freigang ausreichend laden."
+      }
+    }
+  },
+  {
+    "file": "tractive-dog-6-xl.md",
+    "slug": "tractive-dog-6-xl",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "minimumPetWeightKg": 20,
+      "deviceWeightGrams": 70,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 42,
+      "batteryCondition": "mit Energiesparzonen",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "clip"
+    },
+    "specs": [
+      {
+        "label": "Akkukapazität",
+        "value": "2150 mAh laut Tractive"
+      },
+      {
+        "label": "Akkutechnik und Austausch",
+        "value": "Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, GLONASS und Galileo"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE/4G (Cat 1 bis)"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Standortaktualisierung etwa alle 2 bis 3 Sekunden"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; Mobilfunkabdeckung erforderlich"
+      },
+      {
+        "label": "Abdeckung",
+        "value": "Premium laut Hersteller in mehr als 175 Ländern"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein eigenes Abo pro Tracker"
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz für Energiesparzonen"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.0"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 42 Tage mit Energiesparzonen; bis zu 20 Tage ohne"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel"
+      },
+      {
+        "label": "Laden",
+        "value": "Integrierter Akku, mitgeliefertes USB-C-Ladekabel"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "83 × 47 × 20 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "Rund 70 g"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde ab 20 kg"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Clip für Halsbänder bis etwa 4 cm Breite"
+      },
+      {
+        "label": "Gesundheitstrends",
+        "value": "Aktivität, Schlaf, Ruhe-Herzfrequenz, Atemfrequenz, Bell- und Kratzverhalten"
+      },
+      {
+        "label": "Gehäuse",
+        "value": "Verstärktes, laut Hersteller glasfaserverstärktes Design"
+      },
+      {
+        "label": "Material",
+        "value": "Glasfaserverstärktes Gehäuse laut Hersteller"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Clip, Gehäuse und Ladekontakte regelmäßig auf Schmutz und Schäden prüfen. Vor längeren Touren vollständig laden und Ortung sowie Benachrichtigungen im Freien testen."
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein eigenes Abo pro Tracker",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 42 Tage mit Energiesparzonen; bis zu 20 Tage ohne",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68",
+        "consequence": "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
+      },
+      {
+        "label": "Abmessungen",
+        "value": "83 × 47 × 20 mm",
+        "consequence": "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkukapazität / Akkutechnik und Austausch / Akkulaufzeit",
+        "value": "2150 mAh laut Tractive · Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert · Bis zu 42 Tage mit Energiesparzonen; bis zu 20 Tage ohne",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein eigenes Abo pro Tracker",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde ab 20 kg",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE/4G (Cat 1 bis)",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, GLONASS und Galileo",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "Rund 70 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz für Energiesparzonen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.0",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Laden",
+        "value": "Integrierter Akku, mitgeliefertes USB-C-Ladekabel",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "83 × 47 × 20 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Gesundheitstrends",
+        "value": "Aktivität, Schlaf, Ruhe-Herzfrequenz, Atemfrequenz, Bell- und Kratzverhalten",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Gehäuse",
+        "value": "Verstärktes, laut Hersteller glasfaserverstärktes Design",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Material",
+        "value": "Glasfaserverstärktes Gehäuse laut Hersteller",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkutechnik und Austausch",
+        "value": "Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 42 Tage mit Energiesparzonen; bis zu 20 Tage ohne",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Clip für Halsbänder bis etwa 4 cm Breite",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; Mobilfunkabdeckung erforderlich",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Abdeckung",
+        "value": "Premium laut Hersteller in mehr als 175 Ländern",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Standortaktualisierung etwa alle 2 bis 3 Sekunden",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Clip, Gehäuse und Ladekontakte regelmäßig auf Schmutz und Schäden prüfen. Vor längeren Touren vollständig laden und Ortung sowie Benachrichtigungen im Freien testen.",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Tractive",
+      "researchedAt": "2026-09-02",
+      "source": "https://tractive.com/de/pd/gps-tracker-dog?shopCountry=DE",
+      "additionalCostNote": "Jeder Tracker benötigt ein eigenes Abo.",
+      "plans": [
+        {
+          "name": "Basic monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 13,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 13,
+          "autoRenew": true
+        },
+        {
+          "name": "Basic jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 84,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 7,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "Basic 2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 120,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 96,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 8,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "gps": {
+        "animal": [
+          "dog"
+        ],
+        "minimumPetWeightKg": 20,
+        "deviceWeightGrams": 70,
+        "subscriptionRequired": true,
+        "transmission": "lte",
+        "batteryMaxDays": 42,
+        "waterproofRating": "IP68",
+        "liveTracking": true,
+        "virtualFence": true,
+        "activityTracking": true
+      },
+      "general": {
+        "animal": [
+          "dog"
+        ],
+        "petSize": [
+          "large"
+        ],
+        "foodType": [],
+        "priceTier": "midrange"
+      },
+      "editorial": {
+        "rating": 4.6,
+        "score": 91,
+        "priceCategory": "midrange",
+        "productStatus": "active"
+      },
+      "custom": {
+        "einsatzgebiet": "Alltag und längere Touren",
+        "hundegroesse": "Große Hunde",
+        "ortung": "GPS und Mobilfunk",
+        "abo": true,
+        "ubertragung": "LTE/4G (Cat 1 bis)",
+        "live_ortung": "Standortaktualisierung etwa alle 2 bis 3 Sekunden",
+        "reichweite": "Keine feste Distanzgrenze; Mobilfunkabdeckung erforderlich",
+        "abdeckung": "Premium laut Hersteller in mehr als 175 Ländern",
+        "app": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer",
+        "wlan": "2,4 GHz für Energiesparzonen",
+        "bluetooth": "Bluetooth 5.0",
+        "akkulaufzeit": "Bis zu 42 Tage mit Energiesparzonen; bis zu 20 Tage ohne",
+        "stromversorgung": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel",
+        "laden": "Integrierter Akku, mitgeliefertes USB-C-Ladekabel",
+        "wasserschutz": "IP68",
+        "abmessungen": "83 × 47 × 20 mm",
+        "gewicht": "Rund 70 g",
+        "geeignet_fur": "Hunde ab 20 kg",
+        "befestigung": "Clip für Halsbänder bis etwa 4 cm Breite",
+        "gesundheitstrends": "Aktivität, Schlaf, Ruhe-Herzfrequenz, Atemfrequenz, Bell- und Kratzverhalten",
+        "gehause": "Verstärktes, laut Hersteller glasfaserverstärktes Design",
+        "material": "Glasfaserverstärktes Gehäuse laut Hersteller",
+        "reinigung": "Clip, Gehäuse und Ladekontakte regelmäßig auf Schmutz und Schäden prüfen. Vor längeren Touren vollständig laden und Ortung sowie Benachrichtigungen im Freien testen."
+      }
+    }
+  },
+  {
+    "file": "tractive-dog-6.md",
+    "slug": "tractive-dog-6",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "minimumPetWeightKg": 4,
+      "deviceWeightGrams": 39,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 14,
+      "batteryCondition": "mit Energiesparzonen",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "healthCapabilities": {
+        "activity": "supported",
+        "sleep": "supported",
+        "restingHeartRate": "supported",
+        "restingRespiratoryRate": "supported",
+        "scratching": "supported",
+        "barking": "supported",
+        "otherBehavior": [
+          "Trennungsangst-Monitoring"
+        ],
+        "healthAlerts": "conditional",
+        "baselineDaysRequired": 7,
+        "medicalDeviceStatus": "wellnessOnly",
+        "sourceUrl": "https://help.tractive.com/hc/en-us/articles/360011024119-What-health-features-does-Tractive-track",
+        "sourceType": "support",
+        "verifiedAt": "2026-08-31"
+      },
+      "attachmentType": "clip"
+    },
+    "specs": [
+      {
+        "label": "Akkutechnik und Austausch",
+        "value": "Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, GLONASS und Galileo"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE/4G (Cat 1 bis)"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Standortaktualisierung etwa alle 2 bis 3 Sekunden"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; Mobilfunkabdeckung erforderlich"
+      },
+      {
+        "label": "Abdeckung",
+        "value": "Premium laut Hersteller in mehr als 175 Ländern"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein eigenes Abo pro Tracker"
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz für Energiesparzonen"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.0"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Laut Tractive bis zu 14 Tage mit Energiesparzonen; bis zu 6 Tage ohne"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel"
+      },
+      {
+        "label": "Akku",
+        "value": "Integrierter Akku, laut Support 930 mAh"
+      },
+      {
+        "label": "Laden",
+        "value": "Mitgeliefertes USB-C-Ladekabel"
+      },
+      {
+        "label": "Material",
+        "value": "Glasfaserverstärktes Gehäuse laut Hersteller"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "71 × 29 × 17 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "Rund 39 g"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde ab 4 kg"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Clip für Halsbänder bis etwa 2,8 cm Breite"
+      },
+      {
+        "label": "Gesundheitstrends",
+        "value": "Aktivität, Schlaf, Ruhe-Herzfrequenz, Atemfrequenz, Bell- und Kratzverhalten"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Befestigung, Gehäuse und Ladekontakte regelmäßig auf Schmutz und Schäden prüfen. Vor längeren Ausflügen vollständig laden und die Ortung im Freien testen."
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein eigenes Abo pro Tracker",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 14 Tage mit Energiesparzonen",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Akku",
+        "value": "Integrierter Akku, laut Support 930 mAh",
+        "consequence": "Häufige Live-Ortung verkürzt die Laufzeit; vor längeren Ausflügen den Ladestand prüfen."
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68",
+        "consequence": "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkutechnik und Austausch / Akkulaufzeit / Akku",
+        "value": "Integrierter, wiederaufladbarer Akku; Zellchemie und Austausch durch Nutzer in den geprüften modellspezifischen Herstellerangaben nicht eindeutig dokumentiert · Laut Tractive bis zu 14 Tage mit Energiesparzonen; bis zu 6 Tage ohne · Integrierter Akku, laut Support 930 mAh",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; ein eigenes Abo pro Tracker",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde ab 4 kg",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "LTE/4G (Cat 1 bis)",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, GLONASS und Galileo",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "Rund 39 g",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "App",
+        "value": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "2,4 GHz für Energiesparzonen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.0",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Stromversorgung",
+        "value": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Laden",
+        "value": "Mitgeliefertes USB-C-Ladekabel",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Material",
+        "value": "Glasfaserverstärktes Gehäuse laut Hersteller",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "71 × 29 × 17 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Gesundheitstrends",
+        "value": "Aktivität, Schlaf, Ruhe-Herzfrequenz, Atemfrequenz, Bell- und Kratzverhalten",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Laut Tractive bis zu 14 Tage mit Energiesparzonen; bis zu 6 Tage ohne",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Akku",
+        "value": "Integrierter Akku, laut Support 930 mAh",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Clip für Halsbänder bis etwa 2,8 cm Breite",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; Mobilfunkabdeckung erforderlich",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Abdeckung",
+        "value": "Premium laut Hersteller in mehr als 175 Ländern",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Standortaktualisierung etwa alle 2 bis 3 Sekunden",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Befestigung, Gehäuse und Ladekontakte regelmäßig auf Schmutz und Schäden prüfen. Vor längeren Ausflügen vollständig laden und die Ortung im Freien testen.",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Tractive",
+      "researchedAt": "2026-09-02",
+      "source": "https://tractive.com/de/pd/gps-tracker-dog?shopCountry=DE",
+      "additionalCostNote": "Jeder Tracker benötigt ein eigenes Abo.",
+      "plans": [
+        {
+          "name": "Basic monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 13,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 13,
+          "autoRenew": true
+        },
+        {
+          "name": "Basic jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 84,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 7,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "Basic 2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 120,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5,
+          "autoRenew": true
+        },
+        {
+          "name": "Premium jährlich",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 96,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 8,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "gps": {
+        "animal": [
+          "dog"
+        ],
+        "minimumPetWeightKg": 4,
+        "deviceWeightGrams": 39,
+        "subscriptionRequired": true,
+        "transmission": "lte",
+        "batteryMaxDays": 14,
+        "waterproofRating": "IP68",
+        "liveTracking": true,
+        "virtualFence": true,
+        "activityTracking": true
+      },
+      "general": {
+        "animal": [
+          "dog"
+        ],
+        "petSize": [
+          "small",
+          "medium"
+        ],
+        "foodType": [],
+        "priceTier": "midrange"
+      },
+      "editorial": {
+        "rating": 4.6,
+        "score": 92,
+        "priceCategory": "midrange",
+        "productStatus": "active"
+      },
+      "custom": {
+        "einsatzgebiet": "Alltag und Auslauf",
+        "hundegroesse": "Kleine bis große Hunde",
+        "ortung": "GPS und Mobilfunk",
+        "abo": true,
+        "ubertragung": "LTE/4G (Cat 1 bis)",
+        "live_ortung": "Standortaktualisierung etwa alle 2 bis 3 Sekunden",
+        "reichweite": "Keine feste Distanzgrenze; Mobilfunkabdeckung erforderlich",
+        "abdeckung": "Premium laut Hersteller in mehr als 175 Ländern",
+        "app": "Tractive GPS App; Android 10 oder neuer, iOS/iPadOS 17 oder neuer",
+        "wlan": "2,4 GHz für Energiesparzonen",
+        "bluetooth": "Bluetooth 5.0",
+        "akkulaufzeit": "Bis zu 14 Tage mit Energiesparzonen",
+        "stromversorgung": "Integrierter Akku; Laden über das mitgelieferte USB-C-Ladekabel",
+        "akku": "Integrierter Akku, laut Support 930 mAh",
+        "laden": "Mitgeliefertes USB-C-Ladekabel",
+        "material": "Glasfaserverstärktes Gehäuse laut Hersteller",
+        "wasserschutz": "IP68",
+        "abmessungen": "71 × 29 × 17 mm",
+        "gewicht": "Rund 39 g",
+        "geeignet_fur": "Hunde ab 4 kg",
+        "befestigung": "Clip für Halsbänder bis etwa 2,8 cm Breite",
+        "gesundheitstrends": "Aktivität, Schlaf, Ruhe-Herzfrequenz, Atemfrequenz, Bell- und Kratzverhalten",
+        "reinigung": "Befestigung, Gehäuse und Ladekontakte regelmäßig auf Schmutz und Schäden prüfen. Vor längeren Ausflügen vollständig laden und die Ortung im Freien testen."
+      }
+    }
+  },
+  {
+    "file": "weenect-xs.md",
+    "slug": "weenect-xs",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog",
+        "cat"
+      ],
+      "minimumPetWeightKg": 3,
+      "deviceWeightGrams": 27,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 7,
+      "batteryCondition": "Hersteller-Maximalwert mit WLAN-Energiesparzonen",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "healthCapabilities": {
+        "activity": "supported",
+        "sleep": "unknown",
+        "restingHeartRate": "unavailable",
+        "restingRespiratoryRate": "unavailable",
+        "scratching": "unavailable",
+        "barking": "unavailable",
+        "otherBehavior": [],
+        "healthAlerts": "unknown",
+        "medicalDeviceStatus": "wellnessOnly",
+        "sourceUrl": "https://www.weenect.com/de/de/gps-tracker-hund/",
+        "sourceType": "manufacturer",
+        "verifiedAt": "2026-08-31"
+      },
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Ortung",
+        "value": "GPS, Galileo, BeiDou und GLONASS"
+      },
+      {
+        "label": "Übertragung",
+        "value": "2G, NB-IoT/LTE-M und 4G über integrierte SIM"
+      },
+      {
+        "label": "Netze in Deutschland",
+        "value": "Vodafone, Deutsche Telekom und O2 laut Hersteller"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; unterstützte Satelliten- und Mobilfunkabdeckung erforderlich"
+      },
+      {
+        "label": "Live-Tracking",
+        "value": "Superlive mit Sekundenupdates; Sitzungsdauer abhängig von Tarif und Zusatzoption"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; eigenes Abonnement pro Tracker"
+      },
+      {
+        "label": "Abo-Modelle",
+        "value": "Aktuell 14 €/Monat, 90 €/Jahr, 120 €/2 Jahre oder 250 €/5 Jahre laut Weenect"
+      },
+      {
+        "label": "App",
+        "value": "Weenect App für iOS und Android sowie Web-App"
+      },
+      {
+        "label": "App-Kompatibilität",
+        "value": "iOS 13.6 oder höher; Android-Mindestversion je nach aktueller Herstellerseite prüfen"
+      },
+      {
+        "label": "WLAN",
+        "value": "WLAN-Energiesparzonen; WLAN ist kein eigenständiger Ortungsweg"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Nicht als eigenständiger Such- oder Ortungsweg ausgewiesen"
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "500 mAh"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage mit WLAN-Energiesparzonen; etwa 2 Tage bei durchgehender Ortung"
+      },
+      {
+        "label": "Laden",
+        "value": "Magnetisches USB-A-Ladekabel"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68; laut Hersteller bis 1,5 m Wassertiefe für 60 Minuten"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "60,5 × 24,5 × 15 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "27 g Gerätegewicht"
+      },
+      {
+        "label": "Mindestgewicht des Tieres",
+        "value": "3 kg laut Hersteller"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Katzen und kleine Hunde ab 3 kg"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Silikonhalter; Katzenangebote je nach Paket mit Anti-Strangulations-Elastikband"
+      },
+      {
+        "label": "Signale",
+        "value": "Ton, Vibration und Licht"
+      },
+      {
+        "label": "Mehrnutzer",
+        "value": "Konto kann mit weiteren Personen geteilt werden"
+      },
+      {
+        "label": "Material",
+        "value": "Keine belastbare Herstellerangabe zum Gehäusematerial"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Gehäuse, Silikonhalter und Ladekontakte regelmäßig reinigen und vollständig trocknen"
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "Erforderlich; eigenes Abonnement pro Tracker",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "Abo-Modelle",
+        "value": "Monatlich sowie Prepaid-Laufzeiten über ein, zwei oder fünf Jahre",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "App",
+        "value": "Weenect App für iOS und Android sowie Web-App",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "WLAN",
+        "value": "WLAN-Energiesparzonen; WLAN ist kein eigenständiger Ortungsweg",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "500 mAh",
+        "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage mit WLAN-Energiesparzonen; etwa 2 Tage bei durchgehender Ortung",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkukapazität / Akkulaufzeit",
+        "value": "500 mAh · Bis zu 7 Tage mit WLAN-Energiesparzonen; etwa 2 Tage bei durchgehender Ortung",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo / Abo-Modelle",
+        "value": "Erforderlich; eigenes Abonnement pro Tracker · Aktuell 14 €/Monat, 90 €/Jahr, 120 €/2 Jahre oder 250 €/5 Jahre laut Weenect",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Mindestgewicht des Tieres",
+        "value": "3 kg laut Hersteller",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "2G, NB-IoT/LTE-M und 4G über integrierte SIM",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, Galileo, BeiDou und GLONASS",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "27 g Gerätegewicht",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "App",
+        "value": "Weenect App für iOS und Android sowie Web-App",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "App-Kompatibilität",
+        "value": "iOS 13.6 oder höher; Android-Mindestversion je nach aktueller Herstellerseite prüfen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "WLAN",
+        "value": "WLAN-Energiesparzonen; WLAN ist kein eigenständiger Ortungsweg",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Nicht als eigenständiger Such- oder Ortungsweg ausgewiesen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Laden",
+        "value": "Magnetisches USB-A-Ladekabel",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "60,5 × 24,5 × 15 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Signale",
+        "value": "Ton, Vibration und Licht",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Mehrnutzer",
+        "value": "Konto kann mit weiteren Personen geteilt werden",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Material",
+        "value": "Keine belastbare Herstellerangabe zum Gehäusematerial",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 7 Tage mit WLAN-Energiesparzonen; etwa 2 Tage bei durchgehender Ortung",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Abo-Modelle",
+        "value": "Aktuell 14 €/Monat, 90 €/Jahr, 120 €/2 Jahre oder 250 €/5 Jahre laut Weenect",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "subscription"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Katzen und kleine Hunde ab 3 kg",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Silikonhalter; Katzenangebote je nach Paket mit Anti-Strangulations-Elastikband",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Netze in Deutschland",
+        "value": "Vodafone, Deutsche Telekom und O2 laut Hersteller",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; unterstützte Satelliten- und Mobilfunkabdeckung erforderlich",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Tracking",
+        "value": "Superlive mit Sekundenupdates; Sitzungsdauer abhängig von Tarif und Zusatzoption",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Gehäuse, Silikonhalter und Ladekontakte regelmäßig reinigen und vollständig trocknen",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68; laut Hersteller bis 1,5 m Wassertiefe für 60 Minuten",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Weenect",
+      "researchedAt": "2026-09-02",
+      "source": "https://help.weenect.com/hc/de/articles/207813809-Wie-viel-kostet-ein-Abonnement-f%C3%BCr-den-Weenect-Service",
+      "additionalCostNote": "Jeder Tracker benötigt ein eigenes Abo.",
+      "plans": [
+        {
+          "name": "Monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 14,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 14,
+          "autoRenew": true
+        },
+        {
+          "name": "1 Jahr",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 90,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 7.5,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 120,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5,
+          "autoRenew": true
+        },
+        {
+          "name": "5 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 60,
+          "billingMode": "upfront",
+          "price": 250,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.17,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "gps": {
+        "animal": [
+          "dog",
+          "cat"
+        ],
+        "minimumPetWeightKg": 3,
+        "deviceWeightGrams": 27,
+        "subscriptionRequired": true,
+        "transmission": "lte",
+        "batteryMaxDays": 7,
+        "waterproofRating": "IP68",
+        "liveTracking": true,
+        "virtualFence": true,
+        "activityTracking": true
+      },
+      "general": {
+        "animal": [
+          "dog",
+          "cat"
+        ],
+        "petSize": [
+          "small"
+        ],
+        "foodType": [],
+        "priceTier": "midrange"
+      },
+      "editorial": {
+        "rating": 4.6,
+        "score": 92,
+        "priceCategory": "midrange",
+        "productStatus": "active"
+      },
+      "custom": {
+        "einsatzgebiet": "Alltag, Freigang und Rückruftraining",
+        "hundegroesse": "Kleine Hunde ab 3 kg",
+        "ortung": "GPS über vier Satellitenkonstellationen und Mobilfunkübertragung",
+        "abo": true,
+        "aboErforderlich": true,
+        "inkludierteMonate": 0,
+        "ubertragung": "2G, NB-IoT/LTE-M und 4G über integrierte SIM",
+        "reichweite": "Keine feste Distanzgrenze; unterstützte Netzabdeckung erforderlich",
+        "app": "Weenect App und Web-App",
+        "wlan": "WLAN-Energiesparzonen",
+        "bluetooth": "Nicht als eigenständiger Ortungsweg ausgewiesen",
+        "akkulaufzeit": "Bis zu 7 Tage mit WLAN-Energiesparzonen; etwa 2 Tage bei durchgehender Ortung",
+        "akkuMaxTage": 7,
+        "akkuBedingung": "Hersteller-Maximalwert mit WLAN-Energiesparzonen",
+        "stromversorgung": "500-mAh-Akku; magnetisches USB-A-Ladekabel",
+        "wasserschutz": "IP68; laut Hersteller bis 1,5 m für 60 Minuten",
+        "abmessungen": "60,5 × 24,5 × 15 mm",
+        "gewicht": "27 g Gerätegewicht",
+        "geraetegewichtGramm": 27,
+        "mindestgewichtKg": 3,
+        "geeignet_fur": "Katzen und kleine Hunde ab 3 kg",
+        "befestigung": "Silikonhalter; Katzenpaket je nach Angebot mit Anti-Strangulations-Elastikband",
+        "signale": "Ton, Vibration und Licht",
+        "liveTracking": true,
+        "sicherheitszonen": true,
+        "aktivitaetstracking": true,
+        "mehrnutzer": true,
+        "reinigung": "Gehäuse, Silikonhalter und Ladekontakte regelmäßig reinigen und trocknen",
+        "wichtigsteGrenze": "Pflichtabo und etwa zwei Tage Laufzeit bei durchgehender Ortung",
+        "ortungsabo": "Pflicht für Mobilfunkortung und App-Dienst",
+        "sorglos_paket": "Optional 3,99 Euro pro Monat laut Veröffentlichung April 2026; Schutz und Vermisstenhilfe",
+        "weenect_plus": "Wissensbereich mit Expertenartikeln, Trainingsvideos und Partnerangeboten; aktuelle Tarifzuordnung prüfen"
+      }
+    }
+  },
+  {
+    "file": "weenect-xt.md",
+    "slug": "weenect-xt",
+    "published": true,
+    "category": {
+      "key": "gps-tracker",
+      "label": "GPS-Tracker",
+      "path": "/gps-tracker/"
+    },
+    "gps": {
+      "animal": [
+        "dog"
+      ],
+      "deviceWeightGrams": 54.2,
+      "weightBasis": "device",
+      "subscriptionRequired": true,
+      "includedServiceMonths": 0,
+      "transmission": "lte",
+      "batteryMaxDays": 21,
+      "batteryCondition": "Hersteller-Maximalwert mit Energiesparzone; ungefähr 7 Tage bei kontinuierlichem Tracking",
+      "waterproofRating": "IP68",
+      "liveTracking": true,
+      "virtualFence": true,
+      "activityTracking": true,
+      "attachmentType": "collar-attachment"
+    },
+    "specs": [
+      {
+        "label": "Ortung",
+        "value": "GPS, Galileo, BeiDou und GLONASS mit Weenect InfinityTrack"
+      },
+      {
+        "label": "Übertragung",
+        "value": "Multi-Netz-eSIM; Weenect nennt 2G, NB-IoT/LTE-M und 4G, auf der XT-Produktseite zusätzlich 5G"
+      },
+      {
+        "label": "Netze in Deutschland",
+        "value": "Vodafone, Deutsche Telekom und O2 laut Hersteller"
+      },
+      {
+        "label": "Internationale Abdeckung",
+        "value": "Laut Hersteller Multi-Netz-Nutzung in mehr als 170 Ländern"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; Satelliten- und Mobilfunkempfang erforderlich"
+      },
+      {
+        "label": "Herstellerangabe zur Abdeckung",
+        "value": "XL-Antenne und 99 % Gebietsabdeckung; keine Garantie für jeden lokalen Standort"
+      },
+      {
+        "label": "Live-Tracking",
+        "value": "Superlive mit Positionsupdates bis zu einmal pro Sekunde"
+      },
+      {
+        "label": "Standard-Superlive",
+        "value": "Bis zu 2 Minuten je Sitzung laut aktueller Abonnementseite"
+      },
+      {
+        "label": "Premium-Superlive",
+        "value": "Optional bis zu 30 Minuten je Sitzung"
+      },
+      {
+        "label": "Abo",
+        "value": "Erforderlich; eigenes Abonnement pro Tracker"
+      },
+      {
+        "label": "Abo-Modelle",
+        "value": "Monatlich sowie Prepaid-Laufzeiten über ein, zwei oder fünf Jahre"
+      },
+      {
+        "label": "App",
+        "value": "Weenect App für iOS und Android sowie Web-App"
+      },
+      {
+        "label": "Kompatibilität",
+        "value": "iOS 15 oder höher; Android 6 oder höher; Web-App im Browser"
+      },
+      {
+        "label": "WLAN",
+        "value": "WLAN-Energiesparzonen; kein eigenständiger Ortungsweg"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Nicht als eigenständiger Such- oder Ortungsweg ausgewiesen"
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "1.250 mAh bei 3,8 V; 4,75 Wh"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 3 Wochen mit Energiesparzone; ungefähr 1 Woche bei kontinuierlichem Tracking"
+      },
+      {
+        "label": "Ladezeit",
+        "value": "Laut aktueller Produktseite etwa 2 Stunden"
+      },
+      {
+        "label": "Laden",
+        "value": "Magnetisches USB-A-Kabel mit 4-Pin-Anschluss; Netzteil nicht enthalten"
+      },
+      {
+        "label": "Erforderlicher Ladeeingang",
+        "value": "5 V / 1,5 A; Schnellladen wird nicht unterstützt"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68; laut Hersteller bis 1,5 m Wassertiefe für 60 Minuten"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "82 × 35 × 22 mm"
+      },
+      {
+        "label": "Gewicht",
+        "value": "54,2 g Gerätegewicht"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde; redaktionell vor allem mittelgroße und große Hunde"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Julius-K9-Halsband oder Universalbefestigung mit Silikonhülle und Klettverschluss"
+      },
+      {
+        "label": "Halsbandumfang",
+        "value": "Julius-K9-Variante laut Hersteller von 37,5 bis 56,5 cm verstellbar"
+      },
+      {
+        "label": "Signale",
+        "value": "Ton, Vibration und starke LED-Leuchte"
+      },
+      {
+        "label": "Mehrnutzer",
+        "value": "Gemeinsame Kontonutzung mit weiteren Personen"
+      },
+      {
+        "label": "Material",
+        "value": "Keine belastbare Herstellerangabe zum Tracker-Gehäusematerial"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Gehäuse, Befestigung und Ladekontakte nach Nässe und Schmutz reinigen und vollständig trocknen"
+      }
+    ],
+    "decisionFacts": [
+      {
+        "label": "Abo",
+        "value": "Erforderlich; eigenes Abonnement pro Tracker",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "Abo-Modelle",
+        "value": "Monatlich sowie Prepaid-Laufzeiten über ein, zwei oder fünf Jahre",
+        "consequence": "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
+      },
+      {
+        "label": "App",
+        "value": "Weenect App für iOS und Android sowie Web-App",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "WLAN",
+        "value": "WLAN-Energiesparzonen; kein eigenständiger Ortungsweg",
+        "consequence": "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+      },
+      {
+        "label": "Akkukapazität",
+        "value": "1.250 mAh bei 3,8 V; 4,75 Wh",
+        "consequence": "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 3 Wochen mit Energiesparzone; ungefähr 1 Woche bei kontinuierlichem Tracking",
+        "consequence": "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+      }
+    ],
+    "generated": [
+      {
+        "label": "Akkukapazität / Akkulaufzeit",
+        "value": "1.250 mAh bei 3,8 V; 4,75 Wh · Bis zu 3 Wochen mit Energiesparzone; ungefähr 1 Woche bei kontinuierlichem Tracking",
+        "consequence": "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Abo / Abo-Modelle",
+        "value": "Erforderlich; eigenes Abonnement pro Tracker · Monatlich sowie Prepaid-Laufzeiten über ein, zwei oder fünf Jahre",
+        "consequence": "Vergleiche Vertragslaufzeit, enthaltenen Zeitraum und Verlängerungskosten zusammen mit dem Gerätepreis; ein enthaltenes Paketjahr darf nicht zusätzlich berechnet werden.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Geeignet für",
+        "value": "Hunde; redaktionell vor allem mittelgroße und große Hunde",
+        "consequence": "Gleiche die angegebenen Tier- und Halsbandgrenzen mit deinem Tier ab; eine Freigabe für Hunde lässt sich nicht auf Katzen oder leichtere Tiere übertragen.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Übertragung",
+        "value": "Multi-Netz-eSIM; Weenect nennt 2G, NB-IoT/LTE-M und 4G, auf der XT-Produktseite zusätzlich 5G",
+        "consequence": "Prüfe vor dem Kauf die unterstützten Netze und Länder für deinen Einsatzort. Satellitenortung allein garantiert noch keine Übertragung des Standorts an dich.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Ortung",
+        "value": "GPS, Galileo, BeiDou und GLONASS mit Weenect InfinityTrack",
+        "consequence": "Vergleiche die hier genannten Ortungsmodi und Aktualisierungsintervalle mit deinem Suchszenario. Eine Standortanzeige belegt keine zuverlässig rechtzeitige Ausbruchswarnung.",
+        "source": "technical-specification"
+      },
+      {
+        "label": "Gewicht",
+        "value": "54,2 g Gerätegewicht",
+        "consequence": "Beim Tier zählt das Gesamtgewicht aus Gerät, Halterung und Halsband, nicht nur das Trackergewicht.",
+        "source": "technical-specification"
+      }
+    ],
+    "rejected": [
+      {
+        "label": "App",
+        "value": "Weenect App für iOS und Android sowie Web-App",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Kompatibilität",
+        "value": "iOS 15 oder höher; Android 6 oder höher; Web-App im Browser",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "WLAN",
+        "value": "WLAN-Energiesparzonen; kein eigenständiger Ortungsweg",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Nicht als eigenständiger Such- oder Ortungsweg ausgewiesen",
+        "code": "COVERED_BY_NETWORK"
+      },
+      {
+        "label": "Ladezeit",
+        "value": "Laut aktueller Produktseite etwa 2 Stunden",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Laden",
+        "value": "Magnetisches USB-A-Kabel mit 4-Pin-Anschluss; Netzteil nicht enthalten",
+        "code": "COVERED_BY_BATTERY"
+      },
+      {
+        "label": "Erforderlicher Ladeeingang",
+        "value": "5 V / 1,5 A; Schnellladen wird nicht unterstützt",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Abmessungen",
+        "value": "82 × 35 × 22 mm",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Signale",
+        "value": "Ton, Vibration und starke LED-Leuchte",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Mehrnutzer",
+        "value": "Gemeinsame Kontonutzung mit weiteren Personen",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Material",
+        "value": "Keine belastbare Herstellerangabe zum Tracker-Gehäusematerial",
+        "code": "NO_SPECIFIC_RULE"
+      },
+      {
+        "label": "Akkulaufzeit",
+        "value": "Bis zu 3 Wochen mit Energiesparzone; ungefähr 1 Woche bei kontinuierlichem Tracking",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "battery"
+      },
+      {
+        "label": "Abo-Modelle",
+        "value": "Monatlich sowie Prepaid-Laufzeiten über ein, zwei oder fünf Jahre",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "subscription"
+      },
+      {
+        "label": "Befestigung",
+        "value": "Julius-K9-Halsband oder Universalbefestigung mit Silikonhülle und Klettverschluss",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Halsbandumfang",
+        "value": "Julius-K9-Variante laut Hersteller von 37,5 bis 56,5 cm verstellbar",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "animal-fit"
+      },
+      {
+        "label": "Netze in Deutschland",
+        "value": "Vodafone, Deutsche Telekom und O2 laut Hersteller",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Internationale Abdeckung",
+        "value": "Laut Hersteller Multi-Netz-Nutzung in mehr als 170 Ländern",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Reichweite",
+        "value": "Keine feste Distanzgrenze; Satelliten- und Mobilfunkempfang erforderlich",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Herstellerangabe zur Abdeckung",
+        "value": "XL-Antenne und 99 % Gebietsabdeckung; keine Garantie für jeden lokalen Standort",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "network"
+      },
+      {
+        "label": "Live-Tracking",
+        "value": "Superlive mit Positionsupdates bis zu einmal pro Sekunde",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Standard-Superlive",
+        "value": "Bis zu 2 Minuten je Sitzung laut aktueller Abonnementseite",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Premium-Superlive",
+        "value": "Optional bis zu 30 Minuten je Sitzung",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Live-Ortung",
+        "value": "Live-Tracking dokumentiert",
+        "code": "DUPLICATE_TOPIC",
+        "topic": "location"
+      },
+      {
+        "label": "Reinigung",
+        "value": "Gehäuse, Befestigung und Ladekontakte nach Nässe und Schmutz reinigen und vollständig trocknen",
+        "code": "LOWER_PRIORITY",
+        "topic": "cleaning"
+      },
+      {
+        "label": "Wasserschutz",
+        "value": "IP68; laut Hersteller bis 1,5 m Wassertiefe für 60 Minuten",
+        "code": "LOWER_PRIORITY",
+        "topic": "protection"
+      }
+    ],
+    "subscription": {
+      "status": "required-subscription",
+      "requiredForCoreFunction": true,
+      "serviceType": "cellular",
+      "serviceModel": "subscription",
+      "provider": "Weenect",
+      "researchedAt": "2026-09-02",
+      "source": "https://help.weenect.com/hc/de/articles/207813809-Wie-viel-kostet-ein-Abonnement-f%C3%BCr-den-Weenect-Service",
+      "additionalCostNote": "Jeder Tracker benötigt ein eigenes Abo.",
+      "plans": [
+        {
+          "name": "Monatlich",
+          "billingPeriod": "monthly",
+          "commitmentMonths": 1,
+          "billingMode": "recurring",
+          "price": 14,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 14,
+          "autoRenew": true
+        },
+        {
+          "name": "1 Jahr",
+          "billingPeriod": "annual",
+          "commitmentMonths": 12,
+          "billingMode": "upfront",
+          "price": 90,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 7.5,
+          "autoRenew": true,
+          "featured": true
+        },
+        {
+          "name": "2 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 24,
+          "billingMode": "upfront",
+          "price": 120,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 5,
+          "autoRenew": true
+        },
+        {
+          "name": "5 Jahre",
+          "billingPeriod": "term",
+          "commitmentMonths": 60,
+          "billingMode": "upfront",
+          "price": 250,
+          "currency": "EUR",
+          "effectiveMonthlyPrice": 4.17,
+          "autoRenew": true
+        }
+      ]
+    },
+    "comparisonData": {
+      "version": 1,
+      "gps": {
+        "animal": [
+          "dog"
+        ],
+        "deviceWeightGrams": 54.2,
+        "subscriptionRequired": true,
+        "transmission": "lte",
+        "batteryMaxDays": 21,
+        "waterproofRating": "IP68",
+        "liveTracking": true,
+        "virtualFence": true,
+        "activityTracking": true
+      },
+      "general": {
+        "animal": [
+          "dog"
+        ],
+        "petSize": [
+          "medium",
+          "large"
+        ],
+        "foodType": [],
+        "priceTier": "premium"
+      },
+      "editorial": {
+        "rating": 4.5,
+        "score": 90,
+        "priceCategory": "premium",
+        "productStatus": "active"
+      },
+      "custom": {
+        "einsatzgebiet": "Outdoor, Wandern, Wald und längere Ausflüge",
+        "hundegroesse": "Mittelgroße bis große Hunde",
+        "ortung": "Vier Satellitenkonstellationen mit Weenect InfinityTrack",
+        "abo": true,
+        "aboErforderlich": true,
+        "inkludierteMonate": 0,
+        "ubertragung": "Multi-Netz-eSIM mit 2G, NB-IoT/LTE-M und 4G; XT-Produktseite nennt zusätzlich 5G",
+        "reichweite": "Keine feste Distanzgrenze; unterstützte Netzabdeckung erforderlich",
+        "app": "Weenect App und Web-App",
+        "wlan": "WLAN-Energiesparzonen",
+        "bluetooth": "Nicht als eigenständiger Ortungsweg ausgewiesen",
+        "akkulaufzeit": "Bis zu 3 Wochen mit Energiesparzone; ungefähr 1 Woche bei kontinuierlichem Tracking",
+        "akkuMaxTage": 21,
+        "akkuBedingung": "Hersteller-Maximalwert mit Energiesparzone",
+        "stromversorgung": "3,8 V, 1.250 mAh, 4,75 Wh; magnetisches USB-A-Ladekabel",
+        "ladezeit": "Etwa 2 Stunden laut Hersteller",
+        "wasserschutz": "IP68; laut Hersteller bis 1,5 m für 60 Minuten",
+        "abmessungen": "82 × 35 × 22 mm",
+        "gewicht": "54,2 g Gerätegewicht",
+        "geraetegewichtGramm": 54.2,
+        "geeignet_fur": "Hunde; redaktionell vor allem mittelgroße und große Hunde",
+        "befestigung": "Julius-K9-Halsband oder Universalbefestigung für Halsband und Geschirr",
+        "halsbandumfang": "37,5 bis 56,5 cm bei der Julius-K9-Variante",
+        "signale": "Ton, Vibration und starke LED-Leuchte",
+        "liveTracking": true,
+        "sicherheitszonen": true,
+        "aktivitaetstracking": true,
+        "mehrnutzer": true,
+        "reinigung": "Tracker, Befestigung und Ladekontakte nach Outdoor-Einsätzen reinigen und trocknen",
+        "wichtigsteGrenze": "Pflichtabo, großes Gehäuse und stark nutzungsabhängige Maximallaufzeit",
+        "ortungsabo": "Pflicht für Mobilfunkortung und App-Dienst",
+        "sorglos_paket": "Optional 3,99 Euro pro Monat laut Veröffentlichung April 2026; Schutz und Vermisstenhilfe",
+        "weenect_plus": "Wissensbereich mit Expertenartikeln, Trainingsvideos und Partnerangeboten; aktuelle Tarifzuordnung prüfen"
+      }
+    }
+  }
+]

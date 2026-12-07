@@ -67,15 +67,15 @@ offers:
       current: 15.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.153Z"
+      checkedAt: "2026-12-07T11:46:29.613Z"
       source:
         id: "petkit-official"
-        label: "PETKIT"
+        label: "PETKIT EU"
         type: "merchant"
         url: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48531627311339"
     priceState: "available"
     availability: "out-of-stock"
-    availabilityUpdated: "2026-11-30T23:36:34.153Z"
+    availabilityUpdated: "2026-12-07T11:46:29.613Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -93,8 +93,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Fountain Cube C; Variante 1 Pack (3 pcs); SKU 6975069309071. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:57.359Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:29.613Z"
   - id: "official-48532562313451"
     merchant: "petkit"
     network: "none"
@@ -111,15 +110,15 @@ offers:
       current: 25.9
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.153Z"
+      checkedAt: "2026-12-07T11:46:29.778Z"
       source:
         id: "petkit-official"
-        label: "PETKIT"
+        label: "PETKIT EU"
         type: "merchant"
         url: "https://www.petkit-eu.com/products/fountain-cube-c?variant=48532562313451"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:34.153Z"
+    availabilityUpdated: "2026-12-07T11:46:29.778Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -137,8 +136,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Fountain Cube C; Variante 1 Pack (5 pcs); SKU 6975069309163. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:19:57.444Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:29.778Z"
 price:
   current: null
   currency: EUR

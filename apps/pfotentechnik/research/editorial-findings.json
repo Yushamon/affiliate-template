@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-07",
   "policy": "Status nur mit Evidenz und History ändern; lokale Korrektur ist kein Live-Nachweis. Null bedeutet unbekannt, nicht negativ.",
   "findings": [
     {
@@ -12,7 +12,7 @@
       ],
       "firstKnown": null,
       "firstRecorded": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "sources": [
         {
           "id": "live-tractive-dog-6",
@@ -37,6 +37,14 @@
           "checkedOn": "2026-11-30",
           "evidence": "Aktueller HTTP-200-Body mit SHA-256; native Chrome-AX-Prüfung und Interaktion vor Browser-Stopp.",
           "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#live-tractive-dog-6"
+        },
+        {
+          "id": "live-tractive-dog-6-20261207",
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "Direkter HTTP-200-Abruf: integrierter Akku, keine Netz-/Notstromfehlbehauptung.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live.json#tractive-dog-6"
         }
       ],
       "claim": "Der früher gemeldete Fehler ist in der aktuell abgerufenen Live-Ausgabe nicht vorhanden.",
@@ -48,7 +56,7 @@
       "implementedChange": "Keine erneute Akkutextkorrektur; Live-HTML und Buildausgabe überprüft.",
       "changedFiles": [],
       "gitCommit": null,
-      "liveVerifiedOn": "2026-11-30",
+      "liveVerifiedOn": "2026-12-07",
       "liveEvidence": [
         {
           "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
@@ -63,6 +71,13 @@
           "httpStatus": 200,
           "sha256": "7336fc96fd089b27f07b0bdd3223f600fbcfe7a068968db6b6755efbef115dc1",
           "observation": "Erneuter echter HTTP-Body und Chrome-Rendering einschließlich aufgeklappter technischer Daten: integrierter Akku; keine Netz-/Notstromfehlbehauptung. Zusätzlich alle 14 GPS-Produktbodies und gemeinsame Konsequenzlogik geprüft."
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6/",
+          "checkedOn": "2026-12-07",
+          "httpStatus": 200,
+          "sha256": "b7b20ef7dc8bfefb34ac92218edc156a6b0f0a5364c42a81dca5792db2b24ed2",
+          "observation": "Direkter HTTP-Body: integrierter Akku und dokumentierte Herstellerlaufzeit; kein Netz-/Notstromfehler im Produkttext oder Entscheidungshinweis."
         }
       ],
       "openQuestions": [
@@ -78,8 +93,17 @@
           "date": "2026-11-30",
           "status": "Live verifiziert",
           "evidence": "reports/product-evidence-update-35.6.2/battery-html-verification.json; reports/product-evidence-update-35.6.2/browser-observations.json; erneute aktuelle Verifikation, keine neue Korrektur erforderlich."
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Live verifiziert",
+          "evidence": "../../reports/gps-quality-2026-12-07/live.json#tractive-dog-6; erneute direkte HTTP-Verifikation; keine neue Akkutextkorrektur."
         }
-      ]
+      ],
+      "aliases": [
+        "GPS-001"
+      ],
+      "technicalCause": "Früherer fehlerhafter Live-Body und damalige Codeversion nicht überliefert. Aktuelle Risiken zentraler Merkmalsnegation und kategoriefremder Fallbacks durch GPS-QA abgesichert; keine rückwirkend bewiesene Root-Cause-Zuschreibung."
     },
     {
       "id": "PTE-0002",
@@ -90,7 +114,7 @@
       ],
       "firstKnown": null,
       "firstRecorded": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "sources": [
         {
           "id": "live-tractive-cat-6-mini",
@@ -115,6 +139,14 @@
           "checkedOn": "2026-11-30",
           "evidence": "Aktueller HTTP-200-Body mit SHA-256; native Chrome-AX-Prüfung und Interaktion vor Browser-Stopp.",
           "accessRecord": "reports/product-evidence-update-35.6.2/source-access.json#live-tractive-cat-6-mini"
+        },
+        {
+          "id": "live-tractive-cat-6-mini-20261207",
+          "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "Direkter HTTP-200-Abruf: integrierter Akku, keine Netz-/Notstromfehlbehauptung.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live.json#tractive-cat-6-mini"
         }
       ],
       "claim": "Der früher gemeldete Fehler ist in der aktuell abgerufenen Live-Ausgabe nicht vorhanden.",
@@ -126,7 +158,7 @@
       "implementedChange": "Keine erneute Akkutextkorrektur; Live-HTML und Buildausgabe überprüft.",
       "changedFiles": [],
       "gitCommit": null,
-      "liveVerifiedOn": "2026-11-30",
+      "liveVerifiedOn": "2026-12-07",
       "liveEvidence": [
         {
           "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
@@ -141,6 +173,13 @@
           "httpStatus": 200,
           "sha256": "937d82b895ae32668903d6a4be4cfa23e6e4637d6d5e453108ee38397a34f613",
           "observation": "Erneuter echter HTTP-Body und Chrome-Rendering einschließlich aufgeklappter technischer Daten: integrierter Akku; keine Netz-/Notstromfehlbehauptung. Zusätzlich alle 14 GPS-Produktbodies und gemeinsame Konsequenzlogik geprüft."
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+          "checkedOn": "2026-12-07",
+          "httpStatus": 200,
+          "sha256": "ebb85f88f5898d1fcd9b11f3530ea6c2b0d6693e90c86aac52dc3c5ca432baae",
+          "observation": "Direkter HTTP-Body: integrierter Akku und dokumentierte Herstellerlaufzeit; kein Netz-/Notstromfehler im Produkttext oder Entscheidungshinweis."
         }
       ],
       "openQuestions": [
@@ -156,8 +195,17 @@
           "date": "2026-11-30",
           "status": "Live verifiziert",
           "evidence": "reports/product-evidence-update-35.6.2/battery-html-verification.json; reports/product-evidence-update-35.6.2/browser-observations.json; erneute aktuelle Verifikation, keine neue Korrektur erforderlich."
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Live verifiziert",
+          "evidence": "../../reports/gps-quality-2026-12-07/live.json#tractive-cat-6-mini; erneute direkte HTTP-Verifikation; keine neue Akkutextkorrektur."
         }
-      ]
+      ],
+      "aliases": [
+        "GPS-002"
+      ],
+      "technicalCause": "Früherer fehlerhafter Live-Body und damalige Codeversion nicht überliefert. Aktuelle Risiken zentraler Merkmalsnegation und kategoriefremder Fallbacks durch GPS-QA abgesichert; keine rückwirkend bewiesene Root-Cause-Zuschreibung."
     },
     {
       "id": "PTE-0003",
@@ -724,6 +772,1435 @@
           "date": "2026-11-30",
           "status": "Bestätigt",
           "evidence": "research/product-evidence-35.6.2/tractive-adventure-evidence.json; reports/product-evidence-update-35.6.2/source-access.json; Vorbereitung ist keine Veröffentlichung."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0014",
+      "aliases": [
+        "GPS-003"
+      ],
+      "title": "Historischer Akku-/Notstromhinweis DOG 6 XL – aktueller Live-Stand korrekt",
+      "productOrManufacturer": "tractive-dog-6-xl",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/tractive-dog-6-xl/"
+      ],
+      "firstKnown": null,
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "Aktueller direkter HTTP-200-Body nennt integrierten Akku und Herstellerlaufzeiten 42/20 Tage; kein Akku-/Notstromfehler sichtbar.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live.json"
+        }
+      ],
+      "claim": "Aktueller direkter HTTP-200-Body nennt integrierten Akku und Herstellerlaufzeiten 42/20 Tage; kein Akku-/Notstromfehler sichtbar.",
+      "existingWebsiteClaim": "Älterer Suchmaschinenstand laut Wochenrecherche im Auftrag fehlerhaft; kein historisches Suchartefakt vorgelegt. Kein Beleg für einen aktuellen Live-Fehler.",
+      "technicalCause": "Ursache der historischen Ausgabe ohne damaligen Body/Code nicht abschließend rekonstruierbar. Aktuelle gemeinsame Generatorrisiken separat behoben.",
+      "priority": "P1",
+      "status": "Live verifiziert",
+      "kind": "editorial-problem",
+      "proposedChange": "Aktuellen Live-Stand direkt verifiziert; keine erneute Akkutextkorrektur am XL.",
+      "implementedChange": "Aktuellen Live-Stand direkt verifiziert; keine erneute Akkutextkorrektur am XL.",
+      "changedFiles": [],
+      "gitCommit": null,
+      "liveVerifiedOn": "2026-12-07",
+      "liveEvidence": [
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+          "checkedOn": "2026-12-07",
+          "httpStatus": 200,
+          "sha256": "49ed48d1acd3b93ff269a507d14739745b5b4af866eb90e4439380c8a548c1be",
+          "observation": "Aktueller direkter HTTP-200-Body nennt integrierten Akku und Herstellerlaufzeiten 42/20 Tage; kein Akku-/Notstromfehler sichtbar."
+        }
+      ],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Live verifiziert",
+          "evidence": "../../reports/gps-quality-2026-12-07/live.json; Aktuellen Live-Stand direkt verifiziert; keine erneute Akkutextkorrektur am XL."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0015",
+      "aliases": [
+        "GPS-004"
+      ],
+      "title": "Differenzierte unabhängige Praxisevidenz CAT 6 Mini",
+      "productOrManufacturer": "tractive-cat-6-mini",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/tractive-cat-6-mini/"
+      ],
+      "firstKnown": null,
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "Aktueller HTTP-Body trennt fremde Praxiserfahrungen, deren Einsatzgrenzen und fehlenden eigenen Praxistest; Cats.com-Erfahrung an Hauskatze und separate GPS-Prüfung werden benannt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live.json"
+        }
+      ],
+      "claim": "Aktueller HTTP-Body trennt fremde Praxiserfahrungen, deren Einsatzgrenzen und fehlenden eigenen Praxistest; Cats.com-Erfahrung an Hauskatze und separate GPS-Prüfung werden benannt.",
+      "existingWebsiteClaim": "Laut Auftrag bereits öffentlich korrigiert. Differenzierung im aktuellen Live-Body erneut geprüft.",
+      "technicalCause": "Redaktionelle Zusammenfassung fremder Tests; keine neue Generatorursache für diesen historischen Befund nachgewiesen.",
+      "priority": "P1",
+      "status": "Live verifiziert",
+      "kind": "editorial-problem",
+      "proposedChange": "Differenzierte Testeinordnung, Quellen und Bewertungswerte erhalten und live überprüft.",
+      "implementedChange": "Differenzierte Testeinordnung, Quellen und Bewertungswerte erhalten und live überprüft.",
+      "changedFiles": [],
+      "gitCommit": null,
+      "liveVerifiedOn": "2026-12-07",
+      "liveEvidence": [
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-cat-6-mini/",
+          "checkedOn": "2026-12-07",
+          "httpStatus": 200,
+          "sha256": "ebb85f88f5898d1fcd9b11f3530ea6c2b0d6693e90c86aac52dc3c5ca432baae",
+          "observation": "Aktueller HTTP-Body trennt fremde Praxiserfahrungen, deren Einsatzgrenzen und fehlenden eigenen Praxistest; Cats.com-Erfahrung an Hauskatze und separate GPS-Prüfung werden benannt."
+        }
+      ],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Live verifiziert",
+          "evidence": "../../reports/gps-quality-2026-12-07/live.json; Differenzierte Testeinordnung, Quellen und Bewertungswerte erhalten und live überprüft."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0016",
+      "aliases": [
+        "GPS-005"
+      ],
+      "title": "15 kategoriefremde gespeicherte GPS-Entscheidungstexte",
+      "productOrManufacturer": "garmin-alpha-t-20, garmin-alpha-tt-25, paj-pet-finder-4g-mini, tractive-dog-6-xl, weenect-xs, weenect-xt",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/garmin-alpha-t-20/",
+        "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/",
+        "https://pfotentechnik.de/produkt/paj-pet-finder-4g-mini/",
+        "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+        "https://pfotentechnik.de/produkt/weenect-xs/",
+        "https://pfotentechnik.de/produkt/weenect-xt/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/garmin-alpha-t-20/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/paj-pet-finder-4g-mini/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6-xl/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/weenect-xs/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/weenect-xt/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        }
+      ],
+      "claim": "15 gespeicherte decisionFacts in sechs Produkten verwenden Vorrats-, Portions-, Stellplatz- oder Stromausfallkontext. Die ungeprüften Originale waren im aktuellen Renderer gesperrt.",
+      "existingWebsiteClaim": "Lokale Datenfehler; keine pauschale Behauptung, dass alle 15 Texte öffentlich sichtbar waren.",
+      "technicalCause": "scripts/product-standard-3/enrich.mjs: Kapazität/Volumen vor Akku geprüft, ohne Kategorie; gemeinsamer Stromversorgungs-/Abmessungsfallback.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "editorial-problem",
+      "proposedChange": "Nur die 15 belegten Konsequenzen korrigiert; GPS-Enricher nutzt zentrale kategorienabhängige Regeln; Schema und Audit sperren neue Fremdtexte.",
+      "implementedChange": "Nur die 15 belegten Konsequenzen korrigiert; GPS-Enricher nutzt zentrale kategorienabhängige Regeln; Schema und Audit sperren neue Fremdtexte.",
+      "changedFiles": [
+        "scripts/product-standard-3/enrich.mjs",
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/content/products/garmin-alpha-t-20.md",
+        "src/content/products/garmin-alpha-tt-25.md",
+        "src/content/products/paj-pet-finder-4g-mini.md",
+        "src/content/products/tractive-dog-6-xl.md",
+        "src/content/products/weenect-xs.md",
+        "src/content/products/weenect-xt.md"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/gps-quality-2026-12-07/corrections.json; Nur die 15 belegten Konsequenzen korrigiert; GPS-Enricher nutzt zentrale kategorienabhängige Regeln; Schema und Audit sperren neue Fremdtexte."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0017",
+      "aliases": [
+        "GPS-006"
+      ],
+      "title": "Spülmaschinen-/Pumpenhinweis beim Garmin TT 25",
+      "productOrManufacturer": "garmin-alpha-tt-25",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "Kategorienfremder Reinigungshinweis im direkten Live-Body und lokalen Ausgangs-HTML bestätigt.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "Pumpen-/Spülmaschinenhinweis im tatsächlich direkt abgerufenen HTTP-Body bestätigt; dieser Live-Fehler ist noch nicht veröffentlicht korrigiert.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live.json#garmin-alpha-tt-25"
+        }
+      ],
+      "claim": "Kategorienfremder Reinigungshinweis im direkten Live-Body und lokalen Ausgangs-HTML bestätigt.",
+      "existingWebsiteClaim": "Spülmaschinenfreigabe einzelner Teile gilt nicht automatisch für Elektronik, Pumpe oder das gesamte Gerät.",
+      "technicalCause": "decisionQuality.mjs: universeller Reinigungshinweis auch für GPS-Produkte.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "editorial-problem",
+      "proposedChange": "GPS-Reinigung zentral auf dokumentierte modellspezifische Anleitung begrenzt; finalen HTML-Text auf Fremdkontext prüfen.",
+      "implementedChange": "GPS-Reinigung zentral auf dokumentierte modellspezifische Anleitung begrenzt; finalen HTML-Text auf Fremdkontext prüfen.",
+      "changedFiles": [
+        "src/domain/productExperience/decisionQuality.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/gps-quality-2026-12-07/corrections.json; GPS-Reinigung zentral auf dokumentierte modellspezifische Anleitung begrenzt; finalen HTML-Text auf Fremdkontext prüfen."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0018",
+      "aliases": [
+        "GPS-007"
+      ],
+      "title": "Garmin-Zahlenfelder runden 68 Stunden auf drei Tage auf",
+      "productOrManufacturer": "garmin-alpha-t-20, garmin-alpha-tt-25",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/garmin-alpha-t-20/",
+        "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/garmin-alpha-t-20/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "Je zwei lokale Zahlenfelder gps.batteryMaxDays und comparisonData.gps.batteryMaxDays nennen 3 Tage, während technische Angaben und Handbücher 68 Stunden nennen.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/garmin-alpha-tt-25/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "Je zwei lokale Zahlenfelder gps.batteryMaxDays und comparisonData.gps.batteryMaxDays nennen 3 Tage, während technische Angaben und Handbücher 68 Stunden nennen.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-74035D64-33C8-4CC0-8053-23CB54692716/DE-DE/Alpha_T_20_OM_DE-DE.pdf",
+          "type": "manual",
+          "checkedOn": "2026-12-07",
+          "evidence": "Dokumentierte Standardlaufzeit 68 Stunden, optional 136 Stunden."
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-992E9C90-AE40-4ED4-B3C4-9D812BD4DF89/DE-DE/GUID-436F95DA-B7C8-4AAD-AE07-BDC58BB735C2.html",
+          "type": "manual",
+          "checkedOn": "2026-12-07",
+          "evidence": "Dokumentierte Standardlaufzeit 68 Stunden, optional 136 Stunden."
+        }
+      ],
+      "claim": "Je zwei lokale Zahlenfelder gps.batteryMaxDays und comparisonData.gps.batteryMaxDays nennen 3 Tage, während technische Angaben und Handbücher 68 Stunden nennen.",
+      "existingWebsiteClaim": "Sichtbare modellspezifische Laufzeittexte nennen bereits 68 Stunden. Kein nachgewiesener falscher 3-Tage-Text im aktuellen Live-Body.",
+      "technicalCause": "Ungenaue Normalisierung von Stunden in ganze Tage; Fallback konnte Herstellerbedingungen weglassen.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "editorial-problem",
+      "proposedChange": "Vier Zahlenfelder auf 68/24 Tage umgerechnet; Vergleichsfallback nutzt dokumentierte Modi und Herstellerbedingungen; Einheiten-/Konsistenzprüfung ergänzt.",
+      "implementedChange": "Vier Zahlenfelder auf 68/24 Tage umgerechnet; Vergleichsfallback nutzt dokumentierte Modi und Herstellerbedingungen; Einheiten-/Konsistenzprüfung ergänzt.",
+      "changedFiles": [
+        "src/content/products/garmin-alpha-t-20.md",
+        "src/content/products/garmin-alpha-tt-25.md",
+        "src/domain/comparison/comparisonDataPlatform.ts"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/gps-quality-2026-12-07/corrections.json; Vier Zahlenfelder auf 68/24 Tage umgerechnet; Vergleichsfallback nutzt dokumentierte Modi und Herstellerbedingungen; Einheiten-/Konsistenzprüfung ergänzt."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0019",
+      "aliases": [
+        "GPS-008"
+      ],
+      "title": "PAJ-Vergleichskarten ersetzen Laufzeit durch Kapazität",
+      "productOrManufacturer": "paj-pet-finder-4g-mini",
+      "canonicals": [
+        "https://pfotentechnik.de/vergleiche/beste-gps-tracker-fuer-hunde/",
+        "https://pfotentechnik.de/vergleiche/beste-gps-tracker-fuer-katzen/",
+        "https://pfotentechnik.de/vergleiche/gps-tracker-mit-langer-akkulaufzeit/",
+        "https://pfotentechnik.de/vergleiche/kleine-gps-tracker-fuer-katzen/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/paj-pet-finder-4g-mini/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "Vier öffentliche Vergleichskarten zeigen im primären Akku-Feld nur den 700-mAh-Wert. Laufzeiten stehen im Bedingungstext, fehlen aber im Laufzeitwert und dynamischen Vergleich.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/vergleiche/beste-gps-tracker-fuer-hunde/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "PAJ-Vergleichskarte verwendet Akku-Kapazität als primären Akkuwert; gesonderter Bedingungstext nennt Laufzeiten.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live-related.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/vergleiche/beste-gps-tracker-fuer-katzen/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "PAJ-Vergleichskarte verwendet Akku-Kapazität als primären Akkuwert; gesonderter Bedingungstext nennt Laufzeiten.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live-related.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/vergleiche/gps-tracker-mit-langer-akkulaufzeit/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "PAJ-Vergleichskarte verwendet Akku-Kapazität als primären Akkuwert; gesonderter Bedingungstext nennt Laufzeiten.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live-related.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/vergleiche/kleine-gps-tracker-fuer-katzen/",
+          "type": "live-output",
+          "checkedOn": "2026-12-07",
+          "evidence": "PAJ-Vergleichskarte verwendet Akku-Kapazität als primären Akkuwert; gesonderter Bedingungstext nennt Laufzeiten.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/live-related.json"
+        }
+      ],
+      "claim": "Vier öffentliche Vergleichskarten zeigen im primären Akku-Feld nur den 700-mAh-Wert. Laufzeiten stehen im Bedingungstext, fehlen aber im Laufzeitwert und dynamischen Vergleich.",
+      "existingWebsiteClaim": "Vier Vergleichsansichten betroffen: Hunde, Katzen, lange Akkulaufzeit und kleine Katzentracker; keine falsche mAh-Zahl festgestellt.",
+      "technicalCause": "buildGpsMarketProduct.mjs akzeptiert nur den exakten Feldnamen Akkulaufzeit und fällt sonst auf Akku zurück; modusspezifische Felder werden übersehen.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "editorial-problem",
+      "proposedChange": "Zentrale Auswahl aller dokumentierten Laufzeitmodi; energiehaltige Akkuwerte ohne Zeitangabe sind kein Laufzeitfallback. Vier gerenderte Vergleichsansichten prüfen.",
+      "implementedChange": "Zentrale Auswahl aller dokumentierten Laufzeitmodi; energiehaltige Akkuwerte ohne Zeitangabe sind kein Laufzeitfallback. Vier gerenderte Vergleichsansichten prüfen.",
+      "changedFiles": [
+        "src/domain/market/buildGpsMarketProduct.mjs",
+        "src/domain/productExperience/technicalSemantics.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/gps-quality-2026-12-07/corrections.json; Zentrale Auswahl aller dokumentierten Laufzeitmodi; energiehaltige Akkuwerte ohne Zeitangabe sind kein Laufzeitfallback. Vier gerenderte Vergleichsansichten prüfen."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0020",
+      "aliases": [
+        "GPS-009"
+      ],
+      "title": "Ausgeschriebene Akkulaufzeit beim Pawfit 3 nicht als solche erkannt",
+      "productOrManufacturer": "pawfit-3",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/pawfit-3/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/pawfit-3/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "Der aktuelle generierte Entscheidungshinweis lässt den belegten Wert Bis zu acht Tage aus; im technischen Datenblatt ist er vorhanden.",
+          "accessRecord": "../../reports/gps-quality-2026-12-07/baseline.json"
+        }
+      ],
+      "claim": "Der aktuelle generierte Entscheidungshinweis lässt den belegten Wert Bis zu acht Tage aus; im technischen Datenblatt ist er vorhanden.",
+      "existingWebsiteClaim": "Keine falsche Laufzeit im sichtbaren Datenblatt, sondern fehlender Kaufhinweis durch unvollständige Erkennung.",
+      "technicalCause": "batteryKnown in decisionQuality.mjs erkennt nur Ziffern für Zeitangaben.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "editorial-problem",
+      "proposedChange": "Konservative Akku-Erkennung um deutsche Zahlwörter erweitert; keine neuen Laufzeitwerte erfunden.",
+      "implementedChange": "Konservative Akku-Erkennung um deutsche Zahlwörter erweitert; keine neuen Laufzeitwerte erfunden.",
+      "changedFiles": [
+        "src/domain/productExperience/decisionQuality.mjs",
+        "src/domain/productExperience/technicalSemantics.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/gps-quality-2026-12-07/corrections.json; Konservative Akku-Erkennung um deutsche Zahlwörter erweitert; keine neuen Laufzeitwerte erfunden."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0021",
+      "title": "Einheitliche Referenzzeit für reproduzierbare Commerce- und Geschenk-Auswahl",
+      "productOrManufacturer": "PfotenTechnik – Build/Commerce",
+      "canonicals": [
+        "https://pfotentechnik.de/ratgeber/technikgeschenke-haustiere/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/ratgeber/technikgeschenke-haustiere/",
+          "type": "repository-validation",
+          "checkedOn": "2026-12-07",
+          "evidence": "Bei identischem explizitem Zeitpunkt verwendete die öffentliche Commerce-Projektion zusätzlich die Umgebungsuhr. Synthetischer Regressionstest trennt beide Uhren und weist die Korrektur nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/classification.json; test/release-readiness-37.1.test.mjs"
+        }
+      ],
+      "claim": "Identische fachliche Eingaben müssen bei identischem Referenzzeitpunkt dieselbe Auswahl und Preisgültigkeit erzeugen.",
+      "existingWebsiteClaim": "Zeitabhängige Preis-/Angebotsauswahl vorhanden; bisher keine durchgängige gemeinsame Release-Uhr. Frühere HTML-Artefakte hatten keinen expliziten Referenzzeitbeleg.",
+      "technicalCause": "publicCommerceProduct rief independentPriceReference ohne übergebenes now auf; Geschäftsregeln hatten voneinander unabhängige Wall-Clock-Defaults.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-reproducibility",
+      "proposedChange": "Referenzuhr für den ganzen Build aufnehmen und an öffentliche Projektion und Preis-/Kosten-/Auswahlpfade weiterreichen.",
+      "implementedChange": "PFOTENTECHNIK_BUILD_AT, atomarer Build-Referenzzeitpunkt und Regressionen für explizite Uhr, Altersgrenzen, umgekehrte Eingabereihenfolge und unveränderte Eingaben. Zwei vollständige Builds mit identischen Eingaben werden verglichen.",
+      "changedFiles": [
+        "src/domain/buildClock.mjs",
+        "src/domain/commerceOffers.mjs",
+        "src/domain/gift-guide/catalog.ts",
+        "scripts/build-release.mjs",
+        "scripts/release-readiness/reproducibility.mjs",
+        "test/release-readiness-37.1.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/release-readiness-37.1/README.md; lokale Regressionstests und vollständige Build-Reproduzierbarkeit. Keine Veröffentlichung."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0022",
+      "title": "Zubehör-Detailbilder verlinken auf die eigene Produktseite",
+      "productOrManufacturer": "PfotenTechnik – Zubehöransicht",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/catit-pixi-trinkbrunnenfilter/",
+        "https://pfotentechnik.de/produkt/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack/",
+        "https://pfotentechnik.de/produkt/closerpets-elite-wandverkleidung-308w/",
+        "https://pfotentechnik.de/produkt/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339/",
+        "https://pfotentechnik.de/produkt/closerpets-replacement-pump-pet-fountain-354/",
+        "https://pfotentechnik.de/produkt/petkit-petkit-filter-unit-3-0-5-pcs/",
+        "https://pfotentechnik.de/produkt/petkit-petkit-filter-unit-rect/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart-fountain-replacement-filter/",
+        "https://pfotentechnik.de/produkt/petlibro-luma-ersatz-aktivkohlefilter/",
+        "https://pfotentechnik.de/produkt/petlibro-pet-food-desiccant-bag/",
+        "https://pfotentechnik.de/produkt/surefeed-edelstahlschalen/",
+        "https://pfotentechnik.de/produkt/sureflap-katzenklappen-montageadapter/",
+        "https://pfotentechnik.de/produkt/sureflap-rfid-halsbandanhaenger/",
+        "https://pfotentechnik.de/produkt/surepetcare-hub/",
+        "https://pfotentechnik.de/produkt/tractive-dog-6-gummiklammern/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/catit-pixi-trinkbrunnenfilter/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/closerpets-3-stage-filter-cartridges-pet-fountain-4-pack/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/closerpets-elite-wandverkleidung-308w/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/closerpets-replacement-filter-cartridges-pet-fountain-2-pack-339/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/closerpets-replacement-pump-pet-fountain-354/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/petkit-petkit-filter-unit-3-0-5-pcs/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/petkit-petkit-filter-unit-rect/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart-fountain-replacement-filter/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/petlibro-luma-ersatz-aktivkohlefilter/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/petlibro-pet-food-desiccant-bag/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/surefeed-edelstahlschalen/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/sureflap-katzenklappen-montageadapter/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/sureflap-rfid-halsbandanhaenger/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/surepetcare-hub/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/tractive-dog-6-gummiklammern/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Strenger HTML-Linkaudit weist einen Bildlink auf die eigene Canonical-Route nach.",
+          "accessRecord": "../../reports/release-readiness-37.1/links-before.json"
+        }
+      ],
+      "claim": "15 Zubehör-Detailbilder enthalten einen überflüssigen Selbstlink; im Katalog ist derselbe Bildlink sinnvoll.",
+      "existingWebsiteClaim": "Geteilte AccessoryCard verwendet auch bei detailView einen Anker auf die eigene Produkt-URL.",
+      "technicalCause": "Der Bildwrapper unterscheidet Katalog- und Detailkontext nicht.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Bild im Detailkontext ohne Selbstnavigation darstellen; Navigation im Katalog erhalten.",
+      "implementedChange": "Zentraler ImageWrapper abhängig von detailView; DOM-Regressionsprüfung für die 15 betroffenen Seiten und Katalognavigation. Keine Bild-, Preis- oder Produktdatenänderung.",
+      "changedFiles": [
+        "src/components/accessories/AccessoryCard.astro",
+        "test/release-readiness-37.1.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/release-readiness-37.1/links-before.json; lokale HTML-/Linkprüfung, keine Veröffentlichung."
+        }
+      ]
+    },
+    {
+      "id": "PTE-0023",
+      "title": "Drei historische Alternative-Linkzugänge fehlen trotz Experiment-Schutzregel",
+      "productOrManufacturer": "PfotenTechnik – Experiment-Linkgraph",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/feelneedy-fn-w18-8l-katzenbrunnen/",
+        "https://pfotentechnik.de/produkt/petsafe-streamside-trinkbrunnen/",
+        "https://pfotentechnik.de/produkt/philips-pet-series-paw3210-02/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/feelneedy-fn-w18-8l-katzenbrunnen/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Archivierte Links und lokaler HTML-Abgleich; kein Live-Nachweis.",
+          "accessRecord": "../../reports/release-readiness-37.1/historical-link-repair.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/petsafe-streamside-trinkbrunnen/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Archivierte Links und lokaler HTML-Abgleich; kein Live-Nachweis.",
+          "accessRecord": "../../reports/release-readiness-37.1/historical-link-repair.json"
+        },
+        {
+          "url": "https://pfotentechnik.de/produkt/philips-pet-series-paw3210-02/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Archivierte Links und lokaler HTML-Abgleich; kein Live-Nachweis.",
+          "accessRecord": "../../reports/release-readiness-37.1/historical-link-repair.json"
+        }
+      ],
+      "claim": "Drei archivierte Alternative-Linkzugänge auf ONEISALL 3,5 L fehlen trotz bestehender Experiment-Schutzregel.",
+      "existingWebsiteClaim": "Die bestehende zentrale Schutzliste stimmt für drei Produktseiten nicht mit dem historischen Linkgraphen überein.",
+      "technicalCause": "Zwei unvollständige Schutzlisten und ein fehlender Schutzlisteneintrag; historische Vollvergleiche scheiterten zuvor bereits an späteren Commerce-Revisionsunterschieden.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Bestehende Schutzregel gegen die archivierten Ziele berichtigen und alle 205 Kanten mit ihrer Häufigkeit erhalten.",
+      "implementedChange": "FEELNEEDY, PetSafe Streamside und Philips PAW3210-02 erhalten die exakt archivierte Alternativenfolge. Zentrale Integritätsprüfung prüft sämtliche 205 Kanten ohne Ausnahme.",
+      "changedFiles": [
+        "src/domain/commerceExperimentProtection.mjs",
+        "scripts/release-readiness/current-contract.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/release-readiness-37.1/historical-link-repair.json"
+        }
+      ]
+    },
+    {
+      "id": "PTE-0024",
+      "title": "Futterabmessungen wurden als Tier- oder Stellplatzmaße erklärt",
+      "category": [
+        "futterautomaten"
+      ],
+      "affectedProducts": [
+        "aqara-smart-pet-feeder-c1",
+        "catit-pixi-vision-smart-feeder",
+        "oneisall-2-in-1-feeder-water",
+        "pawsync-smart-pet-feeder",
+        "petkit-fresh-element-solo",
+        "petkit-yumshare-dual-hopper",
+        "petlibro-air-wifi-feeder",
+        "petlibro-granary-2-vision",
+        "petlibro-granary-dual-feeder",
+        "petlibro-granary-wifi-feeder",
+        "petlibro-space-smart-feeder",
+        "petsafe-healthy-pet-simply-feed",
+        "wopet-patrol-f07-pro",
+        "xiaomi-smart-pet-food-feeder-2"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+        "https://pfotentechnik.de/produkt/catit-pixi-vision-smart-feeder/",
+        "https://pfotentechnik.de/produkt/oneisall-2-in-1-feeder-water/",
+        "https://pfotentechnik.de/produkt/pawsync-smart-pet-feeder/",
+        "https://pfotentechnik.de/produkt/petkit-fresh-element-solo/",
+        "https://pfotentechnik.de/produkt/petkit-yumshare-dual-hopper/",
+        "https://pfotentechnik.de/produkt/petlibro-air-wifi-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-2-vision/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-dual-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-wifi-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-space-smart-feeder/",
+        "https://pfotentechnik.de/produkt/petsafe-healthy-pet-simply-feed/",
+        "https://pfotentechnik.de/produkt/wopet-patrol-f07-pro/",
+        "https://pfotentechnik.de/produkt/xiaomi-smart-pet-food-feeder-2/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in approved-changes.json",
+          "accessRecord": "../../reports/product-quality-37.2/approved-changes.json"
+        }
+      ],
+      "claim": "Futterabmessungen wurden als Tier- oder Stellplatzmaße erklärt.",
+      "existingWebsiteClaim": "Einheiten und Feldrollen wurden durch generische Größen-Schlüsselwörter übergangen.",
+      "technicalCause": "Einheiten und Feldrollen wurden durch generische Größen-Schlüsselwörter übergangen.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Krokettengröße und Futterfreigabe getrennt von Außenmaßen behandeln; nur die belegten Konsequenzen ändern.",
+      "implementedChange": "Krokettengröße und Futterfreigabe getrennt von Außenmaßen behandeln; nur die belegten Konsequenzen ändern.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/approved-changes.json"
+        }
+      ],
+      "relatedFindings": [
+        "PTE-0016"
+      ]
+    },
+    {
+      "id": "PTE-0025",
+      "title": "Wasser- und Akkukapazität wurden als Futterreichweite erklärt",
+      "category": [
+        "trinkbrunnen"
+      ],
+      "affectedProducts": [
+        "cat-mate-335-pet-fountain",
+        "cat-mate-shell-fountain",
+        "oneisall-2-2l-cordless-fountain",
+        "oneisall-3-2l-cordless-fountain",
+        "oneisall-3-5l-cordless-fountain",
+        "oneisall-7l-dog-water-fountain",
+        "petkit-eversweet-3-pro-uvc",
+        "petkit-eversweet-5-mini",
+        "petkit-eversweet-max-2-uvc",
+        "petkit-eversweet-max-cordless",
+        "petkit-eversweet-solo-2-fountain",
+        "petkit-eversweet-solo-se",
+        "petkit-eversweet-ultra",
+        "petlibro-capsule-dog-fountain",
+        "petlibro-dockstream-2-smart",
+        "petlibro-dockstream-2-smart-cordless",
+        "petlibro-dockstream-cordless",
+        "petlibro-dockstream-rfid-smart",
+        "petlibro-glacier-ultrafiltration",
+        "petlibro-stainless-steel-fountain",
+        "xiaomi-smart-pet-fountain-2"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/cat-mate-335-pet-fountain/",
+        "https://pfotentechnik.de/produkt/cat-mate-shell-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-2-2l-cordless-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-3-2l-cordless-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-3-5l-cordless-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-7l-dog-water-fountain/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-3-pro-uvc/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-5-mini/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-max-2-uvc/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-max-cordless/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-solo-se/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-ultra/",
+        "https://pfotentechnik.de/produkt/petlibro-capsule-dog-fountain/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart-cordless/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-cordless/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-rfid-smart/",
+        "https://pfotentechnik.de/produkt/petlibro-glacier-ultrafiltration/",
+        "https://pfotentechnik.de/produkt/petlibro-stainless-steel-fountain/",
+        "https://pfotentechnik.de/produkt/xiaomi-smart-pet-fountain-2/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/cat-mate-335-pet-fountain/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in approved-changes.json",
+          "accessRecord": "../../reports/product-quality-37.2/approved-changes.json"
+        }
+      ],
+      "claim": "Wasser- und Akkukapazität wurden als Futterreichweite erklärt.",
+      "existingWebsiteClaim": "Ein allgemeiner Kapazitätszweig ignorierte Wasser-, Futter- und Energiemengen.",
+      "technicalCause": "Ein allgemeiner Kapazitätszweig ignorierte Wasser-, Futter- und Energiemengen.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Wasserinhalt ohne Futterportionen erläutern; Akkukapazität von Zeit und Betriebsmodus trennen.",
+      "implementedChange": "Wasserinhalt ohne Futterportionen erläutern; Akkukapazität von Zeit und Betriebsmodus trennen.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/approved-changes.json"
+        }
+      ],
+      "relatedFindings": [
+        "PTE-0016"
+      ]
+    },
+    {
+      "id": "PTE-0026",
+      "title": "Manuelle Mikrochip-Näpfe erhielten automatische Ausgabehinweise",
+      "category": [
+        "futterautomaten"
+      ],
+      "affectedProducts": [
+        "surefeed-microchip-pet-feeder",
+        "surefeed-microchip-pet-feeder-connect"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/surefeed-microchip-pet-feeder/",
+        "https://pfotentechnik.de/produkt/surefeed-microchip-pet-feeder-connect/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/surefeed-microchip-pet-feeder/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in after-models.json",
+          "accessRecord": "../../reports/product-quality-37.2/after-models.json"
+        }
+      ],
+      "claim": "Manuelle Mikrochip-Näpfe erhielten automatische Ausgabehinweise.",
+      "existingWebsiteClaim": "Die Portionierungsregel behandelte manuelles Befüllen wie eine automatische Ausgabeeinheit.",
+      "technicalCause": "Die Portionierungsregel behandelte manuelles Befüllen wie eine automatische Ausgabeeinheit.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Manuelles Befüllen und Zugangsschutz ausdrücklich von automatischer Dosierung und Zeitplänen trennen; echten RFID-Dosierautomaten nicht pauschal ausschließen.",
+      "implementedChange": "Manuelles Befüllen und Zugangsschutz ausdrücklich von automatischer Dosierung und Zeitplänen trennen; echten RFID-Dosierautomaten nicht pauschal ausschließen.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/after-models.json"
+        }
+      ],
+      "relatedFindings": [
+        "PTE-0012"
+      ]
+    },
+    {
+      "id": "PTE-0027",
+      "title": "Negierte oder unbekannte Merkmale begründeten fremde Funktionen",
+      "category": [
+        "futterautomaten",
+        "trinkbrunnen"
+      ],
+      "affectedProducts": [
+        "aqara-smart-pet-feeder-c1",
+        "cat-mate-c200",
+        "cat-mate-c500",
+        "catit-pixi-smart-6-meal-feeder",
+        "pawsync-smart-pet-feeder",
+        "petkit-eversweet-solo-se",
+        "petlibro-dockstream-cordless",
+        "petlibro-polar-wet-food-feeder",
+        "surefeed-microchip-pet-feeder"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+        "https://pfotentechnik.de/produkt/cat-mate-c200/",
+        "https://pfotentechnik.de/produkt/cat-mate-c500/",
+        "https://pfotentechnik.de/produkt/catit-pixi-smart-6-meal-feeder/",
+        "https://pfotentechnik.de/produkt/pawsync-smart-pet-feeder/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-solo-se/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-cordless/",
+        "https://pfotentechnik.de/produkt/petlibro-polar-wet-food-feeder/",
+        "https://pfotentechnik.de/produkt/surefeed-microchip-pet-feeder/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in rendered-text-corrections.json",
+          "accessRecord": "../../reports/product-quality-37.2/rendered-text-corrections.json"
+        }
+      ],
+      "claim": "Negierte oder unbekannte Merkmale begründeten fremde Funktionen.",
+      "existingWebsiteClaim": "Feature-Erkennung und Legacy-Konsequenzen übertrugen App, Kamera und Batterie auf Fernzugriff, Protokolle oder Backup ohne passenden Nachweis.",
+      "technicalCause": "Feature-Erkennung und Legacy-Konsequenzen übertrugen App, Kamera und Batterie auf Fernzugriff, Protokolle oder Backup ohne passenden Nachweis.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Feldbezogene Ja-/Nein-/Unbekannt-Erkennung; keine Protokolle aus Kameralosigkeit, kein Fernzugriff aus negiertem WLAN, kein Backup aus fehlenden Batteriedaten.",
+      "implementedChange": "Feldbezogene Ja-/Nein-/Unbekannt-Erkennung; keine Protokolle aus Kameralosigkeit, kein Fernzugriff aus negiertem WLAN, kein Backup aus fehlenden Batteriedaten.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/rendered-text-corrections.json"
+        }
+      ]
+    },
+    {
+      "id": "PTE-0028",
+      "title": "Beratungsprofile enthielten unbelegte positive und negative Technikmerkmale",
+      "category": [
+        "automatische-katzentoiletten",
+        "futterautomaten",
+        "haustierkameras",
+        "katzenklappen",
+        "trinkbrunnen"
+      ],
+      "affectedProducts": [
+        "aqara-smart-pet-feeder-c1",
+        "brook-glass-pet-fountain",
+        "cat-mate-335-pet-fountain",
+        "cat-mate-c200",
+        "cat-mate-c300",
+        "cat-mate-c500",
+        "cat-mate-elite-355w",
+        "cat-mate-shell-fountain",
+        "catit-pixi-smart-6-meal-feeder",
+        "catit-pixi-smart-trinkbrunnen",
+        "catit-pixi-standard-trinkbrunnen",
+        "catit-pixi-vision-smart-feeder",
+        "devoko-90l-automatisches-katzenklo",
+        "enabot-ebo-air-2",
+        "enabot-rola-mini",
+        "feelneedy-fn-w18-8l-katzenbrunnen",
+        "flappie",
+        "furbo-360-hundekamera",
+        "furbo-360-katzenkamera",
+        "furbo-mini-360",
+        "honeyguardian-a305d",
+        "honeyguardian-a68",
+        "honeyguardian-smart-pet-feeder-s305d",
+        "imipaw-3l-automatic-cat-feeder",
+        "litter-robot-4",
+        "neakasa-m1-plus",
+        "neakasa-riko",
+        "oneisall-2-2l-cordless-fountain",
+        "oneisall-2-in-1-feeder-water",
+        "oneisall-3-2l-cordless-fountain",
+        "oneisall-3-5l-cordless-fountain",
+        "oneisall-5l-automatic-cat-feeder",
+        "oneisall-7l-dog-water-fountain",
+        "onlycat-mikrochip-katzenklappe",
+        "pawbby-smart-pet-feeder",
+        "pawsync-smart-pet-feeder",
+        "petkit-eversweet-3-pro-uvc",
+        "petkit-eversweet-5-mini",
+        "petkit-eversweet-max-2-uvc",
+        "petkit-eversweet-max-cordless",
+        "petkit-eversweet-solo-2-fountain",
+        "petkit-eversweet-solo-se",
+        "petkit-eversweet-ultra",
+        "petkit-fresh-element-infinity",
+        "petkit-fresh-element-solo",
+        "petkit-puramax-2",
+        "petkit-purobot-crystal-duo",
+        "petkit-purobot-max-3",
+        "petkit-purobot-max-pro-2",
+        "petkit-yumshare-dual-hopper",
+        "petkit-yumshare-solo-2",
+        "petlibro-air-automatic-feeder",
+        "petlibro-capsule-dog-fountain",
+        "petlibro-dockstream-2-smart",
+        "petlibro-dockstream-2-smart-cordless",
+        "petlibro-dockstream-cordless",
+        "petlibro-dockstream-rfid-smart",
+        "petlibro-glacier-ultrafiltration",
+        "petlibro-granary-2",
+        "petlibro-granary-2-vision",
+        "petlibro-granary-2-vision-duo",
+        "petlibro-granary-camera-feeder",
+        "petlibro-granary-dual-feeder",
+        "petlibro-granary-wifi-feeder",
+        "petlibro-one-rfid-smart-feeder",
+        "petlibro-polar-wet-food-feeder",
+        "petlibro-scout-smart-camera",
+        "petlibro-space-smart-feeder",
+        "petlibro-stainless-steel-fountain",
+        "petsafe-freshfeed-refrigerated-feeder",
+        "petsafe-healthy-pet-simply-feed",
+        "petsafe-mikrochip-katzenklappe",
+        "petsafe-petporte-smart-flap",
+        "petsafe-smart-feed-2",
+        "petsafe-streamside-trinkbrunnen",
+        "pettec-cam-360",
+        "petwalk-medium-tiertuer",
+        "philips-pet-series-paw3210-02",
+        "reolink-e1-zoom",
+        "surefeed-microchip-pet-feeder-connect",
+        "sureflap-dualscan-mikrochip-katzenklappe",
+        "sureflap-mikrochip-katzenklappe",
+        "sureflap-mikrochip-katzenklappe-connect",
+        "wopet-cube-air-ca10",
+        "wopet-heritage-view-camera-feeder",
+        "wopet-patrol-f07-pro",
+        "wopet-pioneer-f01-plus",
+        "zeromouse-2-0"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+        "https://pfotentechnik.de/produkt/brook-glass-pet-fountain/",
+        "https://pfotentechnik.de/produkt/cat-mate-335-pet-fountain/",
+        "https://pfotentechnik.de/produkt/cat-mate-c200/",
+        "https://pfotentechnik.de/produkt/cat-mate-c300/",
+        "https://pfotentechnik.de/produkt/cat-mate-c500/",
+        "https://pfotentechnik.de/produkt/cat-mate-elite-355w/",
+        "https://pfotentechnik.de/produkt/cat-mate-shell-fountain/",
+        "https://pfotentechnik.de/produkt/catit-pixi-smart-6-meal-feeder/",
+        "https://pfotentechnik.de/produkt/catit-pixi-smart-trinkbrunnen/",
+        "https://pfotentechnik.de/produkt/catit-pixi-standard-trinkbrunnen/",
+        "https://pfotentechnik.de/produkt/catit-pixi-vision-smart-feeder/",
+        "https://pfotentechnik.de/produkt/devoko-90l-automatisches-katzenklo/",
+        "https://pfotentechnik.de/produkt/enabot-ebo-air-2/",
+        "https://pfotentechnik.de/produkt/enabot-rola-mini/",
+        "https://pfotentechnik.de/produkt/feelneedy-fn-w18-8l-katzenbrunnen/",
+        "https://pfotentechnik.de/produkt/flappie/",
+        "https://pfotentechnik.de/produkt/furbo-360-hundekamera/",
+        "https://pfotentechnik.de/produkt/furbo-360-katzenkamera/",
+        "https://pfotentechnik.de/produkt/furbo-mini-360/",
+        "https://pfotentechnik.de/produkt/honeyguardian-a305d/",
+        "https://pfotentechnik.de/produkt/honeyguardian-a68/",
+        "https://pfotentechnik.de/produkt/honeyguardian-smart-pet-feeder-s305d/",
+        "https://pfotentechnik.de/produkt/imipaw-3l-automatic-cat-feeder/",
+        "https://pfotentechnik.de/produkt/litter-robot-4/",
+        "https://pfotentechnik.de/produkt/neakasa-m1-plus/",
+        "https://pfotentechnik.de/produkt/neakasa-riko/",
+        "https://pfotentechnik.de/produkt/oneisall-2-2l-cordless-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-2-in-1-feeder-water/",
+        "https://pfotentechnik.de/produkt/oneisall-3-2l-cordless-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-3-5l-cordless-fountain/",
+        "https://pfotentechnik.de/produkt/oneisall-5l-automatic-cat-feeder/",
+        "https://pfotentechnik.de/produkt/oneisall-7l-dog-water-fountain/",
+        "https://pfotentechnik.de/produkt/onlycat-mikrochip-katzenklappe/",
+        "https://pfotentechnik.de/produkt/pawbby-smart-pet-feeder/",
+        "https://pfotentechnik.de/produkt/pawsync-smart-pet-feeder/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-3-pro-uvc/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-5-mini/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-max-2-uvc/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-max-cordless/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-solo-se/",
+        "https://pfotentechnik.de/produkt/petkit-eversweet-ultra/",
+        "https://pfotentechnik.de/produkt/petkit-fresh-element-infinity/",
+        "https://pfotentechnik.de/produkt/petkit-fresh-element-solo/",
+        "https://pfotentechnik.de/produkt/petkit-puramax-2/",
+        "https://pfotentechnik.de/produkt/petkit-purobot-crystal-duo/",
+        "https://pfotentechnik.de/produkt/petkit-purobot-max-3/",
+        "https://pfotentechnik.de/produkt/petkit-purobot-max-pro-2/",
+        "https://pfotentechnik.de/produkt/petkit-yumshare-dual-hopper/",
+        "https://pfotentechnik.de/produkt/petkit-yumshare-solo-2/",
+        "https://pfotentechnik.de/produkt/petlibro-air-automatic-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-capsule-dog-fountain/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart-cordless/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-cordless/",
+        "https://pfotentechnik.de/produkt/petlibro-dockstream-rfid-smart/",
+        "https://pfotentechnik.de/produkt/petlibro-glacier-ultrafiltration/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-2/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-2-vision/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-2-vision-duo/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-camera-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-dual-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-granary-wifi-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-one-rfid-smart-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-polar-wet-food-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-scout-smart-camera/",
+        "https://pfotentechnik.de/produkt/petlibro-space-smart-feeder/",
+        "https://pfotentechnik.de/produkt/petlibro-stainless-steel-fountain/",
+        "https://pfotentechnik.de/produkt/petsafe-freshfeed-refrigerated-feeder/",
+        "https://pfotentechnik.de/produkt/petsafe-healthy-pet-simply-feed/",
+        "https://pfotentechnik.de/produkt/petsafe-mikrochip-katzenklappe/",
+        "https://pfotentechnik.de/produkt/petsafe-petporte-smart-flap/",
+        "https://pfotentechnik.de/produkt/petsafe-smart-feed-2/",
+        "https://pfotentechnik.de/produkt/petsafe-streamside-trinkbrunnen/",
+        "https://pfotentechnik.de/produkt/pettec-cam-360/",
+        "https://pfotentechnik.de/produkt/petwalk-medium-tiertuer/",
+        "https://pfotentechnik.de/produkt/philips-pet-series-paw3210-02/",
+        "https://pfotentechnik.de/produkt/reolink-e1-zoom/",
+        "https://pfotentechnik.de/produkt/surefeed-microchip-pet-feeder-connect/",
+        "https://pfotentechnik.de/produkt/sureflap-dualscan-mikrochip-katzenklappe/",
+        "https://pfotentechnik.de/produkt/sureflap-mikrochip-katzenklappe/",
+        "https://pfotentechnik.de/produkt/sureflap-mikrochip-katzenklappe-connect/",
+        "https://pfotentechnik.de/produkt/wopet-cube-air-ca10/",
+        "https://pfotentechnik.de/produkt/wopet-heritage-view-camera-feeder/",
+        "https://pfotentechnik.de/produkt/wopet-patrol-f07-pro/",
+        "https://pfotentechnik.de/produkt/wopet-pioneer-f01-plus/",
+        "https://pfotentechnik.de/produkt/zeromouse-2-0/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/aqara-smart-pet-feeder-c1/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in profile-corrections.json",
+          "accessRecord": "../../reports/product-quality-37.2/profile-corrections.json"
+        }
+      ],
+      "claim": "Beratungsprofile enthielten unbelegte positive und negative Technikmerkmale.",
+      "existingWebsiteClaim": "Unbeschränkte Teilwortsuche in zusammengefügten Produkttexten sowie Rückschlüsse von App auf WLAN und von fehlendem WLAN auf Offline-Betrieb.",
+      "technicalCause": "Unbeschränkte Teilwortsuche in zusammengefügten Produkttexten sowie Rückschlüsse von App auf WLAN und von fehlendem WLAN auf Offline-Betrieb.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Merkmal, Feld und Kontext gemeinsam auswerten. Mikrochip von RFID-Anhängern unterscheiden; Einbauarten nur für Türen anhand dokumentierter Einbaudaten ableiten. Unbekannt nicht als false behandeln.",
+      "implementedChange": "Merkmal, Feld und Kontext gemeinsam auswerten. Mikrochip von RFID-Anhängern unterscheiden; Einbauarten nur für Türen anhand dokumentierter Einbaudaten ableiten. Unbekannt nicht als false behandeln.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/profile-corrections.json"
+        }
+      ]
+    },
+    {
+      "id": "PTE-0029",
+      "title": "Solo-2-Vergleich widersprach Stromversorgung und Reinigungsvorgaben",
+      "category": [
+        "trinkbrunnen"
+      ],
+      "affectedProducts": [
+        "petkit-eversweet-solo-2-fountain"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in external-evidence.json",
+          "accessRecord": "../../reports/product-quality-37.2/external-evidence.json"
+        },
+        {
+          "url": "https://www.petkit.com/products/eversweet-solo-2",
+          "type": "manufacturer",
+          "checkedOn": "2026-12-07",
+          "evidence": "Modellspezifische FAQ: zum Pumpen dauerhafte Stromverbindung nötig; alle Bauteile nicht spülmaschinengeeignet. Keine Übertragung von Merkmalen anderer Modelle.",
+          "accessRecord": "../../reports/product-quality-37.2/external-evidence.json"
+        }
+      ],
+      "claim": "Solo-2-Vergleich widersprach Stromversorgung und Reinigungsvorgaben.",
+      "existingWebsiteClaim": "Veraltete comparisonData.custom-Werte überdeckten neuere, belegte Spezifikationen.",
+      "technicalCause": "Veraltete comparisonData.custom-Werte überdeckten neuere, belegte Spezifikationen.",
+      "priority": "P1",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Zwei konkrete Vergleichswerte berichtigen. Hersteller-FAQ bestätigt dauerhaften Netzbetrieb und fehlende Spülmaschinenfreigabe; kabellose Pumpe bedeutet keinen Akkubrunnen.",
+      "implementedChange": "Zwei konkrete Vergleichswerte berichtigen. Hersteller-FAQ bestätigt dauerhaften Netzbetrieb und fehlende Spülmaschinenfreigabe; kabellose Pumpe bedeutet keinen Akkubrunnen.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/external-evidence.json"
+        }
+      ],
+      "relatedFindings": [
+        "PTE-0011"
+      ]
+    },
+    {
+      "id": "PTE-0030",
+      "title": "Offline-Zeitplan wurde mit Stromreserve verknüpft",
+      "category": [
+        "futterautomaten"
+      ],
+      "affectedProducts": [
+        "petkit-fresh-element-solo",
+        "petlibro-air-wifi-feeder"
+      ],
+      "productOrManufacturer": "PfotenTechnik – kategorienübergreifende Produktqualität",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/petkit-fresh-element-solo/",
+        "https://pfotentechnik.de/produkt/petlibro-air-wifi-feeder/"
+      ],
+      "firstKnown": "2026-12-07",
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/petkit-fresh-element-solo/",
+          "type": "local-build",
+          "checkedOn": "2026-12-07",
+          "evidence": "Konkrete Vorher-/Nachher-Evidenz, Quellenpfade und lokale Ausgabe in comparison-offline-corrections.json",
+          "accessRecord": "../../reports/product-quality-37.2/comparison-offline-corrections.json"
+        }
+      ],
+      "claim": "Offline-Zeitplan wurde mit Stromreserve verknüpft.",
+      "existingWebsiteClaim": "Vergleichs-Aliase vermischten Backup und Offline-Zeitplan; drei dokumentierte Zeitplanwerte erreichten ihre Vergleichszelle nicht.",
+      "technicalCause": "Vergleichs-Aliase vermischten Backup und Offline-Zeitplan; drei dokumentierte Zeitplanwerte erreichten ihre Vergleichszelle nicht.",
+      "priority": "P2",
+      "status": "Korrigiert, aber unveröffentlicht",
+      "kind": "technical-problem",
+      "proposedChange": "Offline-Zeitpläne zentral nur aus ihrem eigenen dokumentierten Ausfallverhalten auflösen. Beide Vergleichsimplementierungen verwenden denselben Helfer.",
+      "implementedChange": "Offline-Zeitpläne zentral nur aus ihrem eigenen dokumentierten Ausfallverhalten auflösen. Beide Vergleichsimplementierungen verwenden denselben Helfer.",
+      "userRelevance": "Verlässliche Einordnung von Eignung, Betriebsgrenzen, Kompatibilität und Pflege vor dem Kauf.",
+      "seoRelevance": "Konsistente Produkt-, Vergleichs- und eingebettete Beratungsdaten; keine Score- oder URL-Änderung.",
+      "changedFiles": [
+        "src/domain/productExperience/technicalSemantics.mjs",
+        "src/domain/productExperience/model.ts",
+        "scripts/product-quality/audit.mjs",
+        "test/product-quality-37.2.test.mjs"
+      ],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Korrigiert, aber unveröffentlicht",
+          "evidence": "../../reports/product-quality-37.2/comparison-offline-corrections.json"
+        }
+      ]
+    },
+    {
+      "id": "PTE-0031",
+      "title": "Vier bestehende Herstellerkonflikte bleiben gezielt ungeklärt",
+      "category": [
+        "automatische-katzentoiletten",
+        "futterautomaten",
+        "katzenklappen"
+      ],
+      "affectedProducts": [
+        "devoko-90l-automatisches-katzenklo",
+        "flappie",
+        "oneisall-2-in-1-feeder-water",
+        "wopet-patrol-f07-pro"
+      ],
+      "productOrManufacturer": "Devoko, Flappie, ONEISALL und WOPET",
+      "canonicals": [
+        "https://pfotentechnik.de/produkt/devoko-90l-automatisches-katzenklo/",
+        "https://pfotentechnik.de/produkt/flappie/",
+        "https://pfotentechnik.de/produkt/oneisall-2-in-1-feeder-water/",
+        "https://pfotentechnik.de/produkt/wopet-patrol-f07-pro/"
+      ],
+      "firstKnown": null,
+      "firstRecorded": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://pfotentechnik.de/produkt/devoko-90l-automatisches-katzenklo/",
+          "type": "repository-evidence",
+          "checkedOn": "2026-12-07",
+          "evidence": "Die übernommenen Produktquellen dokumentieren die widersprüchlichen Angaben bereits ausdrücklich; kein neuer externer Vollabgleich behauptet.",
+          "accessRecord": "../../reports/product-quality-37.2/unresolved-source-questions.json"
+        }
+      ],
+      "claim": "Vier modellbezogene Detailangaben sind im übernommenen Quellenstand nicht eindeutig auflösbar.",
+      "existingWebsiteClaim": "Der bisherige Produkttext kennzeichnet die jeweilige Unsicherheit bereits.",
+      "technicalCause": "Widersprüchliche Herstellerunterlagen beziehungsweise Angebotsvarianten; keine nachgewiesene neue Generierungsfalschaussage.",
+      "priority": "P1",
+      "status": "Bestätigt",
+      "kind": "source-conflict",
+      "proposedChange": "Konflikte ausdrücklich erhalten; eine spätere gezielte Herstellerklärung kann die einzelnen Angaben auflösen.",
+      "implementedChange": "Keine technischen Werte geraten oder gemittelt. Die bestehenden Einschränkungen bleiben erhalten und sind im zentralen Befundregister nachverfolgbar.",
+      "userRelevance": "Sensorgrenzen, Router-Kompatibilität, Reinigung und Futtergröße können die Kaufentscheidung beeinflussen.",
+      "seoRelevance": "Keine scheinbare Gewissheit in indexierbaren Produktdaten erzeugen.",
+      "changedFiles": [],
+      "gitCommit": null,
+      "liveVerifiedOn": null,
+      "liveEvidence": [],
+      "openQuestions": [
+        {
+          "slug": "devoko-90l-automatisches-katzenklo",
+          "topic": "Zahl der Sicherheitssensoren",
+          "resolution": "Keine Sensorzahl vereinheitlichen; dokumentierten Quellenkonflikt und Sicherheitsgrenzen beibehalten."
+        },
+        {
+          "slug": "flappie",
+          "topic": "WPA3-Unterstützung",
+          "resolution": "WPA2 als bestätigt behandeln; WPA3 bleibt ungesichert."
+        },
+        {
+          "slug": "oneisall-2-in-1-feeder-water",
+          "topic": "Spülmaschinenfreigabe",
+          "resolution": "Keine allgemeine Freigabe erteilen; bestehende restriktive Anleitung bleibt maßgeblich."
+        },
+        {
+          "slug": "wopet-patrol-f07-pro",
+          "topic": "Minimale Krokettengröße 2 oder 5 mm",
+          "resolution": "Beide widersprüchlichen Herstellerangaben mit Variantenhinweis erhalten; keine gemittelte oder willkürlich ausgewählte Grenze."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "Bestätigt",
+          "evidence": "../../reports/product-quality-37.2/unresolved-source-questions.json"
         }
       ]
     }

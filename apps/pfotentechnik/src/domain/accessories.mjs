@@ -1,11 +1,12 @@
+import {referenceTime,referenceDate} from './buildClock.mjs';
 import {resolveCommerceOffers} from './commerceOffers.mjs';
 import {calculateConsumableCost} from './consumableCosts.mjs';
 import {confirmedCompatibility,packPurchaseAmounts} from './accessoryCompatibility.mjs';
 export * from './accessoryCompatibility.mjs';
-export function accessoryOffers(product,now=Date.now()){
+export function accessoryOffers(product,now=referenceTime()){
  return resolveCommerceOffers(product,{}, {now}).filter(o=>o.canLink).map(offer=>({...offer,label:offer.amazonLink?'Amazon':offer.label,variant:product.accessory.variants.find(v=>v.offerIds.includes(offer.id))})).filter(o=>o.variant);
 }
-export function accessoryCost(product,offer,years=1,{includedUnits=0,now=new Date()}={}){
+export function accessoryCost(product,offer,years=1,{includedUnits=0,now=referenceDate()}={}){
  const unknown={known:false,unitPrice:null,consumption:null,payments:null};
  if(![1,3,5].includes(Number(years))||!Number.isInteger(includedUnits)||includedUnits<0)return unknown;
  const variant=product.accessory?.variants.find(v=>v.offerIds.includes(offer.id));
@@ -43,7 +44,7 @@ export function validateAccessoryCatalog(products,devices){
 }
 
 /** Catalog-backed consumable quotes augment existing costs without asserting complete TCO. */
-export function deviceAccessoryCosts(products,device,now=Date.now()){
+export function deviceAccessoryCosts(products,device,now=referenceTime()){
  return compatibleAccessoriesForCosts(products,device).flatMap(p=>accessoryOffers(p,now).map(o=>({product:p,offer:o,quotes:[1,3,5].map(y=>accessoryCost(p,o,y,{now:new Date(now)}))})).filter(row=>row.quotes.some(q=>q.known)));
 }
 function compatibleAccessoriesForCosts(products,device){return products.filter(p=>p.accessory?.replacementInterval&&p.accessory.relations.some(r=>r.device===device&&confirmedCompatibility.has(r.status)));}

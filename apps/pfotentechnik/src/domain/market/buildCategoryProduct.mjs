@@ -1,3 +1,4 @@
+import {referenceTime} from '../buildClock.mjs';
 import {buildMarketProduct} from './buildMarketProduct.mjs';
 import {known,outerDimensions} from './categoryDecision.mjs';
 import {deviceAccessoryCosts} from '../accessories.mjs';
@@ -63,7 +64,7 @@ export function buildCategoryProduct(data,{kind,accessoryProducts=[],...options}
   const cost=calculateConsumableCost({product:data,consumableId:item.id,offerId:offer?.id,now:options.now});
   return {id:item.id,name:item.name,interval:known(item.replacementInterval),required:known(item.required),compatibility:known(item.compatibility),cost:cost.status==='calculated'&&cost.currency==='EUR'?{low:cost.annualCostLow,high:cost.annualCostHigh,checkedAt:cost.provenance.priceTimestamp,offerId:offer.id}:null};
  });
- const catalogCosts=deviceAccessoryCosts(accessoryProducts,data.slug,options.now??Date.now()).map(row=>({slug:row.product.slug,title:row.product.title,variant:row.offer.variant.label,quotes:row.quotes}));
+ const catalogCosts=deviceAccessoryCosts(accessoryProducts,data.slug,options.now??referenceTime()).map(row=>({slug:row.product.slug,title:row.product.title,variant:row.offer.variant.label,quotes:row.quotes}));
  const accessories=[...consumables.filter(c=>c.compatibility?.includes(data.slug)).map(c=>({productSlug:data.slug,componentId:c.id,type:'consumable',required:c.required,source:'existing-consumable-compatibility'})),...(data.repairability?.parts??[]).filter(x=>x.sourceUrl&&x.status==='supported').map(x=>({productSlug:data.slug,componentId:x.partNumber??null,type:x.type,required:null,source:x.sourceUrl}))];
  return {...p,kind,facts,features:features.slice(0,4),profile,factRows,restriction,subscription:data.subscription??null,consumables,accessories,catalogCosts,minimum12:null,caution:(kind==='litter'?restriction.filter(s=>!s.startsWith('Sensorangaben')&&!s.startsWith('Gewicht:')).join(' · '):null)||(restriction.find(s=>!/^Sensorangaben|^Eine kabellose|^Chipstandard|^Lokaler Speicher/.test(s))??data.decision?.attention?.[0]??p.caution)};
 }

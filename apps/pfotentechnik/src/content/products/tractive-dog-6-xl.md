@@ -485,7 +485,7 @@ decisionFacts:
     consequence: "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
   - label: "Abmessungen"
     value: "83 × 47 × 20 mm"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Prüfe die Gehäusemaße zusammen mit Halsband und Befestigung am Tier."
 reviewedAlternatives:
   - slug: tractive-dog-6
     reason: Kompaktere Alternative für Hunde, wenn ein großes XL-Gehäuse und maximale Akkureserve nicht nötig sind.

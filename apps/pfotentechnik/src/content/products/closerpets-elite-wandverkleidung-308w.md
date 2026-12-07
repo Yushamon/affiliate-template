@@ -70,7 +70,7 @@ offers:
       current: 11.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:38:25.468Z"
+      checkedAt: "2026-12-07T11:45:20.708Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -78,7 +78,7 @@ offers:
         url: "https://closerpets.de/products/elite-wandverkleidung-308w?variant=47253940961628"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:38:25.468Z"
+    availabilityUpdated: "2026-12-07T11:45:20.708Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -96,8 +96,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Elite Wandverkleidung (308W); Variante Single; SKU 308W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:46.580Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:20.708Z"
 price:
   current: null
   currency: EUR

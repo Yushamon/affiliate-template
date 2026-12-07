@@ -52,7 +52,7 @@ price:
   current: 139
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:18:55.743Z"
+  checkedAt: "2026-12-07T11:45:29.889Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -170,7 +170,7 @@ externalEvidence:
     editorialAssessment: "Professional Review und produktspezifische Chewy-Bewertungen zeichnen ein konsistentes Bild: Der ROLA Mini ist als mobile Kamera deutlich flexibler als eine stationäre Lösung, verlangt aber einen weitgehend robotertauglichen Boden und bleibt bei Navigation und Konnektivität fehleranfälliger als ein autonomer Haushaltsroboter."
   note: "Die professionelle Quelle behandelt eindeutig den aktuellen ROLA Mini und dokumentiert drei Wochen Nutzung. Chewy liefert nur acht Ratings und sieben ausgeschriebene Bewertungen; die Nutzerbasis ist daher noch klein."
 priceState: "available"
-priceUpdated: "2026-12-04T09:18:55.743Z"
+priceUpdated: "2026-12-07T11:45:29.889Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

@@ -68,7 +68,7 @@ offers:
       current: 34.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:32.730Z"
+      checkedAt: "2026-12-07T11:47:07.330Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -76,7 +76,7 @@ offers:
         url: "https://de.petlibro.com/products/luma-ersatz-katzenstreumatte?variant=53425806410094"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:32.730Z"
+    availabilityUpdated: "2026-12-07T11:47:07.330Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/luma-ersatz-katzenstreumatte"
@@ -88,8 +88,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Luma Ersatz-Katzenstreumatte; Variante Default Title; SKU PL-LM001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:35.429Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:07.330Z"
 price:
   current: null
   currency: EUR

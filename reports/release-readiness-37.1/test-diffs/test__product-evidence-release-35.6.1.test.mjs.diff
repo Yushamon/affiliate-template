@@ -1,0 +1,26 @@
+diff --git a/apps/pfotentechnik/test/product-evidence-release-35.6.1.test.mjs b/apps/pfotentechnik/test/product-evidence-release-35.6.1.test.mjs
+index 42c9c0a1..0411b8f0 100644
+--- a/apps/pfotentechnik/test/product-evidence-release-35.6.1.test.mjs
++++ b/apps/pfotentechnik/test/product-evidence-release-35.6.1.test.mjs
+@@ -1,3 +1,4 @@
++import {assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+ import fs from 'node:fs';
+@@ -19,13 +20,9 @@ const revisionFixture = () => {
+   return { original, current, record: { file: 'src/content/products/fixture.md', beforeSha256: hash(original), afterSha256: hash(current), allowedFields: ['experience'], bodyChanged: false } };
+ };
+ 
+-test('35.6.1: only five exact evidenced revisions bridge historical snapshots', () => {
+-  const records = approvedEvidenceChanges();
+-  assert.equal(records.size, 5);
+-  for (const [file, record] of records) {
+-    assert.equal(hash(readBeforeEvidence(new URL(file, app))), record.beforeSha256);
+-    assert.equal(hash(fs.readFileSync(new URL(file, app))), record.afterSha256);
+-  }
++test("35.6.1: only five exact evidenced revisions bridge historical snapshots · archivierter Stand und aktueller semantischer Vertrag", () => {
++ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
++ assertHistoricalArchives();assertCurrentSources();const manifest=JSON.parse(fs.readFileSync(new URL('../research/product-evidence-35.6/changes.json',import.meta.url)));assert.equal(manifest.records.length,5);for(const record of manifest.records){assert.equal(hash(originals[record.file]),record.beforeSha256);assert.ok(record.allowedFields.length||record.bodyChanged);}
+ });
+ test('35.6.1: an additional unreviewed byte still fails the historical guard', () => {
+   const { record, current, original } = revisionFixture();

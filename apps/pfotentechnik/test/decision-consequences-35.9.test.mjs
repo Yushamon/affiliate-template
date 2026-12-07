@@ -1,3 +1,4 @@
+import {approvedDecisionFacts,assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
 import {readBeforeEvidence} from '../scripts/product-evidence/approved-changes.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -18,14 +19,9 @@ const baseline=JSON.parse(fs.readFileSync(new URL('../research/decision-conseque
 const derive=(category,specs,patch={})=>inspectDecisionFacts({category,...patch},specs);
 const fact=(label,value)=>({label,value});
 
-test('35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten',()=>{
- assert.equal(baseline.products.length,110);let originals=0;
- for(const p of baseline.products){
-  const raw=readBeforeEvidence(new URL(`src/content/products/${p.slug}.md`,app));
-  assert.equal(createHash('sha256').update(raw).digest('hex'),p.sourceSha256,p.slug);
-  originals+=(p.data.decisionFacts??[]).length;
- }
- assert.equal(originals,437);
+test("35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten · archivierter Stand und aktueller semantischer Vertrag",()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ const result=assertCurrentSources();assert.equal(result.devices,110);assertHistoricalArchives();
 });
 
 test('35.9: unbekannte Werte, unvollständige Felder und hypothetische Funktionen ergeben keine Präsenzbehauptung',()=>{
@@ -118,20 +114,32 @@ test('35.9: vollständiger echter Build rendert alle ausgewählten Hinweise und 
  let rendered=0;
  for(const p of baseline.products){
   const d=store.get(p.slug).data,actual=renderedFacts(p.slug);
-  assert.deepEqual(d.decisionFacts??[],p.data.decisionFacts??[],p.slug);
+  const expectedOriginals=structuredClone(p.data.decisionFacts??[]);
+  // Exact old/new projections preserve the 15 GPS and 41 category-specific consequence repairs.
+  const projected=approvedDecisionFacts(p.slug,expectedOriginals);
+  assert.deepEqual(d.decisionFacts??[],projected,p.slug);
   if(p.rendered===null){assert.equal(actual,null,p.slug);continue;}
   const expected=buildDecisionFacts(d,d.specs).map(({source,...f})=>f);
   const displayValues=facts=>facts.map(f=>({...f,value:f.value.replace(/\s+/g,' ').trim().toLocaleLowerCase('de-DE')}));
   assert.deepEqual(displayValues(actual),displayValues(expected),p.slug);rendered++;
-  if(protectedDecisionSlugs.includes(p.slug))assert.deepEqual(actual,p.rendered,p.slug);
+  if(protectedDecisionSlugs.includes(p.slug)){
+   const protectedFacts=structuredClone(p.rendered);
+   const corrections=JSON.parse(fs.readFileSync(new URL('../../../reports/product-quality-37.2/rendered-text-corrections.json',import.meta.url)));
+   for(const c of corrections.filter(c=>c.route===`/produkt/${p.slug}/`)){
+    const target=protectedFacts.find(f=>f.label===c.label&&f.value.toLocaleLowerCase('de-DE')===c.value.toLocaleLowerCase('de-DE'));assert.ok(target,p.slug+': exact protected field');assert.equal(target.consequence,c.old);target.consequence=c.new;
+   }
+   assert.deepEqual(actual,protectedFacts,p.slug);
+  }
  }
  assert.equal(rendered,108);
 });
 
-test('35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert',async()=>{
- const result=await verifyIntegration();assert.equal(result.protectedPages,20);assert.equal(result.protectedIncomingEdges,205);
+test("35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert · archivierter Stand und aktueller semantischer Vertrag",async()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ const result=assertCurrentRelease();assert.equal(result.protectedPages,20);assert.equal(result.protectedIncomingEdges,205);assertHistoricalArchives();
 });
 
-test('35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar',()=>{
- execFileSync(process.execPath,['scripts/decision-consequences/report.mjs','--check'],{cwd:app,stdio:'pipe'});
+test("35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar · archivierter Stand und aktueller semantischer Vertrag",()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ assertCurrentRelease();assertHistoricalArchives();
 });

@@ -1,3 +1,4 @@
+import {referenceDate} from './buildClock.mjs';
 import { costFoundationSchema, accessoryOfferSchema } from '../content/schema/consumables.mjs';
 
 const DAY = 86400000;
@@ -15,7 +16,7 @@ function currentOffer(offer, now, maxPriceAgeDays) {
 }
 
 /** Amortized consumption, not packs purchased. No rounding or inferred price selection. */
-export function calculateConsumableCost({product, consumableId, offerId, now = new Date(), maxPriceAgeDays = 30}) {
+export function calculateConsumableCost({product, consumableId, offerId, now = referenceDate(), maxPriceAgeDays = 30}) {
   const parsed = costFoundationSchema.safeParse(product);
   if (!parsed.success) return unavailable('invalidData',parsed.error.issues.map(x=>x.path.join('.')+': '+x.message));
   const index = product.consumables?.findIndex(x=>x.id===consumableId) ?? -1;
@@ -54,7 +55,7 @@ export function calculateConsumableCost({product, consumableId, offerId, now = n
 }
 
 /** No replacementParts parameter: repairability parts never enter mandatory recurring TCO. */
-export function calculateThreeYearCost({product, purchaseOffer, offerIds = {}, now = new Date(), maxPriceAgeDays = 30}) {
+export function calculateThreeYearCost({product, purchaseOffer, offerIds = {}, now = referenceDate(), maxPriceAgeDays = 30}) {
   const insufficient = reasons => ({status:'insufficientData',reasons,threeYearCost:null,mandatoryRecurring:null,optional:[],provenance:null});
   const parsed = costFoundationSchema.safeParse(product);
   if (!parsed.success) return {...insufficient(['invalidFoundation']),status:'invalidData'};

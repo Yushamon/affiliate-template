@@ -59,10 +59,10 @@ images:
     - src: ../../assets/images/products/petsafe-smart-feed-2/gallery-3.webp
       alt: PetSafe Smart Feed 2.0 in Wohnsituationen mit Katzen und Hund
 price:
-  current: 188.39
+  current: 185.93
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:37:04.575Z"
+  checkedAt: "2026-12-07T11:47:33.801Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -77,7 +77,7 @@ rating: 4.4
 score: 88
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:37:04.575Z"
+priceUpdated: "2026-12-07T11:47:33.801Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"

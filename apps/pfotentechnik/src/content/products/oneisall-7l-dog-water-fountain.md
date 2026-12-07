@@ -62,10 +62,10 @@ images:
     - src: ../../assets/images/products/oneisall-7l-dog-water-fountain/gallery-3.webp
       alt: oneisall 7L Trinkbrunnen an einem Trinkplatz für große Hunde
 price:
-  current: 56.51
+  current: 50.57
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:19:37.132Z"
+  checkedAt: "2026-12-07T11:46:09.770Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -80,7 +80,7 @@ rating: 4.1
 score: 82
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:37.132Z"
+priceUpdated: "2026-12-07T11:46:09.770Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -374,7 +374,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "7 Liter beziehungsweise rund 230 fl. oz."
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "Trinkschale aus SUS/304-Edelstahl; Tank und weitere Bauteile aus Kunststoff beziehungsweise PC"
     consequence: "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen."

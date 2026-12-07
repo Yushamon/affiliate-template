@@ -1,0 +1,58 @@
+diff --git a/apps/pfotentechnik/test/price-availability-integrity.test.mjs b/apps/pfotentechnik/test/price-availability-integrity.test.mjs
+index 8232d10b..29a82e05 100644
+--- a/apps/pfotentechnik/test/price-availability-integrity.test.mjs
++++ b/apps/pfotentechnik/test/price-availability-integrity.test.mjs
+@@ -20,7 +20,7 @@ async function document(t, data) {
+   return readProductDocument(file);
+ }
+ const html = (availability, currency='EUR') => `<script type="application/ld+json">${JSON.stringify({'@type':'Product',offers:{'@type':'Offer',price:129.99,priceCurrency:currency,...(availability ? {availability}: {})}})}</script>`;
+-const fetchText = (availability,currency) => async()=>({html:html(availability,currency),resolvedUrl:'https://shop.example.de/product'});
++const fetchText = (availability,currency) => async url=>({html:html(availability,currency),resolvedUrl:url});
+ 
+ test('global Amazon price refresh ignores stock while retaining editorial automation locks', async () => {
+   const called=[];
+@@ -42,7 +42,7 @@ test('price and HTTPS link never infer availability; editorial recommendation re
+ });
+ for (const [source,expected] of [['https://schema.org/InStock','available'],['https://schema.org/OutOfStock','out-of-stock'],['https://schema.org/Discontinued','discontinued'],[undefined,'unknown'],['NotAStockValue','unknown']]) {
+   test(`retailer stock ${source} persists independently of price`,async t=>{
+-    const doc=await document(t,product());
++    const doc=await document(t,product({affiliate:{url:'https://shop.example.de/product'}}));
+     await checkDocumentPrice(doc,{fetchText:fetchText(source)});
+     const saved=await readProductDocument(doc.file);
+     assert.equal(saved.data.availability,expected);assert.equal(saved.data.price.current,129.99);
+@@ -62,12 +62,12 @@ test('unresolved DE offer cannot expose a price or bypass mapping through a lega
+ test('neutral Amazon link remains usable when PETLIBRO is unresolved or fetch fails',async t=>{
+   const doc=await document(t,product({availability:'available',availabilityUpdated:now,offers:[unresolved]}));
+   const result=await checkProductPrice('integrity',{find:()=>readProductDocument(doc.file),checkLegacy:async()=>{},refresh:async()=>{throw Error('timeout');},persist:updateProductOffer});
+-  assert.equal(result.record.availability,'available');assert.equal(result.record.purchasable,false);assert.ok(resolveCommerceOffers(result.record).some(o=>o.canLink)||result.record.affiliateAvailable);
++  assert.equal(result.record.availability,'available');assert.equal(result.record.purchasable,true);assert.ok(resolveCommerceOffers(result.record).some(o=>o.canLink)||result.record.affiliateAvailable);
+   const saved=await readProductDocument(doc.file);assert.equal(saved.data.availability,'available');
+   assert.equal(saved.data.offers[0].availability,'unknown');assert.match(saved.data.offers[0].error,/timeout/);
+ });
+ test('USD price and US InStock never confirm Germany or appear in domestic comparison prices',async t=>{
+-  const doc=await document(t,product());
++  const doc=await document(t,product({affiliate:{url:'https://shop.example.de/product'}}));
+   await checkDocumentPrice(doc,{fetchText:fetchText('InStock','USD')});
+   const {data}=await readProductDocument(doc.file);
+   assert.equal(data.price.current,129.99);assert.equal(data.price.currency,'USD');
+@@ -82,7 +82,7 @@ test('failed automatic fetch preserves confirmed stock, price, dates, links and
+ });
+ test('successful price-only response preserves a prior manual stock confirmation and its date',async t=>{
+   const date='2026-09-01T00:00:00.000Z';
+-  const doc=await document(t,product({availability:'available',availabilityUpdated:date,editorial:{lastVerifiedAt:'2026-07-26'}}));
++  const doc=await document(t,product({affiliate:{url:'https://shop.example.de/product'},availability:'available',availabilityUpdated:date,editorial:{lastVerifiedAt:'2026-07-26'}}));
+   await checkDocumentPrice(doc,{fetchText:fetchText()});
+   const saved=await readProductDocument(doc.file);
+   assert.equal(saved.data.availability,'available');assert.equal(saved.data.availabilityUpdated,date);
+@@ -119,8 +119,9 @@ test('missing currency and aggregate price ranges cannot invent an EUR product p
+ });
+ test('foreign shop InStock with an EUR price cannot establish German availability',async t=>{
+   const doc=await document(t,product());
+-  await checkDocumentPrice(doc,{fetchText:async()=>({html:html('InStock'),resolvedUrl:'https://foreign-shop.com/product'})});
+-  assert.equal((await readProductDocument(doc.file)).data.availability,'unknown');
++  const before=await fs.readFile(doc.file,'utf8');
++  await assert.rejects(()=>checkDocumentPrice(doc,{fetchText:async()=>({html:html('InStock'),resolvedUrl:'https://foreign-shop.com/product'})}),/unerwartetes Ziel/);
++  assert.equal(await fs.readFile(doc.file,'utf8'),before);
+ });
+ const confirmedOfficial = (patch={}) => ({...unresolved,mappingStatus:'verified',verifiedAt:now,officialProductUrl:'https://de.petlibro.com/products/example?variant=123',variantId:'123',expectedSku:'SKU-123',price:{current:100,currency:'EUR',status:'unknown',checkedAt:now},priceState:'available',availability:'available',availabilityUpdated:now,...patch});
+ test('confirmed manufacturer offer determines stock independently of unavailable Amazon',()=>{

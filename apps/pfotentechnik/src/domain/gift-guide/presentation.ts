@@ -1,6 +1,7 @@
+import {referenceTime} from '../buildClock.mjs';
 // Customer-facing presentation of the shared Commerce selection. Historical
 // amounts are informative only and never become giftPrice/budget evidence.
-export function giftPricePresentation(selected:any,{now=Date.now()}={}){
+export function giftPricePresentation(selected:any,{now=referenceTime()}={}){
  const date=selected?.checkedAt?new Date(selected.checkedAt):null;
  const verifiedDate=date&&Number.isFinite(+date)&&+date<=Number(now);
  const amount=Number(selected?.storedCurrent),usable=verifiedDate&&Number.isFinite(amount)&&amount>0&&selected?.currency==='EUR'&&selected?.offer?.priceState!=='removed';

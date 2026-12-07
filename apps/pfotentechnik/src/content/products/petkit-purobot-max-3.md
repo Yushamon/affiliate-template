@@ -57,10 +57,10 @@ images:
     - src: "../../assets/images/products/petkit-purobot-max-3/gallery-4.webp"
       alt: "PETKIT PUROBOT MAX 3 – Produktansicht 4"
 price:
-  current: 479.99
+  current: 439.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:20:03.940Z"
+  checkedAt: "2026-12-07T11:46:36.877Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -75,7 +75,7 @@ affiliate:
   target: "_blank"
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:20:03.940Z"
+priceUpdated: "2026-12-07T11:46:36.877Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "available"

@@ -32,3 +32,14 @@ Netz-/Notstrom- sowie Nachfüllkontext. Bestehende Tests decken explizite/vernei
 Die Prüfung ist ein gezielter Textbaustein- und Variantenabgleich, keine Behauptung einer vollständigen
 Neuverifikation jeder technischen Eigenschaft aller 110 Produkte. Nicht ausreichend belegte Angaben werden
 nicht aus plausiblem Verhalten ergänzt. Für neue ungeprüfte Produktfehler wird keine Fehlerzahl erfunden.
+
+## Fortschreibung 07.12.2026
+
+Die damalige gezielte Akkuprüfung wird durch die vollständige
+[GPS-Qualitätssicherung](../../../../reports/gps-quality-2026-12-07/README.md) ergänzt.
+Sie bestätigt erneut den korrekten aktuellen Akku-/Notstromtext der drei Tractive-Modelle,
+behebt aber weitere, davon unabhängige Generator- und Datenfehler: gespeicherte Portions-/Stellplatztexte,
+einen sichtbaren Pumpen-/Spülmaschinenhinweis beim TT 25, die Garmin-Stundenumrechnung,
+die PAJ-Laufzeitzuordnung in vier Vergleichen und die Erkennung ausgeschriebener Laufzeiten.
+PTE-0001/0002 bleiben erhalten; neue GPS-IDs sind Aliasse der bestehenden Befundverwaltung.
+Keiner der neuen lokalen Fixes ist damit als veröffentlicht oder live behoben gekennzeichnet.

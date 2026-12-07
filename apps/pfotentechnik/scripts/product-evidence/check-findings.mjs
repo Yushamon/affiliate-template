@@ -8,7 +8,7 @@ export const findingStatuses = Object.freeze([
 
 // A ledger check validates evidence records; it never changes a finding's status.
 export function validateFindings(ledger) {
-  const errors = [], ids = new Set();
+  const errors = [], ids = new Set(), aliases = new Set();
   const date = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
     && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
   if (ledger?.schemaVersion !== 1 || !Array.isArray(ledger?.findings)) return ['Invalid ledger envelope'];
@@ -16,6 +16,11 @@ export function validateFindings(ledger) {
     const add = message => errors.push(`${f.id ?? '(missing id)'}: ${message}`);
     if (!/^PTE-\d{4}$/.test(f.id) || ids.has(f.id)) add('Missing, invalid or duplicate ID');
     ids.add(f.id);
+    for (const alias of f.aliases ?? []) {
+      if (!/^GPS-\d{3}$/.test(alias) || aliases.has(alias)) add('Invalid or duplicate GPS alias');
+      aliases.add(alias);
+      if (typeof f.technicalCause !== 'string' || !f.technicalCause.trim()) add('GPS finding requires technicalCause');
+    }
     for (const key of ['title', 'productOrManufacturer', 'claim', 'existingWebsiteClaim', 'proposedChange', 'implementedChange', 'kind']) {
       if (typeof f[key] !== 'string' || !f[key].trim()) add(`Missing ${key}`);
     }

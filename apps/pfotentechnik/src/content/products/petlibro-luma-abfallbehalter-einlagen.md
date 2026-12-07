@@ -69,7 +69,7 @@ offers:
       current: 22.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:31.761Z"
+      checkedAt: "2026-12-07T11:47:06.614Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -77,7 +77,7 @@ offers:
         url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=53425869128046"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:31.761Z"
+    availabilityUpdated: "2026-12-07T11:47:06.614Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen"
@@ -89,8 +89,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Luma Abfallbehälter-Einlagen; Variante 2 pakete; SKU PL-BL001-32W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:34.823Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:06.614Z"
   - id: "official-68545601995118"
     merchant: "petlibro"
     network: "awin"
@@ -107,7 +106,7 @@ offers:
       current: 119.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:31.761Z"
+      checkedAt: "2026-12-07T11:47:06.704Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -115,7 +114,7 @@ offers:
         url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen?variant=68545601995118"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:31.761Z"
+    availabilityUpdated: "2026-12-07T11:47:06.704Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/luma-abfallbehalter-einlagen"
@@ -127,8 +126,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Luma Abfallbehälter-Einlagen; Variante 12 pakete（Jahresvorrat）; SKU PL-BL001-32W*6. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:34.906Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:06.704Z"
 price:
   current: null
   currency: EUR

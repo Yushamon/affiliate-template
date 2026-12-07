@@ -56,11 +56,11 @@ images:
     - src: ../../assets/images/products/petkit-eversweet-solo-2-fountain/gallery-3.webp
       alt: Eversweet Solo 2 im Wohnbereich
 price:
-  current: 45.99
+  current: 40.83
   currency: "EUR"
   status: "unknown"
   comparisonText: "Die typische Spanne basiert auf 8 aktuell hinterlegten Vergleichspreisen derselben Kategorie."
-  checkedAt: "2026-12-04T09:19:52.253Z"
+  checkedAt: "2026-12-07T11:46:24.554Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -75,7 +75,7 @@ rating: 4.4
 score: 87
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:19:52.253Z"
+priceUpdated: "2026-12-07T11:46:24.554Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -223,8 +223,8 @@ comparisonData:
   custom:
     lautstaerke: 25 dB
     filter: Ionenaustauschfilter
-    reinigung: Entnehmbare Teile spülmaschinengeeignet
-    stromversorgung: Akku, Netzbetrieb
+    reinigung: "Vollständig zerlegbar; nicht spülmaschinengeeignet"
+    stromversorgung: "Netzbetrieb über Netzteil; kein Akku"
     kapazitaet: 2 Liter
     material: ABS-Kunststoff
     kapazitat: 2 Liter
@@ -254,7 +254,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "2 Liter"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Lautstärke"
     value: "Herstellerangabe bis 25 dB"
     consequence: "Geräusche können bei schreckhaften Tieren und in Schlafräumen kaufentscheidend sein."

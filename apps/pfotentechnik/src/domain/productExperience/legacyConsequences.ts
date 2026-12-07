@@ -1,3 +1,5 @@
+import {inspectDecisionFacts} from './decisionQuality.mjs';
+import {boundedTechnicalConsequence,isGpsProduct} from './technicalSemantics.mjs';
 import { decisionFactApprovals, isDecisionFactApproved } from "./decisionFactReview.mjs";
 
 type DecisionFact = {
@@ -49,6 +51,8 @@ const implicationFor = (
   value: string,
   category: string
 ): string | null => {
+  const bounded=boundedTechnicalConsequence({category},label,value);
+  if(bounded!==undefined&&!/app|wlan|wifi/.test(normalize(label))&&!(/trink|brunnen/.test(normalize(category))&&/kapazitaet|volumen/.test(normalize(label))&&!/akku/.test(normalize(label))))return bounded;
   const key = normalize(label);
   const normalizedValue = normalize(value);
   const normalizedCategory = normalize(category);
@@ -69,10 +73,10 @@ const implicationFor = (
     const namedApp = /^(?:[a-z0-9]+ )*app(?:$| android | ios )/.test(normalizedValue)
       && !/\b(?:kein\w*|ohne|nicht|unbekannt)\b/.test(normalizedValue);
     if (status === "present" || (status === "unknown" && namedApp)) {
-      return "Einstellungen lassen sich aus der Ferne ändern; Einrichtung, Konto und Netzstabilität werden dafür wichtiger.";
+      return bounded ?? null;
     }
     if (status === "absent") {
-      return "Die Nutzung bleibt unabhängiger von Konto, Cloud und WLAN.";
+      return bounded ?? null;
     }
   }
 
@@ -162,6 +166,7 @@ export const buildLegacyDecisionFacts = (
   specs: Array<{ label: string; value: string }>,
   approvals = decisionFactApprovals
 ): DecisionFact[] => {
+  if (isGpsProduct(data)) return inspectDecisionFacts(data, specs, approvals).facts;
   const category = text(data?.category?.label ?? data?.category?.key ?? data?.category);
   const explicit = Array.isArray(data?.decisionFacts)
     ? data.decisionFacts

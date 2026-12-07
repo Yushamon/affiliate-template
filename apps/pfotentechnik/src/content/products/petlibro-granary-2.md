@@ -192,7 +192,7 @@ offers:
       current: 169.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:20:27.436Z"
+      checkedAt: "2026-12-07T11:46:59.038Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -200,7 +200,7 @@ offers:
         url: "https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie?variant=54477261209966"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-04T09:20:27.436Z"
+    availabilityUpdated: "2026-12-07T11:46:59.038Z"
     evidenceSources:
       - source: "petlibro-variants"
         url: "https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie.js"
@@ -213,7 +213,7 @@ offers:
           - "price"
           - "availability"
         sourceType: "officialStore"
-    lastAttemptAt: "2026-12-04T09:20:27.436Z"
+    lastAttemptAt: "2026-12-07T11:46:59.038Z"
 decision:
   bestFor:
     - Eine Katze

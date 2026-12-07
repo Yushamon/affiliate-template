@@ -198,7 +198,7 @@ offers:
       current: 289.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:04.500Z"
+      checkedAt: "2026-12-07T11:46:58.622Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -206,7 +206,7 @@ offers:
         url: "https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie?variant=54477261275502"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T19:47:04.500Z"
+    availabilityUpdated: "2026-12-07T11:46:58.622Z"
     evidenceSources:
       - source: "petlibro-variants"
         url: "https://de.petlibro.com/products/automatischer-futterautomat-der-granary-2-serie.js"
@@ -219,8 +219,7 @@ offers:
           - "price"
           - "availability"
         sourceType: "officialStore"
-    lastAttemptAt: "2026-12-04T09:20:27.009Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:58.622Z"
 decision:
   bestFor:
     - Zwei Katzen mit gemeinsamem Stellplatz

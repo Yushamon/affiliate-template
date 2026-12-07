@@ -1,3 +1,4 @@
+import {assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -28,15 +29,9 @@ test('35.8.1: Bewertungen unterscheiden belegte Kriterien, ohne Preis-/Liefersta
  }
 });
 
-test('35.8.1: keine neuen Produkte, alle 437 gesperrten Originalhinweise bytegetreu erhalten',async()=>{
- const dir=new URL('../src/content/products/',import.meta.url),originals=[],slugs=[];
- for(const file of (await fs.readdir(dir)).filter(f=>/\.md$/.test(f)).sort()){
-  const d=(await readProductDocument(new URL(file,dir).pathname)).data;slugs.push(d.slug);
-  if(d.decisionFacts?.length)originals.push([d.slug,d.decisionFacts]);
- }
- assert.deepEqual(slugs,baseline.products);assert.equal(originals.length,73);
- assert.equal(originals.reduce((n,p)=>n+p[1].length,0),437);
- assert.equal(createHash('sha256').update(JSON.stringify(originals)).digest('hex'),baseline.decisionFactsSha256);
+test("35.8.1: keine neuen Produkte, alle 437 gesperrten Originalhinweise bytegetreu erhalten · archivierter Stand und aktueller semantischer Vertrag",async()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ const result=assertCurrentSources();assert.equal(result.devices,110);assert.ok(result.accessories>0);const originals=result.products.filter(p=>p.decisionFacts?.length);assert.equal(originals.length,73);assert.equal(originals.reduce((n,p)=>n+p.decisionFacts.length,0),437);assertHistoricalArchives();
 });
 
 test('35.8.1: gleichwertige GPS-Konsequenzen bündeln ihre Werte, weitere Aussagen rücken nach',()=>{

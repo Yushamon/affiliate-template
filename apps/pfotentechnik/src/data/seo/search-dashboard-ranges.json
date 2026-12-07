@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "provider": "combined",
-  "generatedAt": "2026-11-30T11:54:29.104Z",
+  "generatedAt": "2026-12-07T11:50:34.643Z",
   "property": "sc-domain:pfotentechnik.de",
-  "defaultRange": "3m",
+  "defaultRange": "7d",
   "dataUpdatedAt": {
-    "google": "2026-11-30T09:26:04.389Z",
+    "google": "2026-12-07T11:50:34.622Z",
     "bing": "2026-11-28T00:00:00.000Z"
   },
   "providerStatus": {
@@ -16,22 +16,32 @@
     "7d": {
       "key": "7d",
       "label": "Letzte 7 Tage",
-      "startDate": "2026-11-22",
-      "endDate": "2026-11-29",
-      "comparisonStartDate": "",
-      "comparisonEndDate": "",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-06",
+      "comparisonStartDate": "2026-11-23",
+      "comparisonEndDate": "2026-11-29",
       "dataState": "combined",
-      "partial": true,
+      "partial": false,
       "lowData": false,
       "metrics": {
         "current": {
           "clicks": 17,
-          "impressions": 447,
-          "ctr": 3.8,
+          "impressions": 445,
+          "ctr": 3.82,
+          "position": 2
+        },
+        "previous": {
+          "clicks": 18,
+          "impressions": 438,
+          "ctr": 4.11,
           "position": 21.7
         },
-        "previous": null,
-        "change": null
+        "change": {
+          "clicks": -5.6,
+          "impressions": 1.6,
+          "ctr": -0.29,
+          "position": 19.7
+        }
       },
       "pages": [
         {
@@ -53,11 +63,11 @@
           }
         },
         {
-          "page": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 5,
+          "position": 3,
           "sources": [
             "google"
           ],
@@ -66,59 +76,13 @@
               "clicks": 0,
               "impressions": 1,
               "ctr": 0,
-              "position": 5
-            }
-          }
-        },
-        {
-          "page": "/vergleiche/futterautomat-mit-app/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 58,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 58
+              "position": 3
             }
           }
         }
       ],
-      "queries": [
-        {
-          "query": "futterautomat mit app",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 58,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 58
-            }
-          }
-        }
-      ],
-      "pageQueries": [
-        {
-          "page": "/vergleiche/futterautomat-mit-app/",
-          "query": "futterautomat mit app",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 58
-        }
-      ],
+      "queries": [],
+      "pageQueries": [],
       "trend": [
         {
           "date": "2026-11-22",
@@ -141,20 +105,13 @@
         {
           "date": "2026-11-23",
           "clicks": 4,
-          "impressions": 69,
-          "ctr": 5.8,
-          "position": 31.5,
+          "impressions": 67,
+          "ctr": 5.97,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 2,
-              "ctr": 0,
-              "position": 31.5
-            },
             "bing": {
               "clicks": 4,
               "impressions": 67,
@@ -170,16 +127,9 @@
           "ctr": 2.82,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 2,
               "impressions": 71,
@@ -195,16 +145,9 @@
           "ctr": 2.56,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 2,
               "impressions": 78,
@@ -220,16 +163,9 @@
           "ctr": 5.71,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 4,
               "impressions": 70,
@@ -245,16 +181,9 @@
           "ctr": 2.9,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 2,
               "impressions": 69,
@@ -270,16 +199,9 @@
           "ctr": 3.13,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 1,
               "impressions": 32,
@@ -289,7 +211,61 @@
           }
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-03",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
@@ -305,19 +281,64 @@
               "position": 2
             }
           }
+        },
+        {
+          "date": "2026-12-04",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
         }
       ],
       "crawl": [],
       "recommendations": [
-        {
-          "priority": "high",
-          "type": "import-period-coverage",
-          "title": "Unterschiedliche Datenzeiträume von Google und Bing",
-          "page": "",
-          "reason": "Google: 2026-11-23 bis 2026-11-29; Bing: 2026-11-22 bis 2026-11-28. Summierte verfügbare Provider-Daten bei unterschiedlicher Tagesabdeckung; kein direkter Provider- oder Vorperiodenvergleich. CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffs- und Seitendetails sind nur für den gesamten Exportzeitraum verfügbar und werden hier nicht auf kürzere Zeiträume übertragen.",
-          "action": "Bing-Details gelten nur für den vollständigen CSV-Exportzeitraum; Gesamtwerte mit der ausgewiesenen Teilabdeckung lesen.",
-          "source": "combined"
-        },
         {
           "priority": "low",
           "type": "import-coverage",
@@ -326,6 +347,14 @@
           "reason": "CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffs- und Seitendetails sind nur für den gesamten Exportzeitraum verfügbar und werden hier nicht auf kürzere Zeiträume übertragen.",
           "action": "Detailwerte ausschließlich im vollständigen Exportzeitraum verwenden.",
           "source": "bing"
+        },
+        {
+          "priority": "low",
+          "type": "provider-comparison-unavailable",
+          "title": "Provider-Vergleich nicht belastbar",
+          "page": "",
+          "reason": "Google liefert 1, Bing 444 Impressionen im Zeitraum. Einzelne Sichtbarkeitslücken werden deshalb nicht als Findings ausgegeben.",
+          "action": "Erst nach ausreichender Trafficabdeckung beider Provider Unterschiede auf Seitenebene bewerten."
         }
       ],
       "providerAvailability": {
@@ -333,189 +362,43 @@
         "bing": true,
         "trafficComparable": false,
         "stale": []
-      },
-      "providerPeriods": {
-        "google": {
-          "startDate": "2026-11-23",
-          "endDate": "2026-11-29"
-        },
-        "bing": {
-          "startDate": "2026-11-22",
-          "endDate": "2026-11-28"
-        }
-      },
-      "comparisonAvailable": false,
-      "dataNotice": "Google: 2026-11-23 bis 2026-11-29; Bing: 2026-11-22 bis 2026-11-28. Summierte verfügbare Provider-Daten bei unterschiedlicher Tagesabdeckung; kein direkter Provider- oder Vorperiodenvergleich. CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffs- und Seitendetails sind nur für den gesamten Exportzeitraum verfügbar und werden hier nicht auf kürzere Zeiträume übertragen."
+      }
     },
     "28d": {
       "key": "28d",
       "label": "Letzte 28 Tage",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-29",
-      "comparisonStartDate": "",
-      "comparisonEndDate": "",
+      "startDate": "2026-11-09",
+      "endDate": "2026-12-06",
+      "comparisonStartDate": "2026-10-12",
+      "comparisonEndDate": "2026-11-08",
       "dataState": "combined",
-      "partial": true,
+      "partial": false,
       "lowData": false,
       "metrics": {
         "current": {
           "clicks": 66,
-          "impressions": 1957,
-          "ctr": 3.37,
-          "position": 19.8
+          "impressions": 1954,
+          "ctr": 3.38,
+          "position": 18.1
         },
-        "previous": null,
-        "change": null
+        "previous": {
+          "clicks": 49,
+          "impressions": 1668,
+          "ctr": 2.94,
+          "position": 10.3
+        },
+        "change": {
+          "clicks": 34.7,
+          "impressions": 17.1,
+          "ctr": 0.44,
+          "position": -7.8
+        }
       },
       "pages": [
         {
-          "page": "/",
+          "page": "/produkt/petlibro-polar-wet-food-feeder/",
           "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 1.3,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 1.3
-            }
-          }
-        },
-        {
-          "page": "/hersteller/",
-          "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 4.3,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 4.3
-            }
-          }
-        },
-        {
-          "page": "/impressum/",
-          "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 7.5,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 7.5
-            }
-          }
-        },
-        {
-          "page": "/kontakt/",
-          "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 7.5,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 7.5
-            }
-          }
-        },
-        {
-          "page": "/redaktion/",
-          "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 5.5,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 5.5
-            }
-          }
-        },
-        {
-          "page": "/vergleiche/",
-          "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 7.8,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 7.8
-            }
-          }
-        },
-        {
-          "page": "/datenschutz/",
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "position": 3,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 3,
-              "ctr": 0,
-              "position": 3
-            }
-          }
-        },
-        {
-          "page": "/trinkbrunnen/",
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "position": 6,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 3,
-              "ctr": 0,
-              "position": 6
-            }
-          }
-        },
-        {
-          "page": "/wissen/",
-          "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
           "position": 2,
           "sources": [
@@ -524,27 +407,9 @@
           "providers": {
             "google": {
               "clicks": 0,
-              "impressions": 3,
-              "ctr": 0,
-              "position": 2
-            }
-          }
-        },
-        {
-          "page": "/hersteller/tractive/",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 10,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
               "impressions": 2,
               "ctr": 0,
-              "position": 10
+              "position": 2
             }
           }
         },
@@ -589,7 +454,7 @@
           "clicks": 0,
           "impressions": 2,
           "ctr": 0,
-          "position": 49,
+          "position": 13,
           "sources": [
             "google"
           ],
@@ -598,7 +463,25 @@
               "clicks": 0,
               "impressions": 2,
               "ctr": 0,
-              "position": 49
+              "position": 13
+            }
+          }
+        },
+        {
+          "page": "/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 2
             }
           }
         },
@@ -621,11 +504,11 @@
           }
         },
         {
-          "page": "/hersteller/pawsync/",
+          "page": "/hersteller/",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 10,
+          "position": 5,
           "sources": [
             "google"
           ],
@@ -634,7 +517,25 @@
               "clicks": 0,
               "impressions": 1,
               "ctr": 0,
-              "position": 10
+              "position": 5
+            }
+          }
+        },
+        {
+          "page": "/impressum/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 6
             }
           }
         },
@@ -657,11 +558,11 @@
           }
         },
         {
-          "page": "/produkt/petlibro-polar-wet-food-feeder/",
+          "page": "/kontakt/",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 2,
+          "position": 3,
           "sources": [
             "google"
           ],
@@ -670,7 +571,25 @@
               "clicks": 0,
               "impressions": 1,
               "ctr": 0,
-              "position": 2
+              "position": 3
+            }
+          }
+        },
+        {
+          "page": "/redaktion/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 7
             }
           }
         },
@@ -711,6 +630,24 @@
           }
         },
         {
+          "page": "/vergleiche/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 10
+            }
+          }
+        },
+        {
           "page": "/vergleiche/futterautomat-mit-app/",
           "clicks": 0,
           "impressions": 1,
@@ -747,35 +684,9 @@
               "position": 58
             }
           }
-        },
-        {
-          "query": "fütterungsroboter im vergleich",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 75,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 75
-            }
-          }
         }
       ],
       "pageQueries": [
-        {
-          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
-          "query": "fütterungsroboter im vergleich",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 75
-        },
         {
           "page": "/vergleiche/futterautomat-mit-app/",
           "query": "futterautomat mit app",
@@ -811,16 +722,9 @@
           "ctr": 3,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 3,
               "impressions": 100,
@@ -836,16 +740,9 @@
           "ctr": 5,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 4,
               "impressions": 80,
@@ -857,20 +754,13 @@
         {
           "date": "2026-11-04",
           "clicks": 3,
-          "impressions": 83,
-          "ctr": 3.61,
-          "position": 75,
+          "impressions": 82,
+          "ctr": 3.66,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 75
-            },
             "bing": {
               "clicks": 3,
               "impressions": 82,
@@ -886,16 +776,9 @@
           "ctr": 4.11,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 3,
               "impressions": 73,
@@ -907,20 +790,13 @@
         {
           "date": "2026-11-06",
           "clicks": 1,
-          "impressions": 72,
-          "ctr": 1.39,
-          "position": 1,
+          "impressions": 69,
+          "ctr": 1.45,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 3,
-              "ctr": 0,
-              "position": 1
-            },
             "bing": {
               "clicks": 1,
               "impressions": 69,
@@ -936,16 +812,9 @@
           "ctr": 4.69,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 3,
               "impressions": 64,
@@ -961,16 +830,9 @@
           "ctr": 1.04,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 1,
               "impressions": 96,
@@ -1496,19 +1358,136 @@
               "position": 2
             }
           }
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 2
+            }
+          }
+        },
+        {
+          "date": "2026-12-04",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
         }
       ],
       "crawl": [],
       "recommendations": [
-        {
-          "priority": "high",
-          "type": "import-period-coverage",
-          "title": "Unterschiedliche Datenzeiträume von Google und Bing",
-          "page": "",
-          "reason": "Google: 2026-11-02 bis 2026-11-29; Bing: 2026-11-01 bis 2026-11-28. Summierte verfügbare Provider-Daten bei unterschiedlicher Tagesabdeckung; kein direkter Provider- oder Vorperiodenvergleich. CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffs- und Seitendetails sind nur für den gesamten Exportzeitraum verfügbar und werden hier nicht auf kürzere Zeiträume übertragen.",
-          "action": "Bing-Details gelten nur für den vollständigen CSV-Exportzeitraum; Gesamtwerte mit der ausgewiesenen Teilabdeckung lesen.",
-          "source": "combined"
-        },
         {
           "priority": "low",
           "type": "import-coverage",
@@ -1517,6 +1496,14 @@
           "reason": "CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffs- und Seitendetails sind nur für den gesamten Exportzeitraum verfügbar und werden hier nicht auf kürzere Zeiträume übertragen.",
           "action": "Detailwerte ausschließlich im vollständigen Exportzeitraum verwenden.",
           "source": "bing"
+        },
+        {
+          "priority": "low",
+          "type": "provider-comparison-unavailable",
+          "title": "Provider-Vergleich nicht belastbar",
+          "page": "",
+          "reason": "Google liefert 10, Bing 1944 Impressionen im Zeitraum. Einzelne Sichtbarkeitslücken werden deshalb nicht als Findings ausgegeben.",
+          "action": "Erst nach ausreichender Trafficabdeckung beider Provider Unterschiede auf Seitenebene bewerten."
         }
       ],
       "providerAvailability": {
@@ -1524,39 +1511,37 @@
         "bing": true,
         "trafficComparable": false,
         "stale": []
-      },
-      "providerPeriods": {
-        "google": {
-          "startDate": "2026-11-02",
-          "endDate": "2026-11-29"
-        },
-        "bing": {
-          "startDate": "2026-11-01",
-          "endDate": "2026-11-28"
-        }
-      },
-      "comparisonAvailable": false,
-      "dataNotice": "Google: 2026-11-02 bis 2026-11-29; Bing: 2026-11-01 bis 2026-11-28. Summierte verfügbare Provider-Daten bei unterschiedlicher Tagesabdeckung; kein direkter Provider- oder Vorperiodenvergleich. CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffs- und Seitendetails sind nur für den gesamten Exportzeitraum verfügbar und werden hier nicht auf kürzere Zeiträume übertragen."
+      }
     },
     "3m": {
       "key": "3m",
       "label": "Letzte 3 Monate",
-      "startDate": "2026-08-30",
-      "endDate": "2026-11-29",
-      "comparisonStartDate": "",
-      "comparisonEndDate": "",
+      "startDate": "2026-09-08",
+      "endDate": "2026-12-06",
+      "comparisonStartDate": "2026-06-10",
+      "comparisonEndDate": "2026-09-07",
       "dataState": "combined",
-      "partial": true,
+      "partial": false,
       "lowData": false,
       "metrics": {
         "current": {
           "clicks": 150,
-          "impressions": 4738,
+          "impressions": 4732,
           "ctr": 3.17,
-          "position": 10.7
+          "position": 11.1
         },
-        "previous": null,
-        "change": null
+        "previous": {
+          "clicks": 20,
+          "impressions": 737,
+          "ctr": 2.71,
+          "position": 23.6
+        },
+        "change": {
+          "clicks": 650,
+          "impressions": 542.1,
+          "ctr": 0.46,
+          "position": 12.5
+        }
       },
       "pages": [
         {
@@ -1837,31 +1822,6 @@
           }
         },
         {
-          "page": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
-          "clicks": 0,
-          "impressions": 21,
-          "ctr": 0,
-          "position": 4.5,
-          "sources": [
-            "google",
-            "bing"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 5
-            },
-            "bing": {
-              "clicks": 0,
-              "impressions": 20,
-              "ctr": 0,
-              "position": 4.5
-            }
-          }
-        },
-        {
           "page": "/produkt/onlycat-mikrochip-katzenklappe/",
           "clicks": 1,
           "impressions": 20,
@@ -1876,6 +1836,24 @@
               "impressions": 20,
               "ctr": 5,
               "position": 5.5
+            }
+          }
+        },
+        {
+          "page": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0,
+          "position": 4.5,
+          "sources": [
+            "bing"
+          ],
+          "providers": {
+            "bing": {
+              "clicks": 0,
+              "impressions": 20,
+              "ctr": 0,
+              "position": 4.5
             }
           }
         },
@@ -2002,31 +1980,6 @@
           }
         },
         {
-          "page": "/trinkbrunnen/",
-          "clicks": 1,
-          "impressions": 10,
-          "ctr": 10,
-          "position": 13.8,
-          "sources": [
-            "google",
-            "bing"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 8,
-              "ctr": 0,
-              "position": 16.5
-            },
-            "bing": {
-              "clicks": 1,
-              "impressions": 2,
-              "ctr": 50,
-              "position": 3
-            }
-          }
-        },
-        {
           "page": "/hund-trinkt-viel/",
           "clicks": 1,
           "impressions": 10,
@@ -2048,31 +2001,6 @@
               "impressions": 8,
               "ctr": 12.5,
               "position": 5.8
-            }
-          }
-        },
-        {
-          "page": "/produkt/weenect-xs/",
-          "clicks": 0,
-          "impressions": 10,
-          "ctr": 0,
-          "position": 2.5,
-          "sources": [
-            "google",
-            "bing"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 4,
-              "ctr": 0,
-              "position": 1.8
-            },
-            "bing": {
-              "clicks": 0,
-              "impressions": 6,
-              "ctr": 0,
-              "position": 3
             }
           }
         },
@@ -2174,11 +2102,11 @@
           }
         },
         {
-          "page": "/vergleiche/beste-gps-tracker-fuer-hunde/",
-          "clicks": 0,
+          "page": "/trinkbrunnen/",
+          "clicks": 1,
           "impressions": 9,
-          "ctr": 0,
-          "position": 3.6,
+          "ctr": 11.11,
+          "position": 15,
           "sources": [
             "google",
             "bing"
@@ -2186,15 +2114,40 @@
           "providers": {
             "google": {
               "clicks": 0,
-              "impressions": 8,
+              "impressions": 7,
               "ctr": 0,
-              "position": 3.4
+              "position": 18.4
+            },
+            "bing": {
+              "clicks": 1,
+              "impressions": 2,
+              "ctr": 50,
+              "position": 3
+            }
+          }
+        },
+        {
+          "page": "/produkt/weenect-xs/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 2.6,
+          "sources": [
+            "google",
+            "bing"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 3,
+              "ctr": 0,
+              "position": 1.7
             },
             "bing": {
               "clicks": 0,
-              "impressions": 1,
+              "impressions": 6,
               "ctr": 0,
-              "position": 5
+              "position": 3
             }
           }
         },
@@ -2400,24 +2353,6 @@
           }
         },
         {
-          "page": "/smarte-futterautomaten/",
-          "clicks": 0,
-          "impressions": 7,
-          "ctr": 0,
-          "position": 6.3,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 7,
-              "ctr": 0,
-              "position": 6.3
-            }
-          }
-        },
-        {
           "page": "/vergleiche/",
           "clicks": 0,
           "impressions": 7,
@@ -2436,11 +2371,11 @@
           }
         },
         {
-          "page": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+          "page": "/vergleiche/beste-gps-tracker-fuer-hunde/",
           "clicks": 0,
           "impressions": 7,
           "ctr": 0,
-          "position": 15.4,
+          "position": 3.5,
           "sources": [
             "google",
             "bing"
@@ -2448,15 +2383,15 @@
           "providers": {
             "google": {
               "clicks": 0,
-              "impressions": 5,
+              "impressions": 6,
               "ctr": 0,
-              "position": 18.8
+              "position": 3.2
             },
             "bing": {
               "clicks": 0,
-              "impressions": 2,
+              "impressions": 1,
               "ctr": 0,
-              "position": 7
+              "position": 5
             }
           }
         },
@@ -2576,6 +2511,24 @@
           }
         },
         {
+          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 20.2,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 6,
+              "ctr": 0,
+              "position": 20.2
+            }
+          }
+        },
+        {
           "page": "/wissen/",
           "clicks": 0,
           "impressions": 6,
@@ -2590,6 +2543,31 @@
               "impressions": 6,
               "ctr": 0,
               "position": 2.7
+            }
+          }
+        },
+        {
+          "page": "/vergleiche/beste-futterautomaten-fuer-katzen/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 17.7,
+          "sources": [
+            "google",
+            "bing"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 4,
+              "ctr": 0,
+              "position": 23
+            },
+            "bing": {
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 7
             }
           }
         },
@@ -2745,11 +2723,11 @@
           }
         },
         {
-          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+          "page": "/smarte-futterautomaten/",
           "clicks": 0,
           "impressions": 5,
           "ctr": 0,
-          "position": 23.6,
+          "position": 6.8,
           "sources": [
             "google"
           ],
@@ -2758,7 +2736,7 @@
               "clicks": 0,
               "impressions": 5,
               "ctr": 0,
-              "position": 23.6
+              "position": 6.8
             }
           }
         },
@@ -3065,6 +3043,31 @@
           }
         },
         {
+          "page": "/produkt/petlibro-polar-wet-food-feeder/",
+          "clicks": 1,
+          "impressions": 3,
+          "ctr": 33.33,
+          "position": 3,
+          "sources": [
+            "google",
+            "bing"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 2,
+              "ctr": 0,
+              "position": 2
+            },
+            "bing": {
+              "clicks": 1,
+              "impressions": 1,
+              "ctr": 100,
+              "position": 5
+            }
+          }
+        },
+        {
           "page": "/trinkmenge-katze-messen/",
           "clicks": 1,
           "impressions": 3,
@@ -3277,31 +3280,6 @@
           }
         },
         {
-          "page": "/produkt/petlibro-polar-wet-food-feeder/",
-          "clicks": 1,
-          "impressions": 2,
-          "ctr": 50,
-          "position": 3.5,
-          "sources": [
-            "google",
-            "bing"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 2
-            },
-            "bing": {
-              "clicks": 1,
-              "impressions": 1,
-              "ctr": 100,
-              "position": 5
-            }
-          }
-        },
-        {
           "page": "/vergleiche/katzenklappen-mit-app-und-beuteerkennung/",
           "clicks": 1,
           "impressions": 2,
@@ -3413,31 +3391,6 @@
               "impressions": 1,
               "ctr": 0,
               "position": 6
-            }
-          }
-        },
-        {
-          "page": "/produkt/weenect-xt/",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 2.5,
-          "sources": [
-            "google",
-            "bing"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 1
-            },
-            "bing": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 4
             }
           }
         },
@@ -3838,60 +3791,6 @@
           }
         },
         {
-          "page": "/produkt/petlibro-air-wifi-feeder/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 21,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 21
-            }
-          }
-        },
-        {
-          "page": "/produkt/petlibro-glacier-ultrafiltration/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 6,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 6
-            }
-          }
-        },
-        {
-          "page": "/produkt/xiaomi-smart-pet-fountain-2/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 2,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 2
-            }
-          }
-        },
-        {
           "page": "/reichweite-von-gps-trackern/",
           "clicks": 0,
           "impressions": 1,
@@ -4248,6 +4147,24 @@
               "impressions": 1,
               "ctr": 0,
               "position": 10
+            }
+          }
+        },
+        {
+          "page": "/produkt/weenect-xt/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4,
+          "sources": [
+            "bing"
+          ],
+          "providers": {
+            "bing": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 4
             }
           }
         }
@@ -18268,20 +18185,13 @@
         {
           "date": "2026-09-01",
           "clicks": 1,
-          "impressions": 11,
-          "ctr": 9.09,
-          "position": 21,
+          "impressions": 10,
+          "ctr": 10,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 21
-            },
             "bing": {
               "clicks": 1,
               "impressions": 10,
@@ -18293,20 +18203,13 @@
         {
           "date": "2026-09-02",
           "clicks": 1,
-          "impressions": 19,
-          "ctr": 5.26,
-          "position": 2,
+          "impressions": 18,
+          "ctr": 5.56,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 2
-            },
             "bing": {
               "clicks": 1,
               "impressions": 18,
@@ -18318,20 +18221,13 @@
         {
           "date": "2026-09-03",
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 13,
           "ctr": 0,
-          "position": 4.5,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 2,
-              "ctr": 0,
-              "position": 4.5
-            },
             "bing": {
               "clicks": 0,
               "impressions": 13,
@@ -18347,16 +18243,9 @@
           "ctr": 7.14,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 1,
               "impressions": 14,
@@ -18368,20 +18257,13 @@
         {
           "date": "2026-09-05",
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 10,
           "ctr": 0,
-          "position": 4,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 2,
-              "ctr": 0,
-              "position": 4
-            },
             "bing": {
               "clicks": 0,
               "impressions": 10,
@@ -18397,16 +18279,9 @@
           "ctr": 6.67,
           "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 0,
-              "ctr": 0,
-              "position": 0
-            },
             "bing": {
               "clicks": 1,
               "impressions": 15,
@@ -18418,20 +18293,13 @@
         {
           "date": "2026-09-07",
           "clicks": 2,
-          "impressions": 24,
-          "ctr": 8.33,
-          "position": 1,
+          "impressions": 23,
+          "ctr": 8.7,
+          "position": null,
           "sources": [
-            "google",
             "bing"
           ],
           "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 1,
-              "ctr": 0,
-              "position": 1
-            },
             "bing": {
               "clicks": 2,
               "impressions": 23,
@@ -20507,19 +20375,136 @@
               "position": 2
             }
           }
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 2
+            }
+          }
+        },
+        {
+          "date": "2026-12-04",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
         }
       ],
       "crawl": [],
       "recommendations": [
-        {
-          "priority": "high",
-          "type": "import-period-coverage",
-          "title": "Unterschiedliche Datenzeiträume von Google und Bing",
-          "page": "",
-          "reason": "Google: 2026-09-01 bis 2026-11-29; Bing: 2026-08-30 bis 2026-11-28. Summierte verfügbare Provider-Daten bei unterschiedlicher Tagesabdeckung; kein direkter Provider- oder Vorperiodenvergleich. CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffe und Seiten gelten für den gesamten Exportzeitraum 30.08.–28.11.2026; ihre Summen weichen von der Tagesübersicht ab. Kein vollständiger Vergleichszeitraum verfügbar.",
-          "action": "Bing-Details gelten nur für den vollständigen CSV-Exportzeitraum; Gesamtwerte mit der ausgewiesenen Teilabdeckung lesen.",
-          "source": "combined"
-        },
         {
           "priority": "low",
           "type": "import-coverage",
@@ -20528,41 +20513,157 @@
           "reason": "CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffe und Seiten gelten für den gesamten Exportzeitraum 30.08.–28.11.2026; ihre Summen weichen von der Tagesübersicht ab. Kein vollständiger Vergleichszeitraum verfügbar.",
           "action": "Detailwerte ausschließlich im vollständigen Exportzeitraum verwenden.",
           "source": "bing"
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/futtermenge-katze/",
+          "reason": "Für „/futtermenge-katze/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/welpen-richtig-fuettern/",
+          "reason": "Für „/welpen-richtig-fuettern/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/katzenklappe-einbauen/",
+          "reason": "Für „/katzenklappe-einbauen/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/hund-ist-muede/",
+          "reason": "Für „/hund-ist-muede/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/katze-trinkt-viel/",
+          "reason": "Für „/katze-trinkt-viel/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/wie-lange-bleibt-trockenfutter-frisch/",
+          "reason": "Für „/wie-lange-bleibt-trockenfutter-frisch/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/katzentrinkbrunnen-richtig-reinigen/",
+          "reason": "Für „/katzentrinkbrunnen-richtig-reinigen/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/hersteller/flappie/",
+          "reason": "Für „/hersteller/flappie/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/hersteller/onlycat/",
+          "reason": "Für „/hersteller/onlycat/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/hund-hat-durchfall/",
+          "reason": "Für „/hund-hat-durchfall/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/filter-im-katzentrinkbrunnen-wechseln/",
+          "reason": "Für „/filter-im-katzentrinkbrunnen-wechseln/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/wie-viel-wasser-braucht-ein-hund/",
+          "reason": "Für „/wie-viel-wasser-braucht-ein-hund/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/wie-viel-wasser-braucht-eine-katze/",
+          "reason": "Für „/wie-viel-wasser-braucht-eine-katze/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/hund-trinkt-ploetzlich-viel/",
+          "reason": "Für „/hund-trinkt-ploetzlich-viel/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/produkt/onlycat-mikrochip-katzenklappe/",
+          "reason": "Für „/produkt/onlycat-mikrochip-katzenklappe/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
+        },
+        {
+          "priority": "medium",
+          "type": "bing-only-visibility",
+          "title": "Nur bei Bing sichtbar",
+          "page": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+          "reason": "Für „/vergleiche/beste-trinkbrunnen-fuer-katzen/“ liegen im Zeitraum Bing-Impressionen, aber keine Google-Impressionen im Datensatz vor.",
+          "action": "Google-Sichtbarkeit separat prüfen; fehlende Trafficdaten nicht als fehlende Indexierung interpretieren."
         }
       ],
       "providerAvailability": {
         "google": true,
         "bing": true,
-        "trafficComparable": false,
+        "trafficComparable": true,
         "stale": []
-      },
-      "providerPeriods": {
-        "google": {
-          "startDate": "2026-09-01",
-          "endDate": "2026-11-29"
-        },
-        "bing": {
-          "startDate": "2026-08-30",
-          "endDate": "2026-11-28"
-        }
-      },
-      "comparisonAvailable": false,
-      "dataNotice": "Google: 2026-09-01 bis 2026-11-29; Bing: 2026-08-30 bis 2026-11-28. Summierte verfügbare Provider-Daten bei unterschiedlicher Tagesabdeckung; kein direkter Provider- oder Vorperiodenvergleich. CSV-Export vom 30.11.2026; Tageskennzahlen bis 28.11.2026. Gesamtposition und Crawl-Daten fehlen. Suchbegriffe und Seiten gelten für den gesamten Exportzeitraum 30.08.–28.11.2026; ihre Summen weichen von der Tagesübersicht ab. Kein vollständiger Vergleichszeitraum verfügbar."
+      }
     },
     "6m": {
       "key": "6m",
       "label": "Letzte 6 Monate",
-      "startDate": "2026-06-03",
-      "endDate": "2026-11-29",
-      "comparisonStartDate": "2025-12-05",
-      "comparisonEndDate": "2026-06-02",
+      "startDate": "2026-06-10",
+      "endDate": "2026-12-06",
+      "comparisonStartDate": "2025-12-12",
+      "comparisonEndDate": "2026-06-09",
       "dataState": "combined",
       "partial": false,
       "lowData": false,
       "metrics": {
         "current": {
           "clicks": 20,
-          "impressions": 790,
+          "impressions": 791,
           "ctr": 2.53,
           "position": 22.7
         },
@@ -20671,6 +20772,24 @@
           }
         },
         {
+          "page": "/produkt/petlibro-polar-wet-food-feeder/",
+          "clicks": 0,
+          "impressions": 28,
+          "ctr": 0,
+          "position": 11.6,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 28,
+              "ctr": 0,
+              "position": 11.6
+            }
+          }
+        },
+        {
           "page": "/beste-futterautomaten-fuer-zwei-katzen/",
           "clicks": 0,
           "impressions": 27,
@@ -20685,24 +20804,6 @@
               "impressions": 27,
               "ctr": 0,
               "position": 22.8
-            }
-          }
-        },
-        {
-          "page": "/produkt/petlibro-polar-wet-food-feeder/",
-          "clicks": 0,
-          "impressions": 27,
-          "ctr": 0,
-          "position": 11.9,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 27,
-              "ctr": 0,
-              "position": 11.9
             }
           }
         },
@@ -21211,6 +21312,24 @@
           }
         },
         {
+          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 19.1,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 9,
+              "ctr": 0,
+              "position": 19.1
+            }
+          }
+        },
+        {
           "page": "/impressum/",
           "clicks": 0,
           "impressions": 8,
@@ -21243,24 +21362,6 @@
               "impressions": 8,
               "ctr": 0,
               "position": 2.9
-            }
-          }
-        },
-        {
-          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
-          "clicks": 0,
-          "impressions": 8,
-          "ctr": 0,
-          "position": 21.1,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 8,
-              "ctr": 0,
-              "position": 21.1
             }
           }
         },
@@ -29189,6 +29290,132 @@
               "position": 2
             }
           }
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 2
+            }
+          }
+        },
+        {
+          "date": "2026-12-04",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
         }
       ],
       "crawl": [],
@@ -29198,29 +29425,22 @@
         "bing": false,
         "trafficComparable": false,
         "stale": []
-      },
-      "providerPeriods": {
-        "google": {
-          "startDate": "2026-06-03",
-          "endDate": "2026-11-29"
-        },
-        "bing": null
       }
     },
     "12m": {
       "key": "12m",
       "label": "Letzte 12 Monate",
-      "startDate": "2025-11-30",
-      "endDate": "2026-11-29",
-      "comparisonStartDate": "2024-11-30",
-      "comparisonEndDate": "2025-11-29",
+      "startDate": "2025-12-07",
+      "endDate": "2026-12-06",
+      "comparisonStartDate": "2024-12-07",
+      "comparisonEndDate": "2025-12-06",
       "dataState": "combined",
       "partial": false,
       "lowData": false,
       "metrics": {
         "current": {
           "clicks": 20,
-          "impressions": 790,
+          "impressions": 791,
           "ctr": 2.53,
           "position": 22.7
         },
@@ -29329,6 +29549,24 @@
           }
         },
         {
+          "page": "/produkt/petlibro-polar-wet-food-feeder/",
+          "clicks": 0,
+          "impressions": 28,
+          "ctr": 0,
+          "position": 11.6,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 28,
+              "ctr": 0,
+              "position": 11.6
+            }
+          }
+        },
+        {
           "page": "/beste-futterautomaten-fuer-zwei-katzen/",
           "clicks": 0,
           "impressions": 27,
@@ -29343,24 +29581,6 @@
               "impressions": 27,
               "ctr": 0,
               "position": 22.8
-            }
-          }
-        },
-        {
-          "page": "/produkt/petlibro-polar-wet-food-feeder/",
-          "clicks": 0,
-          "impressions": 27,
-          "ctr": 0,
-          "position": 11.9,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 27,
-              "ctr": 0,
-              "position": 11.9
             }
           }
         },
@@ -29869,6 +30089,24 @@
           }
         },
         {
+          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 19.1,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 9,
+              "ctr": 0,
+              "position": 19.1
+            }
+          }
+        },
+        {
           "page": "/impressum/",
           "clicks": 0,
           "impressions": 8,
@@ -29901,24 +30139,6 @@
               "impressions": 8,
               "ctr": 0,
               "position": 2.9
-            }
-          }
-        },
-        {
-          "page": "/vergleiche/beste-futterautomaten-fuer-nassfutter/",
-          "clicks": 0,
-          "impressions": 8,
-          "ctr": 0,
-          "position": 21.1,
-          "sources": [
-            "google"
-          ],
-          "providers": {
-            "google": {
-              "clicks": 0,
-              "impressions": 8,
-              "ctr": 0,
-              "position": 21.1
             }
           }
         },
@@ -37847,6 +38067,132 @@
               "position": 2
             }
           }
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 1,
+              "ctr": 0,
+              "position": 2
+            }
+          }
+        },
+        {
+          "date": "2026-12-04",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": null,
+          "sources": [
+            "google"
+          ],
+          "providers": {
+            "google": {
+              "clicks": 0,
+              "impressions": 0,
+              "ctr": 0,
+              "position": 0
+            }
+          }
         }
       ],
       "crawl": [],
@@ -37856,16 +38202,7 @@
         "bing": false,
         "trafficComparable": false,
         "stale": []
-      },
-      "providerPeriods": {
-        "google": {
-          "startDate": "2025-11-30",
-          "endDate": "2026-11-29"
-        },
-        "bing": null
       }
     }
-  },
-  "sourceType": "api-and-csv-export",
-  "sourceManifest": "reports/search/imports/2026-11-30/manifest.json"
+  }
 }

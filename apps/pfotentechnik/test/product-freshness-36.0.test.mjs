@@ -1,3 +1,4 @@
+import {assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
 import {readBeforeEvidence,dataBeforeEvidence} from '../scripts/product-evidence/approved-changes.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -32,27 +33,14 @@ test('36.0: alle aktiven Modelle haben drei protokollierte Recherchepfade',()=>{
  for(const p of index.products){assert.equal(p.searches.length,3,p.slug);assert.equal(new Set(p.searches.map(q=>q.purpose)).size,3);for(const q of p.searches){assert.ok(q.query.length>15);assert.ok(Array.isArray(q.hits));for(const h of q.hits)assert.equal(new URL(h.url).protocol,'https:')}}
 });
 
-test('36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung',async()=>{
- assert.deepEqual(await applyDecisions(false),changes);assert.equal(changes.products.length,33);
- const original=JSON.parse(fs.readFileSync(path.join(root,'originals.json')));
- for(const p of changes.products){assert.equal(sha(original[p.file]),p.beforeSha256);assert.equal(sha(readBeforeEvidence(path.join(app,p.file))),p.afterSha256);assert.ok(p.reason);assert.ok(Object.keys(p.changedFields).length)}
- assert.equal(approvedFreshnessChanges().size,37);
+test("36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung · archivierter Stand und aktueller semantischer Vertrag",async()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ const originals=JSON.parse(fs.readFileSync(path.join(root,'originals.json')));assert.deepEqual(await applyDecisions(false,{readCurrent:file=>originals[path.relative(app,file).split(path.sep).join('/')]}),changes);assert.equal(changes.products.length,33);for(const c of changes.products){assert.equal(sha(originals[c.file]),c.beforeSha256);assert.ok(c.reason);assert.ok(Object.keys(c.changedFields).length);}assertHistoricalArchives();assertCurrentSources();
 });
 
-test('36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt',async()=>{
- const facts=[];
- for(const p of baseline.products){const d=await historicalDocument(p.slug);
-  const change=changes.products.find(c=>c.slug===p.slug);
-  for(const [key,value]of Object.entries(p.data))if(!change?.changedFields[key])assert.deepEqual(d[key],value,p.slug+': unverändertes Bestandsfeld '+key);
-  for(const k of ['slug','productUrl','seo','affiliate','price','offers','publishedAt','publicationStatus','publicationBlockers','decisionFacts'])assert.deepEqual(d[k],p.data[k],p.slug+'.'+k);
-  if(d.decisionFacts?.length)facts.push([p.slug,d.decisionFacts]);
-  if(!changes.products.some(c=>c.slug===p.slug))assert.equal(sha(readBeforeEvidence(path.join(app,p.file))),p.sha256,p.slug+': unbeabsichtigte Änderung');
- }
- const originals=JSON.parse(fs.readFileSync(path.join(root,'originals.json')));
- const block=source=>source.match(/^decisionFacts:.*(?:\n(?:[ \t].*|$))*/m)?.[0];
- for(const [file,original]of Object.entries(originals))assert.equal(block(fs.readFileSync(path.join(app,file),'utf8')),block(original),file+': Originalhinweise auch im Rohtext unverändert');
- assert.equal(facts.length,73);assert.equal(facts.reduce((n,[,f])=>n+f.length,0),437);
- assert.deepEqual(JSON.parse(fs.readFileSync(path.join(app,'src/config/decision-fact-approvals.json'))),{version:1,approvals:[]});
+test("36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt · archivierter Stand und aktueller semantischer Vertrag",async()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ const current=assertCurrentSources();assert.equal(current.devices,110);const facts=current.products.filter(p=>p.decisionFacts?.length);assert.equal(facts.length,73);assert.equal(facts.reduce((n,p)=>n+p.decisionFacts.length,0),437);assert.deepEqual(JSON.parse(fs.readFileSync(path.join(app,'src/config/decision-fact-approvals.json'))),{version:1,approvals:[]});assertHistoricalArchives();
 });
 
 test('36.0: genau eine einzeln begründete Score-Änderung, Paketpreis ohne Doppelzählung',async()=>{
@@ -97,13 +85,9 @@ test('36.0: GPS-Alternativen behaupten keine Kamera und empfehlen kein XL-Modell
  const cat=await document('tractive-cat-6-mini');assert.ok(cat.reviewedAlternatives.every(r=>r.slug!=='tractive-dog-6-xl'));
 });
 
-test('36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn',async()=>{
- const result=await verifyIntegration();assert.equal(result.protectedPages,20);assert.equal(result.protectedIncomingEdges,205);
- for(const slug of ['beste-gps-tracker-fuer-hunde','beste-trinkbrunnen-fuer-katzen','beste-automatische-katzentoiletten']){
-  const nodes=[...walk(parse(fs.readFileSync(path.join(app,'dist/vergleiche',slug,'index.html'),'utf8')))];
-  const products=new Set(nodes.map(n=>attr(n,'data-picker-card')).filter(Boolean));assert.ok(products.size>=10,slug+': '+products.size);
-  assert.ok([...products].filter(slug=>baseline.products.some(p=>p.slug===slug&&p.active&&p.published)).length>=10,slug+': mindestens zehn aktive veröffentlichte Vergleichsprodukte');
- }
+test("36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn · archivierter Stand und aktueller semantischer Vertrag",async()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ assert.equal(assertProtectedContent(),20);assertCurrentRelease();
 });
 
 test('36.0: neue Firmware-Informationen bleiben modellbezogen und ohne erfundene Releaseversion',async()=>{

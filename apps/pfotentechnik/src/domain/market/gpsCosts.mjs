@@ -1,3 +1,4 @@
+import {referenceDate} from '../buildClock.mjs';
 import {subscriptionPaymentSchedule} from '../subscriptionCosts.ts';
 export const gpsMoney = n => n == null ? 'Nicht beziffert' : new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(n);
 export function gpsPlanFacts(product,planIndex=product.defaultPlan??0){
@@ -9,7 +10,7 @@ export function gpsPlanFacts(product,planIndex=product.defaultPlan??0){
   return [key,supported===false?false:supported===true&&(device!==false)?true:null];
  }));
 }
-export function gpsQuote(product, months=36, planIndex=product.defaultPlan??0, assumeRenewal=false, now=new Date()) {
+export function gpsQuote(product, months=36, planIndex=product.defaultPlan??0, assumeRenewal=false, now=referenceDate()) {
  const sub=product.subscription,plan=sub?.plans?.[planIndex];
  const schedule=subscriptionPaymentSchedule(sub,plan,months,{now,assumeRenewal});
  const allowed=!plan?.compatibleSlugs || plan.compatibleSlugs.includes(product.slug);

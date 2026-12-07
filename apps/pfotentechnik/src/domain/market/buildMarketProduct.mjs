@@ -1,3 +1,4 @@
+import {referenceDate} from '../buildClock.mjs';
 // Build-time adapter over the existing product, commerce and decision-quality models.
 import {resolveCommerceOffers} from '../commerceOffers.mjs';
 import {inspectDecisionFacts,protectedDecisionSlugs} from '../productExperience/decisionQuality.mjs';
@@ -41,7 +42,7 @@ function readFacts(d){
  const accessLabel=methods.includes('microchip')?(methods.includes('rfidTag')?'Mikrochip / Halsband-Tag':'Mikrochip'):methods.includes('rfidTag')?'Halsband-Tag (RFID)':identification===false?'Freier Zugang':identification===true?/mikrochip/i.test(access)?'Mikrochip / RFID':'RFID-Erkennung':'Nicht bestätigt';
  return {food:food?.length?food:null,animals,separation,identification,withoutApp,cooling,offline,backup,camera,meals:localMeals,timedFeeding,capacity:capacity==null?null:Number(String(capacity).replace(',','.')),appControl,accessLabel,portion:text(get('portionierung')??spec(/Portionierung/i))||'Portionssteuerung nicht ausreichend belegt'};
 }
-export function buildMarketProduct(data,{editorialOrder=0,amazonConflicts=new Set(),now=new Date()}={}){
+export function buildMarketProduct(data,{editorialOrder=0,amazonConflicts=new Set(),now=referenceDate()}={}){
  if(protectedDecisionSlugs.includes(data.slug))return null;
  const checked=inspectDecisionFacts(data);const facts=readFacts(data);
  // Existing quality checks may invalidate a field, never silently choose one conflicting claim.

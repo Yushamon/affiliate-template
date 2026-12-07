@@ -62,7 +62,7 @@ price:
   current: 129.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:37:12.962Z"
+  checkedAt: "2026-12-07T11:47:42.258Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -77,7 +77,7 @@ rating: 4.5
 score: 90
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:37:12.962Z"
+priceUpdated: "2026-12-07T11:47:42.258Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -297,10 +297,10 @@ decisionFacts:
     consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
   - label: "Portionierung"
     value: "manuell eingefüllte Napfportion; keine automatische Dosierung"
-    consequence: "Wichtiger als die Zahl der Stufen ist, wie gleichmäßig die tatsächliche Menge ausgegeben wird."
+    consequence: "Der Napf wird manuell befüllt; die Zugangskontrolle ersetzt keine automatische Dosierung oder zeitgesteuerte Ausgabe. Wiege die eingefüllte Ration separat ab."
   - label: "WLAN"
     value: "Nein; die Standardversion arbeitet lokal ohne App oder Hub"
-    consequence: "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
+    consequence: "Ohne diese dokumentierte Verbindung steht dieser Bedienweg nicht zur Verfügung; daraus folgt keine Zusage über andere App-, Cloud- oder Offline-Funktionen."
 ---
 Der SureFeed Microchip Pet Feeder ist kein klassischer Futterautomat. Er dosiert keine Mahlzeiten, sondern kontrolliert, welches Tier Zugang zum Napf erhält.
 

@@ -69,7 +69,7 @@ offers:
       current: 29.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:31.018Z"
+      checkedAt: "2026-12-07T11:47:12.905Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -77,7 +77,7 @@ offers:
         url: "https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2?variant=52240809984366"
     priceState: "available"
     availability: "out-of-stock"
-    availabilityUpdated: "2026-11-30T23:36:31.018Z"
+    availabilityUpdated: "2026-12-07T11:47:12.905Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/polar-stainless-steel-food-bowl-2"
@@ -89,8 +89,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Polar Edelstahl-Futternapf; Variante Default Title; SKU PL-SS003-32B. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:42.091Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:12.905Z"
 price:
   current: null
   currency: EUR

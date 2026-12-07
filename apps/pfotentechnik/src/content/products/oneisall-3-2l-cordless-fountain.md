@@ -359,7 +359,7 @@ metadata:
 decisionFacts:
   - label: "Kapazität"
     value: "3,2 Liter beziehungsweise 108 fl. oz."
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Unterscheide nutzbares Wasservolumen vom maximalen Tankvolumen. Plane Nachfüllen nach dem Verbrauch deiner Tiere und frisches Wasser unabhängig davon."
   - label: "Material"
     value: "ABS-Tank mit Trinkfläche aus Edelstahl 304"
     consequence: "Edelstahl nimmt Gerüche meist weniger stark an und lässt sich in der Regel leichter hygienisch reinigen."

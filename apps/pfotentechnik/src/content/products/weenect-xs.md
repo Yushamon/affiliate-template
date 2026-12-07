@@ -99,7 +99,7 @@ price:
   current: 44.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:37:29.641Z"
+  checkedAt: "2026-12-07T11:47:57.916Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -114,7 +114,7 @@ rating: 4.6
 score: 92
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:37:29.641Z"
+priceUpdated: "2026-12-07T11:47:57.916Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -564,10 +564,10 @@ decisionFacts:
     consequence: "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
   - label: "Akkukapazität"
     value: "500 mAh"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Akkulaufzeit"
     value: "Bis zu 7 Tage mit WLAN-Energiesparzonen; etwa 2 Tage bei durchgehender Ortung"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
 reviewedAlternatives:
   - slug: tractive-cat-6-mini
     reason: >-

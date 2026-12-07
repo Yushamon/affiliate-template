@@ -1,0 +1,261 @@
+{
+  "referenceAt": "2026-12-07T14:00:00.000Z",
+  "passed": false,
+  "checks": [
+    {
+      "name": "category-tests",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "test:product-quality"
+      ],
+      "startedAt": "2026-12-07T12:08:30.565Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/category-tests.log.gz"
+    },
+    {
+      "name": "category-html",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:product-quality:rendered"
+      ],
+      "startedAt": "2026-12-07T12:08:30.570Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/category-html.log.gz"
+    },
+    {
+      "name": "tests",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "test"
+      ],
+      "startedAt": "2026-12-07T12:08:30.570Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {
+        "tests": 1468,
+        "pass": 1468,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/tests.log.gz"
+    },
+    {
+      "name": "affiliate",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "run",
+        "test:affiliate"
+      ],
+      "startedAt": "2026-12-07T12:08:30.571Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {
+        "tests": 26,
+        "pass": 26,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/affiliate.log.gz"
+    },
+    {
+      "name": "gps",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "test:gps"
+      ],
+      "startedAt": "2026-12-07T12:08:30.572Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/gps.log.gz"
+    },
+    {
+      "name": "privacy",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "check:public-privacy"
+      ],
+      "startedAt": "2026-12-07T12:08:30.572Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/privacy.log.gz"
+    },
+    {
+      "name": "gps-html",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:gps:rendered"
+      ],
+      "startedAt": "2026-12-07T12:08:30.573Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/gps-html.log.gz"
+    },
+    {
+      "name": "seo-build",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:release-build-output:strict"
+      ],
+      "startedAt": "2026-12-07T12:08:30.574Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-build.log.gz"
+    },
+    {
+      "name": "seo-urls",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:url-consistency:strict"
+      ],
+      "startedAt": "2026-12-07T12:08:30.574Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-urls.log.gz"
+    },
+    {
+      "name": "seo-links",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:internal-link-targets:strict"
+      ],
+      "startedAt": "2026-12-07T12:08:30.575Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-links.log.gz"
+    },
+    {
+      "name": "seo-schema",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:comparison-schema"
+      ],
+      "startedAt": "2026-12-07T12:08:30.575Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-schema.log.gz"
+    },
+    {
+      "name": "seo-source",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:technical-seo:source"
+      ],
+      "startedAt": "2026-12-07T12:08:30.575Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-source.log.gz"
+    },
+    {
+      "name": "findings",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "node",
+        "apps/pfotentechnik/scripts/product-evidence/check-findings.mjs"
+      ],
+      "startedAt": "2026-12-07T12:08:30.576Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/findings.log.gz"
+    },
+    {
+      "name": "diff-check",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "startedAt": "2026-12-07T12:08:30.576Z",
+      "exitCode": 2,
+      "signal": null,
+      "counts": {},
+      "log": "logs/diff-check.log.gz"
+    },
+    {
+      "name": "integrity",
+      "clockProfile": "interactive overrides cleared; explicit build contracts use build-reference.json",
+      "command": [
+        "node",
+        "apps/pfotentechnik/scripts/release-readiness/integrity.mjs",
+        "--report-dir",
+        "reports/product-quality-37.2"
+      ],
+      "startedAt": "2026-12-07T12:08:30.577Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/integrity.log.gz"
+    }
+  ]
+}

@@ -57,7 +57,7 @@ images:
 rating: 3.1
 
 priceState: "available"
-priceUpdated: "2026-11-30T19:47:09.242Z"
+priceUpdated: "2026-12-07T11:47:39.869Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -236,7 +236,7 @@ price:
   currency: "EUR"
   status: "unknown"
   variantLabel: "EU Carbon Black / M"
-  checkedAt: "2026-11-30T19:47:09.242Z"
+  checkedAt: "2026-12-07T11:47:39.869Z"
   source:
     id: "global.satellai.com"
     label: "global.satellai.com"

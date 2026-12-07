@@ -44,7 +44,7 @@ test('existing rendered consensus and qualitative source analysis preserve an ed
   assert.equal(assessProductReview(data).eligible,false);
 });
 test('product route gates Review through the tested policy and renderer exposes its basis', () => {
-  const route=fs.readFileSync(new URL('../src/pages/produkt/[product].astro',import.meta.url),'utf8');
+  const route=fs.readFileSync(new URL('../src/pages/produkt/_DevicePage.astro',import.meta.url),'utf8');
   const hero=fs.readFileSync(new URL('../src/components/product-experience-2/ProductHero2.astro',import.meta.url),'utf8');
   assert.match(route,/reviewAssessment\.eligible\s*&&\s*productScore100/);
   assert.match(route,/title=\{`\$\{pageTitle\} – \$\{reviewAssessment\.label\}`\}/);

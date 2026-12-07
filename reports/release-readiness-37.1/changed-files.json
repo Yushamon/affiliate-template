@@ -1,0 +1,767 @@
+[
+  {
+    "file": "apps/pfotentechnik/docs/editorial-findings.md",
+    "origin": "übernommene lokale Änderung",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/package.json",
+    "origin": "übernommene lokale Änderung",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/design-system/css-architecture-latest.json",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/design-system/css-architecture-latest.md",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/internal-linking/internal-link-target-audit.json",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/internal-linking/internal-link-target-audit.md",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/product-standard-3/product-standard-3-latest.json",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/seo-release/build-output-latest.json",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/seo-release/build-output-latest.md",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/seo/image-alt-audit-latest.json",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/reports/url-consistency/url-consistency-audit.json",
+    "origin": "HEAD",
+    "category": "generierter Auditbericht"
+  },
+  {
+    "file": "apps/pfotentechnik/research/editorial-findings.json",
+    "origin": "übernommene lokale Änderung",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/build-release.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/product-experience/audit-decision-facts.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/product-freshness/apply.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/release-readiness/acceptance.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/release-readiness/current-contract.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/release-readiness/integrity.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/scripts/release-readiness/reproducibility.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/components/accessories/AccessoryCard.astro",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/components/product-standard-2/ProductRenderer.astro",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/accessories.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/advisor/decisionProduct.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/advisor/ownershipCostProduct.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/buildClock.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/commerceExperimentProtection.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/commerceOffers.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/consumableCosts.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/content/registry.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/content/stableOrder.mjs",
+    "origin": "neu in 37.1",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/fountainCostExperience.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/gift-guide/catalog.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/gift-guide/presentation.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/market/buildCategoryProduct.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/market/buildGpsMarketProduct.mjs",
+    "origin": "übernommene lokale Änderung",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/market/buildMarketProduct.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/market/gpsCosts.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/ownershipCosts.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/price/adapters/contentPriceAdapter.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/price/engine.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/price/sourcePolicy.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/domain/subscriptionCosts.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/lib/product-operations/policy.mjs",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/pages/api/advisor-products.json.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/src/pages/rss.xml.ts",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "apps/pfotentechnik/test/accessory-finder-36.7.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/amazon-cta-hotfix.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/cat-flaps-core-cluster-26.0.0.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/compact-product-purchase.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/decision-consequences-35.9.test.mjs",
+    "origin": "übernommene lokale Änderung",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/decision-facts-rendered-35.7.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/decision-journey.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/external-evidence-methodology-normalization-33.8.26.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/gift-guide-37.0.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/gift-guide-37.1.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/growth-36.2.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/indexation-improvements-36.1.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/performance-audit.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/price-availability-integrity.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/product-evidence-release-35.6.1.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/product-freshness-36.0.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/product-integration-35.8.1.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/product-integration-rendered-35.8.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/product-rating-calculation-28.2.0.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/product-review-indexing.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/production-cleanup-34.4.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/release-gate-37.4.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/release-readiness-37.1.test.mjs",
+    "origin": "neu in 37.1",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/seo-copilot.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "apps/pfotentechnik/test/three-fountains-price-refresh.test.mjs",
+    "origin": "HEAD",
+    "category": "Test"
+  },
+  {
+    "file": "packages/affiliate-core/src/components/Footer.astro",
+    "origin": "HEAD",
+    "category": "Implementierung/Dokumentation"
+  },
+  {
+    "file": "reports/release-readiness-37.1/README.md",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/additional-expectation-changes.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/attempts/ambient-build-clock/cause.txt",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/attempts/ambient-build-clock/tests.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/attempts/ambient-build-clock/validation.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/audit-receipts/build-output-latest.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/audit-receipts/internal-link-target-audit.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/audit-receipts/url-consistency-audit.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/before-findings.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-eight-with-assets.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-eight-with-assets.json.html.json.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-final-one.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-final-one.json.html.json.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-final-two.html.json.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-five-with-assets.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-five-with-assets.json.html.json.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-four-with-assets.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-four-with-assets.json.html.json.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-one.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-seven-with-assets.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/build-seven-with-assets.json.html.json.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/classification.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/classification.md",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/collection-order-before.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/expectation-changes.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/expectation-register.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/historical-archives.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/historical-link-repair.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/image-alias-proof.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/integrity.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/links-before.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/affiliate.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-eight.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-five.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-four.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-one.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-seven.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-six.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-three.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/build-two.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/diff-check.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/findings.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/gps-html.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/gps.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/integrity.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/privacy.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/seo-build.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/seo-links.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/seo-schema.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/seo-source.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/seo-urls.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/logs/tests.log.gz",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/reproducibility-before-asset-proof.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/reproducibility-initial.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/reproducibility.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/starting-worktree.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__accessory-finder-36.7.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__amazon-cta-hotfix.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__cat-flaps-core-cluster-26.0.0.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__compact-product-purchase.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__decision-consequences-35.9.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__decision-facts-rendered-35.7.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__decision-journey.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__external-evidence-methodology-normalization-33.8.26.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__gift-guide-37.0.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__gift-guide-37.1.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__growth-36.2.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__indexation-improvements-36.1.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__performance-audit.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__price-availability-integrity.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__product-evidence-release-35.6.1.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__product-freshness-36.0.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__product-integration-35.8.1.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__product-integration-rendered-35.8.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__product-rating-calculation-28.2.0.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__product-review-indexing.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__production-cleanup-34.4.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__release-gate-37.4.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__seo-copilot.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/test-diffs/test__three-fountains-price-refresh.test.mjs.diff",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/validation.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  },
+  {
+    "file": "reports/release-readiness-37.1/changed-files.json",
+    "origin": "neu in 37.1",
+    "category": "Abnahmebeleg"
+  }
+]

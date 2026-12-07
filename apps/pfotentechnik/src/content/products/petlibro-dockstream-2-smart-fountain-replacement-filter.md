@@ -71,7 +71,7 @@ offers:
       current: 19.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:20:16.234Z"
+      checkedAt: "2026-12-07T11:46:50.068Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -79,7 +79,7 @@ offers:
         url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590892910"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-04T09:20:16.234Z"
+    availabilityUpdated: "2026-12-07T11:46:50.068Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter"
@@ -91,7 +91,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Dockstream Ersatzfilter; Variante 4er-Pack Filter; SKU PL-FF005-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:16.234Z"
+    lastAttemptAt: "2026-12-07T11:46:50.068Z"
   - id: "official-52389590860142"
     merchant: "petlibro"
     network: "awin"
@@ -108,7 +108,7 @@ offers:
       current: 29.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:30.137Z"
+      checkedAt: "2026-12-07T11:46:50.178Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -116,7 +116,7 @@ offers:
         url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=52389590860142"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:30.137Z"
+    availabilityUpdated: "2026-12-07T11:46:50.178Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter"
@@ -128,8 +128,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Dockstream Ersatzfilter; Variante 8er-Pack Filter; SKU PL-FF005-32W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:16.324Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:50.178Z"
   - id: "official-53582955250030"
     merchant: "petlibro"
     network: "awin"
@@ -146,7 +145,7 @@ offers:
       current: 95.94
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:30.137Z"
+      checkedAt: "2026-12-07T11:46:50.362Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -154,7 +153,7 @@ offers:
         url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter?variant=53582955250030"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:30.137Z"
+    availabilityUpdated: "2026-12-07T11:46:50.362Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/dockstream-2-smart-fountain-replacement-filter"
@@ -166,8 +165,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Dockstream Ersatzfilter; Variante 24er-Pack Filter (Für 1 Jahr); SKU PL-FF005-32W*3. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:16.412Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:46:50.362Z"
 price:
   current: null
   currency: EUR

@@ -222,7 +222,7 @@ gps:
   subscriptionRequired: false
   includedServiceMonths: 0
   transmission: vhf
-  batteryMaxDays: 3
+  batteryMaxDays: 2.8333333333333335
   batteryCondition: abhängig vom Aktualisierungsintervall
   waterproofRating: 1 ATM
   liveTracking: true
@@ -247,7 +247,7 @@ comparisonData:
     deviceWeightGrams: 253
     subscriptionRequired: false
     transmission: vhf
-    batteryMaxDays: 3
+    batteryMaxDays: 2.8333333333333335
     waterproofRating: 1 ATM
     liveTracking: true
     virtualFence: false
@@ -303,16 +303,16 @@ decisionFacts:
     consequence: "Für den realen Preisvergleich zählen die Gesamtkosten über mehrere Jahre."
   - label: "Akkulaufzeit"
     value: "Bis zu 68 Stunden; optional bis zu 136 Stunden"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Stromversorgung"
     value: "Austauschbarer Lithium-Ionen-Akku"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Wasserschutz"
     value: "1 ATM"
     consequence: "Die Schutzklasse ist bei Regen, Reinigung und dauerhaftem Außeneinsatz relevant."
   - label: "Abmessungen"
     value: "Nicht im offiziellen Handbuch ausgewiesen"
-    consequence: "Die Maße müssen sowohl zum verfügbaren Platz als auch zur Körpergröße des Tieres passen."
+    consequence: "Prüfe die Gehäusemaße zusammen mit Halsband und Befestigung am Tier."
   - label: "Gewicht"
     value: "Nicht im offiziellen Handbuch ausgewiesen"
     consequence: "Das Gewicht beeinflusst je nach Produkt Tragekomfort, Standfestigkeit oder Handhabung."

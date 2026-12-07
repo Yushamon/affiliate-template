@@ -70,7 +70,7 @@ offers:
       current: 12
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:38:25.507Z"
+      checkedAt: "2026-12-07T11:45:20.452Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -78,7 +78,7 @@ offers:
         url: "https://closerpets.de/products/electronic-id-disc-310?variant=43639735681254"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:38:25.507Z"
+    availabilityUpdated: "2026-12-07T11:45:20.452Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -96,8 +96,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Electronic ID Disc (310); Variante Default Title; SKU 310. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:46.348Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:20.452Z"
 price:
   current: null
   currency: EUR

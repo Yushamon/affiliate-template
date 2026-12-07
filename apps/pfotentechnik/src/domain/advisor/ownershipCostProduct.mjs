@@ -1,8 +1,9 @@
+import {referenceDate} from '../buildClock.mjs';
 import { selectCommercePrice } from '../commerceOffers.mjs';
 import { calculateConsumableCost } from '../consumableCosts.mjs';
 
 // Only existing public product facts enter the browser. Search/admin data does not.
-export function ownershipCostProduct(product, foundation, now = new Date()) {
+export function ownershipCostProduct(product, foundation, now = referenceDate()) {
   const selection = selectCommercePrice(product, { now: +new Date(now) });
   const filters = (foundation?.data?.consumables ?? []).filter(item => item.type === 'filter');
   const filter = filters.length === 1 ? filters[0] : null;

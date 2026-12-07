@@ -140,7 +140,7 @@ offers:
           - "accessory.variants"
           - "offers"
         assertion: "Catit PIXI Trinkbrunnenfilter · 3 Filter · 43721 · ASIN B095C9KQXX"
-    lastAttemptAt: "2026-12-04T09:18:45.206Z"
+    lastAttemptAt: "2026-12-07T11:45:19.038Z"
     error: "Auf der Händlerseite wurde kein belastbarer strukturierter Preis gefunden."
 accessory:
   imageSource:

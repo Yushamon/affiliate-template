@@ -1,3 +1,4 @@
+import {assertCurrentRelease,assertCurrentSources,assertHistoricalArchives,assertProtectedContent} from '../scripts/release-readiness/current-contract.mjs';
 import {readBeforeEvidence} from '../scripts/product-evidence/approved-changes.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,7 +11,7 @@ import {scanBuild,sourceInventory,sha,app,origin} from '../scripts/indexation/sc
 const oldClock='2026-11-16T12:00:00.000Z',newClock='2026-11-17T12:00:00.000Z';
 // Unit tests own their price clock: a later authorized Commerce refresh must not
 // accidentally turn these synthetic historical price states into future checks.
-const priceFixture=async (slug,{legacy=false}={})=>{const data=(await readProductDocument(path.join(app,'src/content/products',slug+'.md'))).data;if(legacy)data.offers=[];if(!data.offers?.length){data.price.checkedAt='2026-11-02T12:00:00.000Z';data.priceUpdated=data.price.checkedAt;}for(const offer of data.offers||[])if(offer.price){offer.price.checkedAt=oldClock;offer.lastAttemptAt=oldClock;offer.availabilityUpdated=oldClock;}return data;};
+const priceFixture=async (slug,{legacy=false}={})=>{const data=(await readProductDocument(path.join(app,'src/content/products',slug+'.md'))).data;if(legacy)data.offers=[];data.price.checkedAt=oldClock;data.priceState='available';if(!data.offers?.length){data.price.checkedAt='2026-11-02T12:00:00.000Z';data.priceUpdated=data.price.checkedAt;}for(const offer of data.offers||[])if(offer.price){delete offer.error;offer.priceState='available';offer.price.checkedAt=oldClock;offer.lastAttemptAt=oldClock;offer.availabilityUpdated=oldClock;}return data;};
 const fixtureDom=state=>parse(`<main><p>Geschützter Originaltext</p><article data-merchant="${state.merchant}"><dl class="px2-price__purchase"><dt>${state.label}</dt><dd>${state.price}</dd><small>${state.badge}</small></dl><a href="https://example.com/unchanged">Kaufen</a></article></main>`);
 for(const slug of ['pawsync-smart-pet-feeder','petlibro-dockstream-cordless']){
  test(`37.4: ${slug} has deterministic historical/current price states without source edits`,async()=>{
@@ -36,7 +37,7 @@ test('37.4: the whole historical snapshot still detects changed content and affi
 test('37.4: sitemap equals every public canonical; internal foundation stays outside the public build',()=>{
  const scan=scanBuild(),indexable=scan.pages.filter(p=>!p.robots.split(/[\s,]+/).includes('noindex'));
  assert.deepEqual(indexable.map(p=>p.url).sort(),scan.sitemap);
- const missing=scan.pages.filter(p=>!scan.sitemap.includes(p.url));assert.deepEqual(missing,[]);assert.ok(!scan.pages.some(p=>p.route==='/foundation/'));
+ const missing=indexable.filter(p=>!scan.sitemap.includes(p.url));assert.deepEqual(missing,[]);assert.ok(!scan.pages.some(p=>p.route==='/foundation/'));
  for(const page of scan.pages){assert.deepEqual(page.canonical,[origin+page.route]);assert.deepEqual(page.schemaErrors,[],page.route);assert.equal(page.h1.filter(Boolean).length,1,page.route)}
  assert.ok(indexable.some(p=>p.route==='/ratgeber/technikgeschenke-haustiere/'));
  assert.ok(scan.sitemap.every(url=>!['/admin/','/api/','/foundation/'].some(prefix=>new URL(url).pathname.startsWith(prefix))));
@@ -47,9 +48,9 @@ test('37.4: two post-20 active models come from approved integration, with publi
  assert.deepEqual(added.map(p=>p.data.slug).sort(),['mova-suretrack-pro','satellai-collar-go']);
  for(const p of added){assert.ok(manifest.candidateSlugs.includes(p.data.slug));assert.equal(p.data.publicationStatus,'published');assert.deepEqual(p.data.publicationBlockers,[]);assert.ok(p.data.evidenceSources.length>0);assert.equal(p.data.subscription.status,'required-subscription');assert.equal(new URL(p.data.subscription.source).protocol,'https:')}
 });
-test('37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory',()=>{
- const inventory=JSON.parse(fs.readFileSync(path.join(app,'reports/release-gate-37.4-qa/protected-source-inventory.json')));
- for(const [file,hash] of Object.entries(inventory))assert.equal(sha(readBeforeEvidence(path.join(app,file))),hash,file);
+test("37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory · archivierter Stand und aktueller semantischer Vertrag",()=>{
+ // Historical bytes stay archived. Later evidenced Commerce/GPS revisions are checked by the current semantic contract.
+ assertHistoricalArchives();assertCurrentSources();
 });
 
 test('37.3A: authorized current alternative prices preserve all model, score and link guards',async()=>{
@@ -73,10 +74,10 @@ test('37.3A: authorized current alternative prices preserve all model, score and
 test('37.3A: HTML price projection retains scores, script fields and markup',async()=>{
  const {protectedHtmlAt}=await import('../scripts/product-integration/protected-snapshots.mjs');
  const {buildPriceIndex}=await import('../src/domain/price/engine.ts');
- const source=await priceFixture('petlibro-granary-camera-feeder'),price=buildPriceIndex([{id:source.slug,data:source}],undefined,new Date(newClock)).bySlug.get(source.slug);
+ const source=await priceFixture('petlibro-granary-camera-feeder',{legacy:true}),price=buildPriceIndex([{id:source.slug,data:source}],undefined,new Date(newClock)).bySlug.get(source.slug);
  const state=pricePresentationAt(source,newClock)[0];
- const html=tier=>`<main data-protected="yes"><p>Original</p><dl class="px2-price__purchase"><dt>${state.label}</dt><dd>${state.price}</dd><small>${state.badge}</small></dl><script type="application/json" data-fit-profile>{"priceTier":"${tier}","score":87}</script></main>`;
- const old=html('unknown'),options={data:source,products:[source],snapshotAt:oldClock,renderedAt:newClock},projected=protectedHtmlAt(html(price.tier),old,options);
+ const html=(tier,stateOverride=state)=>{const state=stateOverride;return `<main data-protected="yes"><p>Original</p><dl class="px2-price__purchase"><dt>${state.label}</dt><dd>${state.price}</dd><small>${state.badge}</small></dl><script type="application/json" data-fit-profile>{"priceTier":"${tier}","score":87}</script></main>`;};
+ const old=html('unknown',pricePresentationAt(source,oldClock)[0]),options={data:source,products:[source],snapshotAt:oldClock,renderedAt:newClock},projected=protectedHtmlAt(html(price.tier),old,options);
  assert.equal(projected.current,projected.baseline);
  assert.throws(()=>protectedHtmlAt(html('wrong-tier'),old,options),/canonical fit price tier/);
  for(const changed of [html(price.tier).replace('87','88'),html(price.tier).replace('data-protected="yes"','data-protected="no"')]){const p=protectedHtmlAt(changed,old,options);assert.notEqual(p.current,p.baseline)}

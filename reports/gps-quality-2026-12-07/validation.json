@@ -1,0 +1,176 @@
+{
+  "asOf": "2026-12-07",
+  "decision": "NOT READY",
+  "decisionScope": "Unrestricted release of the complete build; local GPS corrections completed",
+  "inventory": {
+    "gpsProducts": 14,
+    "gpsDrafts": 0,
+    "productPages": 14,
+    "comparisons": 5,
+    "relatedPagesAndGuides": 19,
+    "directLiveHttp200": 38
+  },
+  "defects": {
+    "newGroups": 5,
+    "correctedLocalOccurrences": 23,
+    "persistedConsequences": 15,
+    "renderedCleaningHints": 1,
+    "runtimeProductRecords": 2,
+    "runtimeNumericFields": 4,
+    "comparisonViews": 4,
+    "omittedBatteryHints": 1,
+    "unpublishedGroups": [
+      "GPS-005",
+      "GPS-006",
+      "GPS-007",
+      "GPS-008",
+      "GPS-009"
+    ]
+  },
+  "checks": [
+    {
+      "command": "npm run build:pfotentechnik",
+      "exitCode": 0,
+      "details": "Full Astro build, public privacy gate and rendered GPS gate passed. No fast-build mode."
+    },
+    {
+      "command": "node apps/pfotentechnik/scripts/audit-gps-cluster.mjs --rendered --report",
+      "exitCode": 0,
+      "errors": 0,
+      "pages": 38
+    },
+    {
+      "command": "node --test apps/pfotentechnik/test/gps-quality.test.mjs apps/pfotentechnik/test/product-consequences-35.6.test.mjs apps/pfotentechnik/test/editorial-evidence-update-35.6.test.mjs apps/pfotentechnik/test/product-standard-3-enricher-25.4.0.test.mjs",
+      "exitCode": 0,
+      "tests": 67,
+      "passed": 67,
+      "failed": 0,
+      "newGpsTests": 11
+    },
+    {
+      "command": "npm test --workspace apps/pfotentechnik",
+      "exitCode": 1,
+      "tests": 1450,
+      "pass": 1398,
+      "fail": 52,
+      "failures": [
+        "exact known pack calculates 1/3/5 using the existing evidence-checked engine",
+        "stock affects full pack cash, never amortized product consumption",
+        "repair parts do not become recurring TCO; catalog quotes integrate into category adapter",
+        "Amazon CTA remains visible with unknown availability",
+        "Amazon CTA remains visible with unverified availability",
+        "Amazon CTA remains visible with available availability",
+        "Amazon CTA remains visible with out-of-stock availability",
+        "Amazon CTA remains visible with discontinued availability",
+        "ungetestete Produkte erzeugen keine falschen Bewertungs-Signale",
+        "all built product pages retain exact merchant URLs, metadata hooks and safe public price states",
+        "all built heroes keep complete product names, source-backed chips and the secondary comparison link",
+        "35.9: alle 110 Dateien, Scores, Preise, Affiliate-Ziele und Originale bytegenau erhalten",
+        "35.9: alle 20 Experimentseiten und 205 eingehenden Linkkanten unverändert",
+        "35.9: vollständiger Vorher-Nachher-Report ist reproduzierbar",
+        "vollständiger Qualitätsreport ist reproduzierbar und erteilt keine Freigaben",
+        "current experiences expose a contextual next-step journey",
+        "redaktionelle Ratings und Scores werden durch den Patch nicht entfernt",
+        "all 110 product sources remain byte-identical, including original decisionFacts",
+        "built canonical prices and derived totals are current; ratings, destinations and technical hints remain protected",
+        "Amazon prices remain suppressed and ambiguous cross-model ASINs are quarantined",
+        "Legacy Amazon mapping is not independently verified for new public cards",
+        "36.1: alle 110 Produktdateien und 20 geschützten Seiten bleiben erhalten",
+        "36.1: alle Canonicals behalten Robots/Sitemap, Status und serverseitigen Hauptinhalt",
+        "36.1: Report und Änderungen sind reproduzierbar, Baseline wird nicht überschrieben",
+        "runtime cleanup is static and the release gate contains one performance phase",
+        "retailer stock https://schema.org/InStock persists independently of price",
+        "retailer stock https://schema.org/OutOfStock persists independently of price",
+        "retailer stock https://schema.org/Discontinued persists independently of price",
+        "retailer stock undefined persists independently of price",
+        "retailer stock NotAStockValue persists independently of price",
+        "neutral Amazon link remains usable when PETLIBRO is unresolved or fetch fails",
+        "USD price and US InStock never confirm Germany or appear in domestic comparison prices",
+        "successful price-only response preserves a prior manual stock confirmation and its date",
+        "foreign shop InStock with an EUR price cannot establish German availability",
+        "35.6.1: only five exact evidenced revisions bridge historical snapshots",
+        "35.6.1: historical apply refuses to overwrite newer evidence before any write",
+        "36.0: selektive Änderungen reproduzierbar, keine pauschale Neufassung",
+        "36.0: alle URLs, SEO-Felder, Kaufziele, Preise und 437 Originalhinweise geschützt",
+        "36.0: 35.5-Seiten und 205 Linkzugänge exakt erhalten; Vergleichsauswahl mindestens zehn",
+        "35.8.1: keine neuen Produkte, alle 437 gesperrten Originalhinweise bytegetreu erhalten",
+        "regulärer Build schützt Entwürfe, Experiment-Zugänge und Vergleichsmitgliedschaft",
+        "bestehende Scores, Teilbewertungen, SEO-Metadaten und decisionFacts bleiben exakt erhalten",
+        "35.8-Abschlussreport ist aus dem finalen Build reproduzierbar",
+        "Route und Modell verwenden die zentrale Score-Berechnung",
+        "product route gates Review through the tested policy and renderer exposes its basis",
+        "34.4 loads one final production Foundation contract",
+        "37.4: sitemap equals every public canonical; internal foundation stays outside the public build",
+        "37.4: historical baselines and all existing product files are byte-identical to the pre-cleanup inventory",
+        "37.3A: authorized current alternative prices preserve all model, score and link guards",
+        "37.3A: HTML price projection retains scores, script fields and markup",
+        "Produktschema wird dynamisch erkannt und besitzt Pflichtfelder",
+        "gebaute Vergleiche zeigen neue Produkte samt aktuellen Preisen ohne Duplikate"
+      ],
+      "newFailures": []
+    },
+    {
+      "command": "npm run test:affiliate",
+      "exitCode": 0,
+      "tests": 26,
+      "passed": 26,
+      "failed": 0
+    },
+    {
+      "command": "node apps/pfotentechnik/scripts/product-evidence/check-findings.mjs",
+      "exitCode": 0,
+      "findings": 20,
+      "errors": 0
+    },
+    {
+      "command": "node reports/gps-quality-2026-12-07/verify-integrity.mjs",
+      "exitCode": 1,
+      "unexpectedProductFieldChanges": 0,
+      "canonicalsPreserved": 38,
+      "unchangedUnrelatedExistingFindings": 11,
+      "knownDifferences": 1,
+      "details": "Non-GPS gift-guide preview selection differs from the pre-existing built artifact. HEAD vs current source produce the same selection at the same time. See unrelated-guide-drift.json."
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "unresolved": [
+    "52 pre-existing full-suite failures; no new failing test names",
+    "One non-GPS gift-guide link delta in the full rebuilt output",
+    "Exact historical source version for original Tractive battery incidents unavailable",
+    "Manufacturer XL capacity discrepancy inherited from PTE-0013; values left unchanged"
+  ],
+  "changedTrackedFiles": [
+    "apps/pfotentechnik/docs/editorial-findings.md",
+    "apps/pfotentechnik/package.json",
+    "apps/pfotentechnik/reports/product-evidence-update-35.6/cross-product-error-audit.md",
+    "apps/pfotentechnik/research/editorial-findings.json",
+    "apps/pfotentechnik/scripts/audit-gps-cluster.mjs",
+    "apps/pfotentechnik/scripts/product-evidence/check-findings.mjs",
+    "apps/pfotentechnik/scripts/product-standard-3/enrich.mjs",
+    "apps/pfotentechnik/src/content/products/garmin-alpha-t-20.md",
+    "apps/pfotentechnik/src/content/products/garmin-alpha-tt-25.md",
+    "apps/pfotentechnik/src/content/products/paj-pet-finder-4g-mini.md",
+    "apps/pfotentechnik/src/content/products/tractive-dog-6-xl.md",
+    "apps/pfotentechnik/src/content/products/weenect-xs.md",
+    "apps/pfotentechnik/src/content/products/weenect-xt.md",
+    "apps/pfotentechnik/src/content/schema/product.ts",
+    "apps/pfotentechnik/src/domain/comparison/comparisonDataPlatform.ts",
+    "apps/pfotentechnik/src/domain/market/buildGpsMarketProduct.mjs",
+    "apps/pfotentechnik/src/domain/productExperience/decisionQuality.mjs",
+    "apps/pfotentechnik/src/domain/productExperience/legacyConsequences.ts",
+    "apps/pfotentechnik/src/domain/productExperience/model.ts",
+    "apps/pfotentechnik/test/decision-consequences-35.9.test.mjs",
+    "apps/pfotentechnik/test/product-consequences-35.6.test.mjs"
+  ],
+  "restrictions": {
+    "commit": false,
+    "push": false,
+    "deployment": false,
+    "indexingRequest": false,
+    "visibleBrowser": false,
+    "paidService": false
+  }
+}

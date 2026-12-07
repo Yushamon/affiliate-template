@@ -18,7 +18,7 @@ const manufacturer = read("src/components/manufacturer/ManufacturerExperience.as
 const details = read("src/components/product-experience-2/ProductDetails2.astro");
 const category = read("src/components/category/CategoryExperience.astro");
 const legal = read("src/layouts/LegalPageLayout.astro");
-const productRoute = read("src/pages/produkt/[product].astro");
+const productRoute = read("src/pages/produkt/_DevicePage.astro");
 
 test("34.4 loads one final production Foundation contract", () => {
   assert.match(

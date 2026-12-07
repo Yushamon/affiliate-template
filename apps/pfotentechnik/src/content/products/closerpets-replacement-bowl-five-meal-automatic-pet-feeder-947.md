@@ -66,7 +66,7 @@ offers:
       current: 9.35
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:35.500Z"
+      checkedAt: "2026-12-07T11:45:21.441Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -74,7 +74,7 @@ offers:
         url: "https://closerpets.de/products/replacement-bowl-five-meal-automatic-pet-feeder-947?variant=42425156239590"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:35.500Z"
+    availabilityUpdated: "2026-12-07T11:45:21.441Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -92,8 +92,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatznapf: Futterautomat für fünf Mahlzeiten (947); Variante Default Title; SKU 947. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:47.196Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:21.441Z"
 price:
   current: null
   currency: EUR

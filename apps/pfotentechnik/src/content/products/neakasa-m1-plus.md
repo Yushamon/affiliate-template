@@ -25,10 +25,10 @@ images:
     alt: "Neakasa M1 Plus in hochwertiger Produktansicht"
   gallery: []
 price:
-  current: 359.99
+  current: 379.98
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-11-30T08:58:54.271Z"
+  checkedAt: "2026-12-07T11:45:56.258Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -118,7 +118,7 @@ sensorLimits:
   sourceType: manufacturer
   verifiedAt: "2026-08-06"
 priceState: "available"
-priceUpdated: "2026-11-30T08:58:54.271Z"
+priceUpdated: "2026-12-07T11:45:56.258Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"

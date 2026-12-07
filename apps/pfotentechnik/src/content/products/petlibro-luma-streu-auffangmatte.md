@@ -63,7 +63,7 @@ offers:
       current: 34.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-12-04T09:20:39.010Z"
+      checkedAt: "2026-12-07T11:47:09.662Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -71,7 +71,7 @@ offers:
         url: "https://de.petlibro.com/products/luma-streu-auffangmatte?variant=53419612963182"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-12-04T09:20:39.010Z"
+    availabilityUpdated: "2026-12-07T11:47:09.662Z"
     evidenceSources:
       - source: "PETLIBRO · offizieller Produktnachweis"
         url: "https://de.petlibro.com/products/luma-streu-auffangmatte"
@@ -83,7 +83,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Luma Streu-Auffangmatte; Variante Default Title; SKU PL-LP001-31W. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:20:39.010Z"
+    lastAttemptAt: "2026-12-07T11:47:09.662Z"
 price:
   current: null
   currency: EUR

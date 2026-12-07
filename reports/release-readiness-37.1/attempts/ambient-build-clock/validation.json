@@ -1,0 +1,208 @@
+{
+  "referenceAt": "2026-12-07T10:00:00.000Z",
+  "passed": false,
+  "checks": [
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "test"
+      ],
+      "startedAt": "2026-12-07T11:36:56.829Z",
+      "exitCode": 1,
+      "signal": null,
+      "counts": {
+        "tests": 1458,
+        "pass": 1449,
+        "fail": 9,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/tests.log.gz"
+    },
+    {
+      "name": "affiliate",
+      "command": [
+        "npm",
+        "run",
+        "test:affiliate"
+      ],
+      "startedAt": "2026-12-07T11:36:56.832Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {
+        "tests": 26,
+        "pass": 26,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/affiliate.log.gz"
+    },
+    {
+      "name": "gps",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "test:gps"
+      ],
+      "startedAt": "2026-12-07T11:36:56.833Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "logs/gps.log.gz"
+    },
+    {
+      "name": "privacy",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "check:public-privacy"
+      ],
+      "startedAt": "2026-12-07T11:36:56.833Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/privacy.log.gz"
+    },
+    {
+      "name": "gps-html",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:gps:rendered"
+      ],
+      "startedAt": "2026-12-07T11:36:56.834Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/gps-html.log.gz"
+    },
+    {
+      "name": "seo-build",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:release-build-output:strict"
+      ],
+      "startedAt": "2026-12-07T11:36:56.834Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-build.log.gz"
+    },
+    {
+      "name": "seo-urls",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:url-consistency:strict"
+      ],
+      "startedAt": "2026-12-07T11:36:56.835Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-urls.log.gz"
+    },
+    {
+      "name": "seo-links",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:internal-link-targets:strict"
+      ],
+      "startedAt": "2026-12-07T11:36:56.835Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-links.log.gz"
+    },
+    {
+      "name": "seo-schema",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:comparison-schema"
+      ],
+      "startedAt": "2026-12-07T11:36:56.835Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-schema.log.gz"
+    },
+    {
+      "name": "seo-source",
+      "command": [
+        "npm",
+        "--workspace",
+        "apps/pfotentechnik",
+        "run",
+        "audit:technical-seo:source"
+      ],
+      "startedAt": "2026-12-07T11:36:56.836Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/seo-source.log.gz"
+    },
+    {
+      "name": "findings",
+      "command": [
+        "node",
+        "apps/pfotentechnik/scripts/product-evidence/check-findings.mjs"
+      ],
+      "startedAt": "2026-12-07T11:36:56.836Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/findings.log.gz"
+    },
+    {
+      "name": "diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "startedAt": "2026-12-07T11:36:56.836Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/diff-check.log.gz"
+    },
+    {
+      "name": "integrity",
+      "command": [
+        "node",
+        "apps/pfotentechnik/scripts/release-readiness/integrity.mjs"
+      ],
+      "startedAt": "2026-12-07T11:36:56.837Z",
+      "exitCode": 0,
+      "signal": null,
+      "counts": {},
+      "log": "logs/integrity.log.gz"
+    }
+  ]
+}

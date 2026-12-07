@@ -1,3 +1,4 @@
+import {referenceDate} from "../domain/buildClock.mjs";
 import type { APIRoute } from "astro";
 import { getAllContent } from "../domain/content/registry";
 import { site } from "../project.config";
@@ -63,7 +64,7 @@ export const GET: APIRoute = async () => {
   const lastBuildDate =
     content.length > 0
       ? itemDate(content[0]).toUTCString()
-      : new Date().toUTCString();
+      : referenceDate().toUTCString();
 
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',

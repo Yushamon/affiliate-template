@@ -388,7 +388,7 @@ offers:
       current: 169.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T19:47:05.351Z"
+      checkedAt: "2026-12-07T11:47:01.370Z"
       source:
         id: "petlibro-official"
         label: "PETLIBRO"
@@ -412,9 +412,8 @@ offers:
     variantId: "44070751502578"
     expectedSku: "PL-AF203-34W"
     variantLabel: "Weiß / Einzelne Schale"
-    lastAttemptAt: "2026-12-04T09:20:29.761Z"
-    availabilityUpdated: "2026-11-30T19:47:05.351Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:47:01.370Z"
+    availabilityUpdated: "2026-12-07T11:47:01.370Z"
 evidenceSources:
   - source: PETLIBRO · App Outage FAQ
     url: https://ca.petlibro.com/blogs/all/petlibro-app-outage-faq

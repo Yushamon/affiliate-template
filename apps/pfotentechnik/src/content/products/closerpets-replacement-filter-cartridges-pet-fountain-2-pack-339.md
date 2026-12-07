@@ -70,7 +70,7 @@ offers:
       current: 5
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.584Z"
+      checkedAt: "2026-12-07T11:45:21.914Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -78,7 +78,7 @@ offers:
         url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-2-pack-339?variant=42523611201766"
     priceState: "available"
     availability: "out-of-stock"
-    availabilityUpdated: "2026-11-30T23:36:34.584Z"
+    availabilityUpdated: "2026-12-07T11:45:21.914Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -96,8 +96,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatz-Filterelemente: Für Heimtier-Trinkbrunnen (2er-Packung) (339); Variante Default Title; SKU 339. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:47.527Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:21.914Z"
   - id: "official-42425168265446"
     merchant: "closerpets"
     network: "none"
@@ -114,7 +113,7 @@ offers:
       current: 17.99
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.584Z"
+      checkedAt: "2026-12-07T11:45:22.079Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -122,7 +121,7 @@ offers:
         url: "https://closerpets.de/products/replacement-filter-cartridges-pet-fountain-6-pack?variant=42425168265446"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:34.584Z"
+    availabilityUpdated: "2026-12-07T11:45:22.079Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -140,8 +139,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatz-Filterelemente: Für Haustier-Trinkbrunnen (6er-Packung) (389); Variante Default Title; SKU 389. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:47.716Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:22.079Z"
 price:
   current: null
   currency: EUR

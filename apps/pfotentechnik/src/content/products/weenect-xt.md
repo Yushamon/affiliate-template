@@ -98,7 +98,7 @@ price:
   current: 49.99
   currency: "EUR"
   status: "unknown"
-  checkedAt: "2026-12-04T09:37:31.858Z"
+  checkedAt: "2026-12-07T11:47:59.928Z"
   source:
     id: "amazon.de"
     label: "amazon.de"
@@ -113,7 +113,7 @@ rating: 4.5
 score: 90
 
 priceState: "available"
-priceUpdated: "2026-12-04T09:37:31.858Z"
+priceUpdated: "2026-12-07T11:47:59.928Z"
 priceAvailable: true
 affiliateAvailable: true
 availability: "unknown"
@@ -537,10 +537,10 @@ decisionFacts:
     consequence: "Fernsteuerung und Statusmeldungen sind möglich; dafür werden Konto, Netz und App-Stabilität wichtiger."
   - label: "Akkukapazität"
     value: "1.250 mAh bei 3,8 V; 4,75 Wh"
-    consequence: "Die tatsächliche Reichweite hängt von Verbrauch, Portionsgröße und Anzahl der Tiere ab."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
   - label: "Akkulaufzeit"
     value: "Bis zu 3 Wochen mit Energiesparzone; ungefähr 1 Woche bei kontinuierlichem Tracking"
-    consequence: "Die Stromversorgung bestimmt, wie flexibel das Gerät steht und wie es sich bei Stromausfall verhält."
+    consequence: "Die reale Akkulaufzeit hängt besonders von Live-Ortung, Empfang, Aktivität und Energiesparfunktionen ab. Hersteller-Maximalwerte sind deshalb kein typischer Dauerwert."
 reviewedAlternatives:
   - slug: tractive-dog-6-xl
     reason: Alternative für große Hunde ab 20 kg mit hoher Akkureserve; größeres Gehäuse und Passform beachten.

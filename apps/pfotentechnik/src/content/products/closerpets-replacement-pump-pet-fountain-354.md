@@ -71,7 +71,7 @@ offers:
       current: 15
       currency: "EUR"
       status: "unknown"
-      checkedAt: "2026-11-30T23:36:34.909Z"
+      checkedAt: "2026-12-07T11:45:23.329Z"
       source:
         id: "closerpets-official"
         label: "Closer Pets"
@@ -79,7 +79,7 @@ offers:
         url: "https://closerpets.de/products/replacement-pump-pet-fountain-354?variant=42425156141286"
     priceState: "available"
     availability: "available"
-    availabilityUpdated: "2026-11-30T23:36:34.909Z"
+    availabilityUpdated: "2026-12-07T11:45:23.329Z"
     affiliate:
       provider: "official"
       label: "Beim Hersteller ansehen"
@@ -97,8 +97,7 @@ offers:
           - "variantId"
           - "expectedSku"
         assertion: "Herstellerkatalog: Ersatzpumpe: Heimtier-Trinkbrunnen (354); Variante Default Title; SKU 354. Preis gilt für genau diese Variante, Versand zusätzlich."
-    lastAttemptAt: "2026-12-04T09:18:48.543Z"
-    error: "Quelle antwortet mit HTTP 429."
+    lastAttemptAt: "2026-12-07T11:45:23.329Z"
 price:
   current: null
   currency: EUR

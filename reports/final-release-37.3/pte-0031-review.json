@@ -1,0 +1,84 @@
+{
+  "scope": "Targeted representation check; no new manufacturer research or live verification.",
+  "cases": [
+    {
+      "slug": "devoko-90l-automatisches-katzenklo",
+      "url": "https://pfotentechnik.de/produkt/devoko-90l-automatisches-katzenklo/",
+      "topic": "sensor",
+      "htmlEvidence": [
+        " Katzen von etwa 1,5 bis 10 kg laut öffentlich dokumentierten Produktangaben",
+        "Öffentliche Angaben zur Zahl der Sensoren und Sicherheitsstufen widersprechen sich",
+        "Widersprüchliche Angaben zu sechs, sieben oder neun Sicherheits-/Sensorstufen",
+        "Die dokumentierten Schutzfunktionen sind keine Sicherheitsgarantie. Halte die Alters- und Gewichtsgrenzen ein und beobachte die Eingewöhnung und ersten Reinigungszyklen.",
+        "Nutze die Automatik nur innerhalb der dokumentierten Alters- und Gewichtsgrenzen; besonders leichte oder junge Katzen sind nicht pauschal freigegeben.",
+        "Für etwa 1,5 bis 10 kg Katzengewicht angegeben",
+        "Etwa 1,5 bis 10 kg",
+        "Infrarot-, Gewichts- und Radarerkennung dokumentiert; Quellen widersprechen sich bei der Zahl der Sensoren",
+        "In deutschen Produktangaben wird ein Bereich von etwa 1,5 bis 10 kg genannt.",
+        "Das lässt sich aus öffentlichen Quellen nicht widerspruchsfrei beantworten. Je nach Quelle ist von sechs Erkennungspunkten, sieben Sensoren oder neun Sicherheitssystemen die Rede. Deshalb übernehmen wir keine einzelne Zahl als gesicherte Spezifikation."
+      ],
+      "assessment": {
+        "sensorCountDeclaredUncertain": true,
+        "noSafetyGuarantee": true,
+        "manufacturerFunctionsNotIndependentSafetyTest": true,
+        "limits": "Etwa 1,5–10 kg laut Produktdaten, sehr leichte Kitten und unklare Varianten nicht pauschal freigeben; Anleitung und Eingewöhnung prüfen.",
+        "reviewBasis": "Actual built source/HTML inspected, including safety consequence, sensor-count FAQ, limitations and advice."
+      },
+      "passed": true,
+      "checks": {
+        "conflictVisible": true,
+        "noUnqualifiedGuarantee": true,
+        "limitsVisible": true
+      }
+    },
+    {
+      "slug": "flappie",
+      "url": "https://pfotentechnik.de/produkt/flappie/",
+      "topic": "wpa3",
+      "htmlEvidence": [
+        "2,4 GHz; WPA2 bestätigt, WPA3 widersprüchlich dokumentiert",
+        "Das ist aktuell nicht belastbar: Ein Supportartikel nennt WPA2 und schließt WPA3 aus, die Einrichtungsanleitung nennt WPA2 und WPA3. Sicher bestätigt ist nur ein 2,4-GHz-Netz; WPA3 sollte vor dem Kauf direkt geprüft werden."
+      ],
+      "assessment": {
+        "manufacturerConflictTransparent": true,
+        "noArbitraryResolution": true,
+        "reviewBasis": "Actual built source/HTML inspected; existing specific uncertainty retained."
+      },
+      "passed": true
+    },
+    {
+      "slug": "oneisall-2-in-1-feeder-water",
+      "url": "https://pfotentechnik.de/produkt/oneisall-2-in-1-feeder-water/",
+      "topic": "spülmaschine",
+      "htmlEvidence": [
+        "Plane die Reinigung nach den freigegebenen Bauteilen; eine Spülmaschinenfreigabe einzelner Teile gilt nicht automatisch für Elektronik, Pumpe oder das gesamte Gerät.",
+        "Herstellerangaben widersprüchlich; Anleitung untersagt die Spülmaschine",
+        "Die Produktseite bezeichnet die Edelstahlteile als spülmaschinengeeignet. Die PF14-Anleitung sagt dagegen ausdrücklich, dass die waschbaren Teile nicht in die Spülmaschine sollen. Bis zur Klärung ist Handreinigung die vorsichtigere Vorgehensweise."
+      ],
+      "assessment": {
+        "manufacturerConflictTransparent": true,
+        "noArbitraryResolution": true,
+        "reviewBasis": "Actual built source/HTML inspected; existing specific uncertainty retained."
+      },
+      "passed": true
+    },
+    {
+      "slug": "wopet-patrol-f07-pro",
+      "url": "https://pfotentechnik.de/produkt/wopet-patrol-f07-pro/",
+      "topic": "krokett",
+      "htmlEvidence": [
+        "Miss die längste Seite des verwendeten Futters und halte die angegebene Größenfreigabe ein; eine passende Behältergröße sagt nichts über die Eignung der Kroketten aus.",
+        "offizielle Angaben zur minimalen Krokettengröße widersprechen sich",
+        "WOPET nennt auf derselben offiziellen Produktseite uneinheitlich 2 bis 15 und 5 bis 15 mm. Sehr kleine oder ungewöhnlich geformte Kroketten sollten deshalb praktisch geprüft werden.",
+        "Futterautomaten für Hunde richtig auswählen: Portionsgröße, Krokettengröße, Standfestigkeit, App, Batterie-Backup, Welpen, große Hunde und geeignete Modelle."
+      ],
+      "assessment": {
+        "manufacturerConflictTransparent": true,
+        "noArbitraryResolution": true,
+        "reviewBasis": "Actual built source/HTML inspected; existing specific uncertainty retained."
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}
