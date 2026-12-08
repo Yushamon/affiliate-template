@@ -4,6 +4,7 @@ import ProjectLayout from "../../layouts/ProjectLayout.astro";
 import { render } from "astro:content";
 import "../../styles/pfotentechnik-product-mobile-premium.css";
 
+import FinderEntry from '../../components/accessories/FinderEntry.astro';
 import DeviceAccessories from '../../components/accessories/DeviceAccessories.astro';
 import {protectedDecisionSlugs} from '../../domain/productExperience/decisionQuality.mjs';
 import ProductRenderer from "../../components/product-standard-2/ProductRenderer.astro";
@@ -391,6 +392,7 @@ const productSchema = {
       />
     </AutoLinkContent>
 
+    {(contentProduct.category?.key==='trinkbrunnen'||contentProduct.comparisonData?.fountain)&&<FinderEntry product={contentProduct}/>}
     {!protectedDecisionSlugs.includes(contentProduct.slug)&&<DeviceAccessories product={contentProduct}/>}
 
     {EditorialContent && (

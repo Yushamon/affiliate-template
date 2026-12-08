@@ -1,0 +1,11 @@
+---
+import {getProducts} from '../../domain/content/registry';
+import {accessoryFinderHref} from '../../domain/accessoryCompatibility.mjs';
+const {product}=Astro.props;
+const devices=(await getProducts()).map(e=>e.data);
+---
+<section data-purchase-journey="finder" class="accessory-context" aria-label="Filter und Ersatzteile finden">
+<h2>{product?'Filter und Ersatzteile für dieses Modell':'Filter und Ersatzteile vor dem Kauf prüfen'}</h2>
+<p>{product?'Die Auswahl bezieht sich auf die genaue Modell-ID. Fehlen bestätigte Zuordnungen, bleibt die Ergebnisliste leer.':'Prüfe das genaue Modell, die Packungsgröße und das Wechselintervall. Ähnliche Modellnamen bestätigen keine Kompatibilität.'}</p>
+<p><a href={accessoryFinderHref(product?.slug,devices)}>Passende Filter und Ersatzteile →</a></p>
+</section>

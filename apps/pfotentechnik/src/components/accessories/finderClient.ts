@@ -1,4 +1,4 @@
-import {findDevices,confirmedCompatibility,packPurchaseAmounts} from '../../domain/accessoryCompatibility.mjs';
+import {accessoryPreset,findDevices,confirmedCompatibility,packPurchaseAmounts} from '../../domain/accessoryCompatibility.mjs';
 const root=document.querySelector<HTMLElement>('[data-accessory-finder]');
 if(root){
  const data=JSON.parse(root.querySelector('[data-accessory-data]')!.textContent!),select=root.querySelector<HTMLSelectElement>('[data-device-select]')!,search=root.querySelector<HTMLInputElement>('[data-device-search]')!,type=root.querySelector<HTMLSelectElement>('[data-accessory-filter]')!,origin=root.querySelector<HTMLSelectElement>('[data-original-filter]')!,status=root.querySelector<HTMLElement>('[data-finder-status]')!,offerSelect=root.querySelector<HTMLSelectElement>('[data-cost-offer]')!,stock=root.querySelector<HTMLInputElement>('[data-stock-units]')!;
@@ -26,10 +26,12 @@ if(root){
   for(const q of o.quotes){const div=document.createElement('div'),heading=document.createElement('strong');heading.textContent=q.years+' '+(q.years===1?'Jahr':'Jahre');div.append(heading);if(q.known){const amounts=packPurchaseAmounts(o.quantity,o.price,o.interval,q.years,available);if(!amounts)continue;const lo=amounts.packsLow,hi=amounts.packsHigh;for(const line of [`Verbrauchsanteil: ${money(q.consumption.low)}${q.consumption.high!==q.consumption.low?'–'+money(q.consumption.high):''}`,`Packungskäufe nach Vorrat: ${lo}${hi!==lo?'–'+hi:''}`,`Kaufzahlungen: ${money(lo*o.price)}${hi!==lo?'–'+money(hi*o.price):''} zuzüglich Versand`]){const e=document.createElement('p');e.textContent=line;div.append(e);}}else div.append('Keine belastbare Hochrechnung.');out.append(div);}
  }
  search.addEventListener('input',()=>{const matches=new Set(findDevices(data.devices,search.value).map(p=>p.slug));for(const option of select.options)if(option.value)option.hidden=!matches.has(option.value);if(select.value&&!matches.has(select.value))select.value='';status.textContent=matches.size+' Geräte gefunden. Bitte das exakte Modell auswählen und bestätigen.';});
- root.querySelector('[data-device-confirm]')!.addEventListener('click',()=>{if(!select.value){status.textContent='Bitte zuerst das genaue Modell auswählen.';select.focus();return;}device=select.value;conditionalInput.checked=false;history.replaceState(null,'','#geraet='+encodeURIComponent(device));type.value='';origin.value='';render();});
- root.querySelector('[data-device-clear]')!.addEventListener('click',()=>{device='';select.value='';search.value='';for(const o of select.options)o.hidden=false;history.replaceState(null,'',location.pathname);render();select.focus();});
+ root.querySelector('[data-device-confirm]')!.addEventListener('click',()=>{if(!select.value){status.textContent='Bitte zuerst das genaue Modell auswählen.';select.focus();return;}device=select.value;conditionalInput.checked=false;history.pushState(null,'',location.pathname+location.search+'#geraet='+encodeURIComponent(device));type.value='';origin.value='';render();});
+ root.querySelector('[data-device-clear]')!.addEventListener('click',()=>{device='';select.value='';search.value='';for(const o of select.options)o.hidden=false;history.pushState(null,'',location.pathname+location.search);render();select.focus();});
  conditionalInput.addEventListener('change',render);type.addEventListener('input',render);origin.addEventListener('input',render);offerSelect.addEventListener('input',costs);stock.addEventListener('input',costs);
- const preset=new URLSearchParams(location.hash.slice(1)).get('geraet');if(data.devices.some(d=>d.slug===preset)){device=preset!;select.value=device;}
+ function restore(){device=accessoryPreset(location.hash,data.devices);select.value=device;search.value='';for(const o of select.options)o.hidden=false;type.value='';origin.value='';conditionalInput.checked=false;render();if(location.hash.includes('geraet=')&&!device)status.textContent='Dieses Modell ist nicht im Finder hinterlegt. Bitte das genaue Gerät auswählen; die allgemeine Übersicht bestätigt keine Kompatibilität.';}
+ window.addEventListener('popstate',restore);window.addEventListener('hashchange',restore);
+ restore();
  for(const el of root.querySelectorAll<HTMLElement>('[data-finder-interactive]'))el.hidden=false;
- render();root.dataset.finderReady='true';
+ root.dataset.finderReady='true';
 }

@@ -1,6 +1,6 @@
 # Audit interne Linkziele und Selbstlinks
 
-Erstellt: 2026-12-07T12:32:15.770Z
+Erstellt: 2026-12-08T07:05:00.537Z
 
 - Gebaute Seiten: 351
 - Routen im Inventar: 351

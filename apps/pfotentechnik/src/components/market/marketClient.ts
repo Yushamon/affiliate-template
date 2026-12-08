@@ -95,7 +95,7 @@ for(const root of document.querySelectorAll<HTMLElement>('[data-market]')){
   const valid=form.checkValidity();const error=root.querySelector<HTMLElement>('[data-filter-error]')!;
   error.hidden=valid;if(!valid){error.textContent='Bitte gültige Grenzen eingeben: Der Mindestpreis darf nicht höher als der Höchstpreis sein. Zahlen müssen innerhalb der angegebenen Bereiche liegen.';root.querySelector('[data-result-count]')!.textContent='Preis- oder Mengengrenze prüfen';return;}
   const {requirements,preferences}=inputs();const hasWishes=Object.values(preferences).some(Boolean);for(const option of root.querySelectorAll<HTMLElement>('[data-sort-value=fit],option[value=fit]'))option.hidden=!hasWishes;if(sort.value==='fit'&&!hasWishes){sort.value='editorial';sortState();}const rows=selectProducts(products,requirements,preferences,sort.value);
-  filteredCount=rows.length;const visibleSlugs=new Set(rows.map(r=>r.product.slug));for(const [slug,c]of cards)c.hidden=!visibleSlugs.has(slug);let rowIndex=0;
+  filteredCount=rows.length;const visibleSlugs=new Set(rows.map(r=>r.product.slug));for(const entry of root.querySelectorAll<HTMLElement>('[data-decision-device]'))entry.hidden=!visibleSlugs.has(entry.dataset.decisionDevice!);for(const [slug,c]of cards)c.hidden=!visibleSlugs.has(slug);let rowIndex=0;
   for(const row of rows){
    const card=cards.get(row.product.slug)!;card.hidden=false;if(list.children[rowIndex]!==card)list.insertBefore(card,list.children[rowIndex]??null);rowIndex++;
    const summary=card.querySelector<HTMLElement>('[data-fit-summary]')!;summary.hidden=!row.checks.length&&!row.preferred.length;

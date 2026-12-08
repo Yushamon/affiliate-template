@@ -4,6 +4,8 @@ import ProjectLayout from "../layouts/ProjectLayout.astro";
 import Breadcrumbs from "@affiliate-core/components/Breadcrumbs.astro";
 import FAQ from "@affiliate-core/components/FAQ.astro";
 import RelatedArticles from "@affiliate-core/components/RelatedArticles.astro";
+import FinderEntry from '../components/accessories/FinderEntry.astro';
+import FountainFilterCosts from '../components/accessories/FountainFilterCosts.astro';
 import AutoLinkContent from "@affiliate-core/components/AutoLinkContent.astro";
 import EditorialTool from "../components/editorial/EditorialTool.astro";
 import { toolForPage } from "../domain/editorialTools.mjs";
@@ -100,7 +102,7 @@ const readingTimeMinutes = Math.max(1, Math.ceil(plainBody.split(" ").filter(Boo
   <Breadcrumbs items={breadcrumbs} />
 
   {categoryModel ? (
-    <CategoryExperience model={categoryModel} authorName={author.name} updatedAt={updatedAt} />
+    <><CategoryExperience model={categoryModel} authorName={author.name} updatedAt={updatedAt} />{page.data.slug==='trinkbrunnen'&&<FinderEntry/>}</>
   ) : guideModel ? (
     <>
       <GuideExperience
@@ -121,6 +123,8 @@ const readingTimeMinutes = Math.max(1, Math.ceil(plainBody.split(" ").filter(Boo
         >
           {toolForPage(page.data.slug) && <p><a href="#editorial-tool">Direkt zur passenden Rechenhilfe ↓</a></p>}
           <Content />
+          {['trinkbrunnen','filter-im-katzentrinkbrunnen-wechseln'].includes(page.data.slug)&&<FinderEntry/>}
+          {page.data.slug==='filter-im-katzentrinkbrunnen-wechseln'&&<FountainFilterCosts/>}
           {toolForPage(page.data.slug)&&<EditorialTool kind={toolForPage(page.data.slug)}/> }
         </AutoLinkContent>
         <Fragment slot="after-content">

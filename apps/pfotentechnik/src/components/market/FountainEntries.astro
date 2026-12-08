@@ -1,0 +1,13 @@
+---
+import {fountainEntries} from '../../domain/market/fountainEntries.mjs';
+const {products}=Astro.props;
+---
+<section data-purchase-journey="decisions" aria-label="Einstieg nach Bedarf">
+<h2>Was ist dir im Alltag wichtig?</h2>
+<div class="need-entries">
+{fountainEntries(products).map(p=><article data-decision-device={p.slug}><h3>{p.label}</h3><p><strong>{p.title}</strong></p><p>{p.reason}</p><p><strong>Abwägen:</strong> {p.drawback}</p><a href={`/produkt/${p.slug}/`}>Produktcheck öffnen →</a></article>)}
+<article><h3>Filterkosten prüfen</h3><p>Packungspreis und Wechselintervall gehören zusammen. Die dokumentierten Kostenbeispiele stehen <a href="#filterkosten-beispiele">unterhalb der Auswahl</a>.</p><a href="/zubehoer/">Passende Filter und Ersatzteile →</a></article>
+</div>
+<p>Aktive Filter blenden unpassende Beispiele aus. Alle weiteren passenden Geräte stehen in der Liste.</p>
+</section>
+<style>.need-entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.need-entries article{min-width:0;padding:1rem;border:1px solid var(--color-border,#ccc);border-radius:.75rem;overflow-wrap:anywhere}.need-entries article h3{margin:0 0 .4rem;font-size:1.05rem}.need-entries article p{margin:.5rem 0;font-size:.95rem;line-height:1.5}.need-entries [hidden]{display:none}</style>

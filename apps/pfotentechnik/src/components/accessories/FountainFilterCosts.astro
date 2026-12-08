@@ -1,0 +1,24 @@
+---
+import {getAccessoryProducts} from '../../domain/content/registry';
+import {accessoryOffers,accessoryCost} from '../../domain/accessories.mjs';
+const catalog=(await getAccessoryProducts()).map(e=>e.data);
+const examples=['petkit-petkit-filter-unit-3-0-5-pcs','petlibro-dockstream-2-smart-fountain-replacement-filter'].flatMap(slug=>{
+ const product=catalog.find(p=>p.slug===slug);if(!product)return [];
+ const offer=accessoryOffers(product).find(o=>accessoryCost(product,o).known);if(!offer)return [];
+ return [{product,offer,quote:accessoryCost(product,offer)}];
+});
+const money=v=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(v);
+---
+<section data-purchase-journey="costs" aria-label="Nachvollziehbare Filterkosten">
+<h2>Was kosten Ersatzfilter im Jahr?</h2>
+<p>Herstellerangaben zu Packung und Wechselintervall, keine eigene Verbrauchsmessung. Diese Beispiele sind Teilkosten, kein Preisranking. Gerechnet wird mit 365 Tagen, gleichbleibenden Preisen und ohne vorhandenen Vorrat. Wasserqualität und Verschmutzung können einen früheren Wechsel erfordern.</p>
+{examples.map(({product,offer,quote:q})=><article>
+<h3><a href={`/produkt/${product.slug}/`}>{product.title}</a></h3>
+<p>{offer.variant.quantity} Filter für {money(offer.current)} · Preisstand {new Date(offer.price.checkedAt).toISOString().slice(0,10)} · Herstellerintervall {product.accessory.replacementInterval.minDays}–{product.accessory.replacementInterval.maxDays} Tage.</p>
+<p>Rechenweg Verbrauch: {money(offer.current)} ÷ {offer.variant.quantity} × (365 ÷ {product.accessory.replacementInterval.maxDays} bis 365 ÷ {product.accessory.replacementInterval.minDays}) = <strong>{money(q.consumption.low)}–{money(q.consumption.high)} pro Jahr</strong>.</p>
+<p>Ganze Packungen: Filterbedarf jeweils auf ganze Filter aufrunden, durch {offer.variant.quantity} teilen und auf ganze Packungen aufrunden. Das ergibt {q.payments.packsLow}–{q.payments.packsHigh} Packungen, also <strong>{money(q.payments.low)}–{money(q.payments.high)} Kaufzahlungen</strong>. Restfilter bleiben als Vorrat. Versand ist zusätzlich und hier nicht beziffert.</p>
+<p><a href={product.accessory.replacementInterval.source}>Herstellerquelle für das Wechselintervall</a> · <a href={`/produkt/${product.slug}/`}>Packungsvarianten, Preisquelle und bestätigte Modelle prüfen</a></p>
+</article>)}
+{!examples.length&&<p>Derzeit fehlen ausreichend aktuelle Angebote für eine belastbare Hochrechnung. Fehlende Kosten bedeuten nicht 0 €.</p>}
+<p><a href="/zubehoer/">Filterkosten für dein genaues Modell prüfen →</a> · {Astro.url.pathname!=='/filter-im-katzentrinkbrunnen-wechseln/'&&<a href="/filter-im-katzentrinkbrunnen-wechseln/">Wann und wie den Filter wechseln?</a>}{Astro.url.pathname!=='/vergleiche/beste-trinkbrunnen-fuer-katzen/'&&<a href="/vergleiche/beste-trinkbrunnen-fuer-katzen/">Welcher Katzenbrunnen passt?</a>}</p>
+</section>

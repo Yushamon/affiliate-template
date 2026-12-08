@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T12:32:18.312Z",
+  "generatedAt": "2026-12-08T07:05:02.219Z",
   "status": "ok",
   "safety": {
     "ruleLevelDeletionEnabled": false,
     "note": "Automatisch gelöscht werden ausschließlich leere bzw. reine Kommentar-CSS-Dateien."
   },
   "totals": {
-    "records": 105,
+    "records": 106,
     "cssFiles": 49,
-    "astroStyleFiles": 56,
-    "bytes": 816542,
-    "rules": 8709,
+    "astroStyleFiles": 57,
+    "bytes": 816946,
+    "rules": 8714,
     "important": 1233,
     "actualImportantDeclarations": 1233,
     "duplicateSelectors": 1713,
@@ -1518,6 +1518,19 @@
       "rules": 3,
       "important": 0,
       "maxSelectorDepth": 1
+    },
+    {
+      "file": "apps/pfotentechnik/src/components/market/FountainEntries.astro",
+      "kind": "astro-style",
+      "category": "component-inline",
+      "owner": "component-owner-unresolved",
+      "bytes": 404,
+      "meaningfulBytes": 404,
+      "importedBy": [],
+      "imports": [],
+      "rules": 5,
+      "important": 0,
+      "maxSelectorDepth": 3
     },
     {
       "file": "apps/pfotentechnik/src/styles/layout/containers.css",
@@ -8611,7 +8624,7 @@
     },
     {
       "fingerprint": "display:none",
-      "occurrences": 58,
+      "occurrences": 59,
       "selectors": [
         ".accessory-context .accessory-card:nth-of-type(n+4)",
         ".accessory-platform[data-device-confirmed=true] .accessory-selector",
@@ -8661,6 +8674,7 @@
         ".rc33 details:not([open]) :global(.comparison-lab)",
         ".rc33__technical-details>summary::-webkit-details-marker",
         ".rc33__explorer>summary::-webkit-details-marker",
+        ".need-entries [hidden]",
         ".market-quick .market-quick__more",
         ".market-quick:not(:has(button:not([hidden])))",
         ".evidence__sources summary::-webkit-details-marker",
@@ -8678,6 +8692,7 @@
         "apps/pfotentechnik/src/components/market/premium-market.css",
         "apps/pfotentechnik/src/styles/components/gift-guide.css",
         "apps/pfotentechnik/src/components/comparison/ComparisonProduction.astro",
+        "apps/pfotentechnik/src/components/market/FountainEntries.astro",
         "apps/pfotentechnik/src/components/market/QuickFilters.astro",
         "apps/pfotentechnik/src/components/product-experience-2/ProductEvidence2.astro",
         "apps/pfotentechnik/src/pages/_admin/seo/topical-authority.astro",

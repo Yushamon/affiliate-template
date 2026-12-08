@@ -1,0 +1,38 @@
+{
+  "version": "2.0.2",
+  "generatedAt": "2026-12-07T13:04:17.947Z",
+  "strict": true,
+  "summary": {
+    "pages": 351,
+    "routes": 351,
+    "redirectAliases": 48,
+    "errors": 2,
+    "warnings": 0
+  },
+  "findings": [
+    {
+      "severity": "error",
+      "code": "SELF_LINK",
+      "sourceFile": "apps/pfotentechnik/dist/filter-im-katzentrinkbrunnen-wechseln/index.html",
+      "sourceRoute": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "originalTarget": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "normalizedTarget": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "finalTarget": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "reason": "Link im Hauptinhalt zeigt auf die eigene Canonical-Route.",
+      "recommendation": "Linktext entlinken oder den Empfehlungs-/CTA-Eintrag entfernen.",
+      "className": ""
+    },
+    {
+      "severity": "error",
+      "code": "SELF_LINK",
+      "sourceFile": "apps/pfotentechnik/dist/vergleiche/beste-trinkbrunnen-fuer-katzen/index.html",
+      "sourceRoute": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "originalTarget": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "normalizedTarget": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "finalTarget": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "reason": "Link im Hauptinhalt zeigt auf die eigene Canonical-Route.",
+      "recommendation": "Linktext entlinken oder den Empfehlungs-/CTA-Eintrag entfernen.",
+      "className": ""
+    }
+  ]
+}

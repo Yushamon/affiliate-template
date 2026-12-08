@@ -1,13 +1,13 @@
 # CSS Architecture Audit
 
-Erzeugt: 2026-12-07T12:32:18.312Z
+Erzeugt: 2026-12-08T07:05:02.219Z
 
 ## Zusammenfassung
 
 - CSS-Dateien: 49
-- Astro-Dateien mit Style-Block: 56
-- Quell-CSS: 816542 Bytes
-- Regeln: 8709
+- Astro-Dateien mit Style-Block: 57
+- Quell-CSS: 816946 Bytes
+- Regeln: 8714
 - !important-Deklarationen: 1233
 - mehrfach definierte Selektoren: 1713
 - identische Deklarationsblöcke: 1036
@@ -22,7 +22,7 @@ Erzeugt: 2026-12-07T12:32:18.312Z
 |---|---:|---:|---:|---:|
 | design-system | 38 | 349691 | 4468 | 893 |
 | editorial-content | 1 | 28810 | 172 | 255 |
-| component-owner-unresolved | 31 | 200042 | 1812 | 28 |
+| component-owner-unresolved | 32 | 200446 | 1817 | 28 |
 | manufacturer-pages | 3 | 17222 | 197 | 27 |
 | product-experience | 18 | 112794 | 964 | 14 |
 | comparison-platform | 4 | 57229 | 535 | 10 |

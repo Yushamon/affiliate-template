@@ -75,6 +75,19 @@ export function assertProtectedContent() {
  entries=sources.filter(p=>!p.accessory&&p.publicationStatus!=='draft'&&!p.publicationBlockers?.length).map(data=>({id:data.slug,data:publicCommerceProduct(preserveExperimentCommerceLinks(data),{now:Date.parse(at)})}));
  for(const [route,html] of Object.entries(before.protectedHtml)){
   const file=path.join(app,'dist',route,'index.html'),current=parse(fs.readFileSync(file,'utf8')),prior=parse(html);
+  // 37.3 explicitly adds a model-specific finder entry to four protected fountains.
+  // Validate that exact additive block before comparing every pre-existing word.
+  const additions=[...nodesOf(current)].filter(n=>attr(n,'data-purchase-journey')==='finder');
+  const finderSlugs=['oneisall-3-5l-cordless-fountain','petlibro-dockstream-cordless','petkit-eversweet-solo-2-fountain','petkit-eversweet-solo-se'];
+  const finderSlug=route.split('/')[2];
+  assert.equal(additions.length,finderSlugs.includes(finderSlug)?1:0,route+': only authorized finder addition');
+  for(const node of additions){
+   const product=map.get(finderSlug);
+   assert.equal(normalize(visible(node)),normalize('Filter und Ersatzteile für dieses Modell Die Auswahl bezieht sich auf die genaue Modell-ID. Fehlen bestätigte Zuordnungen, bleibt die Ergebnisliste leer. Passende Filter und Ersatzteile →'));
+   const links=[...nodesOf(node)].filter(n=>n.tagName==='a');assert.equal(links.length,1);
+   assert.equal(attr(links[0],'href'),'/zubehoer/#geraet='+product.slug);
+   node.parentNode.childNodes=node.parentNode.childNodes.filter(n=>n!==node);
+  }
   let expectedText=normalize(visible(prior));
   for(const c of renderedCorrections.filter(c=>c.route===route)){assert.ok(expectedText.includes(c.old),route+': exact old rendered correction');expectedText=expectedText.replace(c.old,c.new);}
   assert.equal(normalize(visible(current)),expectedText,route+': protected editorial content with exact documented 37.2 implications only');

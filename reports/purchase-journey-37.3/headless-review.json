@@ -1,0 +1,725 @@
+{
+  "browser": "Isolated Chrome headless, local production build",
+  "sourceFingerprint": "1915577ab80eb8fcba3065b784d47eb1a19e3feb762fba8f23bad726e8981dff",
+  "viewports": [
+    360,
+    390,
+    1440
+  ],
+  "httpChecks": [
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/brook-glass-pet-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/cat-mate-335-pet-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/cat-mate-shell-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/catit-pixi-smart-trinkbrunnen/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/catit-pixi-standard-trinkbrunnen/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/feelneedy-fn-w18-8l-katzenbrunnen/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/oneisall-2-2l-cordless-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/oneisall-3-2l-cordless-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/oneisall-3-5l-cordless-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/oneisall-7l-dog-water-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-3-pro-uvc/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-5-mini/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-max-2-uvc/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-max-cordless/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-solo-2-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-solo-se/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petkit-eversweet-ultra/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-capsule-dog-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-dockstream-2-smart/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-dockstream-2-smart-cordless/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-dockstream-cordless/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-dockstream-rfid-smart/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-glacier-ultrafiltration/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petlibro-stainless-steel-fountain/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/petsafe-streamside-trinkbrunnen/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/philips-pet-series-paw3210-02/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/produkt/xiaomi-smart-pet-fountain-2/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/zubehoer/",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/zubehoer/?geraet=unknown",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "status": 200,
+      "passed": true
+    }
+  ],
+  "interactions": [
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "comparison 360 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "decision entries precede long list",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "battery quick filter matches current evidence and count",
+      "passed": true,
+      "details": {
+        "width": 360,
+        "before": 13,
+        "after": 3,
+        "expected": 3
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "decision entries respect active filters",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "active pump filter hides conflicting device entry",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "comparison selection retained",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "product 360 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "product to exact accessory model journey",
+      "passed": true,
+      "details": {
+        "width": 360,
+        "model": "oneisall-3-2l-cordless-fountain"
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "finder 360 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "3.2 litre does not expose 3.5 litre filters",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "empty exact model remains navigable",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "3.5 litre direct identity finds confirmed accessories",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "Back restores prior 3.2 model and empty list",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "Forward restores 3.5 model",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "empty result escape returns neutral finder",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=unknown-model",
+      "name": "unknown model explicitly neutral",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/",
+      "name": "/360 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/",
+      "name": "contextual finder link /",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "name": "/trinkbrunnen/360 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "name": "contextual finder link /trinkbrunnen/",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "name": "/filter-im-katzentrinkbrunnen-wechseln/360 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "name": "contextual finder link /filter-im-katzentrinkbrunnen-wechseln/",
+      "passed": true,
+      "details": {
+        "width": 360
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "comparison 390 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "decision entries precede long list",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "battery quick filter matches current evidence and count",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "before": 13,
+        "after": 3,
+        "expected": 3
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "decision entries respect active filters",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "active pump filter hides conflicting device entry",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "comparison selection retained",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "product 390 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "product to exact accessory model journey",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "model": "oneisall-3-2l-cordless-fountain"
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "finder 390 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "3.2 litre does not expose 3.5 litre filters",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "empty exact model remains navigable",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "3.5 litre direct identity finds confirmed accessories",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "Back restores prior 3.2 model and empty list",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "Forward restores 3.5 model",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "empty result escape returns neutral finder",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=unknown-model",
+      "name": "unknown model explicitly neutral",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/",
+      "name": "/390 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/",
+      "name": "contextual finder link /",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "name": "/trinkbrunnen/390 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "name": "contextual finder link /trinkbrunnen/",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "name": "/filter-im-katzentrinkbrunnen-wechseln/390 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "name": "contextual finder link /filter-im-katzentrinkbrunnen-wechseln/",
+      "passed": true,
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "comparison 1440 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "decision entries precede long list",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "battery quick filter matches current evidence and count",
+      "passed": true,
+      "details": {
+        "width": 1440,
+        "before": 13,
+        "after": 3,
+        "expected": 3
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "decision entries respect active filters",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "active pump filter hides conflicting device entry",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "comparison selection retained",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "product 1440 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "product to exact accessory model journey",
+      "passed": true,
+      "details": {
+        "width": 1440,
+        "model": "oneisall-3-2l-cordless-fountain"
+      }
+    },
+    {
+      "route": "/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+      "name": "finder 1440 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "3.2 litre does not expose 3.5 litre filters",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "empty exact model remains navigable",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "3.5 litre direct identity finds confirmed accessories",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "Back restores prior 3.2 model and empty list",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "Forward restores 3.5 model",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=oneisall-3-2l-cordless-fountain",
+      "name": "empty result escape returns neutral finder",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/zubehoer/#geraet=unknown-model",
+      "name": "unknown model explicitly neutral",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/",
+      "name": "/1440 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/",
+      "name": "contextual finder link /",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "name": "/trinkbrunnen/1440 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/trinkbrunnen/",
+      "name": "contextual finder link /trinkbrunnen/",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    },
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "name": "/filter-im-katzentrinkbrunnen-wechseln/1440 no root overflow",
+      "passed": true,
+      "details": {
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/filter-im-katzentrinkbrunnen-wechseln/",
+      "name": "contextual finder link /filter-im-katzentrinkbrunnen-wechseln/",
+      "passed": true,
+      "details": {
+        "width": 1440
+      }
+    }
+  ],
+  "exceptions": [],
+  "passed": true
+}

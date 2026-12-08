@@ -9,3 +9,7 @@ export function packPurchaseAmounts(quantity,price,interval,years,includedUnits=
  const days=365*Number(years),packsLow=Math.ceil(Math.max(0,Math.ceil(days/interval.maxDays)-includedUnits)/quantity),packsHigh=Math.ceil(Math.max(0,Math.ceil(days/interval.minDays)-includedUnits)/quantity);
  return {low:packsLow*price,high:packsHigh*price,packsLow,packsHigh};
 }
+
+/** Exact catalog identity only; unknown identities never infer compatibility. */
+export function accessoryFinderHref(device,devices=[]){return devices.some(p=>p.slug===device&&!p.accessory)?'/zubehoer/#geraet='+encodeURIComponent(device):'/zubehoer/';}
+export function accessoryPreset(hash,devices=[]){const id=new URLSearchParams(hash.replace(/^#/, '')).get('geraet');return devices.some(p=>p.slug===id)?id:'';}

@@ -210,7 +210,7 @@ const marketDetailModel = marketPilot ? buildComparisonViewModel({
 
   <div class="pt-page pt-page--comparison pt-page--production-comparison">
     {MarketComparison ? <>
-      <MarketComparison kind={categoryMarket??(gpsMarket?'gps':'feeder')} baseLabel={gpsMarket?comparison.title:undefined} products={marketProducts} title={comparison.title} description={comparison.description} detailModel={marketDetailModel} />
+      <MarketComparison decisionPilot={comparison.slug==='beste-trinkbrunnen-fuer-katzen'} kind={categoryMarket??(gpsMarket?'gps':'feeder')} baseLabel={gpsMarket?comparison.title:undefined} products={marketProducts} title={comparison.title} description={comparison.description} detailModel={marketDetailModel} />
       <details id="markt-detailvergleich" class="comparison-content comparison-content--production-depth">
         <summary>Redaktionelle Einordnung und optionaler manueller Detailvergleich</summary>
         <ComparisonProduction model={model} secondaryHeading={true} referenceMode={gpsMarket||!!categoryMarket} />
