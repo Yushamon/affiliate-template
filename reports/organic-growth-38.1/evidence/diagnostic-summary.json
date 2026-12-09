@@ -1,0 +1,188 @@
+{
+  "observedAt": "2026-12-08T09:34:56.270Z",
+  "publicHtml": 351,
+  "publicCanonical": 350,
+  "indexable": 347,
+  "sitemap": 347,
+  "excludedErrorDocument": [
+    {
+      "url": "https://pfotentechnik.de/404.html",
+      "status": 200,
+      "canonical": "https://pfotentechnik.de/404/",
+      "robots": "noindex,follow,max-image-preview:large"
+    }
+  ],
+  "inspections": 351,
+  "mainInspectionStatuses": {
+    "Indexiert": 68,
+    "Unbekannter Indexierungsstatus": 120,
+    "Gecrawlt, zurzeit nicht indexiert": 117,
+    "Gefunden, zurzeit nicht indexiert": 45
+  },
+  "crossTypes": {
+    "home": {
+      "pages": 1,
+      "status": {
+        "Indexiert": 1
+      },
+      "indexed": 1
+    },
+    "guide-or-utility": {
+      "pages": 97,
+      "status": {
+        "Unbekannter Indexierungsstatus": 18,
+        "Gecrawlt, zurzeit nicht indexiert": 56,
+        "Indexiert": 18,
+        "Gefunden, zurzeit nicht indexiert": 5
+      },
+      "indexed": 18
+    },
+    "trust-or-legal": {
+      "pages": 6,
+      "status": {
+        "Indexiert": 6
+      },
+      "indexed": 6
+    },
+    "category": {
+      "pages": 6,
+      "status": {
+        "Unbekannter Indexierungsstatus": 2,
+        "Indexiert": 3,
+        "Gefunden, zurzeit nicht indexiert": 1
+      },
+      "indexed": 3
+    },
+    "advisor": {
+      "pages": 1,
+      "status": {
+        "Indexiert": 1
+      },
+      "indexed": 1
+    },
+    "manufacturer": {
+      "pages": 37,
+      "status": {
+        "Unbekannter Indexierungsstatus": 9,
+        "Gecrawlt, zurzeit nicht indexiert": 10,
+        "Gefunden, zurzeit nicht indexiert": 12,
+        "Indexiert": 6
+      },
+      "indexed": 6
+    },
+    "product": {
+      "pages": 108,
+      "status": {
+        "Gecrawlt, zurzeit nicht indexiert": 46,
+        "Gefunden, zurzeit nicht indexiert": 13,
+        "Indexiert": 15,
+        "Unbekannter Indexierungsstatus": 34
+      },
+      "indexed": 15
+    },
+    "accessory": {
+      "pages": 65,
+      "status": {
+        "Gefunden, zurzeit nicht indexiert": 13,
+        "Unbekannter Indexierungsstatus": 52
+      },
+      "indexed": 0
+    },
+    "comparison": {
+      "pages": 28,
+      "status": {
+        "Gefunden, zurzeit nicht indexiert": 1,
+        "Indexiert": 18,
+        "Gecrawlt, zurzeit nicht indexiert": 5,
+        "Unbekannter Indexierungsstatus": 4
+      },
+      "indexed": 18
+    },
+    "accessory-finder": {
+      "pages": 1,
+      "status": {
+        "Unbekannter Indexierungsstatus": 1
+      },
+      "indexed": 0
+    }
+  },
+  "monthly": {
+    "2026-07": {
+      "clicks": 20,
+      "impressions": 675,
+      "position": 22.869629629629628
+    },
+    "2026-08": {
+      "clicks": 0,
+      "impressions": 55,
+      "position": 34.4
+    },
+    "2026-09": {
+      "clicks": 0,
+      "impressions": 29,
+      "position": 8.310344827586206
+    },
+    "2026-10": {
+      "clicks": 0,
+      "impressions": 18,
+      "position": 7.944444444444445
+    },
+    "2026-11": {
+      "clicks": 0,
+      "impressions": 13,
+      "position": 19.76923076923077
+    },
+    "2026-12": {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    }
+  },
+  "rangeTotals": {
+    "baseline28": {
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 18.1
+    },
+    "previous28": {
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 10.277777777777779
+    },
+    "last90": {
+      "clicks": 0,
+      "impressions": 54,
+      "ctr": 0,
+      "position": 11.148148148148149
+    },
+    "previous90": {
+      "clicks": 20,
+      "impressions": 737,
+      "ctr": 0.027137042062415198,
+      "position": 23.5685210312076
+    },
+    "last16months": {
+      "clicks": 20,
+      "impressions": 791,
+      "ctr": 0.025284450063211124,
+      "position": 22.720606826801518
+    }
+  },
+  "crawlKnown": 185,
+  "crawlEarliest": "2026-07-13T06:20:45Z",
+  "crawlLatest": "2026-12-08T07:51:48Z",
+  "canonicalMismatches": [],
+  "historicalOverlap": 269,
+  "historicalTransitions": {
+    "indexed → Indexiert": 65,
+    "not-indexed → Unbekannter Indexierungsstatus": 54,
+    "not-indexed → Gecrawlt, zurzeit nicht indexiert": 113,
+    "not-indexed → Gefunden, zurzeit nicht indexiert": 30,
+    "not-indexed → Indexiert": 3,
+    "indexed → Gecrawlt, zurzeit nicht indexiert": 4
+  },
+  "indexedWithout90dPerformanceRow": 39,
+  "publicWith28dRow": 15
+}

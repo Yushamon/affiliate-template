@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-08",
+  "meaning": "Status bewertet den beschriebenen Sachverhalt. Kausale SEO-Zuschreibung ist separat begrenzt.",
+  "hypotheses": [
+    {
+      "id": "H01",
+      "hypothesis": "Fehlerhafte Property oder eingeschränkte Standardabfrage als Erklärung des extrem niedrigen Web-Gesamtwerts",
+      "status": "Widerlegt",
+      "evidence": "Owner-Zugriff auf sc-domain:pfotentechnik.de; ungefilterte Web-API reproduziert 10/0 und 18/0. Alle Länder und Geräte, keine Query-/Seitenfilter.",
+      "counterEvidence": "Tabellendaten bleiben durch Anonymisierung und API-interne Auswahl begrenzt.",
+      "remainingUncertainty": "Keine Aussage, dass jede frühere Exportnormalisierung fehlerfrei war; alte Umschreibungen sind im historischen Katalog gesondert markiert."
+    },
+    {
+      "id": "H02",
+      "hypothesis": "Unzureichende URL-Entdeckung eines Teils des öffentlichen Bestands",
+      "status": "Bestätigt",
+      "evidence": "120 von 350 Canonicals sind Google laut aktueller Inspection nicht bekannt; zusätzlich 45 gefunden ohne Indexierung. Finder und 52 Zubehörartikel sind unbekannt.",
+      "counterEvidence": "Alle URLs intern erreichbar, Sitemap 347 korrekt abrufbar; Google hat sie am 05.12. geladen.",
+      "remainingUncertainty": "Unbekannt bedeutet nicht nie zuvor bekannt. Tatsächlicher Veröffentlichungszeitpunkt neuer URLs und jüngste Discovery-Crawlrate fehlen."
+    },
+    {
+      "id": "H03",
+      "hypothesis": "Siteweiter Ausfall oder vollständiges Ausbleiben von Google-Crawling",
+      "status": "Widerlegt",
+      "evidence": "Historisch 1506 Crawl-Anfragen an 88 Tagen, zwei Hosts ohne gemeldete Probleme; 185 heutige Canonicals haben Crawlzeit, jüngste 08.12.",
+      "counterEvidence": "Viele letzte Crawls sind alt; Median ca. 48 Tage für die selektive Gruppe mit Datum.",
+      "remainingUncertainty": "Keine aktuellen serverseitigen Googlebot-Logs; regelmäßiges Crawling jeder einzelnen URL ist nicht bewiesen."
+    },
+    {
+      "id": "H04",
+      "hypothesis": "Geringe Priorisierung/seltene Aktualisierung vieler einzelner URLs durch Google",
+      "status": "Stark gestützt",
+      "evidence": "Nur 41 der 185 URLs mit Crawlzeit haben einen Crawl in den letzten rund 30 Tagen. Historischer Export nennt 10,49 % Discovery.",
+      "counterEvidence": "Aktuelle einzelne Crawls bis 08.12.; Historie endet 31.10. und umfasst Ressourcen.",
+      "remainingUncertainty": "Keine aktuelle Crawlrate aus einem letzten Crawlzeitpunkt ableiten; Unterschiede nach Seitenalter unbekannt."
+    },
+    {
+      "id": "H05",
+      "hypothesis": "Indexierungsengpass trotz technisch erreichbarer Seiten",
+      "status": "Bestätigt",
+      "evidence": "68 von 347 live indexierbaren Canonicals sind indexiert. 117 gecrawlt/nicht indexiert und 45 gefunden/nicht indexiert. Kein Zubehörartikel unter 65 indexiert.",
+      "counterEvidence": "18 von 28 Vergleichen sind indexiert; technische Erreichbarkeit garantiert keine Aufnahme.",
+      "remainingUncertainty": "Warum Google die einzelne URL nicht auswählt, wird von der Inspection nicht erklärt."
+    },
+    {
+      "id": "H06",
+      "hypothesis": "Aktuelle systematische Canonical-/Hostkonflikte im geprüften Canonicalbestand",
+      "status": "Nicht bewertbar",
+      "evidence": "Kein abweichender Google-Canonical in 181 auswertbaren Canonicalpaaren; öffentliche Seiten self-canonical, www/http enden beim HTTPS-Haupthost.",
+      "counterEvidence": "Historische Canonical-, Alias- und Soft-404-Fehler sind belegt. Für 169 aktuelle Canonicals fehlt ein auswertbares Google-Canonicalpaar.",
+      "remainingUncertainty": "Als dominante aktuelle Ursache nicht gestützt; vollständige historische Server- und Canonicalgeschichte fehlt. Legacy-Weiterleitungen bleiben separat zu prüfen."
+    },
+    {
+      "id": "H07",
+      "hypothesis": "Unzureichender eigenständiger Informationswert als Produkt-/Redaktionslücke",
+      "status": "Stark gestützt",
+      "evidence": "36 Inhaltsprüfungen zeigen wenig selbst erhobene Vergleichsdaten; konkrete generische Folgen und ungleichwertige Alternativen. Kleine sichtbare Wettbewerber zeigen z.B. eigene fünf-wöchige SureFeed-Beobachtungen.",
+      "counterEvidence": "Quellenabgleich, negative Eignung, Packungs-/Kompatibilitätsdaten und eigene Kostenberechnungen liefern bereits zusätzlichen Nutzen.",
+      "remainingUncertainty": "Google-Ausschluss ist dadurch nicht kausal bewiesen. Fehlende eigene Praxis macht eine Seite nicht automatisch wertlos."
+    },
+    {
+      "id": "H08",
+      "hypothesis": "Austauschbare bzw. stark wiederholte Inhalte",
+      "status": "Bestätigt",
+      "evidence": "Mehrkatzenvergleich enthält konkurrierende Finalisten und wiederholte Entscheidungsabschnitte; gleiche generische Folgen auf Produktseiten; identische Hub-Hüllen.",
+      "counterEvidence": "Einheitliche Struktur kann Nutzern helfen. Zubehöridentitäten und Betriebsgrenzen unterscheiden sich sachlich.",
+      "remainingUncertainty": "Kein Nachweis einer Duplicate-Content- oder KI-Abstrafung; keine pauschale Löschung empfohlen."
+    },
+    {
+      "id": "H09",
+      "hypothesis": "Ungeeignete Suchintentionen auf einzelnen Empfehlungen/Weiterwegen",
+      "status": "Bestätigt",
+      "evidence": "Polar-Nassfutterseite empfiehlt Trockenfuttergerät als günstigere Alternative; Furbo-Kamera führt zum Hunde-Futterautomatenvergleich; Ohne-Abo-GPS wird von Spezial-VHF geprägt.",
+      "counterEvidence": "Viele technische Longtail-Fragen sind präzise und kaufnah beantwortbar.",
+      "remainingUncertainty": "Anteil am gesamten organischen Ausfall nicht messbar."
+    },
+    {
+      "id": "H10",
+      "hypothesis": "Starker Wettbewerb bei generischen Test-/Bestenlisten-Anfragen",
+      "status": "Stark gestützt",
+      "evidence": "64 Suchstichproben zeigen Hersteller, Händler, FAZ/CHIP/STERN sowie kleinere Spezialseiten und Foren; praktische Reviewbelege sind differenzierend.",
+      "counterEvidence": "Kleine Seiten sind bei enger Kompatibilitäts-/Kostenintention sichtbar; große Marken besetzen nicht jede Frage.",
+      "remainingUncertainty": "Web-Suchwerkzeug liefert keine vollständigen lokalisierten Google-SERPs; keine Ränge, Suchvolumina oder Domain-Ratings erhoben."
+    },
+    {
+      "id": "H11",
+      "hypothesis": "Fehlende externe Bekanntheit/Verlinkung als Wachstumsbremse",
+      "status": "Plausibel, aber nicht ausreichend belegt",
+      "evidence": "Keine belastbaren externen PfotenTechnik-Empfehlungen in ergänzender Markenstichprobe dokumentiert; kaum Markenqueries in verfügbaren Daten.",
+      "counterEvidence": "Keine vollständige Backlink-/Mentionmessung. Aus nicht gefundenen Treffern folgt nicht null Links.",
+      "remainingUncertainty": "GSC-Links-Export und neutrale externe Referenzen fehlen; keine Domain-Autoritätszahl verfügbar."
+    },
+    {
+      "id": "H12",
+      "hypothesis": "Unzureichende thematische Priorisierung",
+      "status": "Stark gestützt",
+      "evidence": "193 Hauptinhalt-Quellseiten verlinken Flappie, teils aus sachfremden Themen. Sechs breite Produktwelten, 37 Hersteller- und 173 Produkt-/Zubehörseiten konkurrieren um redaktionelle Aufmerksamkeit.",
+      "counterEvidence": "Keine verwaisten Canonicals; alle in höchstens drei Klicks, Hubs sind echte strukturierte Einstiege.",
+      "remainingUncertainty": "Interne Linkanzahl ist kein gemessener Google-Linkwert. Mehr Links allein ist keine Lösung."
+    },
+    {
+      "id": "H13",
+      "hypothesis": "Zu geringe tatsächliche Suchnachfrage für die bearbeiteten Themen",
+      "status": "Nicht bewertbar",
+      "evidence": "Sehr geringe eigene Impressionen messen Reichweite dieser Website, nicht Marktnachfrage.",
+      "counterEvidence": "Konkrete Fragen tauchen in Hersteller-Support, Foren und mehreren Spezialangeboten auf.",
+      "remainingUncertainty": "Keine belastbaren Suchvolumina oder vollständigen Google-SERPs; Nachfragetest im kleinen Experiment erforderlich."
+    },
+    {
+      "id": "H14",
+      "hypothesis": "Zu schnelle Ausweitung des Seitenbestands",
+      "status": "Plausibel, aber nicht ausreichend belegt",
+      "evidence": "81 heute öffentliche Canonicals fehlen im Prüfbestand vom 24.11.; davon keine indexiert. 65 Zubehörartikel sind noch ohne Indexaufnahme. Git-Historie dokumentiert Ausbau.",
+      "counterEvidence": "Frühere Inspections nutzten ein lokales Inventar, keine vollständige damalige Liveinventur. Tatsächliche Veröffentlichungsdaten sind lückenhaft.",
+      "remainingUncertainty": "Keine seriöse maximale Seitenzahl/Publikationsrate ableitbar. Der neue Bestand kann schlicht jung sein."
+    },
+    {
+      "id": "H15",
+      "hypothesis": "Unzureichende redaktionelle Differenzierung/prüfbare Urteilsgrundlage",
+      "status": "Stark gestützt",
+      "evidence": "Präzise Scores stehen überwiegend unter „kein eigener Praxistest“; allgemeine Methodik erklärt nicht jede Einzelnote. Generische Teamautorschaft statt konkreter Untersuchungsprotokolle.",
+      "counterEvidence": "Reale Verantwortung, offengelegte Prüfarten und externe Reviews sind vorhanden; keine erfundenen Experten nötig.",
+      "remainingUncertainty": "Bessere Belege sind eine prüfbare Maßnahme, keine Rankinggarantie."
+    },
+    {
+      "id": "H16",
+      "hypothesis": "Historische Migration als alleinige fortbestehende Erklärung",
+      "status": "Plausibel, aber nicht ausreichend belegt",
+      "evidence": "Frühere www-200, Soft-404-/Alias- und Canonicalfehler sind dokumentiert. Juli-Sichtbarkeit bricht früh ein.",
+      "counterEvidence": "Erster Performance-Einbruch 25.07. vor Canonicalfehler 27.07.; später fortgesetzter Indexrückgang; migrierte Vergleichsziele historisch relativ häufig indexiert. Aktuell 181 Canonicalpaare ohne Konflikt.",
+      "remainingUncertainty": "Deployment-/Googlebotzeiten fehlen. Historische technische Fehler belegen weder ihren Sichtbarkeitsanteil noch eine aktuelle dominante Ursache."
+    },
+    {
+      "id": "H17",
+      "hypothesis": "Manuelle Maßnahme, Sicherheitsproblem oder algorithmische Strafe",
+      "status": "Nicht bewertbar",
+      "evidence": "Keine autorisierten aktuellen Oberflächenberichte für manuelle Maßnahmen/Sicherheit abrufbar.",
+      "counterEvidence": "Fehlende Daten sind kein negativer Befund. Ähnliche Texte und Affiliate-Links allein beweisen keine Maßnahme.",
+      "remainingUncertainty": "Manuellen Maßnahmen- und Sicherheitsbericht mit Datum benötigt; keine behauptete Penalty."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "authoring": "Artifact Tool typed worksheet values; CSV serialized from verified range values because documented export formats exclude CSV",
+  "checks": [
+    {
+      "file": "url-indexation-inventory.csv",
+      "rows": 351,
+      "columns": 42,
+      "roundTrip": true,
+      "missingNumericValues": "blank; not converted to zero",
+      "format": "UTF-8 CSV; literal static values, no formulas or XLSX requested"
+    },
+    {
+      "file": "search-opportunities.csv",
+      "rows": 64,
+      "columns": 18,
+      "roundTrip": true,
+      "missingNumericValues": "blank; not converted to zero",
+      "format": "UTF-8 CSV; literal static values, no formulas or XLSX requested"
+    },
+    {
+      "file": "priority-actions.csv",
+      "rows": 7,
+      "columns": 14,
+      "roundTrip": true,
+      "missingNumericValues": "blank; not converted to zero",
+      "format": "UTF-8 CSV; literal static values, no formulas or XLSX requested"
+    }
+  ]
+}

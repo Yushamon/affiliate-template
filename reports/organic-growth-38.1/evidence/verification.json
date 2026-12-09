@@ -1,0 +1,156 @@
+{
+  "evidenceAsOf": "2026-12-08",
+  "result": "PASS",
+  "applicationBuildOrTestsRunForThisAnalysis": false,
+  "reason": "Read-only diagnosis; no application changes; existing acceptance reports preserved",
+  "checks": [
+    {
+      "check": "All twelve requested deliverables exist",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All report JSON parses",
+      "passed": true,
+      "detail": 87
+    },
+    {
+      "check": "Unique public canonical inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Indexable and sitemap URL counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Google public canonical statuses reconcile",
+      "passed": true,
+      "detail": {
+        "Indexiert": 68,
+        "Unbekannter Indexierungsstatus": 120,
+        "Gecrawlt, zurzeit nicht indexiert": 117,
+        "Gefunden, zurzeit nicht indexiert": 45
+      }
+    },
+    {
+      "check": "351 successful inspections include supplemental error canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every public URL has archived HTML",
+      "passed": true,
+      "detail": 350
+    },
+    {
+      "check": "url-indexation-inventory.csv count and complete columns",
+      "passed": true,
+      "detail": 351
+    },
+    {
+      "check": "CSV has exact canonical URLs and separate error document",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All URL CSV values preserve exact normalized inputs including null versus zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "search-opportunities.csv count and complete columns",
+      "passed": true,
+      "detail": 64
+    },
+    {
+      "check": "No invented ranks, demand metrics, or unknown target URLs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "priority-actions.csv count and complete columns",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "check": "36 individual editorial reviews with preserved HTML evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "64 queries across eight categories",
+      "passed": true,
+      "detail": {
+        "futterautomaten": 8,
+        "trinkbrunnen": 8,
+        "mikrochip": 8,
+        "katzenklappen": 8,
+        "katzentoiletten": 8,
+        "kameras": 8,
+        "gps": 8,
+        "zubehoer": 8
+      }
+    },
+    {
+      "check": "Search sources resolve with no invented rank/volume",
+      "passed": true,
+      "detail": 1347
+    },
+    {
+      "check": "Ten existing candidate pages within maximum twenty",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Six distinct treatment/control pairs, all existing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Recorded experiment statuses agree with raw inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Report local Markdown links resolve",
+      "passed": true,
+      "detail": 14
+    },
+    {
+      "check": "Previously tracked text/source/report files are unchanged",
+      "passed": true,
+      "detail": {
+        "checked": 4121,
+        "changed": []
+      }
+    },
+    {
+      "check": "Git changes are restricted to this new diagnostic directory",
+      "passed": true,
+      "detail": [
+        "?? reports/organic-growth-38.1/"
+      ]
+    },
+    {
+      "check": "No commit changed during the analysis",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "deliverableHashes": {
+    "REPORT.md": "eedf0b938d0cdffd7500702cbcde0db6fb88434cd1a505318a41c214ce210de9",
+    "google-data-inventory.json": "5185d276630d75eaed9f2f16a755544a20029c8aea28cb1799a428153bc7e5d7",
+    "google-data-gaps.md": "0270fa97fc24b92d73e10648ab1e344430c1cf433380e2ca1858cfc3c5fdd27c",
+    "url-indexation-inventory.csv": "ec9e0309c6f3227b858e9ac3415475251a51d64be727a2f551b9324fca150e95",
+    "search-opportunities.csv": "2a25459a39ccc6f61be7c8d9d7e34a4fb4ea1bd000798c03dcc614ca9ff3713a",
+    "competitor-analysis.md": "475d4709f99840ddae07c01104050cdac65c71ec6c8fd3645db66c3cfb4e7001",
+    "editorial-quality-audit.json": "9af98de8d1df30ac7d13aeb80ce56f6eeba12040c617e4f10e67021020ab5103",
+    "internal-link-analysis.json": "d3b8925fabed6481cc02cfcd5402e1ae4415ce83b117fe61dc454387b76bd749",
+    "root-cause-matrix.json": "843034b8f2f9ca36fb2f320b09f92b3e47d358fce9da97c7f0a647a8e060dafc",
+    "priority-actions.csv": "c0037e5c57878e00f3858de8d081f8f150543060d5e4cb7b34d95ee2dc2d4b23",
+    "growth-experiment.md": "963ef585b7158ed3115542349578f2e40c4c27fc73b848fdd713a5c80930be49",
+    "affiliate-network-lessons.md": "1b00e8e341fe48fc81594b6ea589952b61b2c6d0f98150d0cf0bcd4fe8540523"
+  }
+}

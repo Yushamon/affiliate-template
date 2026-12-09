@@ -1,0 +1,68 @@
+[
+  {
+    "pair": 1,
+    "treatment": "https://pfotentechnik.de/vergleiche/beste-trinkbrunnen-fuer-katzen/",
+    "control": "https://pfotentechnik.de/vergleiche/beste-trinkbrunnen-fuer-hunde/",
+    "type": "comparison",
+    "treatmentStatus": "Indexiert",
+    "controlStatus": "Indexiert",
+    "treatmentDepth": 2,
+    "controlDepth": 2,
+    "limitations": "Dogs versus cats; intent is not identical."
+  },
+  {
+    "pair": 2,
+    "treatment": "https://pfotentechnik.de/filter-im-katzentrinkbrunnen-wechseln/",
+    "control": "https://pfotentechnik.de/biofilm-im-katzentrinkbrunnen/",
+    "type": "guide-or-utility",
+    "treatmentStatus": "Indexiert",
+    "controlStatus": "Indexiert",
+    "treatmentDepth": 2,
+    "controlDepth": 2,
+    "limitations": "Maintenance topics differ; not randomized."
+  },
+  {
+    "pair": 3,
+    "treatment": "https://pfotentechnik.de/produkt/oneisall-3-2l-cordless-fountain/",
+    "control": "https://pfotentechnik.de/produkt/xiaomi-smart-pet-fountain-2/",
+    "type": "product",
+    "treatmentStatus": "Indexiert",
+    "controlStatus": "Indexiert",
+    "treatmentDepth": 3,
+    "controlDepth": 3,
+    "limitations": "Different model and manufacturer."
+  },
+  {
+    "pair": 4,
+    "treatment": "https://pfotentechnik.de/produkt/petkit-eversweet-solo-2-fountain/",
+    "control": "https://pfotentechnik.de/produkt/petlibro-dockstream-2-smart-cordless/",
+    "type": "product",
+    "treatmentStatus": "Gecrawlt, zurzeit nicht indexiert",
+    "controlStatus": "Gecrawlt, zurzeit nicht indexiert",
+    "treatmentDepth": 2,
+    "controlDepth": 2,
+    "limitations": "Mains/battery and manufacturer differ; baseline both crawled, not indexed."
+  },
+  {
+    "pair": 5,
+    "treatment": "https://pfotentechnik.de/produkt/petkit-petkit-filter-unit-3-0-5-pcs/",
+    "control": "https://pfotentechnik.de/produkt/catit-pixi-trinkbrunnenfilter/",
+    "type": "accessory",
+    "treatmentStatus": "Gefunden, zurzeit nicht indexiert",
+    "controlStatus": "Gefunden, zurzeit nicht indexiert",
+    "treatmentDepth": 3,
+    "controlDepth": 3,
+    "limitations": "Different filter ecosystem; both found, not indexed."
+  },
+  {
+    "pair": 6,
+    "treatment": "https://pfotentechnik.de/produkt/petkit-petkit-filter-unit-rect/",
+    "control": "https://pfotentechnik.de/produkt/oneisall-oneisall-3-5l-cordless-water-fountain-6pcs-carbon-filters-replacement/",
+    "type": "accessory",
+    "treatmentStatus": "Unbekannter Indexierungsstatus",
+    "controlStatus": "Unbekannter Indexierungsstatus",
+    "treatmentDepth": 3,
+    "controlDepth": 3,
+    "limitations": "Different ecosystem; both unknown. Indirect link spillover possible."
+  }
+]
